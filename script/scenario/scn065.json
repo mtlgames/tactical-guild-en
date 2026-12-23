@@ -87,7 +87,7 @@
   {
    "id": "scn065:13:6",
    "jp": "%s！！",
-   "en": "",
+   "en": "%s!!",
    "box": "msg",
    "speaker": "リア"
   },
@@ -636,7 +636,7 @@
   {
    "id": "scn065:22:118",
    "jp": "けど！！　リアが！！[n]早く追いかけないと！！[n]邪魔しないで下さい！",
-   "en": "But Lia's in there!! I have to go after her,[n]now!! Please, don't get in my way!",
+   "en": "But Lia!! They've got Lia!! I have to[n]go after her, now!! Please, don't[n]get in my way!",
    "box": "shout",
    "speaker": "(hero)"
   },

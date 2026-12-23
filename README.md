@@ -13,13 +13,14 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue, story, quests | Translated, not yet played through |
+| Menus, items, skills, system messages | Translated |
+| Title logo, buttons, banners (text drawn as pictures) | Redrawn in English |
+| Name entry | Latin keyboard, 10 letters |
+| Staff credits | Translated |
+| Battle voices | Left in Japanese |
 
-Known issues: <none known / see [Issues](../../issues)>.
+No release yet. Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -42,7 +43,8 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/tactical-guild-en
 cd tactical-guild-en
-pip install ndspy pytest
+pip install ndspy pytest pillow
+# armips v0.11.0 (https://github.com/Kingcom/armips/releases) goes into tools/armips/
 # copy your dump to: rom/Tactical Guild (Japan).nds
 #   (16777216 bytes, SHA-1 e0fcf6b1d4f2a8ab86e8ed6042a9838946e019cf; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/tactical_guild_en.nds

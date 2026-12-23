@@ -24,7 +24,7 @@
   {
    "id": "scn055:0:13",
    "jp": "適当なことを言わないで！！！",
-   "en": "Don't just say whatever comes to mind!!!",
+   "en": "Don't give me empty words!!!",
    "box": "shout",
    "speaker": "リア"
   },
@@ -199,14 +199,14 @@
   {
    "id": "scn055:0:59",
    "jp": "………[n]……[n]…",
-   "en": "",
+   "en": "...... ... ...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:61",
    "jp": "…ごめん。[n]今は言いたくない。",
-   "en": "...Sorry. I don't want to say right now.",
+   "en": "...Sorry. I don't want to talk[n]about it right now.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -227,14 +227,14 @@
   {
    "id": "scn055:0:67",
    "jp": "………",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:69",
    "jp": "これも、言いたくないこと[n]なのかな？",
-   "en": "Is that something you don't want[n]to say, either?",
+   "en": "Is that something you don't want to talk[n]about, either?",
    "box": "msg",
    "speaker": "(hero)"
   },

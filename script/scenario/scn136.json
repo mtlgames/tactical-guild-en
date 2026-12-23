@@ -18,7 +18,7 @@
   {
    "id": "scn136:0:6",
    "jp": "余裕がないんですよね。",
-   "en": "You can't spare the time, can you?",
+   "en": "You have too much on your mind right[n]now, don't you?",
    "box": "msg",
    "speaker": "受け付け"
   },
@@ -95,7 +95,7 @@
   {
    "id": "scn136:0:30",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -593,7 +593,7 @@
   {
    "id": "scn136:22:5",
    "jp": "それは……",
-   "en": "Well...",
+   "en": "It's...",
    "box": "msg",
    "speaker": "受け付け"
   },
@@ -1020,7 +1020,7 @@
   {
    "id": "scn136:25:24",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -1839,7 +1839,7 @@
   {
    "id": "scn136:30:3",
    "jp": "水臭いではないか、[n]我輩とお主は魂の絆でつながれた[n]ソウルブラザー！！",
-   "en": "Why so distant? You and I are[n]Soul Brothers, joined by the[n]bonds of the spirit!",
+   "en": "Why so distant? You and I are Soul[n]Brothers, bound soul to soul!",
    "box": "shout",
    "speaker": "フランケン"
   },
@@ -1874,7 +1874,7 @@
   {
    "id": "scn136:30:13",
    "jp": "肯定です。魂までも汚染され穢れ[n]きったマスターの魂の片割れの方。",
-   "en": "Affirmative, O other half of the soul of[n]Master, whose own soul is polluted and[n]defiled throughout.",
+   "en": "Affirmative. You are the other half of[n]Master's soul, which is polluted and[n]defiled to the core.",
    "box": "msg",
    "speaker": "メアリー"
   },
@@ -2210,7 +2210,7 @@
   {
    "id": "scn136:33:3",
    "jp": "お久しぶりです。",
-   "en": "It has been a long time.",
+   "en": "It's been a long time.",
    "box": "msg",
    "speaker": "クラーラ"
   },
@@ -2532,7 +2532,7 @@
   {
    "id": "scn136:36:23",
    "jp": "由緒正しい魔剣だけど、[n]不死の呪いとか物騒なのは[n]かかっていないぜ。",
-   "en": "It's an evil sword with a fine old[n]pedigree. But no nasty curse of[n]undying on it, promise!",
+   "en": "It's an evil sword with a fine old pedigree.[n]But it ain't got the curse of undeath or[n]anything nasty, promise!",
    "box": "msg",
    "speaker": "アトラ"
   },
@@ -3337,7 +3337,7 @@
   {
    "id": "scn136:43:41",
    "jp": "それでは、%sさん。[n]頑張って下さいね。",
-   "en": "Well then, %s-san. Please[n]do your best.",
+   "en": "Well then, %s-san, good luck!",
    "box": "msg",
    "speaker": "受け付け"
   }

@@ -276,7 +276,7 @@
   {
    "id": "scn127:10:176",
    "jp": "どうして……[n]勝算がないとってさっき…。",
-   "en": "But why...? You said before that without a[n]chance of winning...",
+   "en": "But why...? Before, you said we couldn't[n]go without a chance of winning...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -360,7 +360,7 @@
   {
    "id": "scn127:12:13",
    "jp": "知ってたかい？[n]あの女には、婚約者がいてね。",
-   "en": "Did you know? That woman has a fiance.",
+   "en": "Did you know? That woman has a fiancé.",
    "box": "msg",
    "speaker": "フロイ"
   },
@@ -402,7 +402,7 @@
   {
    "id": "scn127:12:25",
    "jp": "最高にむかつくんだよ！！！",
-   "en": "That it pisses me off like nothing else!!!",
+   "en": "That it makes me SICK!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
@@ -976,7 +976,7 @@
   {
    "id": "scn127:22:15",
    "jp": "……今、なんて言ったよ。お前。",
-   "en": "...What did you just say, you?",
+   "en": "...What did you just say to me?",
    "box": "msg",
    "speaker": "フロイ"
   },

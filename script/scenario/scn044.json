@@ -3,7 +3,7 @@
   {
    "id": "scn044:0:8",
    "jp": "ふぅ～間一髪って感じだね。[n]いや～危ない危ない。",
-   "en": "Phewww, that was kinda a close shave.[n]Man, that was scary.",
+   "en": "Phewww, talk about a close shave. Man,[n]that was scary.",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -73,7 +73,7 @@
   {
    "id": "scn044:0:31",
    "jp": "我とお前達は何の関係も[n]ないはずだが？",
-   "en": "You and I should have nothing to do[n]with each other.",
+   "en": "There should be no tie of any kind[n]between you and me.",
    "box": "msg",
    "speaker": "シキ"
   },
@@ -122,7 +122,7 @@
   {
    "id": "scn044:0:47",
    "jp": "シキ。あなた何者なのよ。[n]レティアートのこと随分と詳しい[n]みたいだけど、どこまで知ってるの。",
-   "en": "Shiki. Who are you? You seem to[n]know a lot about the Letiarts. How[n]much do you know?",
+   "en": "Shiki. Who are you, really? You seem to[n]know a lot about the Letiarts. How much[n]do you know?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -171,7 +171,7 @@
   {
    "id": "scn044:0:63",
    "jp": "逃げられたか…[n]結局何も、聞けなかった。",
-   "en": "Got away... So I didn't learn a single thing.",
+   "en": "Got away... And after all that, I didn't[n]learn a single thing.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -185,7 +185,7 @@
   {
    "id": "scn044:1:6",
    "jp": "うぅ～疲れた～。[n]また見つからなかった～。",
-   "en": "Uuugh, I'm tired. And we[n]didn't find it again.",
+   "en": "Uuugh, I'm so tired. And no luck finding it[n]this time, either.",
    "box": "msg",
    "speaker": "ナツ"
   },

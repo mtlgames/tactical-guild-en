@@ -659,7 +659,7 @@
   {
    "id": "scn005:13:22",
    "jp": "そんなわけないでしょ！！[n]わかったわよ。してあげるわよ。",
-   "en": "Of course I can!! All right, I get it. I'll[n]explain it for you.",
+   "en": "Of course I can!! Fine! I'll do[n]it! I'll explain it!",
    "box": "shout",
    "speaker": "リア"
   },
@@ -1450,7 +1450,7 @@
   {
    "id": "scn005:32:17",
    "jp": "ふふふふ。[n]でも、あの人はあの人なりに色々[n]考えているんですよ？",
-   "en": "Hee hee. But he does think about all[n]sorts of things, in his own way, you know.",
+   "en": "Heh. But he does think about all sorts of[n]things, in his own way, you know.",
    "box": "msg",
    "speaker": "フィンチ"
   },

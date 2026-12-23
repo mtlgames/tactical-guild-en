@@ -116,7 +116,7 @@
   {
    "id": "scn243:3:10",
    "jp": "あぁ、長年、神に仕えておるとな[n]精神で会話する方法を[n]覚えることもある。",
-   "en": "Yes. Serve a god for many years, and you[n]may learn to converse mind to mind.",
+   "en": "Yes. Serve the gods for many years, and[n]you may learn to converse mind to mind.",
    "box": "msg",
    "speaker": "セルビオ"
   },
@@ -193,7 +193,7 @@
   {
    "id": "scn243:3:34",
    "jp": "お母さん！！[n]やっと会えた！！",
-   "en": "Mom!! I found you, I finally found you!!",
+   "en": "Mom!! I finally, finally get to see you!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
@@ -214,7 +214,7 @@
   {
    "id": "scn243:3:40",
    "jp": "それは言わないで下さい。",
-   "en": "Please don't tell him that.",
+   "en": "Please don't bring that up.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },

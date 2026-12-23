@@ -38,7 +38,7 @@
   {
    "id": "scn132:0:22",
    "jp": "団長……。[n]…悪い人だったってわかってるっス[n]けど……まだ信じられねぇっスよ。",
-   "en": "Commander... I know he was a bad guy,[n]y'know... but I still can't believe it.",
+   "en": "Commander... I know he was a bad guy...[n]but I still just can't believe it.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -73,7 +73,7 @@
   {
    "id": "scn132:0:34",
    "jp": "行ってしまいましたね。",
-   "en": "And so Shiki-san is gone.",
+   "en": "Shiki-san has gone already.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -262,7 +262,7 @@
   {
    "id": "scn132:0:107",
    "jp": "………？",
-   "en": "",
+   "en": "......?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -311,7 +311,7 @@
   {
    "id": "scn132:0:122",
    "jp": "………………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "ロゼッタ"
   },

@@ -10,7 +10,7 @@
   {
    "id": "scn100:0:23",
    "jp": "%s！！！",
-   "en": "",
+   "en": "%s!!!",
    "box": "shout",
    "speaker": "リア"
   },
@@ -521,7 +521,7 @@
   {
    "id": "scn100:0:217",
    "jp": "死者を呼び戻し、不死を授ける。[n]悠久のレティアート。[n]『プラッツ』。通称『神の癒し』",
-   "en": "It calls back the dead and grants[n]undying life. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
+   "en": "It calls back the dead and grants[n]immortality. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -584,7 +584,7 @@
   {
    "id": "scn100:0:240",
    "jp": "……%s。",
-   "en": "",
+   "en": "...%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -759,7 +759,7 @@
   {
    "id": "scn100:0:296",
    "jp": "……リア。[n]本当に疲れただけなんだよね。",
-   "en": "...Lia. You really are just[n]tired, aren't you?",
+   "en": "...Lia. You really are just tired... right?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -920,7 +920,7 @@
   {
    "id": "scn100:0:363",
    "jp": "大丈夫っスよ。[n]後始末は、全部俺がやるっスから[n]シキさんは心配要らないっスよ。",
-   "en": "It's all good! I'll do all the cleaning up[n]after, so don't you worry about a thing,[n]Shiki-san, y'know!",
+   "en": "It's all good! I'll do all the cleaning up[n]after, y'know, so don't you worry about a[n]thing, Shiki-san!",
    "box": "msg",
    "speaker": "ダール"
   },

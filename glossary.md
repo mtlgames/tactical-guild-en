@@ -97,6 +97,7 @@ takes them from there and checks them like the rows below.
 | チェルシー | Chelsea | | village | |
 | ヴァラネット | Varanet | | village, burned 12 years ago | |
 | カムヤル | Kamuyal | | forest and herb | |
+| レムリア山 | Mt. Lemuria | | | |
 | 商人ギルド | Merchants' Guild | | | |
 | 学園 | Academy | | in Weiss | |
 
@@ -106,6 +107,10 @@ takes them from there and checks them like the rows below.
 | タクティカルギルド | Tactical Guild | | game title | |
 | アート | Art | | relic tools anyone can use, capital A; Arts | |
 | レティアート | Letiart | | the seven special Arts, one word | Leti Art, Retiart |
+| 不死の呪い | curse of undeath | | Atra's quests; called back in the epilogue | curse of undying |
+| ミスリル | mithril | | | |
+| グリーム鉱 | Gleam Ore | | | |
+| デッドラン海賊団 | Deadran Pirates | | | |
 | ハーティス | Hartis | | Hartis of Purgatory, the Wrath of God | |
 | プラッツ | Platz | | Platz of Eternity, the Healing of God | Plats |
 | ブレイス / ブレイズ | Breis | | Breis of Omniscience, the Knowledge of God | Brace, Blaze, Brais |

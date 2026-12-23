@@ -94,7 +94,7 @@
   {
    "id": "scn099:3:37",
    "jp": "どうして？　[n]ボク何かおかしいこと言ったかな？",
-   "en": "Why? Did I say something funny?",
+   "en": "Why? Did I say something weird?",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -291,7 +291,7 @@
   {
    "id": "scn099:11:17",
    "jp": "%s……。",
-   "en": "",
+   "en": "%s...",
    "box": "msg",
    "speaker": "リア"
   },

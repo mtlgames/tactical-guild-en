@@ -36,6 +36,7 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
 import boxes_tsv  # noqa: E402
+import gametext  # noqa: E402
 import scenario  # noqa: E402
 import wrap  # noqa: E402
 
@@ -626,11 +627,11 @@ def pairs(names, out, lang2=None):
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+    placed, written, plates = set(), set(), gametext.plates()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker') or e['box']} | {one_line(e)}\n   {one_line_en(e.get('en', ''), e)}\n" if e
+        rows = [f">> {entry_key(e)} | {plates.get(e['id'], e.get('speaker')) or e['box']} | {one_line(e)}\n   {one_line_en(e.get('en', ''), e)}\n" if e
                 else f"# {note}\n" for e, note in with_notes([e for e in entries if e.get("jp")])]
         path.write_text("".join(rows) + f"## END - {sum(r.startswith('>>') for r in rows)} entries\n", encoding="utf-8",
                         newline="\n")
@@ -735,8 +736,12 @@ def main(argv):
         print(f"{names[0]}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
+        every = with_twins(dict(rows), entries) if not bad else {}
+        if carried := sorted(every.keys() - dict(rows).keys()):
+            print(f"  also given to {len(carried)} lines with the same Japanese; name one in the file if it does another job there: "
+                  + " ".join(carried))
         if not bad and not dry:
-            merge(with_twins(rows, entries), True)
+            merge(every, True)
         return 1 if bad else 0
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")

@@ -129,7 +129,7 @@
   {
    "id": "scn012:3:20",
    "jp": "あの時の盗賊団は、消耗品とはいえ[n]確か全員がアートを持っていた。",
-   "en": "They may have been the disposable[n]kind, but I'm sure every bandit in that[n]gang had an Art.",
+   "en": "Every bandit in that gang had an Art, I'm[n]sure of it, even if it was only the[n]single-use kind.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -262,7 +262,7 @@
   {
    "id": "scn012:3:55",
    "jp": "10万Gは確かに大金だが、[n]そんな目覚めの悪い思いしてまで[n]欲しかねぇ。",
-   "en": "100,000 G is big money, sure, but I don't[n]want it so bad that I'd lose sleep over it.",
+   "en": "100,000 G is big money, sure, but it ain't[n]worth having you lot on my conscience.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -374,7 +374,7 @@
   {
    "id": "scn012:3:89",
    "jp": "それができれば苦労はしない。[n]だが、まぁしばらくの間は、[n]忠告を聞くことにしてやるよ。",
-   "en": "If we could, we'd have no worries. But[n]fine, I'll take your advice for a while.",
+   "en": "If it was that easy, we'd have done it. But[n]fine, I'll take your advice for a while.",
    "box": "msg",
    "speaker": "ジャンゴ"
   }

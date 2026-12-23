@@ -35,3 +35,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/graphics.md`: lit and dim buttons on the DS are often one set of tiles under two palettes, and a banner word can be shared by several cells: count the users of each tile first, then draw a cell again after writing it and compare.
 - `references/translation.md` §Review: `review_agent.py` reads files by itself with the claude agent, so the prompt only has to name the brief and the pairs file; 13 reviews of about 130 KB each ran 6 at a time.
 - `references/translation.md` §Review: applying the Minor notes before the story pass saved re-opening its verdicts.
+- `assets/batches.py`: `fix` also writes a new line to later entries with the same Japanese (twins) without saying so. That put a reworded setup line on its own punchline; now it prints the ids it carried along.
+- `references/translation.md` §Review: after the story fixes, a recheck that gives the reviewer only the changed lines (was/now) beside the chapter file took a fraction of a second full pass and found the one Critical those fixes had caused.
+- `assets/batches.py`: lines of punctuation only ("…………。", "%s！！") count as nothing to translate, so they stay in Japanese glyphs in the build. Give them ASCII marks.
+- `scripts/qa_gate.py` story verdicts: reviewers may drop a common prefix of the ids (268:0:33 for scn268:0:33); say "ids exactly as in the file" in the prompt.

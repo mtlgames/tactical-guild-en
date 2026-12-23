@@ -59,7 +59,7 @@
   {
    "id": "scn019:3:41",
    "jp": "………%s？",
-   "en": "",
+   "en": "......%s?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -136,7 +136,7 @@
   {
    "id": "scn019:5:24",
    "jp": "なんであの馬鹿は、[n]いつもやっかいごとばかり[n]持ってくるんだよ。",
-   "en": "Why's that idiot always gotta bring me[n]nothin' but trouble?",
+   "en": "Why's that idiot always gotta bring me[n]nothing but trouble?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -255,7 +255,7 @@
   {
    "id": "scn019:6:28",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "リア"
   },
@@ -290,7 +290,7 @@
   {
    "id": "scn019:7:15",
    "jp": "しかし、珍しいな。[n]お前が一人でこんな所にいるなんて、[n]どういう風の吹き回しだ。",
-   "en": "Ain't like you, though, bein' in a place like[n]this on your own. What's the occasion?",
+   "en": "Ain't like you, though, being in a place like[n]this on your own. What's the occasion?",
    "box": "msg",
    "speaker": "ロイ"
   },

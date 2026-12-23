@@ -61,7 +61,7 @@
   {
    "id": "scn053:3:39",
    "jp": "大丈夫。[n]あたしが、回収したよ。",
-   "en": "It's okay. Big sis has got it.",
+   "en": "It's okay. I've got it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -160,7 +160,7 @@
   {
    "id": "scn053:3:80",
    "jp": "私の他にレティアートを探している[n]人がいるということでしたので、[n]利用させてもらいましたけど、",
-   "en": "I heard that someone else was looking[n]for the Letiarts, so I made use of them.",
+   "en": "I had heard of someone else seeking[n]the Letiarts, and so I made use of[n]that someone.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -181,7 +181,7 @@
   {
    "id": "scn053:3:89",
    "jp": "元気かですって……？",
-   "en": "Have I been well, you ask...?",
+   "en": "'Have you been well'...?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -293,7 +293,7 @@
   {
    "id": "scn053:8:11",
    "jp": "ううん。%sは悪くない。[n]普通、疑わないもの。親しい人が[n]まさか自分を裏切るなんてね。",
-   "en": "No. It's not your fault, %s. Who'd[n]suspect that people so close to them[n]would turn traitor?",
+   "en": "No. It's not your fault, %s. Who'd[n]ever suspect that people they're close[n]to would betray them?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -342,7 +342,7 @@
   {
    "id": "scn053:9:12",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -475,7 +475,7 @@
   {
    "id": "scn053:12:11",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "フィンチ"
   },

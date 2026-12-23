@@ -36,6 +36,18 @@ def test_check(capsys):
 
 
 @needs_rom
+def test_wrong_name_plates_are_corrected_and_no_others(dump, game):
+    gt.insert_english(game, {})
+    seen = []
+    for g in (copy.deepcopy(dump), game):
+        plates, g.plates = {}, {}
+        gt.walk_scenario(g, lambda i, _l, facts, out=plates: out.update({i: facts.get("speaker")}))
+        seen.append(plates)
+    before, after = seen
+    assert {i: v for i, v in after.items() if v != before[i]} == gt.plates()
+
+
+@needs_rom
 def test_the_scan_sees_strings_the_extractor_would_miss(game):
     """Empty everything but one string of each kind: the scan must report every one of them, in its own place."""
     keep = {"scn004:1:6": "scenario/scenario004.dat", "item:5:name": "data/item/itemdata.dat",

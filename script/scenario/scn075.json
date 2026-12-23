@@ -178,7 +178,7 @@
   {
    "id": "scn075:0:64",
    "jp": "さてと、あいつらも行っちまったし、[n]俺たちは先に引き上げるとするか。",
-   "en": "Well then. Those two are off, so how[n]about the rest of us head out first?",
+   "en": "Well then. Those two are off, so guess[n]we'll get going ahead of you.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -549,7 +549,7 @@
   {
    "id": "scn075:0:187",
    "jp": "……………[n]……………",
-   "en": "",
+   "en": "...... ...... ......",
    "box": "msg",
    "speaker": "リア"
   },
@@ -612,7 +612,7 @@
   {
    "id": "scn075:0:205",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },

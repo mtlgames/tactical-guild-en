@@ -38,7 +38,7 @@
   {
    "id": "scn011:7:20",
    "jp": "どうせ明日から[n]あなたの居場所なんてないんだし。",
-   "en": "There won't be a place for you here after[n]tomorrow anyway.",
+   "en": "As of tomorrow, you won't have a place[n]here anyway.",
    "box": "msg",
    "speaker": "リア"
   },

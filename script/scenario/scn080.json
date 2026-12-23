@@ -67,7 +67,7 @@
   {
    "id": "scn080:3:42",
    "jp": "%s……。",
-   "en": "",
+   "en": "%s...",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -256,7 +256,7 @@
   {
    "id": "scn080:16:11",
    "jp": "これで良いんだよ。%s。[n]それに、街の人達が大変なのを[n]ほおってなんておけないよ。",
-   "en": "This is right, %s. And I can't[n]just leave the people in town when[n]they're in trouble.",
+   "en": "Yeah, I'm sure, %s. And I can't[n]just leave the people in town when[n]they're in trouble.",
    "box": "msg",
    "speaker": "ナツ"
   },

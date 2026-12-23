@@ -31,7 +31,7 @@
   {
    "id": "scn251:1:17",
    "jp": "では、貴様が手を出した[n]冒険者ギルドの長だと言えば、[n]わかってもらえるかな。",
-   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]laid your hands on.",
+   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]dared to cross.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -193,7 +193,7 @@
   {
    "id": "scn251:2:44",
    "jp": "では、貴様が手を出した[n]冒険者ギルドの長だと言えば、[n]わかってもらえるかな。",
-   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]laid your hands on.",
+   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]dared to cross.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -256,7 +256,7 @@
   {
    "id": "scn251:3:14",
    "jp": "うぜぇんだよ！！[n]とっとと、お寝んねしちまえよ！！",
-   "en": "You're a pain in the neck!! Hurry up and[n]go night-night!!",
+   "en": "You're getting on my damn nerves!! Hurry[n]up and go night-night!!",
    "box": "shout",
    "speaker": "アトラ"
   },

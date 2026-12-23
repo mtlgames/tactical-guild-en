@@ -59,7 +59,7 @@
   {
    "id": "scn259:2:4",
    "jp": "くそっ、あたしが、このあたしが、[n]こんな所で負けるなんて……。",
-   "en": "Damn it, me... How could I lose in a[n]place like this...?",
+   "en": "Damn it... Me, of all people... How could I[n]lose in a place like this...?",
    "box": "msg",
    "speaker": "ネーネ"
   },
@@ -115,7 +115,7 @@
   {
    "id": "scn259:3:11",
    "jp": "船長の船で、水夫をやっていた[n]見習いのマッドですよ。",
-   "en": "I'm Mad, Cap'n. The cabin boy who sailed[n]on your ship.",
+   "en": "It's me, Cap'n. Mad, the cabin boy who[n]sailed on your ship.",
    "box": "msg",
    "speaker": "マッド"
   },

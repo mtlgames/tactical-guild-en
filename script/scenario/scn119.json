@@ -143,7 +143,7 @@
   {
    "id": "scn119:0:54",
    "jp": "2度目だよね。[n]ロゼッタさんが僕を呼び出すの。",
-   "en": "This is the second time you've called me[n]out here, isn't it, Rosetta-san?",
+   "en": "This is the second time you've asked to[n]talk to me alone, isn't it, Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -500,7 +500,7 @@
   {
    "id": "scn119:0:144",
    "jp": "ですから、私は決めたのです。[n]彼らが私を王妃とするならば、私は[n]その立場を最大限に利用すると。",
-   "en": "And so I decided. If they would[n]make me queen, I will use that[n]position to the fullest.",
+   "en": "And so I decided. If they mean to[n]make me queen, I will use that[n]position to the fullest.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },

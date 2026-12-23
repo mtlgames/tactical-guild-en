@@ -52,14 +52,14 @@
   {
    "id": "scn200:2:10",
    "jp": "いるんだろ。[n]だからどうした、忘れるなよ。[n]俺は盗賊だ。",
-   "en": "She's there, is she? So what? Don't you[n]forget it. I'm a bandit.",
+   "en": "I know she's there. So what? Don't you[n]forget it. I'm a bandit.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:12",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -94,7 +94,7 @@
   {
    "id": "scn200:2:21",
    "jp": "じゃあな。[n]次に会う時は敵同士だ。",
-   "en": "See you. Next time we meet, we're enemies.",
+   "en": "So long, then. Next time we meet,[n]we're enemies.",
    "box": "msg",
    "speaker": "マルティーニ"
   },

@@ -10,7 +10,7 @@
   {
    "id": "scn282:3:3",
    "jp": "さぁ、新たな挑戦者の入場です。",
-   "en": "And here comes our new challenger!",
+   "en": "And here come our new challengers!",
    "box": "msg",
    "speaker": "実況"
   },
@@ -24,7 +24,7 @@
   {
    "id": "scn282:3:7",
    "jp": "次々と現われる敵を倒し、[n]5勝すれば優勝だ。",
-   "en": "Beat each foe as they come. Five wins,[n]and you're the champion!",
+   "en": "Beat each team as they come. Five wins,[n]and you're the champions!",
    "box": "msg",
    "speaker": "実況"
   },

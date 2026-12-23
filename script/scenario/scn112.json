@@ -17,7 +17,7 @@
   {
    "id": "scn112:0:11",
    "jp": "騎士団から手紙が届いたんスよ。[n]それは、村が盗賊団の襲撃を受け[n]ているって内容だったっス。",
-   "en": "Got a letter from the Knights. Said[n]my village was being raided by[n]bandits, y'know.",
+   "en": "Got a letter from the Knights. Said[n]bandits were raiding my village.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -367,7 +367,7 @@
   {
    "id": "scn112:0:106",
    "jp": "そうだね。僕もこれだけの人数で[n]騎士団と戦うのは無謀だと思う。",
-   "en": "You're right. I think it's reckless to fight[n]the Knights with this few people, too.",
+   "en": "You're right. I also think it'd be reckless[n]to take on the Knights with so few of us.",
    "box": "msg",
    "speaker": "(hero)"
   },

@@ -24,7 +24,7 @@
   {
    "id": "scn090:0:22",
    "jp": "アシュナ……さん……。",
-   "en": "Ashna...-san...",
+   "en": "Ashna-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -235,7 +235,7 @@
   {
    "id": "scn090:0:88",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -368,7 +368,7 @@
   {
    "id": "scn090:0:131",
    "jp": "勝手すぎるよ……ナツは。[n]人の気持ちも知らないで……。",
-   "en": "You're so unfair, Natsu... You don't even[n]know how I feel...",
+   "en": "You're so selfish, Natsu... You don't even[n]know how I feel...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -578,7 +578,7 @@
   {
    "id": "scn090:0:186",
    "jp": "………[n]………[n]………",
-   "en": "",
+   "en": "...... ...... ......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -613,7 +613,7 @@
   {
    "id": "scn090:0:197",
    "jp": "………[n]………[n]………",
-   "en": "",
+   "en": "...... ...... ......",
    "box": "msg",
    "speaker": "ナツ"
   },

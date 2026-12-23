@@ -164,7 +164,7 @@
   {
    "id": "scn029:15:20",
    "jp": "やれやれ。[n]ではな。",
-   "en": "Good grief. Farewell.",
+   "en": "How tiresome. Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
@@ -178,7 +178,7 @@
   {
    "id": "scn029:20:8",
    "jp": "ダメだよ。[n]早く追いかけないと逃げられちゃう。",
-   "en": "No! We gotta go after them quick, or[n]they'll get away!",
+   "en": "No! We gotta chase the one who took my[n]treasure, quick, or they'll get away!",
    "box": "msg",
    "speaker": "ナツ"
   },

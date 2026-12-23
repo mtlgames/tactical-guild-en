@@ -168,6 +168,7 @@ class Game:
         self.groups = {n: line_groups(self.files[n], 3 if n in TYPED_LINES else None) for n in tables.LINES}
         self.pointed = pointed(self.arm9)
         self.line = self.line_out = scenario.line_size(self.arm9)  # bytes per scenario line: as read, as written
+        self.plates = {}  # {message id: speaker}: script/plates.tsv while English goes in
         self.pool = None  # engine.Pool while English goes in: takes what is too long for its place
 
     @classmethod
@@ -231,6 +232,8 @@ def walk_scenario(g, visit):
                     if timer > 0:
                         facts["closes"] = timer  # by itself, without a button: the English has to be read in time
                     new = visit(ident, used(lines), facts)
+                    if ident in g.plates:
+                        tail = tail[:6] + bytes([names.index(g.plates[ident])]) + tail[7:]
                     # no tokens here: the message box types its own copy byte by byte
                     cmds[c] = (off, op, b"".join(fields(ident, lines if new is None else new, 3)) + tail)
                 elif op == scenario.CHOICE:
@@ -438,6 +441,7 @@ def insert_english(g, texts):
     pool for what is too long. -> the pool, which engine.patch() puts into the ARM9."""
     names = [engine.encode(texts.get(f"unit:{n}:name") or "?") for n in range(TYPED_UNITS)]
     g.line_out, g.pool, left = scenario.CSTR, engine.Pool(names), set(texts)
+    g.plates = plates()
 
     def visit(ident, _lines, facts):
         if ident not in texts:
@@ -456,6 +460,12 @@ def insert_english(g, texts):
     if left:
         raise TextError(f"unknown ids: {sorted(left)[:5]} ({len(left)})")
     return g.pool
+
+
+def plates():
+    """{message id: speaker} for messages under the wrong name in the original (script/plates.tsv: id, speaker, reason)"""
+    rows = [x.split("\t") for x in (SCRIPT / "plates.tsv").read_text(encoding="utf-8").splitlines() if x and x[0] != "#"]
+    return {r[0]: r[1] for r in rows}
 
 
 def english():

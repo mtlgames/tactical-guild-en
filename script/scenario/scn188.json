@@ -192,7 +192,7 @@
   {
    "id": "scn188:3:46",
    "jp": "ここで会ったが100年目。[n]今日こそ捕まえてくれるわ。",
-   "en": "You've run into me for the last time.[n]Today I'll catch you for sure!",
+   "en": "This is where your luck runs out. Today[n]I'll catch you for sure!",
    "box": "msg",
    "speaker": "トーマス"
   },
@@ -234,14 +234,14 @@
   {
    "id": "scn188:3:62",
    "jp": "『男』だ！！　",
-   "en": "That's a 'MAN'!!",
+   "en": "It's a MAN!!",
    "box": "shout",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:3:65",
    "jp": "………[n]……[n]…",
-   "en": "",
+   "en": "...... ... ...",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -346,7 +346,7 @@
   {
    "id": "scn188:4:35",
    "jp": "………………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },

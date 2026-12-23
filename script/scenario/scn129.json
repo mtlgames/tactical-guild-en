@@ -80,7 +80,7 @@
   {
    "id": "scn129:3:29",
    "jp": "僕から全てを奪った！！[n]期待を、名誉を、家を、誇りを！！",
-   "en": "You took everything from me!! Their[n]hopes, my honor, my house, my pride!!",
+   "en": "You took everything from me!! The[n]hopes placed in me, my honor, my[n]house, my pride!!",
    "box": "shout",
    "speaker": "フロイ"
   },
@@ -793,7 +793,7 @@
   {
    "id": "scn129:11:136",
    "jp": "そうか……[n]神の飢えの力は……支配する力。",
-   "en": "I see... The power of the Hunger of God...[n]is the power to dominate.",
+   "en": "I see... The power of the Hunger of God...[n]is the power of dominion.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -1780,7 +1780,7 @@
   {
    "id": "scn129:35:12",
    "jp": "シキは、仇だって言うけど……[n]ボクにはよくわかんないよ。",
-   "en": "Shiki says you're the enemy we gotta[n]avenge... but I don't really get it.",
+   "en": "Shiki says we gotta pay you back for[n]what you did... but I don't really get it.",
    "box": "msg",
    "speaker": "ナツ"
   },

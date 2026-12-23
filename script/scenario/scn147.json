@@ -101,14 +101,14 @@
   {
    "id": "scn147:3:16",
    "jp": "お姉様のお側にいるに相応しい[n]女性になろうと……。",
-   "en": "I would become a woman worthy of[n]standing at dear Sister's side...",
+   "en": "I would become a woman worthy of[n]standing at your side, dear Sister...",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:18",
    "jp": "お姉様のライバルになろうと！！",
-   "en": "I would become dear Sister's rival!",
+   "en": "I would become your rival, dear Sister!",
    "box": "shout",
    "speaker": "サーラ"
   },
@@ -122,7 +122,7 @@
   {
    "id": "scn147:3:22",
    "jp": "まずい…まずいわ。[n]そうだった……ここにはサーラが[n]いたんだった……うっかりしてたわ。",
-   "en": "This is bad... This is very bad. That's[n]right... Sarah was here... It completely[n]slipped my mind.",
+   "en": "This is bad... This is very bad. Of course...[n]Sarah would be here... It completely[n]slipped my mind.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -241,7 +241,7 @@
   {
    "id": "scn147:3:63",
    "jp": "この子は、予備ですわ。",
-   "en": "This child is the spare.",
+   "en": "This one is the spare.",
    "box": "msg",
    "speaker": "サーラ"
   },

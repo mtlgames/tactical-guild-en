@@ -206,7 +206,7 @@
   {
    "id": "scn107:1:64",
    "jp": "教えてやるよ。あの伝令は、[n]君を誘い出すための嘘さ。",
-   "en": "Let me fill you in. That messenger was a lie[n]to lure you out.",
+   "en": "Let me fill you in. That message was a lie[n]to lure you out.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -276,7 +276,7 @@
   {
    "id": "scn107:1:91",
    "jp": "少し……遅すぎませんか？[n]僕達より先に出たはずですよ。",
-   "en": "Isn't he... a bit too late? He should have[n]set out before us.",
+   "en": "Isn't he... taking too long? He should have[n]set out before us.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -290,7 +290,7 @@
   {
    "id": "scn107:1:94",
    "jp": "さすがにこれは、遅すぎます。",
-   "en": "No matter how I look at it, this[n]is far too late.",
+   "en": "Even allowing for delays, this is[n]taking far too long.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -577,7 +577,7 @@
   {
    "id": "scn107:1:178",
    "jp": "！！！！",
-   "en": "",
+   "en": "!!!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },

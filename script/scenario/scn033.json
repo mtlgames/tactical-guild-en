@@ -101,7 +101,7 @@
   {
    "id": "scn033:0:30",
    "jp": "あの2人がいないのでは、[n]手が足りておらぬだろう。",
-   "en": "Without those two, you must be[n]short of hands.",
+   "en": "Without Roy and his Vice-Captain, you[n]must be short of hands.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
@@ -122,7 +122,7 @@
   {
    "id": "scn033:0:35",
    "jp": "二人にしても良い[n]勉強となるであろうからな。",
-   "en": "The two of them stand to learn much[n]from it as well.",
+   "en": "Rosetta and Dahl stand to learn much[n]from it as well.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },

@@ -66,7 +66,7 @@
   {
    "id": "scn034:3:46",
    "jp": "行くぞ！",
-   "en": "Here I come!",
+   "en": "On your guard!",
    "box": "msg",
    "speaker": "シキ"
   },
@@ -360,7 +360,7 @@
   {
    "id": "scn034:10:9",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "リア"
   },
@@ -409,7 +409,7 @@
   {
    "id": "scn034:10:23",
    "jp": "？",
-   "en": "",
+   "en": "?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -423,7 +423,7 @@
   {
    "id": "scn034:11:11",
    "jp": "えっ？[n]お兄さん達……誰？",
-   "en": "Huh? Who're... you guys, Mister?",
+   "en": "Huh? Mister... who are you guys?",
    "box": "msg",
    "speaker": "ナツ"
   },

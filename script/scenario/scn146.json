@@ -66,7 +66,7 @@
   {
    "id": "scn146:3:25",
    "jp": "？？？",
-   "en": "",
+   "en": "???",
    "box": "msg",
    "speaker": "リア"
   },
@@ -136,7 +136,7 @@
   {
    "id": "scn146:3:47",
    "jp": "ゼバラット様。この子を[n]お貸しするという話でしたが[n]気が変わりましたわ。",
-   "en": "Zebarat-sama. I did agree to lend you[n]this child, but I have changed my mind.",
+   "en": "Zebarat-sama. I did agree to lend you my[n]golem, but I have changed my mind.",
    "box": "msg",
    "speaker": "サーラ"
   },
@@ -157,7 +157,7 @@
   {
    "id": "scn146:3:52",
    "jp": "それを言うのでしたら、[n]リアさんは、私のライバルです。",
-   "en": "By that reasoning, Lia-san is my rival.",
+   "en": "If it comes to that, Lia-san is my rival.",
    "box": "msg",
    "speaker": "サーラ"
   },
@@ -185,7 +185,7 @@
   {
    "id": "scn146:3:58",
    "jp": "それは不可能です。[n]この子を作るのに全て[n]使ってしまいましたから。",
-   "en": "That is impossible. I spent every last coin[n]on making this child.",
+   "en": "That is impossible. I spent every last coin[n]on making my darling golem.",
    "box": "msg",
    "speaker": "サーラ"
   },

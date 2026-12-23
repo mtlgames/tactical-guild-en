@@ -143,7 +143,7 @@
   {
    "id": "scn017:21:1",
    "jp": "そこの部隊を指揮している君。[n]名前は？",
-   "en": "You there, the one commanding that[n]party. What's your name?",
+   "en": "Hey, you there! The one leading that[n]party. What's your name?",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -423,7 +423,7 @@
   {
    "id": "scn017:27:15",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "シキ"
   },
@@ -444,7 +444,7 @@
   {
    "id": "scn017:28:11",
    "jp": "あはっ、[n]その言葉聞くのって久しぶりだな。",
-   "en": "Aha, it's been a while since I heard[n]those words.",
+   "en": "Ahaha, been a while since I[n]heard that one!",
    "box": "msg",
    "speaker": "フィンチ"
   },

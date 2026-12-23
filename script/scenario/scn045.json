@@ -150,7 +150,7 @@
   {
    "id": "scn045:0:63",
    "jp": "そんな！！",
-   "en": "Oh no!!",
+   "en": "No... This cannot be!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
@@ -199,7 +199,7 @@
   {
    "id": "scn045:0:89",
    "jp": "%s！　%s！",
-   "en": "",
+   "en": "%s![n]%s!",
    "box": "shout",
    "speaker": "ナツ"
   },
@@ -444,7 +444,7 @@
   {
    "id": "scn045:0:159",
    "jp": "%sは、2人と一緒に行って[n]ボクの方は、きっとなんとかなるよ。",
-   "en": "%s, you go with one of them. I'll[n]be okay somehow, I bet.",
+   "en": "%s, you go with those two. I'll be[n]okay somehow, I bet.",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -472,7 +472,7 @@
   {
    "id": "scn045:0:167",
    "jp": "僕は……。",
-   "en": "I'm...",
+   "en": "I'll...",
    "box": "msg",
    "speaker": "(hero)"
   },

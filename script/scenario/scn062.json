@@ -122,7 +122,7 @@
   {
    "id": "scn062:0:47",
    "jp": "………[n]……[n]…",
-   "en": "",
+   "en": "...... ... ...",
    "box": "msg",
    "speaker": "リア"
   },
@@ -157,7 +157,7 @@
   {
    "id": "scn062:0:67",
    "jp": "………[n]……[n]…",
-   "en": "",
+   "en": "...... ... ...",
    "box": "msg",
    "speaker": "リア"
   },
@@ -332,7 +332,7 @@
   {
    "id": "scn062:0:119",
    "jp": "………[n]……[n]…",
-   "en": "",
+   "en": "...... ... ...",
    "box": "msg",
    "speaker": ""
   },
@@ -668,7 +668,7 @@
   {
    "id": "scn062:0:211",
    "jp": "さすがに、そこまでは[n]間に合わなかったかな。",
-   "en": "They couldn't make it in time for that, too.",
+   "en": "No... I guess even they couldn't get there[n]in time for that.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -752,7 +752,7 @@
   {
    "id": "scn062:0:231",
    "jp": "いつか、元気になったら、みんなに[n]一杯恩返ししようって…………[n]すごく幸せだった。",
-   "en": "Someday, when I got well, I'd give back so[n]much to all of them... ......I was so happy.",
+   "en": "Someday, when I got well, I'd give back so[n]much to all of them... I was so happy.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -780,7 +780,7 @@
   {
    "id": "scn062:0:238",
    "jp": "その時も発作を起こした。[n]もう、終わるんだ。嫌だな。",
-   "en": "Then I had another attack. 'So this is the[n]end,' I thought. 'I don't want it to be.'",
+   "en": "Then came that attack. 'So this is the[n]end,' I thought. 'I don't want it to be.'",
    "box": "msg",
    "speaker": "リア"
   },
@@ -850,7 +850,7 @@
   {
    "id": "scn062:0:252",
    "jp": "死者を呼び戻し、不死を授ける。[n]悠久のレティアート。[n]『プラッツ』。通称『神の癒し』",
-   "en": "It calls back the dead and grants[n]undying life. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
+   "en": "It calls back the dead and grants[n]immortality. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -1074,7 +1074,7 @@
   {
    "id": "scn062:0:308",
    "jp": "……。",
-   "en": "",
+   "en": "...",
    "box": "msg",
    "speaker": "リア"
   },

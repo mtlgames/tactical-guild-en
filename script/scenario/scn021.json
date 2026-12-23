@@ -10,14 +10,14 @@
   {
    "id": "scn021:0:10",
    "jp": "うるせぇ！！[n]お前らさっさと行け！！",
-   "en": "Shut up!! Get goin' already, all of you!!",
+   "en": "Shut up!! Get going already, all of you!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn021:0:12",
    "jp": "坊主。[n]お嬢の護衛は任せたぞ。",
-   "en": "Kid. I'm trustin' you to guard missy.",
+   "en": "Kid. I'm trusting you to guard missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -45,7 +45,7 @@
   {
    "id": "scn021:0:20",
    "jp": "だぁ、ぐちぐちうるせぇ！！[n]お前らがいると足手まといなんだよ！[n]さっさと行け！！",
-   "en": "Gah, quit your whining!! You're only gonna[n]slow us down here! Get goin' already!!",
+   "en": "Gah, quit your whining!! You're only gonna[n]slow us down here! Get going already!!",
    "box": "shout",
    "speaker": "ロイ"
   },
@@ -59,7 +59,7 @@
   {
    "id": "scn021:0:22",
    "jp": "お前らは自分の心配をしろ！！[n]この先にも、さっきの化け物が[n]潜んでるかもしれねぇんだからな！",
-   "en": "Worry about yourselves!! There might be[n]more of those freaks lurkin' up ahead!",
+   "en": "Worry about yourselves!! There might be[n]more of those freaks lurking up ahead!",
    "box": "shout",
    "speaker": "ロイ"
   },

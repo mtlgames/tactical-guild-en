@@ -199,7 +199,7 @@
   {
    "id": "scn049:3:62",
    "jp": "面白いじゃねぇか。お嬢。[n]やれるもんなら、やってみろ。",
-   "en": "Now this is gettin' fun. Go on, missy.[n]Try it if you can.",
+   "en": "Now this is gettin' fun. Go on, missy.[n]Let's see you try.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -290,7 +290,7 @@
   {
    "id": "scn049:8:19",
    "jp": "絶対に、あのアートだけは[n]わたしが手に入れてみせるんだから。",
-   "en": "That Art is the one thing I'm going to get[n]my hands on, whatever it takes.",
+   "en": "I'm going to get that Art, no matter what.[n]That one has to be mine.",
    "box": "msg",
    "speaker": "リア"
   },

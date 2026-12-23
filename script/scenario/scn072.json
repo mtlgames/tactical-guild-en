@@ -24,7 +24,7 @@
   {
    "id": "scn072:3:21",
    "jp": "%s！！",
-   "en": "",
+   "en": "%s!!",
    "box": "shout",
    "speaker": "リア"
   },
@@ -642,7 +642,7 @@
   {
    "id": "scn072:8:24",
    "jp": "そんな、回復した！？",
-   "en": "No way, it healed!?",
+   "en": "No way, Shin healed!?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -950,7 +950,7 @@
   {
    "id": "scn072:16:13",
    "jp": "リアが……泣いていた。[n]僕は彼女には笑っていて欲しい。",
-   "en": "Lia... was crying. I want her to be smiling.",
+   "en": "Lia... was crying. I want to see her smile.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -1447,7 +1447,7 @@
   {
    "id": "scn072:25:17",
    "jp": "お前達に、対しては[n]すまないと思っている。",
-   "en": "I am sorry for what became of you[n]and your kind.",
+   "en": "I do feel that I owe you and[n]yours an apology.",
    "box": "msg",
    "speaker": "シン"
   },

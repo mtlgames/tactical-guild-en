@@ -185,7 +185,7 @@
   {
    "id": "scn216:2:39",
    "jp": "僕の師匠が言っていました。[n]悩んでる時点で答えは出ている。[n]選ぶ勇気がないだけだって。",
-   "en": "My master used to say that if you're[n]torn, you already have your answer. You[n]just lack the courage to choose it.",
+   "en": "My master says that if you're torn, you[n]already have your answer. You just lack[n]the courage to choose it.",
    "box": "msg",
    "speaker": "(hero)"
   },

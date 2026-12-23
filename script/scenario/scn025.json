@@ -626,7 +626,7 @@
   {
    "id": "scn025:5:51",
    "jp": "ねぇ、あいつは？[n]あいつはどこに行ったの？[n]ボクの大事なものはどこ？",
-   "en": "Hey, where's that somebody? Where'd[n]they go? Where's my treasure?",
+   "en": "Hey, the one in black! Where'd they go?[n]Where's my treasure?",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -675,7 +675,7 @@
   {
    "id": "scn025:5:71",
    "jp": "どうって言われても…。",
-   "en": "What do I intend...?",
+   "en": "What do I do with her...? I'm not sure...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -731,7 +731,7 @@
   {
    "id": "scn025:5:86",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "リア"
   },
@@ -801,7 +801,7 @@
   {
    "id": "scn025:5:114",
    "jp": "いいの？[n]%s達と一緒にいていいの？[n]ボク迷惑をかけるかもしれないよ？",
-   "en": "Can I? Can I really stay with you,[n]%s? I might be a lot of[n]trouble, y'know?",
+   "en": "Can I? Can I really stay with you,[n]%s? I might be a lot of trouble...",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -1025,7 +1025,7 @@
   {
    "id": "scn025:6:58",
    "jp": "世話になるっスよ。",
-   "en": "We'll be in your care, y'know!",
+   "en": "Thanks for having us, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },

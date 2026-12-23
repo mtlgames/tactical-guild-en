@@ -31,7 +31,7 @@
   {
    "id": "scn256:0:16",
    "jp": "その、賊ってのは、[n]俺のことか。",
-   "en": "This intruder... would that be me?",
+   "en": "This intruder... that supposed to be me?",
    "box": "msg",
    "speaker": "アトラ"
   },
@@ -158,7 +158,7 @@
   {
    "id": "scn256:1:1",
    "jp": "………[n]………[n]………",
-   "en": "",
+   "en": "...... ...... ......",
    "box": "msg",
    "speaker": "クシュナ"
   },
@@ -508,7 +508,7 @@
   {
    "id": "scn256:4:5",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -550,7 +550,7 @@
   {
    "id": "scn256:5:5",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },

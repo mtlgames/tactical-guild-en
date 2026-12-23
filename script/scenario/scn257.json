@@ -17,7 +17,7 @@
   {
    "id": "scn257:0:10",
    "jp": "あなたが……[n]あの、デッドランさんなんですか？",
-   "en": "Are you... um, Deadran-san?",
+   "en": "Are you... the famous Deadran-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -45,7 +45,7 @@
   {
    "id": "scn257:0:18",
    "jp": "あっ、すみません。[n]じつは僕は、外から来たので[n]それでその名前も。",
-   "en": "Oh, I'm sorry. Actually, I come from[n]outside, so that's how I know the name.",
+   "en": "Oh, I'm sorry. Actually, I come from[n]overseas, so that's how I know the name.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -150,7 +150,7 @@
   {
    "id": "scn257:0:49",
    "jp": "次の航海が終われば、引退し[n]新大陸で平凡に暮らそうと言うと[n]何も言わずに行ってくれたよ。",
-   "en": "One more voyage, I said, then I retire[n]and we live a plain life there. She left[n]without a word.",
+   "en": "One more voyage, I said, then I retire[n]and we live a plain life here. She went, no[n]questions asked.",
    "box": "msg",
    "speaker": "デッドラン"
   },

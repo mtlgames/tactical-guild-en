@@ -94,7 +94,7 @@
   {
    "id": "scn241:0:32",
    "jp": "はぁ、行ってしまいました。[n]どういうことなのでしょう。",
-   "en": "Sigh... There he goes. I wonder what that[n]was all about.",
+   "en": "*Sigh* There he goes. I wonder what that[n]was all about.",
    "box": "msg",
    "speaker": "受け付け"
   },

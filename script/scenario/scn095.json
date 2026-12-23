@@ -38,7 +38,7 @@
   {
    "id": "scn095:1:12",
    "jp": "おっと。[n]そう、都合よくいくと思ったら[n]大間違いさ。",
-   "en": "Whoops. If you thought things would go[n]your way that easily, you're dead wrong.",
+   "en": "Not so fast. If you thought things[n]would go your way that easily,[n]you're dead wrong.",
    "box": "msg",
    "speaker": "フロイ"
   },
@@ -290,7 +290,7 @@
   {
    "id": "scn095:3:86",
    "jp": "おっと、こいつがブレイスか。[n]……確かに貰ったよ。",
-   "en": "Whoops. So this is Breis, is it? ...I'll[n]gladly take that.",
+   "en": "Oho. So this is Breis, is it? ...I'll[n]gladly take that.",
    "box": "msg",
    "speaker": "フロイ"
   },
@@ -599,7 +599,7 @@
   {
    "id": "scn095:3:212",
    "jp": "%s！！",
-   "en": "",
+   "en": "%s!!",
    "box": "shout",
    "speaker": "ナツ"
   },
@@ -613,7 +613,7 @@
   {
    "id": "scn095:3:216",
    "jp": "………！！[n]………！！[n]………！！",
-   "en": "",
+   "en": "......!! ......!! ......!!",
    "box": "shout",
    "speaker": "ナツ"
   },
@@ -634,7 +634,7 @@
   {
    "id": "scn095:3:225",
    "jp": "………！！[n]………！！[n]………！！",
-   "en": "",
+   "en": "......!! ......!! ......!!",
    "box": "shout",
    "speaker": "ナツ"
   },

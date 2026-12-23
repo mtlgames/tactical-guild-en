@@ -442,14 +442,14 @@
   {
    "id": "scn022:1:167",
    "jp": "でも、そうね。[n]もし、知ってるとすればこの子ね。",
-   "en": "But let me think. If anyone knows, it[n]would be this kid.",
+   "en": "But let me think. If anyone knows, it[n]would be this girl.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn022:1:169",
    "jp": "………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -463,14 +463,14 @@
   {
    "id": "scn022:1:173",
    "jp": "どうしてかわからないけど、[n]この部屋の中にいたのよ。",
-   "en": "I don't know why, but this kid was[n]inside this room.",
+   "en": "I don't know why, but she was[n]inside this room.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn022:1:174",
    "jp": "わたしが気絶する時はまだ、[n]起きていたし。[n]何か知ってるかもしれないわ。",
-   "en": "And still awake when I passed out. So this[n]one might know something.",
+   "en": "And she was still awake when I passed[n]out, so she might know something.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -484,21 +484,21 @@
   {
    "id": "scn022:1:178",
    "jp": "まさか、こんな所に[n]置いて行こうなんて言わないわよね。",
-   "en": "Don't tell me you were going to leave a kid[n]in a place like this.",
+   "en": "Don't tell me you were going to leave her[n]in a place like this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn022:1:180",
    "jp": "そうだね。[n]何か知ってるかどうかは別としても[n]こんな所に残しておけない。",
-   "en": "You're right. Whether this kid knows[n]something or not, we can't leave[n]anyone in here.",
+   "en": "You're right. Whether she[n]knows something or not, we[n]can't leave her in here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn022:1:181",
    "jp": "僕がおぶって行くよ。",
-   "en": "I'll carry the kid on my back.",
+   "en": "I'll carry her on my back.",
    "box": "msg",
    "speaker": "(hero)"
   },

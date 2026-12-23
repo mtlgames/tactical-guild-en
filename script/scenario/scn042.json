@@ -59,7 +59,7 @@
   {
    "id": "scn042:3:29",
    "jp": "そだね～。[n]うん、きっとあるよ。",
-   "en": "Suuure. Yep, I bet it is.",
+   "en": "Mm-hm! Yep, I bet it is.",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -381,7 +381,7 @@
   {
    "id": "scn042:3:186",
    "jp": "あの人が危ない。[n]みんな、あの人を助けよう。",
-   "en": "Shiki's in danger. Everyone, let's help!",
+   "en": "Shiki-san's in danger.[n]Everyone, let's help!",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -626,7 +626,7 @@
   {
    "id": "scn042:12:17",
    "jp": "後で覚えておきなさいよ。[n]ここから出たら、嫌でも聞き出して[n]やるんだから。",
-   "en": "I'll remember that. Once we're out of here,[n]I'll get it out of you, like it or not.",
+   "en": "Just you wait. Once we're out of here, I'll[n]get it out of you, like it or not.",
    "box": "msg",
    "speaker": "リア"
   },

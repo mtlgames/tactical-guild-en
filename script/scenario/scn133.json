@@ -107,7 +107,7 @@
   {
    "id": "scn133:0:70",
    "jp": "[n]　　THANK　YOU　FOR　[n]　　　　　　　　ALL　PLAYER",
-   "en": "",
+   "en": "[n]                          THANK YOU[n]                  TO ALL OUR PLAYERS",
    "box": "msg",
    "speaker": "",
    "closes": 60

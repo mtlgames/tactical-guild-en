@@ -269,7 +269,7 @@
   {
    "id": "scn007:0:79",
    "jp": "さっき、引き受けるって[n]確かに言ったよな～。",
-   "en": "You did say you'd take it on[n]just now, riiight?",
+   "en": "So I went and said we'd take it. No[n]complaints, riiight?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -451,7 +451,7 @@
   {
    "id": "scn007:0:122",
    "jp": "わかりました。[n]引き受けさせてもらいます。",
-   "en": "I understand. I'll accept the job.",
+   "en": "I understand. I'll take it on.",
    "box": "msg",
    "speaker": "(hero)"
   },

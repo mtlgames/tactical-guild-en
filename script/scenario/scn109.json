@@ -248,14 +248,14 @@
   {
    "id": "scn109:3:90",
    "jp": "本当なんですか……団長。",
-   "en": "Is that true...? Commander!",
+   "en": "Is that... true...? Commander...",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:92",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
@@ -311,7 +311,7 @@
   {
    "id": "scn109:3:109",
    "jp": "もう死ねよ！[n]お前！！",
-   "en": "Just die already! You!!",
+   "en": "Just die already, damn you!!",
    "box": "shout",
    "speaker": "フロイ"
   },

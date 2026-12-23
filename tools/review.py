@@ -3,6 +3,8 @@
     python -X utf8 tools/review.py batch work/review/r01.txt .. [--notes docs/story/A_common1.md]   -> r01.report.md
     python -X utf8 tools/review.py story CHAPTER.txt ..       chapter files of `batches.py chapters`
                                                               -> work/qa/story/reports/CHAPTER.md
+    python -X utf8 tools/review.py recheck CHAPTER.txt .. --notes OLD_DIR    only the lines that differ from the chapter
+                                                              files in OLD_DIR (what the last pass read), same report file
     python -X utf8 tools/review.py fixes REPORT.md .. --out F.tsv    the Fixes rows (C and I) of reports as id<TAB>English
 
 A report on the same text is kept (its input's hash stands beside it; --again runs it anyway). Exit 1 if a report is missing or has no Assessment."""
@@ -24,7 +26,13 @@ PROMPT = {
     "batch": "Read docs/reviewer-brief.md and follow it for the pairs file {f}. Story notes: {n}. "
              "Your final message is the report in the form the brief asks for, nothing before it.",
     "story": "Read docs/story-reviewer-brief.md and follow it for the chapter file {f}. "
-             "Your final message is the report in the form the brief asks for, nothing before it."}
+             "Your final message is the report in the form the brief asks for, nothing before it.",
+    "recheck": "Read docs/story-reviewer-brief.md. The chapter file {f} had its full story pass; since then the lines in {n} changed "
+               "(`>> id | speaker | JP`, then `was` and `now`). Judge every changed line in its place: read at least 15 lines of the "
+               "chapter before and after it, and the other places it calls back to. Is it right against the Japanese, in the "
+               "speaker's voice, natural, and does the scene still fit together around it? Report only on changed lines and what they "
+               "broke. Your final message is the report in the form the brief asks for (ids exactly as in the file, with `scn`), "
+               "nothing before it; in the Assessment give the number of changed lines you judged."}
 ROW = re.compile(r"^`?([a-z0-9_]+(?::[A-Za-z0-9_]+)+)`?\t\W*([CIM])\W*\t([^\t]*)\t(.+?)\s*$")
 
 
@@ -32,9 +40,31 @@ def rel(p):
     return Path(p).resolve().relative_to(ROOT).as_posix()
 
 
+def pairs(path):
+    lines = Path(path).read_text(encoding="utf-8").splitlines()
+    return {x: lines[i + 1].strip() for i, x in enumerate(lines[:-1]) if x.startswith(">> ")}
+
+
+def changes(path, old_dir):
+    """-> the file naming the lines of a chapter whose English or speaker differs from the copy in old_dir"""
+    old = {k.split(" | ")[0]: (k, v) for k, v in pairs(Path(old_dir) / path.name).items()}
+    out = STORY.parent / "changes" / path.name
+    out.parent.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for head, en in pairs(path).items():
+        was = old.get(head.split(" | ")[0], ("", "(new)"))
+        if was != (head, en):
+            speaker = "" if was[0] == head else f"   (name plate was: {was[0]})\n"
+            rows.append(f"{head}\n{speaker}   was: {was[1]}\n   now: {en}\n")
+    out.write_text("".join(rows) + f"## END - {len(rows)} changed lines\n", encoding="utf-8", newline="\n")
+    return out
+
+
 def run(kind, path, notes, again):
     path = Path(path)
-    out = STORY / f"{path.stem}.md" if kind == "story" else path.with_suffix(".report.md")
+    out = path.with_suffix(".report.md") if kind == "batch" else STORY / f"{path.stem}.md"
+    if kind == "recheck":
+        notes = rel(changes(path, notes))
     stamp, key = out.with_suffix(".sha1"), hashlib.sha1(path.read_bytes()).hexdigest()
     if again or not out.exists() or not stamp.exists() or stamp.read_text() != key:
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -67,7 +97,7 @@ def fixes(reports, out):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["batch", "story", "fixes"])
+    ap.add_argument("cmd", choices=["batch", "story", "recheck", "fixes"])
     ap.add_argument("files", nargs="+")
     ap.add_argument("--notes", default="see docs/synopsis.md for the file of your scenes")
     ap.add_argument("--jobs", type=int, default=5)

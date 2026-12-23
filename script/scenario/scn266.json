@@ -52,7 +52,7 @@
   {
    "id": "scn266:3:22",
    "jp": "そいつは悪かったな。[n]文句があるなら、俺を選んだ[n]他のギルドの奴に言ってくれ。",
-   "en": "Well, 'scuse me. Got a complaint? Take it[n]to the guy at your guild who picked me.",
+   "en": "Well, 'scuse me. Got a complaint? Take it[n]to whoever at your guild picked me.",
    "box": "msg",
    "speaker": "冒険者"
   },
@@ -95,14 +95,14 @@
   {
    "id": "scn266:3:44",
    "jp": "お前は、あの時の！！",
-   "en": "You're the one from back then!!",
+   "en": "It's you, from the forest!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn266:3:46",
    "jp": "奇遇だねぇ。坊ちゃん。[n]あの時は、よくも邪魔してくれた[n]じゃないのさ。",
-   "en": "Fancy meeting you here, sonny. You had[n]some nerve, getting in my way back then.",
+   "en": "Fancy meeting you here, sonny. You had[n]some nerve, getting in my way last time.",
    "box": "msg",
    "speaker": "ソニア"
   },

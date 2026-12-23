@@ -206,7 +206,7 @@
   {
    "id": "scn170:3:66",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "インナ"
   },
@@ -248,7 +248,7 @@
   {
    "id": "scn170:5:13",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -283,7 +283,7 @@
   {
    "id": "scn170:6:10",
    "jp": "例え、それが騎士団にとって[n]よくないことだとしても…[n]オレは……。",
-   "en": "Even if it's no good for the Knights... I'm...",
+   "en": "Even if it's no good for the Knights... I'll...",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -514,7 +514,7 @@
   {
    "id": "scn170:9:18",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "インナ"
   },

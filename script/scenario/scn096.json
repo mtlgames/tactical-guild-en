@@ -3,7 +3,7 @@
   {
    "id": "scn096:0:16",
    "jp": "……[n]………[n]……………",
-   "en": "",
+   "en": "... ...... ......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -529,7 +529,7 @@
   {
    "id": "scn096:0:157",
    "jp": "…………。",
-   "en": "",
+   "en": "......",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -697,7 +697,7 @@
   {
    "id": "scn096:0:209",
    "jp": "どうしても、どうしても……[n]ナツを倒さないといけないなら……。",
-   "en": "And if there's really, truly no other way...[n]if Natsu has to be stopped...",
+   "en": "And if there's really, truly no other way...[n]if Natsu has to be struck down...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -753,7 +753,7 @@
   {
    "id": "scn096:0:226",
    "jp": "……なんであんたは…[n]そう馬鹿なのよ……。",
-   "en": "...Why are you... such an idiot...?",
+   "en": "...Why do you... have to be such a dummy...?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -781,7 +781,7 @@
   {
    "id": "scn096:0:234",
    "jp": "…………[n]…………[n]…………",
-   "en": "",
+   "en": "...... ...... ......",
    "box": "msg",
    "speaker": "リア"
   },
