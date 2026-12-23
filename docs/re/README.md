@@ -21,4 +21,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [debug-tool.md](debug-tool.md) | warp, scene list, viewer, save editor; scene ids and state words | verified by `tools/debug_check.py` |
 
 Tools: `unpack.py` (files and ARM9 to `work/unpacked/`), `sjis_strings.py`, `nftr_info.py`, `fn.py` (ARM9 functions),
-`scenario.py`, `tables.py`, `nitro_gfx.py`, and `recon_check.py`, which re-tests what these notes claim.
+`scenario.py`, `tables.py`, `nitro_gfx.py`, and `recon_check.py`, which re-tests what these notes claim. `repack.py`
+holds the writers for all these formats; the build runs them, and with no edits they give the dump back byte for byte.

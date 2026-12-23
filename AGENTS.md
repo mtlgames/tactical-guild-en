@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/tactical_guild_en.nds (checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`        -> build/tactical_guild_en.nds (checks the dump against `rom.sha1` first; `--identity` = no edits, fails unless it equals the dump: phase 3 check)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`

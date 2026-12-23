@@ -94,6 +94,44 @@ def fields(rel, d):
     return []
 
 
+def is_text(rel):
+    return rel in FIXED or rel in LINES or rel.startswith(("data/pos/", "data/stage/"))
+
+
+def split(rel, d):
+    """-> [[kind, key, bytes]]: "raw" data between the fields, "fixed" fields (key = (record, field, size)), "pstr"
+    fields with a length byte in front, "line" fields that end at a CRLF. join() writes the lengths and line ends."""
+    if rel in LINES:
+        return [["line", (r, f), d[o:o + n]] for r, f, o, n in fields(rel, d)]
+    prefixed = rel.startswith("data/stage/")
+    out, p = [], 0
+    for r, f, o, n in sorted(fields(rel, d), key=lambda x: x[2]):
+        pstr = prefixed and f != "name"
+        start = o - 1 if pstr else o
+        if start < p:
+            raise ValueError(f"{rel}: field {f} of record {r} overlaps the one before")
+        if start > p:
+            out.append(["raw", None, d[p:start]])
+        out.append(["pstr", (r, f), d[o:o + n]] if pstr else ["fixed", (r, f, n), d[o:o + n]])
+        p = o + n
+    if p < len(d):
+        out.append(["raw", None, d[p:]])
+    return out
+
+
+def join(pieces):
+    if pieces and pieces[0][0] == "line":
+        return b"\r\n".join(b for _k, _key, b in pieces)
+    out = bytearray()
+    for kind, key, b in pieces:
+        if kind == "pstr":
+            out.append(len(b))
+        elif kind == "fixed" and len(b) != key[2]:
+            raise ValueError(f"field {key[1]} of record {key[0]}: {len(b)} bytes, its place holds {key[2]}")
+        out += b
+    return bytes(out)
+
+
 def stray(d, fs):
     """Runs of 3+ kana/kanji outside the known fields."""
     m = bytearray(d)

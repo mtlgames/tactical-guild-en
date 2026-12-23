@@ -3,6 +3,8 @@
 One line each: the reference file it belongs in, then the fact.
 
 - `references/platform-nds.md`: NCGR/NCBR "kind" word bit 8 (0x100) = VRAM-transfer set: tile numbers count from a per-cell source offset, listed at KBEC+0x14 in the NCER (max bytes, table offset, then offset and size per cell). Without it unit and effect cells render as scrambled strips, which can pass for "no text here".
+- `references/platform-nds.md`: `ndspy.codeCompression.compress(code, True)` gave this game's compressed ARM9 back byte-exact (458,740 bytes, 5 s), so the ARM9 can be part of the identity test; try it before writing a packer.
+- `references/pipeline.md` §Identity: an `ndsrom.save()` with no edits copies file bytes through and proves only the image writer. Run every file through its parse/build pair (sizes, counts and pointers recomputed) in the build itself, and add tests with grown content: identity can't show that a writer handles a new size.
 - `references/platform-nds.md`: NCER label names can drift from the cell numbers (sets with unnamed cells); identify cells by picture, not label index.
 - `references/platform-nds.md`: a small sprite set can sit inside the ARM9 (RGCN, RLCN, RECN magic with a FF FE byte-order mark) with its own copy of a UI plate; scan the unpacked ARM9 for the magics during the survey.
 - `references/graphics.md` §Survey: a file-by-file render of a game with a normal file system was faster and more complete than `tiles.py sweep`: every cell of all UI sets and effects took under 3 seconds.
