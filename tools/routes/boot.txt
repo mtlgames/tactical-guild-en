@@ -1,0 +1,4 @@
+# cold boot -> title -> difficulty menu
+400 -
+6 a
+150 -
