@@ -1,0 +1,1544 @@
+{
+ "entries": [
+  {
+   "id": "arm9:0209E7BC",
+   "jp": "近距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E7CC",
+   "jp": "中距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E7DC",
+   "jp": "遠距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E7EC",
+   "jp": "敵",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E7FC",
+   "jp": "味方",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E80C",
+   "jp": "全員",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E81C",
+   "jp": "近距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E82C",
+   "jp": "中距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E83C",
+   "jp": "遠距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E84C",
+   "jp": "敵",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E85C",
+   "jp": "味方",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E86C",
+   "jp": "全員",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E8C0",
+   "jp": "物理攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E8D0",
+   "jp": "魔法攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E8E0",
+   "jp": "HP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E8F0",
+   "jp": "MP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E900",
+   "jp": "ST回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E910",
+   "jp": "ST強化",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E920",
+   "jp": "ST弱体",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E930",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E940",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E950",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E960",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E970",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E980",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E990",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9A0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9B0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9C0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9D0",
+   "jp": "召喚",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9E0",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209E9F0",
+   "jp": "HP吸収",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA00",
+   "jp": "物理貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA10",
+   "jp": "魔法貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA20",
+   "jp": "再移動",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA30",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA40",
+   "jp": "物理攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA50",
+   "jp": "魔法攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA60",
+   "jp": "HP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA70",
+   "jp": "MP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA80",
+   "jp": "ST回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EA90",
+   "jp": "ST強化",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAA0",
+   "jp": "ST弱体",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAB0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAC0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAD0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAE0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EAF0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB00",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB10",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB20",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB30",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB40",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB50",
+   "jp": "召喚",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB60",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB70",
+   "jp": "HP吸収",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB80",
+   "jp": "物理貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EB90",
+   "jp": "魔法貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EBA0",
+   "jp": "再移動",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EBB0",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209EBC0",
+   "jp": "セーブデータなし",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EBE0",
+   "jp": "ワールドマップ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EC00",
+   "jp": "出撃前",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EC20",
+   "jp": "中断データ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EC40",
+   "jp": "クリアデータ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EC60",
+   "jp": "セーブデータなし",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209EC80",
+   "jp": "ワールドマップ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209ECA0",
+   "jp": "出撃前",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209ECC0",
+   "jp": "中断データ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209ECE0",
+   "jp": "クリアデータ",
+   "en": "",
+   "box": "saveslot",
+   "slot": 32
+  },
+  {
+   "id": "arm9:0209F864",
+   "jp": "敵",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F874",
+   "jp": "味方",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F884",
+   "jp": "全員",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F894",
+   "jp": "近距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8A4",
+   "jp": "中距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8B4",
+   "jp": "遠距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8C4",
+   "jp": "防具",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8D4",
+   "jp": "頭",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8E4",
+   "jp": "体",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F8F4",
+   "jp": "足",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F904",
+   "jp": "下半身",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F914",
+   "jp": "道具",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F924",
+   "jp": "回復薬",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F934",
+   "jp": "魔法薬",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F944",
+   "jp": "特殊薬",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F954",
+   "jp": "その他",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F964",
+   "jp": "技",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F974",
+   "jp": "剣",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F984",
+   "jp": "槍",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F994",
+   "jp": "弓",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9A4",
+   "jp": "杖",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9B4",
+   "jp": "拳",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9C4",
+   "jp": "魔法",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9D4",
+   "jp": "火属性",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9E4",
+   "jp": "水属性",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209F9F4",
+   "jp": "風属性",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA04",
+   "jp": "土属性",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA14",
+   "jp": "無属性",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA24",
+   "jp": "武器",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA34",
+   "jp": "剣",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA44",
+   "jp": "槍",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA54",
+   "jp": "弓",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA64",
+   "jp": "杖",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA74",
+   "jp": "拳",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA84",
+   "jp": "全て",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FA94",
+   "jp": "武器",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAA4",
+   "jp": "防具",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAB4",
+   "jp": "道具",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAC4",
+   "jp": "魔法",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAD4",
+   "jp": "技",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAE4",
+   "jp": "物理攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FAF4",
+   "jp": "魔法攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB04",
+   "jp": "HP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB14",
+   "jp": "MP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB24",
+   "jp": "ST回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB34",
+   "jp": "ST強化",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB44",
+   "jp": "ST弱体",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB54",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB64",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB74",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB84",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FB94",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBA4",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBB4",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBC4",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBD4",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBE4",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FBF4",
+   "jp": "召喚",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC04",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC14",
+   "jp": "HP吸収",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC24",
+   "jp": "物理貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC34",
+   "jp": "魔法貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC44",
+   "jp": "再移動",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FC54",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FD60",
+   "jp": "近距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FD70",
+   "jp": "中距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FD80",
+   "jp": "遠距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FD90",
+   "jp": "敵",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FDA0",
+   "jp": "味方",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FDB0",
+   "jp": "全員",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FDF0",
+   "jp": "敵",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE00",
+   "jp": "味方",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE10",
+   "jp": "全員",
+   "en": "",
+   "box": "target",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE50",
+   "jp": "近距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE60",
+   "jp": "中距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE70",
+   "jp": "遠距離",
+   "en": "",
+   "box": "range",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE80",
+   "jp": "所持品一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FE90",
+   "jp": "武器一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FEA0",
+   "jp": "防具一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FEB0",
+   "jp": "道具一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FEC0",
+   "jp": "魔法一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FED0",
+   "jp": "技一覧",
+   "en": "",
+   "box": "category",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FEE0",
+   "jp": "物理攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FEF0",
+   "jp": "魔法攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF00",
+   "jp": "HP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF10",
+   "jp": "MP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF20",
+   "jp": "ST回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF30",
+   "jp": "ST強化",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF40",
+   "jp": "ST弱体",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF50",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF60",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF70",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF80",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FF90",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFA0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFB0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFC0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFD0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFE0",
+   "jp": "オブジェ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:0209FFF0",
+   "jp": "召喚",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0000",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0010",
+   "jp": "HP吸収",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0020",
+   "jp": "物理貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0030",
+   "jp": "魔法貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0040",
+   "jp": "再移動",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0050",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0060",
+   "jp": "物理攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0070",
+   "jp": "魔法攻撃",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0080",
+   "jp": "HP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0090",
+   "jp": "MP回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00A0",
+   "jp": "ST回復",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00B0",
+   "jp": "ST強化",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00C0",
+   "jp": "ST弱体",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00D0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00E0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A00F0",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0100",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0110",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0120",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0130",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0140",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0150",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0160",
+   "jp": "OBJ作成",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0170",
+   "jp": "召喚",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0180",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0190",
+   "jp": "HP吸収",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A01A0",
+   "jp": "物理貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A01B0",
+   "jp": "魔法貫通",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A01C0",
+   "jp": "再移動",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A01D0",
+   "jp": "ワープ",
+   "en": "",
+   "box": "effect",
+   "slot": 16
+  },
+  {
+   "id": "arm9:020A0F50",
+   "jp": "自分",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A0F70",
+   "jp": "相手",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A0FD4",
+   "jp": "イージー",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A0FF4",
+   "jp": "ノーマル",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1014",
+   "jp": "ハード",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1034",
+   "jp": "難易度",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1054",
+   "jp": "ステージ",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1074",
+   "jp": "出撃ユニット数",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1094",
+   "jp": "先攻",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A10B4",
+   "jp": "ルール決定",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A10D4",
+   "jp": "再戦",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A10F4",
+   "jp": "チーム変更",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1114",
+   "jp": "ルール変更",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1134",
+   "jp": "モード変更",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1154",
+   "jp": "終了",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1174",
+   "jp": "闘技場",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A1194",
+   "jp": "街",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A11B4",
+   "jp": "平原",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A11D4",
+   "jp": "森",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  },
+  {
+   "id": "arm9:020A11F4",
+   "jp": "遺跡",
+   "en": "",
+   "box": "versus",
+   "slot": 32
+  }
+ ]
+}

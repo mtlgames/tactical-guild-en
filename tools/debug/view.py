@@ -1,7 +1,8 @@
 """String viewer: show any string by its id in the game's own message box, on a ROM or a build.
 
 usage: python -X utf8 tools/debug/view.py ID.. [--rom ROM] [--out work/qa/view] [--list] [--jobs 6]
-ids:  scnNNN                  every message and choice of a scenario (scnNNN:BLOCK, scnNNN:BLOCK:COMMAND for fewer)
+ids:  every id in script/     scn004:1:5, item:5:name, pos003:desc, confirm:21, arm9:020B1848 .. (docs/re/script-format.md)
+      scnNNN                  every message and choice of a scenario (scnNNN:BLOCK, scnNNN:BLOCK:COMMAND for fewer)
       <table path>            every text field of a data table, e.g. data/weapon/weapondata.dat
       <table path>:REC:FIELD  one field (REC:* or *:FIELD work too)
       arm9:AAAAAAAA           the string at that RAM address
@@ -22,6 +23,7 @@ import ndspy.rom
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import gametext  # noqa: E402
 import scenario  # noqa: E402
 import tables  # noqa: E402
 from skill import SKILL  # noqa: E402
@@ -76,17 +78,28 @@ def match(want, got):
     return want in (None, "", "*") or want == got
 
 
+def table_id(rom, ident):
+    """A script/ id (item:5:name, pos003:desc, confirm:21) or a path id -> (path, record, field)"""
+    head, _, rest = ident.partition(":")
+    if m := re.fullmatch(r"(pos|stage)(\d+)", head):
+        return next(n for n in rom.ids if re.fullmatch(rf"data/{m[1]}/\D+{m[2]}\.dat", n)), "0", rest
+    rec, _, field = rest.partition(":")
+    return {v: k for k, v in gametext.ALIAS.items()}.get(head, head), rec, field
+
+
 def pages(rom, ident):
     """-> [(id, command bytes)]"""
     out = []
-    if m := re.fullmatch(r"scn(\d+)(?::(\d+))?(?::(\d+))?", ident):
+    if m := re.fullmatch(r"scn(\d+)(?::(\d+))?(?::(\d+))?(?::\d)?", ident):
         n, block, cmd = m.groups()
         for b, (_a, _b, _c, cmds) in enumerate(scenario.decode(rom.file(f"scenario/scenario{int(n):03d}.dat"))):
             for c, (_off, op, args) in enumerate(cmds):
                 if not (match(block, str(b)) and match(cmd, str(c))):
                     continue
                 if op == MSG and args[:LINE * LINES].strip(b"\0"):
-                    out.append((f"scn{int(n):03d}:{b}:{c}", bytes([MSG]) + bytes(args)))
+                    t = LINE * LINES  # tail bytes 2-4 close the box by itself, which would skip pages here
+                    out.append((f"scn{int(n):03d}:{b}:{c}",
+                                bytes([MSG]) + bytes(args[:t + 2]) + bytes(3) + bytes(args[t + 5:])))
                 elif op == CHOICE:
                     out.append((f"scn{int(n):03d}:{b}:{c}", bytes([CHOICE]) + bytes(args)))
     elif m := re.fullmatch(r"arm9:(?:0x)?([0-9A-Fa-f]{7,8})", ident):
@@ -95,12 +108,20 @@ def pages(rom, ident):
             sys.exit(f"view.py: {ident} is outside the ARM9")
         out += [(ident, bytes([MSG]) + p) for p in plain(bytes(rom.arm9[a:a + 0x200]))]
     else:
-        path, _, rest = ident.partition(":")
-        rec, _, field = rest.partition(":")
+        path, rec, field = table_id(rom, ident)
         d = rom.file(path)
+        entries = {}
         for r, f, o, n in tables.fields(path, d):
-            if match(rec, str(r)) and match(field, f):
-                out += [(f"{path}:{r}:{f}", bytes([MSG]) + p) for p in plain(d[o:o + n])]
+            raw, stem = d[o:o + n].split(b"\0")[0], f.rstrip("0123456789")
+            if path in tables.LINES:
+                if rec and field != "line" and int(rec) + len(entries.get(rec, [])) == r and raw:
+                    entries.setdefault(rec, []).append(raw)  # one message: from line rec to the next blank one
+                elif match(rec, str(r)) and match(field, f):
+                    entries[r] = [raw]
+            elif match(rec, str(r)) and (match(field, f) or field == stem):
+                entries.setdefault(f"{r}:{f if field == f or stem in ('unit', 'object') else stem}", []).append(raw)
+        for k, lines in entries.items():
+            out += [(f"{ident.partition(':')[0]}:{k}", bytes([MSG]) + p) for p in plain(b"\n".join(lines))]
     if not out:
         print(f"view.py: {ident}: no text there, skipped")
     return out

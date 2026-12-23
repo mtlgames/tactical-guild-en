@@ -1,0 +1,1012 @@
+{
+ "entries": [
+  {
+   "id": "arm9:020B7DEC",
+   "jp": "値段",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E4BC"
+   ]
+  },
+  {
+   "id": "arm9:020B7DF4",
+   "jp": "個数",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E4C0"
+   ]
+  },
+  {
+   "id": "arm9:020B7DFC",
+   "jp": "所持",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E4C4"
+   ]
+  },
+  {
+   "id": "arm9:020B7E08",
+   "jp": "合計",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E4D0"
+   ]
+  },
+  {
+   "id": "arm9:020B7E14",
+   "jp": "威力　 %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E4DC"
+   ]
+  },
+  {
+   "id": "arm9:020B7E20",
+   "jp": "男女共通装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E928"
+   ]
+  },
+  {
+   "id": "arm9:020B7E30",
+   "jp": "属性耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E92C"
+   ]
+  },
+  {
+   "id": "arm9:020B7E3C",
+   "jp": "効果耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E930"
+   ]
+  },
+  {
+   "id": "arm9:020B7E54",
+   "jp": "付加属性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E93C"
+   ]
+  },
+  {
+   "id": "arm9:020B7E60",
+   "jp": "付加効果",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E940"
+   ]
+  },
+  {
+   "id": "arm9:020B7E6C",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E944"
+   ]
+  },
+  {
+   "id": "arm9:020B7E78",
+   "jp": "種別　 非消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E948"
+   ]
+  },
+  {
+   "id": "arm9:020B7E88",
+   "jp": "種別　 消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E94C"
+   ]
+  },
+  {
+   "id": "arm9:020B7E98",
+   "jp": "消費MP %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E950"
+   ]
+  },
+  {
+   "id": "arm9:020B7EA4",
+   "jp": "範囲　 単体",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E954"
+   ]
+  },
+  {
+   "id": "arm9:020B7EB0",
+   "jp": "範囲　 %d-%d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E958"
+   ]
+  },
+  {
+   "id": "arm9:020B7EC0",
+   "jp": "間合い %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E960"
+   ]
+  },
+  {
+   "id": "arm9:020B7ECC",
+   "jp": "対象　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E968"
+   ]
+  },
+  {
+   "id": "arm9:020B7ED8",
+   "jp": "効果　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0206E970"
+   ]
+  },
+  {
+   "id": "arm9:020B7F6C",
+   "jp": "クエスト名",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E54"
+   ]
+  },
+  {
+   "id": "arm9:020B7F78",
+   "jp": "依頼主",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E58"
+   ]
+  },
+  {
+   "id": "arm9:020B7F80",
+   "jp": "難易度",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E5C"
+   ]
+  },
+  {
+   "id": "arm9:020B7F88",
+   "jp": "報酬",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E60"
+   ]
+  },
+  {
+   "id": "arm9:020B7F90",
+   "jp": "依頼",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E64"
+   ]
+  },
+  {
+   "id": "arm9:020B7F98",
+   "jp": "紹介料",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E68"
+   ]
+  },
+  {
+   "id": "arm9:020B7FA4",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E80"
+   ]
+  },
+  {
+   "id": "arm9:020B7FB0",
+   "jp": "男",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E88"
+   ]
+  },
+  {
+   "id": "arm9:020B7FB4",
+   "jp": "女",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E8C"
+   ]
+  },
+  {
+   "id": "arm9:020B7FB8",
+   "jp": "性別　　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E84"
+   ]
+  },
+  {
+   "id": "arm9:020B7FC4",
+   "jp": "得意地形 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E90"
+   ]
+  },
+  {
+   "id": "arm9:020B7FD0",
+   "jp": "得意武器",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E94"
+   ]
+  },
+  {
+   "id": "arm9:020B7FDC",
+   "jp": "ジョブ能力",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02072E98"
+   ]
+  },
+  {
+   "id": "arm9:020B7FF0",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02073694"
+   ]
+  },
+  {
+   "id": "arm9:020B8004",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02073698"
+   ]
+  },
+  {
+   "id": "arm9:020B8018",
+   "jp": "雇用",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "020736A0"
+   ]
+  },
+  {
+   "id": "arm9:020B8020",
+   "jp": "雇用料",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "020736A4"
+   ]
+  },
+  {
+   "id": "arm9:020B80D8",
+   "jp": "目的",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "02078E1C"
+   ]
+  },
+  {
+   "id": "arm9:020B80E0",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "020798C0"
+   ]
+  },
+  {
+   "id": "arm9:020B8100",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "020798DC"
+   ]
+  },
+  {
+   "id": "arm9:020B8114",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "020798E0"
+   ]
+  },
+  {
+   "id": "arm9:020B8130",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207A1BC"
+   ]
+  },
+  {
+   "id": "arm9:020B8144",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207A1C0"
+   ]
+  },
+  {
+   "id": "arm9:020B8158",
+   "jp": "威力　 %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACE0"
+   ]
+  },
+  {
+   "id": "arm9:020B8164",
+   "jp": "男女共通装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACE4"
+   ]
+  },
+  {
+   "id": "arm9:020B8174",
+   "jp": "男性専用装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACE8"
+   ]
+  },
+  {
+   "id": "arm9:020B8184",
+   "jp": "女性専用装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACEC"
+   ]
+  },
+  {
+   "id": "arm9:020B8194",
+   "jp": "属性耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACF0"
+   ]
+  },
+  {
+   "id": "arm9:020B81A0",
+   "jp": "効果耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207ACF4"
+   ]
+  },
+  {
+   "id": "arm9:020B81B8",
+   "jp": "付加属性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD00"
+   ]
+  },
+  {
+   "id": "arm9:020B81C4",
+   "jp": "付加効果",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD04"
+   ]
+  },
+  {
+   "id": "arm9:020B81D0",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD08"
+   ]
+  },
+  {
+   "id": "arm9:020B81DC",
+   "jp": "種別　 非消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD0C"
+   ]
+  },
+  {
+   "id": "arm9:020B81EC",
+   "jp": "種別　 消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD10"
+   ]
+  },
+  {
+   "id": "arm9:020B81FC",
+   "jp": "消費MP %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD14"
+   ]
+  },
+  {
+   "id": "arm9:020B8208",
+   "jp": "範囲　 単体",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD18"
+   ]
+  },
+  {
+   "id": "arm9:020B8214",
+   "jp": "範囲　 %d-%d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD1C"
+   ]
+  },
+  {
+   "id": "arm9:020B8224",
+   "jp": "間合い %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD24"
+   ]
+  },
+  {
+   "id": "arm9:020B8230",
+   "jp": "対象　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD2C"
+   ]
+  },
+  {
+   "id": "arm9:020B823C",
+   "jp": "効果　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207AD34"
+   ]
+  },
+  {
+   "id": "arm9:020B8248",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC68"
+   ]
+  },
+  {
+   "id": "arm9:020B825C",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC6C"
+   ]
+  },
+  {
+   "id": "arm9:020B8270",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC70"
+   ]
+  },
+  {
+   "id": "arm9:020B8284",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC74"
+   ]
+  },
+  {
+   "id": "arm9:020B8298",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC78"
+   ]
+  },
+  {
+   "id": "arm9:020B82A0",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC7C"
+   ]
+  },
+  {
+   "id": "arm9:020B82A8",
+   "jp": "威力　 %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC80"
+   ]
+  },
+  {
+   "id": "arm9:020B82B4",
+   "jp": "男女共通装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC84"
+   ]
+  },
+  {
+   "id": "arm9:020B82C4",
+   "jp": "男性専用装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC88"
+   ]
+  },
+  {
+   "id": "arm9:020B82D4",
+   "jp": "女性専用装備",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC8C"
+   ]
+  },
+  {
+   "id": "arm9:020B82E4",
+   "jp": "属性耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC90"
+   ]
+  },
+  {
+   "id": "arm9:020B82F0",
+   "jp": "効果耐性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BC94"
+   ]
+  },
+  {
+   "id": "arm9:020B8308",
+   "jp": "付加属性",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCA0"
+   ]
+  },
+  {
+   "id": "arm9:020B8314",
+   "jp": "付加効果",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCA4"
+   ]
+  },
+  {
+   "id": "arm9:020B8320",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCA8"
+   ]
+  },
+  {
+   "id": "arm9:020B832C",
+   "jp": "種別　 非消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCAC"
+   ]
+  },
+  {
+   "id": "arm9:020B833C",
+   "jp": "種別　 消耗品",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCB0"
+   ]
+  },
+  {
+   "id": "arm9:020B834C",
+   "jp": "消費MP %d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCB4"
+   ]
+  },
+  {
+   "id": "arm9:020B8358",
+   "jp": "範囲　 単体",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCB8"
+   ]
+  },
+  {
+   "id": "arm9:020B8364",
+   "jp": "範囲　 %d-%d",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCBC"
+   ]
+  },
+  {
+   "id": "arm9:020B8374",
+   "jp": "間合い %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCC4"
+   ]
+  },
+  {
+   "id": "arm9:020B8380",
+   "jp": "対象　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCCC"
+   ]
+  },
+  {
+   "id": "arm9:020B838C",
+   "jp": "効果　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207BCD4"
+   ]
+  },
+  {
+   "id": "arm9:020B8398",
+   "jp": "武器選択",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C244"
+   ]
+  },
+  {
+   "id": "arm9:020B83A4",
+   "jp": "防具選択",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C248"
+   ]
+  },
+  {
+   "id": "arm9:020B83B0",
+   "jp": "道具選択",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C24C"
+   ]
+  },
+  {
+   "id": "arm9:020B83BC",
+   "jp": "技・魔法選択",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C250"
+   ]
+  },
+  {
+   "id": "arm9:020B83CC",
+   "jp": "装備　　所持",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C254"
+   ]
+  },
+  {
+   "id": "arm9:020B83DC",
+   "jp": "外す",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C260"
+   ]
+  },
+  {
+   "id": "arm9:020B83E4",
+   "jp": "男",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C620"
+   ]
+  },
+  {
+   "id": "arm9:020B83E8",
+   "jp": "女",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C624"
+   ]
+  },
+  {
+   "id": "arm9:020B83EC",
+   "jp": "性別　　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C61C"
+   ]
+  },
+  {
+   "id": "arm9:020B83F8",
+   "jp": "得意地形 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C628"
+   ]
+  },
+  {
+   "id": "arm9:020B8404",
+   "jp": "得意武器",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C62C"
+   ]
+  },
+  {
+   "id": "arm9:020B8410",
+   "jp": "ジョブ能力",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C630"
+   ]
+  },
+  {
+   "id": "arm9:020B841C",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207C634"
+   ]
+  },
+  {
+   "id": "arm9:020B8428",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA40"
+   ]
+  },
+  {
+   "id": "arm9:020B8430",
+   "jp": "男",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA48"
+   ]
+  },
+  {
+   "id": "arm9:020B8434",
+   "jp": "女",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA4C"
+   ]
+  },
+  {
+   "id": "arm9:020B8438",
+   "jp": "性別　　 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA44"
+   ]
+  },
+  {
+   "id": "arm9:020B8444",
+   "jp": "得意地形 %s",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA50"
+   ]
+  },
+  {
+   "id": "arm9:020B8450",
+   "jp": "得意武器",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA54"
+   ]
+  },
+  {
+   "id": "arm9:020B845C",
+   "jp": "ジョブ能力",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA58"
+   ]
+  },
+  {
+   "id": "arm9:020B8468",
+   "jp": "能力補正",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CA5C"
+   ]
+  },
+  {
+   "id": "arm9:020B8474",
+   "jp": "ジョブ選択",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE4C"
+   ]
+  },
+  {
+   "id": "arm9:020B8480",
+   "jp": "条件１",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE50"
+   ]
+  },
+  {
+   "id": "arm9:020B8488",
+   "jp": "条件２",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE54"
+   ]
+  },
+  {
+   "id": "arm9:020B8490",
+   "jp": "条件３",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE58"
+   ]
+  },
+  {
+   "id": "arm9:020B8498",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE60"
+   ]
+  },
+  {
+   "id": "arm9:020B84A0",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE64"
+   ]
+  },
+  {
+   "id": "arm9:020B84A8",
+   "jp": "なし",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE68"
+   ]
+  },
+  {
+   "id": "arm9:020B84B0",
+   "jp": "%d以上",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE70"
+   ]
+  },
+  {
+   "id": "arm9:020B84B8",
+   "jp": "%d未満",
+   "en": "",
+   "box": "arm9_shop",
+   "ptrs": [
+    "0207CE74"
+   ]
+  }
+ ]
+}

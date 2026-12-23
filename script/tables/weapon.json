@@ -1,0 +1,1348 @@
+{
+ "entries": [
+  {
+   "id": "weapon:0:name",
+   "jp": "ショートソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:0:desc",
+   "jp": "護身用に作られた[n]短めの刀剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:1:name",
+   "jp": "ロングソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:1:desc",
+   "jp": "戦うために作られた[n]長めの刀剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:2:name",
+   "jp": "シミター",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:2:desc",
+   "jp": "相手を叩き切るため[n]刀身が太く湾曲した[n]ロングソード",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:3:name",
+   "jp": "木刀",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:3:desc",
+   "jp": "木でできているため[n]殺傷能力は低いが[n]威力は十分",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:4:name",
+   "jp": "パラライズナイフ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:4:desc",
+   "jp": "刀身に麻痺毒が[n]仕込まれたナイフ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:5:name",
+   "jp": "ソードブレイカー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:5:desc",
+   "jp": "鋸上の刃が相手の[n]武器を弾き落とす",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:6:name",
+   "jp": "グラディウス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:6:desc",
+   "jp": "接近戦用に強化され[n]たショートソード",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:7:name",
+   "jp": "コビス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:7:desc",
+   "jp": "刀身を厚くし[n]切る力を強化した[n]シミター",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:8:name",
+   "jp": "サムライソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:8:desc",
+   "jp": "斬る力に特化した[n]鋭い刃を持つ刀剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:9:name",
+   "jp": "マジックソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:9:desc",
+   "jp": "魔力を高める効果を[n]持つ魔法剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:10:name",
+   "jp": "フレイムソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:10:desc",
+   "jp": "炎を刀身に封じた[n]といわれる魔法剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:11:name",
+   "jp": "デーモンソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:11:desc",
+   "jp": "悪魔が宿るという[n]不吉な魔剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:12:name",
+   "jp": "ブロードソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:12:desc",
+   "jp": "刀身を厚くし[n]強度を強化した[n]ロングソード",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:13:name",
+   "jp": "氷雪刀",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:13:desc",
+   "jp": "氷木から削り作られ[n]た木刀",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:14:name",
+   "jp": "ショウグンソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:14:desc",
+   "jp": "グリーム鉱石で[n]作られた刀",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:15:name",
+   "jp": "ブラッドソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:15:desc",
+   "jp": "グリーム鉱石が[n]血の様に怪しく光る[n]マジックソード",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:16:name",
+   "jp": "サンダーソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:16:desc",
+   "jp": "雷を刀身に封じた[n]といわれる魔法剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:17:name",
+   "jp": "ガードブレイカー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:17:desc",
+   "jp": "鋸上の刃が相手の[n]鎧を弾き落とす",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:18:name",
+   "jp": "グリームソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:18:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]ショートソード",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:19:name",
+   "jp": "ファルシオン",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:19:desc",
+   "jp": "戦闘用に調整し[n]より洗練された[n]シミター",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:20:name",
+   "jp": "黒金",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:20:desc",
+   "jp": "重鉱石を使用し[n]作られた決して折れ[n]ることのない刀",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:21:name",
+   "jp": "ルインソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:21:desc",
+   "jp": "破滅の力が宿る[n]怪しい魔剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:22:name",
+   "jp": "ヴェノムナイフ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:22:desc",
+   "jp": "刀身に猛毒が[n]仕込まれたナイフ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:23:name",
+   "jp": "スリープナイフ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:23:desc",
+   "jp": "刀身に睡眠毒が[n]仕込まれたナイフ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:24:name",
+   "jp": "誓いの剣",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:24:desc",
+   "jp": "守るべきの者のため[n]ならば、己でさえも[n]斬り捨てよう",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:25:name",
+   "jp": "ゴールドサムライ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:25:desc",
+   "jp": "斬るものを刀自身が[n]選ぶといわれる[n]黄金色に輝く名刀",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:26:name",
+   "jp": "ホーリーソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:26:desc",
+   "jp": "神の力が宿るという[n]神聖な魔法剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:27:name",
+   "jp": "アイスソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:27:desc",
+   "jp": "冷気を刀身に封じた[n]といわれる魔法剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:28:name",
+   "jp": "イモータルソード",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:28:desc",
+   "jp": "不死の力が宿る[n]危険な魔剣",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:29:name",
+   "jp": "スペルブレイカー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:29:desc",
+   "jp": "鋸上の刃が相手の[n]力を封じる",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:30:name",
+   "jp": "ショートスピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:30:desc",
+   "jp": "穂先の短い[n]標準的な槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:31:name",
+   "jp": "グレイブ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:31:desc",
+   "jp": "鋭い刃を持ち[n]斬る力を与えれた槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:32:name",
+   "jp": "トライデント",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:32:desc",
+   "jp": "歯のような形状の[n]穂先を持つ[n]三又の槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:33:name",
+   "jp": "ランス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:33:desc",
+   "jp": "突く力に特化した[n]三角錐の穂先を持つ[n]槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:34:name",
+   "jp": "ブルーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:34:desc",
+   "jp": "魔法の力が宿った[n]不思議な箒",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:35:name",
+   "jp": "グリームグレイブ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:35:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]グレイブ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:36:name",
+   "jp": "薙刀",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:36:desc",
+   "jp": "長い刀身で[n]相手を切るために[n]作られた槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:37:name",
+   "jp": "ハルバート",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:37:desc",
+   "jp": "突くだけでなく[n]多種の用途に使える[n]便利な槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:38:name",
+   "jp": "バンブースピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:38:desc",
+   "jp": "竹で作られた[n]軽い槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:39:name",
+   "jp": "ウィンドスピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:39:desc",
+   "jp": "風の力を封じた[n]魔法の力が宿る槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:40:name",
+   "jp": "輝鉱のハルバート",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:40:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]ハルバート",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:41:name",
+   "jp": "トライスピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:41:desc",
+   "jp": "穂先を鋭くし[n]刺す力を強化した[n]トライデント",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:42:name",
+   "jp": "アイススピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:42:desc",
+   "jp": "氷木から削り作られ[n]魔法の力が宿る槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:43:name",
+   "jp": "オールドブルーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:43:desc",
+   "jp": "長い間使われ[n]より強い魔法の力が[n]宿った箒",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:44:name",
+   "jp": "グリームスピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:44:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]ショートスピア",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:45:name",
+   "jp": "偃月刀",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:45:desc",
+   "jp": "分厚い刀身を持ち[n]切る力を強化された[n]槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:46:name",
+   "jp": "トライボルク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:46:desc",
+   "jp": "投擲用に強化・調整[n]したトライデント",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:47:name",
+   "jp": "ミスリルランス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:47:desc",
+   "jp": "ミスリルで作られた[n]神秘的なランス",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:48:name",
+   "jp": "フレイムスピア",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:48:desc",
+   "jp": "炎の力を封じた[n]魔法の力が宿る槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:49:name",
+   "jp": "ミスリルグレイブ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:49:desc",
+   "jp": "ミスリルで作られた[n]神秘的なグレイブ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:50:name",
+   "jp": "花鳥風月",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:50:desc",
+   "jp": "東洋の島国の[n]言葉を名づけられた[n]不思議な槍",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:51:name",
+   "jp": "魔銀のハルバート",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:51:desc",
+   "jp": "ミスリルで作られた[n]神秘的なハルバート",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:52:name",
+   "jp": "ブレイブランス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:52:desc",
+   "jp": "持つ者に勇気を[n]与えるといわれる[n]ランス",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:53:name",
+   "jp": "ウィッチブルーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:53:desc",
+   "jp": "魔女のために[n]作られた[n]ミスリル製の箒",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:54:name",
+   "jp": "ショートボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:54:desc",
+   "jp": "軽く持ち運びに[n]便利な弓",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:55:name",
+   "jp": "ハンティングボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:55:desc",
+   "jp": "広く狩猟用に[n]使われる弓",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:56:name",
+   "jp": "ロングボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:56:desc",
+   "jp": "大きく射程距離の[n]長い弓",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:57:name",
+   "jp": "スネークボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:57:desc",
+   "jp": "射た者に毒を与える[n]力を持つ不思議な[n]ショートボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:58:name",
+   "jp": "グリームボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:58:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]ハンティングボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:59:name",
+   "jp": "ミスリルボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:59:desc",
+   "jp": "ミスリルで作られた[n]神秘的なロングボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:60:name",
+   "jp": "マルチパチンコ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:60:desc",
+   "jp": "なんでも飛ばせる[n]便利なパチンコ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:61:name",
+   "jp": "バトルボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:61:desc",
+   "jp": "戦闘用に調整した[n]ハンティングボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:62:name",
+   "jp": "グリームパチンコ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:62:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]パチンコ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:63:name",
+   "jp": "ダークボウ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:63:desc",
+   "jp": "射た者の光を奪う[n]力を持つ不思議な[n]ショートボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:64:name",
+   "jp": "梓弓",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:64:desc",
+   "jp": "東洋の島国で[n]作られたロングボウ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:65:name",
+   "jp": "不屈のパチンコ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:65:desc",
+   "jp": "どんな状況でも[n]決して諦めず何かを[n]飛ばし続ける",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:66:name",
+   "jp": "木の杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:66:desc",
+   "jp": "精神を集中するため[n]魔法を使う者が[n]愛用する杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:67:name",
+   "jp": "クリスタルロッド",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:67:desc",
+   "jp": "魔法の力を高める[n]不思議な水晶が[n]埋め込まれた杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:68:name",
+   "jp": "髑髏の杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:68:desc",
+   "jp": "髑髏の飾りがついた[n]不気味な杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:69:name",
+   "jp": "メイス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:69:desc",
+   "jp": "相手を叩く力を[n]強化した杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:70:name",
+   "jp": "タートの杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:70:desc",
+   "jp": "タートの木で作られ[n]魔法の力が宿る杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:71:name",
+   "jp": "モーニングスター",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:71:desc",
+   "jp": "鉄球を付け[n]殺傷能力を高めた[n]メイス",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:72:name",
+   "jp": "ワンダーハンマー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:72:desc",
+   "jp": "叩くと不思議な[n]音が鳴るハンマー",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:73:name",
+   "jp": "エメラルドロッド",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:73:desc",
+   "jp": "魔法の力を高める[n]エメラルドが[n]埋め込まれた杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:74:name",
+   "jp": "グリームメイス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:74:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]メイス",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:75:name",
+   "jp": "グリームスパイク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:75:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]モーニングスター",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:76:name",
+   "jp": "ミスリルの杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:76:desc",
+   "jp": "ミスリルで作られた[n]神秘的な杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:77:name",
+   "jp": "死霊の杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:77:desc",
+   "jp": "怨霊が宿るという[n]不吉な杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:78:name",
+   "jp": "グラビティメイス",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:78:desc",
+   "jp": "重鉱石を使用し[n]作られた重量のある[n]メイス",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:79:name",
+   "jp": "マジカルハンマー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:79:desc",
+   "jp": "叩くとマジカルな[n]音が鳴るハンマー",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:80:name",
+   "jp": "ルビーロッド",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:80:desc",
+   "jp": "魔法の力を高める[n]ルビーが[n]埋め込まれた杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:81:name",
+   "jp": "死神の杖",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:81:desc",
+   "jp": "死神が宿るという[n]危険な杖",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:82:name",
+   "jp": "ミスリルスパイク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:82:desc",
+   "jp": "ミスリルで作られた[n]神秘的な[n]モーニングスター",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:83:name",
+   "jp": "ピコピコハンマー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:83:desc",
+   "jp": "フランケンが作った[n]殴れても『あまり』[n]痛くないハンマー",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:84:name",
+   "jp": "素手",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:84:desc",
+   "jp": "誰もが持っている[n]最後に残された武器",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:85:name",
+   "jp": "グリームクロー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:85:desc",
+   "jp": "鋭い爪が付けられた[n]格闘戦用の武器",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:86:name",
+   "jp": "ブラスナックル",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:86:desc",
+   "jp": "硬く重い金属が[n]殴る力を高める",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:87:name",
+   "jp": "グローブ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:87:desc",
+   "jp": "自らの力で拳を[n]痛めない様に[n]作られたナックル",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:88:name",
+   "jp": "ミスリルグローブ",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:88:desc",
+   "jp": "ミスリルで作られた[n]神秘的なグローブ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:89:name",
+   "jp": "グリームナックル",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:89:desc",
+   "jp": "グリーム鉱石で[n]作られた丈夫な[n]ナックル",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:90:name",
+   "jp": "ヴェノムクロー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:90:desc",
+   "jp": "爪に猛毒が[n]仕込まれたクロー",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:91:name",
+   "jp": "ミスリルナックル",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:91:desc",
+   "jp": "ミスリルで作られた[n]神秘的なナックル",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:92:name",
+   "jp": "ミスリルクロー",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:92:desc",
+   "jp": "ミスリルで作られた[n]神秘的なクロー",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:93:name",
+   "jp": "漢の拳",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:93:desc",
+   "jp": "守るべき者のため[n]いかなる敵をも[n]打ち倒す",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:94:name",
+   "jp": "ワイルドファング",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:94:desc",
+   "jp": "魔物の鋭い牙",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:95:name",
+   "jp": "レッドファング",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:95:desc",
+   "jp": "魔物の鋭い牙",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:96:name",
+   "jp": "ブラックファング",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:96:desc",
+   "jp": "魔物の鋭い牙",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:97:name",
+   "jp": "ビッグビーク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:97:desc",
+   "jp": "魔物の鋭い嘴",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:98:name",
+   "jp": "バーニングビーク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:98:desc",
+   "jp": "魔物の鋭い嘴",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:99:name",
+   "jp": "ブリザードビーク",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:99:desc",
+   "jp": "魔物の鋭い嘴",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:100:name",
+   "jp": "ストーンアーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:100:desc",
+   "jp": "硬く無機質な[n]分厚い腕",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:101:name",
+   "jp": "アイスアーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:101:desc",
+   "jp": "氷雪よりも無機質な[n]分厚い腕",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:102:name",
+   "jp": "ゴールデンアーム",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:102:desc",
+   "jp": "無機質に輝く[n]分厚い腕",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:103:name",
+   "jp": "慈悲",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:103:desc",
+   "jp": "我は狂いし神[n]立ち塞がる者よ[n]安らかに眠れ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:104:name",
+   "jp": "断罪",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:104:desc",
+   "jp": "我は狂いし神[n]正義も悪も全ての[n]罪を我が裁く",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:105:name",
+   "jp": "神罰",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:105:desc",
+   "jp": "我は狂いし神[n]全ての愚かなる者に[n]狂気の罰を与える",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:106:name",
+   "jp": "暴君の爪",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:106:desc",
+   "jp": "愚かなる者よ[n]我が支配を[n]受け入れよ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:107:name",
+   "jp": "修羅の爪",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:107:desc",
+   "jp": "抗う者よ[n]我が力の前に消えよ",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:108:name",
+   "jp": "破滅の爪",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:108:desc",
+   "jp": "守られる者よ[n]お前達は[n]どこに消えた？",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:109:name",
+   "jp": "飢え",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:109:desc",
+   "jp": "目に映る全てが[n]欲しい故に、[n]全てを喰らう",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:110:name",
+   "jp": "暴食",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:110:desc",
+   "jp": "喰らえば乾く[n]乾けば喰らう[n]無限の輪廻",
+   "en": "",
+   "box": "weapon_desc"
+  },
+  {
+   "id": "weapon:111:name",
+   "jp": "混沌",
+   "en": "",
+   "box": "weapon_name"
+  },
+  {
+   "id": "weapon:111:desc",
+   "jp": "満たせど満たされず[n]永遠に満たされぬ[n]乾きに狂う",
+   "en": "",
+   "box": "weapon_desc"
+  }
+ ]
+}

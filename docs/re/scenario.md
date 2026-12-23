@@ -23,8 +23,8 @@ without moving anything, as long as commands are not added or removed.
 |---|---|---|
 | 0 | stored at +C4, nearly always 0 | unknown |
 | 1 | box style: 0 normal, 1 shout | guess, from the two frames in `common` |
-| 2 | stored at +CC, 0 or 1 | unknown |
-| 3-4 | s16, 0 or 10-90; 60 on every credits line | guess: closes by itself after that many frames |
+| 2 | stored at +CC, 0 or 1; 173 of the 177 empty messages have it, with a timer: a pause | guess; same frame as 0 in the viewer |
+| 3-4 | s16, 0 or 10-480; 60 on every credits line. 85 messages with text have it | closes by itself: with bytes 2-4 kept the viewer lost pages, with them cleared it shows all; the unit (frames) is a guess |
 | 5 | name plate: 0 right, 1 left, 2 none | left verified (scenario 4, 占い師); right and none from the handler |
 | 6 | speaker, index into the name table at 020A01E0; 1 is the player, empty in the table | verified (24 = 占い師) |
 

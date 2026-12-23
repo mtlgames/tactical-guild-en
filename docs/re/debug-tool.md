@@ -6,7 +6,7 @@ Everything runs on the original ROM and on any build, from a cold boot, without 
 |---|---|
 | Phase check (scenes, saves, viewer) | `python -X utf8 tools/debug_check.py` (`--part`, `--only REGEX`) |
 | One scene, by hand | the Warp line in AGENTS.md; every scene name: `tools/debug/scenes.tsv` |
-| A string by id, in the message box | `python -X utf8 tools/debug/view.py scn004:3 data/item/itemdata.dat:5:name arm9:020B1840 [--rom build/..]` |
+| A string by id, in the message box | `python -X utf8 tools/debug/view.py scn004:1:6 item:5:desc arm9:020B1848 [--rom build/..]`: any id in `script/`, or a table path |
 | An edited save | `python -X utf8 tools/debug/save.py edit work/saves/base.dsv out.dsv chapter=9 money=1` (`docs/re/savegame.md`) |
 
 Scene names: `scnNNN` story scenario, `stgNN` battle NN, `winNN`/`loseNN` its result banner, `afterNN` the scene after

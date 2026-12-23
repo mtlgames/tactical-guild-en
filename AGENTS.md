@@ -9,7 +9,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scene names: `tools/debug/scenes.tsv`; options: `docs/re/debug-tool.md`; menus and battles need `--frames 3600`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/debug_check.py [--rom ROM] [--only REGEX]` -> `work/states/<scene>.dst` + proof shot; without `--only`, every scene, the edited saves and the viewer (phase 2 check)
-- Viewer:   `python -X utf8 tools/debug/view.py ID.. [--rom ROM]` shows any string in the game's message box (`scn004:3`, `data/item/itemdata.dat:5:name`, `arm9:020B1840`; `--list` prints)
+- Viewer:   `python -X utf8 tools/debug/view.py ID.. [--rom ROM]` shows any string in the game's message box (ids as in `script/`: `scn004:1:6`, `item:5:name`, `arm9:020B1848`; `--list` prints)
+- Text:     `python -X utf8 tools/gametext.py dump|check|stats`: ROM -> `script/` (keeps the English), roundtrip and coverage (phase 4 check); format: `docs/re/script-format.md`
 - Saves:    `python -X utf8 tools/debug/save.py show|edit|base|cases ..` (chapter, money, items, names; CRC fixed)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
@@ -17,7 +18,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Paths
 - Original ROM: `rom/Tactical Guild (Japan).nds` (game code YYQJ; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork qa-5 in `tools/desmume/` (gitignored; URL in its `SOURCE.txt`; `python "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5`); xdelta3 v3.1.0 in `tools/xdelta3/`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (from phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

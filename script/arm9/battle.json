@@ -1,0 +1,895 @@
+{
+ "entries": [
+  {
+   "id": "arm9:020B1848",
+   "jp": "通信中です。",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0202ECAC"
+   ]
+  },
+  {
+   "id": "arm9:020B1888",
+   "jp": "プレイヤーターン",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02031024"
+   ]
+  },
+  {
+   "id": "arm9:020B189C",
+   "jp": "友軍ターン",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02031028"
+   ]
+  },
+  {
+   "id": "arm9:020B18A8",
+   "jp": "エネミーターン",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0203102C"
+   ]
+  },
+  {
+   "id": "arm9:020B18B8",
+   "jp": "中立ターン",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02031030"
+   ]
+  },
+  {
+   "id": "arm9:020B19BC",
+   "jp": "試作ゴーレム",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0203E03C"
+   ]
+  },
+  {
+   "id": "arm9:020B19CC",
+   "jp": "通信エラー",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045768"
+   ]
+  },
+  {
+   "id": "arm9:020B19D8",
+   "jp": "通信エラーが発生しました。",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204576C"
+   ]
+  },
+  {
+   "id": "arm9:020B19F4",
+   "jp": "データが受信できません。　",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045770"
+   ]
+  },
+  {
+   "id": "arm9:020B1A10",
+   "jp": "Ａボタンを押すことで　　　",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045774"
+   ]
+  },
+  {
+   "id": "arm9:020B1A2C",
+   "jp": "タイトルに戻ります。　　　",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045778"
+   ]
+  },
+  {
+   "id": "arm9:020B1A48",
+   "jp": "通信エラー",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204577C"
+   ]
+  },
+  {
+   "id": "arm9:020B1A54",
+   "jp": "通信エラーが発生しました。",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045780"
+   ]
+  },
+  {
+   "id": "arm9:020B1A70",
+   "jp": "データが受信できません。　",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045784"
+   ]
+  },
+  {
+   "id": "arm9:020B1A8C",
+   "jp": "電源ボタンから電源を切って",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02045788"
+   ]
+  },
+  {
+   "id": "arm9:020B1AA8",
+   "jp": "ゲームを終了してください。",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204578C"
+   ]
+  },
+  {
+   "id": "arm9:020B1AC4",
+   "jp": "ターン数 %3d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020475F8"
+   ]
+  },
+  {
+   "id": "arm9:020B1AD4",
+   "jp": "勝利条件",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020475FC"
+   ]
+  },
+  {
+   "id": "arm9:020B1AE0",
+   "jp": "敵の全滅",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047600"
+   ]
+  },
+  {
+   "id": "arm9:020B1AEC",
+   "jp": "%s撃破",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047604"
+   ]
+  },
+  {
+   "id": "arm9:020B1AF4",
+   "jp": "誰かが",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047608"
+   ]
+  },
+  {
+   "id": "arm9:020B1AFC",
+   "jp": "目的地に到達",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204760C"
+   ]
+  },
+  {
+   "id": "arm9:020B1B0C",
+   "jp": "全員が",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047610"
+   ]
+  },
+  {
+   "id": "arm9:020B1B14",
+   "jp": "目的地に到達",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047614"
+   ]
+  },
+  {
+   "id": "arm9:020B1B24",
+   "jp": "%sが",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047618"
+   ]
+  },
+  {
+   "id": "arm9:020B1B2C",
+   "jp": "目的地に到達",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204761C"
+   ]
+  },
+  {
+   "id": "arm9:020B1B3C",
+   "jp": "%dターン経過",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047620"
+   ]
+  },
+  {
+   "id": "arm9:020B1B4C",
+   "jp": "%sの撃破",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047624"
+   ]
+  },
+  {
+   "id": "arm9:020B1B58",
+   "jp": "%sの破壊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047628"
+   ]
+  },
+  {
+   "id": "arm9:020B1B64",
+   "jp": "敗北条件",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204762C"
+   ]
+  },
+  {
+   "id": "arm9:020B1B70",
+   "jp": "味方の全滅",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047630"
+   ]
+  },
+  {
+   "id": "arm9:020B1B7C",
+   "jp": "%s撤退",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047634"
+   ]
+  },
+  {
+   "id": "arm9:020B1B84",
+   "jp": "誰かが",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047638"
+   ]
+  },
+  {
+   "id": "arm9:020B1B8C",
+   "jp": "目的地に到達",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204763C"
+   ]
+  },
+  {
+   "id": "arm9:020B1B9C",
+   "jp": "%sが",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047640"
+   ]
+  },
+  {
+   "id": "arm9:020B1BA4",
+   "jp": "目的地に到達",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047644"
+   ]
+  },
+  {
+   "id": "arm9:020B1BB4",
+   "jp": "%dターン経過",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047648"
+   ]
+  },
+  {
+   "id": "arm9:020B1BC4",
+   "jp": "友軍の全滅",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204764C"
+   ]
+  },
+  {
+   "id": "arm9:020B1BD0",
+   "jp": "%sの破壊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047650"
+   ]
+  },
+  {
+   "id": "arm9:020B1BDC",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02047654"
+   ]
+  },
+  {
+   "id": "arm9:020B1C44",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204856C"
+   ]
+  },
+  {
+   "id": "arm9:020B1C4C",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048570"
+   ]
+  },
+  {
+   "id": "arm9:020B1C54",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048574"
+   ]
+  },
+  {
+   "id": "arm9:020B1C5C",
+   "jp": "道具",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048578"
+   ]
+  },
+  {
+   "id": "arm9:020B1C64",
+   "jp": "道具",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204857C"
+   ]
+  },
+  {
+   "id": "arm9:020B1C6C",
+   "jp": "攻撃",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048580"
+   ]
+  },
+  {
+   "id": "arm9:020B1C74",
+   "jp": "反撃",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048584"
+   ]
+  },
+  {
+   "id": "arm9:020B1C7C",
+   "jp": "回避",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048588"
+   ]
+  },
+  {
+   "id": "arm9:020B1C84",
+   "jp": "防御",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204858C"
+   ]
+  },
+  {
+   "id": "arm9:020B1C8C",
+   "jp": "？？",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048590"
+   ]
+  },
+  {
+   "id": "arm9:020B1C98",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048598"
+   ]
+  },
+  {
+   "id": "arm9:020B1CA0",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204859C"
+   ]
+  },
+  {
+   "id": "arm9:020B1CA8",
+   "jp": "特殊",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485A0"
+   ]
+  },
+  {
+   "id": "arm9:020B1CB0",
+   "jp": "道具",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485A4"
+   ]
+  },
+  {
+   "id": "arm9:020B1CB8",
+   "jp": "道具",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485A8"
+   ]
+  },
+  {
+   "id": "arm9:020B1CC0",
+   "jp": "攻撃",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485AC"
+   ]
+  },
+  {
+   "id": "arm9:020B1CC8",
+   "jp": "反撃",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485B0"
+   ]
+  },
+  {
+   "id": "arm9:020B1CD0",
+   "jp": "回避",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485B4"
+   ]
+  },
+  {
+   "id": "arm9:020B1CD8",
+   "jp": "防御",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485B8"
+   ]
+  },
+  {
+   "id": "arm9:020B1CE0",
+   "jp": "？？",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485BC"
+   ]
+  },
+  {
+   "id": "arm9:020B1CEC",
+   "jp": "威力　 %d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485C4"
+   ]
+  },
+  {
+   "id": "arm9:020B1D00",
+   "jp": "付加属性",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485CC"
+   ]
+  },
+  {
+   "id": "arm9:020B1D0C",
+   "jp": "付加効果",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485D0"
+   ]
+  },
+  {
+   "id": "arm9:020B1D18",
+   "jp": "消費MP %d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485D4"
+   ]
+  },
+  {
+   "id": "arm9:020B1D24",
+   "jp": "範囲　 単体",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485D8"
+   ]
+  },
+  {
+   "id": "arm9:020B1D30",
+   "jp": "範囲　 %d-%d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485DC"
+   ]
+  },
+  {
+   "id": "arm9:020B1D40",
+   "jp": "間合い %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485E4"
+   ]
+  },
+  {
+   "id": "arm9:020B1D4C",
+   "jp": "対象　 %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485EC"
+   ]
+  },
+  {
+   "id": "arm9:020B1D58",
+   "jp": "効果　 %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485F4"
+   ]
+  },
+  {
+   "id": "arm9:020B1D64",
+   "jp": "威力　 %d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020485F8"
+   ]
+  },
+  {
+   "id": "arm9:020B1D78",
+   "jp": "付加属性",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048600"
+   ]
+  },
+  {
+   "id": "arm9:020B1D84",
+   "jp": "付加効果",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02048604"
+   ]
+  },
+  {
+   "id": "arm9:020B1D90",
+   "jp": "種別　 非消耗品",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497C4"
+   ]
+  },
+  {
+   "id": "arm9:020B1DA0",
+   "jp": "種別　 消耗品",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497C8"
+   ]
+  },
+  {
+   "id": "arm9:020B1DB0",
+   "jp": "範囲　 単体",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497CC"
+   ]
+  },
+  {
+   "id": "arm9:020B1DBC",
+   "jp": "範囲　 %d-%d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497D0"
+   ]
+  },
+  {
+   "id": "arm9:020B1DCC",
+   "jp": "間合い %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497D8"
+   ]
+  },
+  {
+   "id": "arm9:020B1DD8",
+   "jp": "対象　 %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497E0"
+   ]
+  },
+  {
+   "id": "arm9:020B1DE4",
+   "jp": "効果　 %s",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497E8"
+   ]
+  },
+  {
+   "id": "arm9:020B1DF0",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "020497EC"
+   ]
+  },
+  {
+   "id": "arm9:020B1E10",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02049808"
+   ]
+  },
+  {
+   "id": "arm9:020B1E24",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204980C"
+   ]
+  },
+  {
+   "id": "arm9:020B1E38",
+   "jp": "出撃ユニット数 %d/ %d",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02049810"
+   ]
+  },
+  {
+   "id": "arm9:020B1E50",
+   "jp": "ユニット名",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02049814"
+   ]
+  },
+  {
+   "id": "arm9:020B1E5C",
+   "jp": "ジョブ名",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02049818"
+   ]
+  },
+  {
+   "id": "arm9:020B1E70",
+   "jp": "？？？",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02049824"
+   ]
+  },
+  {
+   "id": "arm9:020B1EC8",
+   "jp": "回避補正　――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204A084"
+   ]
+  },
+  {
+   "id": "arm9:020B1ED8",
+   "jp": "防御補正　――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204A088"
+   ]
+  },
+  {
+   "id": "arm9:020B1EE8",
+   "jp": "回避補正　%2d%",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204A08C"
+   ]
+  },
+  {
+   "id": "arm9:020B1EF8",
+   "jp": "防御補正　%2d%",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204A090"
+   ]
+  },
+  {
+   "id": "arm9:020B1FEC",
+   "jp": "設定",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDA8"
+   ]
+  },
+  {
+   "id": "arm9:020B1FF4",
+   "jp": "簡易演出",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDAC"
+   ]
+  },
+  {
+   "id": "arm9:020B2000",
+   "jp": "通常演出",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDB0"
+   ]
+  },
+  {
+   "id": "arm9:020B200C",
+   "jp": "難易度　イージー",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDB4"
+   ]
+  },
+  {
+   "id": "arm9:020B2020",
+   "jp": "難易度　ノーマル",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDB8"
+   ]
+  },
+  {
+   "id": "arm9:020B2034",
+   "jp": "難易度　ハード　",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204BDBC"
+   ]
+  },
+  {
+   "id": "arm9:020B2094",
+   "jp": "たくてぃかる",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0204D610"
+   ]
+  },
+  {
+   "id": "arm9:020B21DC",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "02051618"
+   ]
+  },
+  {
+   "id": "arm9:020B21F0",
+   "jp": "――――――――",
+   "en": "",
+   "box": "arm9_battle",
+   "ptrs": [
+    "0205161C"
+   ]
+  }
+ ]
+}

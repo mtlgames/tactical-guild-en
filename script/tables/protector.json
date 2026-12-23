@@ -1,0 +1,1912 @@
+{
+ "entries": [
+  {
+   "id": "protector:0:name",
+   "jp": "なし",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:0:desc",
+   "jp": "何も装備[n]していない",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:1:name",
+   "jp": "闘士の魂",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:1:desc",
+   "jp": "戦う意思を[n]心に秘め[n]闘志を燃やす",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:2:name",
+   "jp": "ワイルドヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:2:desc",
+   "jp": "野性的に[n]伸ばされた髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:3:name",
+   "jp": "狐面",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:3:desc",
+   "jp": "素顔を隠す[n]狐の形をしたお面",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:4:name",
+   "jp": "スタンダートヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:4:desc",
+   "jp": "自然と[n]好まれる髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:5:name",
+   "jp": "ハンターハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:5:desc",
+   "jp": "ハンターが好んで[n]使用する帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:6:name",
+   "jp": "プレートヘルム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:6:desc",
+   "jp": "硬い金属を[n]鍛え作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:7:name",
+   "jp": "ビレタ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:7:desc",
+   "jp": "一般のプリーストが[n]使用する四角形の[n]帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:8:name",
+   "jp": "ボーンヘルム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:8:desc",
+   "jp": "魔物の骨を[n]使って作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:9:name",
+   "jp": "ビアード",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:9:desc",
+   "jp": "白い髭が[n]知性を漂わせる",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:10:name",
+   "jp": "ウルフキャップ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:10:desc",
+   "jp": "魔物の顔を[n]使って作られた[n]重量のある帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:11:name",
+   "jp": "ウィッチハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:11:desc",
+   "jp": "ウィッチが好んで[n]使用する三角形の[n]帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:12:name",
+   "jp": "ラフヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:12:desc",
+   "jp": "乱暴に[n]伸ばされた髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:13:name",
+   "jp": "ダークネスマスク",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:13:desc",
+   "jp": "暗闇に同化する[n]闇色のお面",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:14:name",
+   "jp": "キャプテンハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:14:desc",
+   "jp": "船長のみが被る[n]ことのできる帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:15:name",
+   "jp": "レッドボーン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:15:desc",
+   "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーンヘルム",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:16:name",
+   "jp": "魔獣の兜",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:16:desc",
+   "jp": "魔物を模して[n]作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:17:name",
+   "jp": "神子帽子",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:17:desc",
+   "jp": "神子が霊と[n]心を通わす際に被る[n]正装",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:18:name",
+   "jp": "クラウン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:18:desc",
+   "jp": "不思議な宝石が[n]埋め込まれた冠",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:19:name",
+   "jp": "ヘアバンド",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:19:desc",
+   "jp": "羽飾りがついた[n]ヘアバンド",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:20:name",
+   "jp": "レッドキャップ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:20:desc",
+   "jp": "魔物の顔を炎鉄で[n]強化した[n]ボーンキャップ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:21:name",
+   "jp": "ティアラ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:21:desc",
+   "jp": "巫女が霊と[n]心を通わす際に被る[n]正装",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:22:name",
+   "jp": "王者の魂",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:22:desc",
+   "jp": "王者の気迫を[n]心に秘め[n]闘志を燃やす",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:23:name",
+   "jp": "ノーブルヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:23:desc",
+   "jp": "貴族に[n]好まれる髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:24:name",
+   "jp": "スナイパーハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:24:desc",
+   "jp": "スナイパーが好んで[n]使用する帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:25:name",
+   "jp": "パイレーツハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:25:desc",
+   "jp": "海賊が好んで[n]利用する帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:26:name",
+   "jp": "聖騎士の兜",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:26:desc",
+   "jp": "祝福された金属を[n]鍛え作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:27:name",
+   "jp": "司祭のビレタ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:27:desc",
+   "jp": "司祭のために[n]祝福が授けられた[n]ビレタ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:28:name",
+   "jp": "ブロンドビアード",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:28:desc",
+   "jp": "金色の髭が[n]理性を漂わせる",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:29:name",
+   "jp": "水霊の帽子",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:29:desc",
+   "jp": "水の精霊の加護を[n]受けた神聖な[n]神子帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:30:name",
+   "jp": "紅玉のクラウン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:30:desc",
+   "jp": "装飾にルビーが[n]使われている[n]クラウン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:31:name",
+   "jp": "ブラウンハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:31:desc",
+   "jp": "タート木のエキスで[n]茶色く染め上げた[n]ウィッチハット",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:32:name",
+   "jp": "大地のティアラ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:32:desc",
+   "jp": "土の精霊の加護を[n]受けた神聖な[n]ティアラ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:33:name",
+   "jp": "フリーダムヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:33:desc",
+   "jp": "自由に[n]伸ばされた髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:34:name",
+   "jp": "ロイヤルヘア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:34:desc",
+   "jp": "王族に[n]好まれる髪型",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:35:name",
+   "jp": "ブルーハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:35:desc",
+   "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われる帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:36:name",
+   "jp": "法王のビレタ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:36:desc",
+   "jp": "法王のために[n]作られた特別な[n]ビレタ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:37:name",
+   "jp": "炎魔の兜",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:37:desc",
+   "jp": "炎の悪魔を模して[n]作られた[n]重量のあるヘルム",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:38:name",
+   "jp": "父神の帽子",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:38:desc",
+   "jp": "父神と心を通わせる[n]際に使用する神聖な[n]神子帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:39:name",
+   "jp": "紫水晶のクラウン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:39:desc",
+   "jp": "装飾にアメジストが[n]使われている[n]クラウン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:40:name",
+   "jp": "パープルバンド",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:40:desc",
+   "jp": "特殊な染料で[n]紫に染まった[n]ヘアバンド",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:41:name",
+   "jp": "女神のティアラ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:41:desc",
+   "jp": "女神の心を通わせる[n]際に使用する神聖な[n]ティアラ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:42:name",
+   "jp": "修羅の魂",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:42:desc",
+   "jp": "修羅の狂気を[n]心に秘め[n]闘志を燃やす",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:43:name",
+   "jp": "謎の面",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:43:desc",
+   "jp": "仮面の奥に隠された[n]正体を知る者は[n]誰もいない",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:44:name",
+   "jp": "自由の証",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:44:desc",
+   "jp": "自由を愛し、自らの[n]心のままに生きた[n]者の証",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:45:name",
+   "jp": "ゴールドヘルム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:45:desc",
+   "jp": "祝福された純金を[n]鍛え作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:46:name",
+   "jp": "キングヘルム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:46:desc",
+   "jp": "山の主の骨を[n]作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:47:name",
+   "jp": "獣王の兜",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:47:desc",
+   "jp": "伝説の獣王を模して[n]作られた[n]重量のある兜",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:48:name",
+   "jp": "エルダービアード",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:48:desc",
+   "jp": "白く長い髭が[n]英知を漂わせる",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:49:name",
+   "jp": "ホワイトバンド",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:49:desc",
+   "jp": "フランケンが実験の[n]ため作成した特製の[n]ヘアバンド",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:50:name",
+   "jp": "キングキャップ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:50:desc",
+   "jp": "山の主を真似て[n]作られた[n]重量のある帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:51:name",
+   "jp": "エルダーハット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:51:desc",
+   "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿る帽子",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:52:name",
+   "jp": "なし",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:52:desc",
+   "jp": "何も装備[n]していない",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:53:name",
+   "jp": "ハンターベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:53:desc",
+   "jp": "ハンターが好んで[n]利用する上着",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:54:name",
+   "jp": "プレートアーマー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:54:desc",
+   "jp": "硬い金属を[n]鍛え作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:55:name",
+   "jp": "ボーンアーマー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:55:desc",
+   "jp": "魔物の骨を[n]使って作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:56:name",
+   "jp": "シャーマンローブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:56:desc",
+   "jp": "シャーマンが霊と[n]心を通わす際に着る[n]正装",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:57:name",
+   "jp": "ジャケット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:57:desc",
+   "jp": "特に変わった[n]ところのない普通の[n]ジャケット",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:58:name",
+   "jp": "ナイトマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:58:desc",
+   "jp": "騎士が好んで[n]利用するマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:59:name",
+   "jp": "ナイトブラウス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:59:desc",
+   "jp": "騎士が好んで[n]利用するブラウス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:60:name",
+   "jp": "ウィッチドレス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:60:desc",
+   "jp": "魔女が愛用する[n]特製ドレス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:61:name",
+   "jp": "アサシンスーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:61:desc",
+   "jp": "アサシンが仕事を[n]行う時に着ると[n]言われる装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:62:name",
+   "jp": "レッドアーマー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:62:desc",
+   "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーンアーマー",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:63:name",
+   "jp": "祖霊の衣",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:63:desc",
+   "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:64:name",
+   "jp": "大地のジャケット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:64:desc",
+   "jp": "土の精霊の加護を[n]受けた神聖な[n]ジャケット",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:65:name",
+   "jp": "キャプテンマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:65:desc",
+   "jp": "船長のみが付ける[n]ことのできるマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:66:name",
+   "jp": "魔獣の鎧",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:66:desc",
+   "jp": "魔物を模して[n]作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:67:name",
+   "jp": "キャプテンベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:67:desc",
+   "jp": "船長のみが付ける[n]ことのできるベスト",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:68:name",
+   "jp": "ウィングマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:68:desc",
+   "jp": "風の力が宿る[n]不思議な翼",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:69:name",
+   "jp": "ダークネススーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:69:desc",
+   "jp": "暗闇に同化する[n]闇色の装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:70:name",
+   "jp": "スナイパーベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:70:desc",
+   "jp": "スナイパーが好んで[n]利用する上着",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:71:name",
+   "jp": "聖騎士の鎧",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:71:desc",
+   "jp": "祝福された金属を[n]鍛え作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:72:name",
+   "jp": "ノーブルマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:72:desc",
+   "jp": "貴族が好んで[n]利用するマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:73:name",
+   "jp": "炎魔の鎧",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:73:desc",
+   "jp": "炎の悪魔を模して[n]作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:74:name",
+   "jp": "ノーブルブラウス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:74:desc",
+   "jp": "貴族が好んで[n]利用するブラウス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:75:name",
+   "jp": "パイレーツベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:75:desc",
+   "jp": "海賊が好んで[n]利用するベスト",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:76:name",
+   "jp": "ブラウンドレス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:76:desc",
+   "jp": "タート木のエキスで[n]茶色く染まった[n]ウィッチドレス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:77:name",
+   "jp": "ニンジャスーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:77:desc",
+   "jp": "東洋の島国に生きる[n]特殊な種族が使うと[n]言われる装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:78:name",
+   "jp": "キングアーマー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:78:desc",
+   "jp": "山の主の骨を[n]作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:79:name",
+   "jp": "疾風のジャケット",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:79:desc",
+   "jp": "風の精霊の加護を[n]受けた神聖な[n]ジャケット",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:80:name",
+   "jp": "ロイヤルマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:80:desc",
+   "jp": "王族が好んで[n]利用するマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:81:name",
+   "jp": "パイレーツマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:81:desc",
+   "jp": "海賊が好んで[n]利用するマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:82:name",
+   "jp": "ロイヤルブラウス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:82:desc",
+   "jp": "王族が好んで[n]利用するブラウス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:83:name",
+   "jp": "パープルウィング",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:83:desc",
+   "jp": "特殊な染料で[n]紫に染まった[n]ウィングマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:84:name",
+   "jp": "ブルーベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:84:desc",
+   "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われる上着",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:85:name",
+   "jp": "ゴールドアーマー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:85:desc",
+   "jp": "祝福された純金を[n]鍛え作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:86:name",
+   "jp": "精霊の衣",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:86:desc",
+   "jp": "4精霊の加護を[n]受けた神聖な衣",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:87:name",
+   "jp": "海神のマント",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:87:desc",
+   "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:88:name",
+   "jp": "獣王の鎧",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:88:desc",
+   "jp": "伝説の獣王を模して[n]作られた[n]重量のある鎧",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:89:name",
+   "jp": "海神のベスト",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:89:desc",
+   "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンベスト",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:90:name",
+   "jp": "ホワイトウィング",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:90:desc",
+   "jp": "フランケンが実験の[n]ため作成した特製の[n]ウィングマント",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:91:name",
+   "jp": "エルダードレス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:91:desc",
+   "jp": "古の神々の印が[n]刻まれた高い魔力の[n]宿るドレス",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:92:name",
+   "jp": "なし",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:92:desc",
+   "jp": "何も装備[n]していない",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:93:name",
+   "jp": "ハンターズボン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:93:desc",
+   "jp": "ハンターが好んで[n]利用するズボン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:94:name",
+   "jp": "プレートグリーブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:94:desc",
+   "jp": "硬い金属を[n]鍛え作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:95:name",
+   "jp": "ブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:95:desc",
+   "jp": "特に変わった[n]ところのない普通の[n]ブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:96:name",
+   "jp": "ナイトブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:96:desc",
+   "jp": "騎士が好んで[n]利用するブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:97:name",
+   "jp": "キャプテンブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:97:desc",
+   "jp": "船長のみが履く[n]ことのできるブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:98:name",
+   "jp": "ナイトスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:98:desc",
+   "jp": "騎士が好んで[n]利用するスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:99:name",
+   "jp": "キャプテンパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:99:desc",
+   "jp": "船長のみが履く[n]ことのできるパンツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:100:name",
+   "jp": "ウィッチスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:100:desc",
+   "jp": "魔女が愛用する[n]花のような形をした[n]プリーツスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:101:name",
+   "jp": "アサシンブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:101:desc",
+   "jp": "アサシンが仕事を[n]行う時に履くと[n]言われるブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:102:name",
+   "jp": "ボーングリーブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:102:desc",
+   "jp": "魔物の骨を[n]使って作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:103:name",
+   "jp": "パイレーツブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:103:desc",
+   "jp": "海賊が好んで[n]利用するブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:104:name",
+   "jp": "魔獣の脛当て",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:104:desc",
+   "jp": "魔物を模して[n]作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:105:name",
+   "jp": "シャーマンパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:105:desc",
+   "jp": "神子が霊と[n]心を通わす際に履く[n]正装",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:106:name",
+   "jp": "パイレーツパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:106:desc",
+   "jp": "海賊が好んで[n]利用するパンツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:107:name",
+   "jp": "ウィングスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:107:desc",
+   "jp": "羽飾りがついた[n]腰巻スカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:108:name",
+   "jp": "シャーマンズボン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:108:desc",
+   "jp": "巫女が霊と[n]心を通わす際に履く[n]正装",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:109:name",
+   "jp": "ダークネスブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:109:desc",
+   "jp": "暗闇に同化する[n]闇色のブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:110:name",
+   "jp": "スナイパーズボン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:110:desc",
+   "jp": "スナイパーが好んで[n]利用するズボン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:111:name",
+   "jp": "聖騎士の脛当て",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:111:desc",
+   "jp": "祝福された金属を[n]鍛え作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:112:name",
+   "jp": "レッドグリーブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:112:desc",
+   "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーングリーブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:113:name",
+   "jp": "ノーブルブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:113:desc",
+   "jp": "貴族が好んで[n]利用するブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:114:name",
+   "jp": "祖霊のパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:114:desc",
+   "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンパンツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:115:name",
+   "jp": "ノーブルスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:115:desc",
+   "jp": "貴族が好んで[n]利用するスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:116:name",
+   "jp": "パープルスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:116:desc",
+   "jp": "特殊な染料で[n]紫に染まった[n]ウィングスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:117:name",
+   "jp": "ブラウンスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:117:desc",
+   "jp": "タート木のエキスで[n]茶色く染まった[n]ウィッチスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:118:name",
+   "jp": "祖霊の袴",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:118:desc",
+   "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンズボン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:119:name",
+   "jp": "キンググリーブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:119:desc",
+   "jp": "山の主の骨を[n]作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:120:name",
+   "jp": "大地のブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:120:desc",
+   "jp": "土の精霊の加護を[n]受けた神聖なブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:121:name",
+   "jp": "ロイヤルブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:121:desc",
+   "jp": "王族が好んで[n]利用するブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:122:name",
+   "jp": "海神のブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:122:desc",
+   "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:123:name",
+   "jp": "炎魔の脛当て",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:123:desc",
+   "jp": "炎の悪魔を模して[n]作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:124:name",
+   "jp": "ロイヤルスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:124:desc",
+   "jp": "王族が好んで[n]利用するスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:125:name",
+   "jp": "海神のパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:125:desc",
+   "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンパンツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:126:name",
+   "jp": "エルダースカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:126:desc",
+   "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿るスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:127:name",
+   "jp": "ニンジャブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:127:desc",
+   "jp": "東洋の島国に生きる[n]特殊な種族が使うと[n]言われるブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:128:name",
+   "jp": "ブルーズボン",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:128:desc",
+   "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われるズボン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:129:name",
+   "jp": "ゴールドグリーブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:129:desc",
+   "jp": "祝福された純金を[n]鍛え作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:130:name",
+   "jp": "疾風のブーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:130:desc",
+   "jp": "風の精霊の加護を[n]受けた神聖なブーツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:131:name",
+   "jp": "獣王の脛当て",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:131:desc",
+   "jp": "伝説の獣王を模して[n]作られた[n]重量のある脛当て",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:132:name",
+   "jp": "精霊のパンツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:132:desc",
+   "jp": "4精霊の加護を[n]受けた神聖な[n]シャーマンパンツ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:133:name",
+   "jp": "ホワイトスカート",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:133:desc",
+   "jp": "フランケンが実験の[n]ため作成した特製の[n]ウィングスカート",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:134:name",
+   "jp": "精霊の袴",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:134:desc",
+   "jp": "4精霊の加護を[n]受けた神聖な[n]シャーマンズボン",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:135:name",
+   "jp": "武闘着",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:135:desc",
+   "jp": "動きやすく戦いに[n]適した服",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:136:name",
+   "jp": "ウィザードローブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:136:desc",
+   "jp": "魔術師が好んで[n]利用するローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:137:name",
+   "jp": "ウールストール",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:137:desc",
+   "jp": "ふわふわもこもこの[n]長いストール",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:138:name",
+   "jp": "ホーリーローブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:138:desc",
+   "jp": "一般のプリーストが[n]使用する衣",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:139:name",
+   "jp": "ダンサースーツ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:139:desc",
+   "jp": "見る者を惹きつける[n]魅力的な装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:140:name",
+   "jp": "司祭の法衣",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:140:desc",
+   "jp": "司祭のために[n]祝福が授けられた[n]ホーリーローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:141:name",
+   "jp": "セージローブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:141:desc",
+   "jp": "セージが好んで[n]利用するローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:142:name",
+   "jp": "アイスストール",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:142:desc",
+   "jp": "水の精霊の加護を[n]受けた神聖な[n]ウールストール",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:143:name",
+   "jp": "王者の武闘着",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:143:desc",
+   "jp": "王者の威厳を[n]感じさせる服",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:144:name",
+   "jp": "法王の法衣",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:144:desc",
+   "jp": "法王のために[n]作られた特別な[n]ホーリーローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:145:name",
+   "jp": "セクシーダンサー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:145:desc",
+   "jp": "見る者を魅了する[n]魅力的な装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:146:name",
+   "jp": "フレイムストール",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:146:desc",
+   "jp": "火の精霊の加護を[n]受けた神聖な[n]ウールストール",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:147:name",
+   "jp": "修羅の武闘着",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:147:desc",
+   "jp": "修羅の気迫を[n]感じさせる服",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:148:name",
+   "jp": "エルダーローブ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:148:desc",
+   "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿るローブ",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:149:name",
+   "jp": "スターダンサー",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:149:desc",
+   "jp": "スターダンサー以外[n]着ることの許されな[n]い魅力的な装束",
+   "en": "",
+   "box": "protector_desc"
+  },
+  {
+   "id": "protector:150:name",
+   "jp": "ワイルドウルフ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:151:name",
+   "jp": "レッドウルフ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:152:name",
+   "jp": "ブラックウルフ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:153:name",
+   "jp": "ビッグホーク",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:154:name",
+   "jp": "バーニングホーク",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:155:name",
+   "jp": "ブリザードホーク",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:156:name",
+   "jp": "ロックゴーレム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:157:name",
+   "jp": "アイスゴーレム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:158:name",
+   "jp": "ゴールドゴーレム",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:159:name",
+   "jp": "狂神",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:160:name",
+   "jp": "サードアイ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:161:name",
+   "jp": "時の傍観者",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:162:name",
+   "jp": "サヴァイア",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:163:name",
+   "jp": "ダブルフェイス",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:164:name",
+   "jp": "滅ぼす者",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:165:name",
+   "jp": "ベルゼロフ",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:166:name",
+   "jp": "暴食皇帝",
+   "en": "",
+   "box": "protector_name"
+  },
+  {
+   "id": "protector:167:name",
+   "jp": "満たされぬ者",
+   "en": "",
+   "box": "protector_name"
+  }
+ ]
+}

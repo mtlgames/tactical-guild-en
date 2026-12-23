@@ -1,0 +1,712 @@
+{
+ "entries": [
+  {
+   "id": "object:0:name",
+   "jp": "なし",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:1:name",
+   "jp": "宝箱",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:1:desc",
+   "jp": "少しの衝撃で簡単[n]に開きそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:2:name",
+   "jp": "宝箱",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:2:desc",
+   "jp": "中に何かが[n]入っていたらしい",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:3:name",
+   "jp": "樽",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:3:desc",
+   "jp": "他の樽と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:4:name",
+   "jp": "木箱",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:4:desc",
+   "jp": "他の木箱と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:5:name",
+   "jp": "宝箱-予約",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:6:name",
+   "jp": "壁",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:6:desc",
+   "jp": "他の壁と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:7:name",
+   "jp": "壁",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:7:desc",
+   "jp": "他の壁と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:8:name",
+   "jp": "鉄格子",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:8:desc",
+   "jp": "頑張れば壊せる[n]かもしれない。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:9:name",
+   "jp": "樽",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:9:desc",
+   "jp": "他の樽と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:10:name",
+   "jp": "木箱",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:10:desc",
+   "jp": "他の木箱と違い[n]壊せそうだ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:11:name",
+   "jp": "オグストル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:11:desc",
+   "jp": "束縛のアート[n]不思議な力を[n]放っている。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:12:name",
+   "jp": "オグストル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:12:desc",
+   "jp": "束縛のアート[n]不思議な力を[n]放っている。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:13:name",
+   "jp": "オグストル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:13:desc",
+   "jp": "束縛のアート[n]不思議な力を[n]放っている。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:14:name",
+   "jp": "ハーティナ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:14:desc",
+   "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:15:name",
+   "jp": "ハーティナ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:15:desc",
+   "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:16:name",
+   "jp": "ハーティナ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:16:desc",
+   "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:17:name",
+   "jp": "プラーナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:17:desc",
+   "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:18:name",
+   "jp": "プラーナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:18:desc",
+   "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:19:name",
+   "jp": "プラーナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:19:desc",
+   "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:20:name",
+   "jp": "ブラーサル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:20:desc",
+   "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:21:name",
+   "jp": "ブラーサル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:21:desc",
+   "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:22:name",
+   "jp": "ブラーサル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:22:desc",
+   "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:23:name",
+   "jp": "クレイナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:23:desc",
+   "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:24:name",
+   "jp": "クレイナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:24:desc",
+   "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:25:name",
+   "jp": "クレイナル",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:25:desc",
+   "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:26:name",
+   "jp": "コラスナ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:26:desc",
+   "jp": "呼び声のアート[n]周囲に何かを[n]召喚する。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:27:name",
+   "jp": "コラスナ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:27:desc",
+   "jp": "呼び声のアート[n]周囲に魔物を[n]召喚する。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:28:name",
+   "jp": "召喚機",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:28:desc",
+   "jp": "コロシアムの[n]地下から魔物を[n]呼び出す。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:29:name",
+   "jp": "イクストラ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:29:desc",
+   "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:30:name",
+   "jp": "イクストラ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:30:desc",
+   "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:31:name",
+   "jp": "イクストラ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:31:desc",
+   "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:32:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:32:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:33:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:33:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:34:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:34:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:35:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:35:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:36:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:36:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:37:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:37:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:38:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:38:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:39:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:39:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:40:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:40:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:41:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:41:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:42:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:42:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:43:name",
+   "jp": "クロスボウ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:43:desc",
+   "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:44:name",
+   "jp": "樽？",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:44:desc",
+   "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:45:name",
+   "jp": "木箱？",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:45:desc",
+   "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:46:name",
+   "jp": "木箱？",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:46:desc",
+   "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:47:name",
+   "jp": "スイッチ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:47:desc",
+   "jp": "どこかで仕掛けが[n]連動している。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:48:name",
+   "jp": "スイッチ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:48:desc",
+   "jp": "どこかで仕掛けが[n]連動している。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:49:name",
+   "jp": "レバー",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:49:desc",
+   "jp": "どこかで仕掛けが[n]連動している。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:50:name",
+   "jp": "レバー",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:50:desc",
+   "jp": "どこかで仕掛けが[n]連動している。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:51:name",
+   "jp": "フラッグ",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:51:desc",
+   "jp": "誰よりも早く[n]破壊しよう。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:52:name",
+   "jp": "ナティス",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:52:desc",
+   "jp": "謎のアート[n]白い光が[n]当たりを照らす。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:53:name",
+   "jp": "封印器",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:53:desc",
+   "jp": "神の力を封じる[n]力を放つ。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:54:name",
+   "jp": "謎の宝石",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:54:desc",
+   "jp": "何故こんな所に[n]置いてあるの[n]だろう？",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:55:name",
+   "jp": "料理",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:55:desc",
+   "jp": "きまぐれ料理[n]破壊すると何かが[n]起きる。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:56:name",
+   "jp": "謎の装置",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:56:desc",
+   "jp": "フランケンが作成[n]した謎の装置。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:57:name",
+   "jp": "通行止め",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:57:desc",
+   "jp": "決して壊れない。[n]素直に迂回しよう。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:58:name",
+   "jp": "セテク",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:58:desc",
+   "jp": "支配のアート[n]一刻も早く[n]取り戻そう。",
+   "en": "",
+   "box": "object_desc"
+  },
+  {
+   "id": "object:59:name",
+   "jp": "花",
+   "en": "",
+   "box": "object_name"
+  },
+  {
+   "id": "object:59:desc",
+   "jp": "ロイのために[n]リアが選んだ花が[n]入っている。",
+   "en": "",
+   "box": "object_desc"
+  }
+ ]
+}

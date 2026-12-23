@@ -1,0 +1,208 @@
+{
+ "entries": [
+  {
+   "id": "jobskill:0:name",
+   "jp": "取得経験値[n]20%UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:1:name",
+   "jp": "ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:2:name",
+   "jp": "ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:3:name",
+   "jp": "クリティカル率[n]10%UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:4:name",
+   "jp": "ZOC無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:5:name",
+   "jp": "回避10％UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:6:name",
+   "jp": "ターン開始時[n]MP回復10%",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:7:name",
+   "jp": "魔法ダメージ[n]10%軽減",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:8:name",
+   "jp": "属性攻撃無効",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:9:name",
+   "jp": "ZOC無視[n]移動後特殊可能",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:10:name",
+   "jp": "ZOC発生[n]低確率で復活",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:11:name",
+   "jp": "ZOC発生[n]状態異常無効",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:12:name",
+   "jp": "遠距離攻撃回避",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:13:name",
+   "jp": "ZOC無視[n]障害物無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:14:name",
+   "jp": "ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:15:name",
+   "jp": "ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:16:name",
+   "jp": "クリティカル率[n]20%UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:17:name",
+   "jp": "ZOC無視[n]回避10％UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:18:name",
+   "jp": "ターン開始時[n]MP回復20%",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:19:name",
+   "jp": "魔法ダメージ[n]20%軽減",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:20:name",
+   "jp": "状態異常無効[n]確率で復活",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:21:name",
+   "jp": "属性攻撃無効[n]移動後特殊可能",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:22:name",
+   "jp": "遠距離攻撃回避[n]障害物無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:23:name",
+   "jp": "ZOC無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:24:name",
+   "jp": "ZOC無視[n]回避10％UP",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:25:name",
+   "jp": "障害物無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:26:name",
+   "jp": "移動後特殊可能[n]障害物無視",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:27:name",
+   "jp": "ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:28:name",
+   "jp": "状態異常無効[n]ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:29:name",
+   "jp": "状態異常無効",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:31:name",
+   "jp": "状態異常無効[n]2回行動",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:32:name",
+   "jp": "状態異常無効[n]ダメージ半減",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:33:name",
+   "jp": "状態異常無効[n]再生能力",
+   "en": "",
+   "box": "jobskill_name"
+  },
+  {
+   "id": "jobskill:34:name",
+   "jp": "魔法攻撃無効[n]ZOC発生",
+   "en": "",
+   "box": "jobskill_name"
+  }
+ ]
+}

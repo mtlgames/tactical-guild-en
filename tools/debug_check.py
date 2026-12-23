@@ -23,7 +23,8 @@ STATES, SAVES = ROOT / "work/states", ROOT / "work/saves"
 LOAD_ROUTE = "330 -;6 start;100 -;6 a;80 -;6 a;80 -;6 a;300 -"  # title > Load (chosen when a save exists) > slot 1 > yes
 # a message with the hero's name, a choice, the staff roll, one string of each table kind, ARM9 strings
 VIEW = ["scn004:3", "scn133:0", "data/weapon/weapondata.dat:3", "data/quest/questdata.dat:0", "data/pos/posdata000.dat",
-        "data/stage/stage001.dat", "data/help_message.dat:0", "data/confirm_message.dat:3", "arm9:020B1840"]
+        "data/stage/stage001.dat", "data/help_message.dat:0", "data/confirm_message.dat:3", "arm9:020B1840",
+        "scn065:22:69", "item:5:desc", "pos003:desc", "confirm:57", "stage000:name"]  # ids as in script/
 
 
 def regen(rom, jobs, scenes, *more):

@@ -1,0 +1,700 @@
+{
+ "entries": [
+  {
+   "id": "job:0:name",
+   "jp": "冒険者",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:0:desc",
+   "jp": "冒険の初心者[n]誰でも一度は[n]通る道",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:1:name",
+   "jp": "ソルジャー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:1:desc",
+   "jp": "力自慢の戦士[n]常に前線に立ち[n]部隊の要となる",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:2:name",
+   "jp": "ナイト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:2:desc",
+   "jp": "平和を愛する騎士[n]誰かを護るため[n]その剣を振るう",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:3:name",
+   "jp": "ハンター",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:3:desc",
+   "jp": "獲物を狙う狩人[n]必殺の弓で[n]仲間を援護する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:4:name",
+   "jp": "シーフ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:4:desc",
+   "jp": "法に逆らう盗賊[n]何者にも縛られず[n]素早く行動する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:5:name",
+   "jp": "武道家",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:5:desc",
+   "jp": "戦いの探究者[n]日々の鍛錬で鍛えた[n]拳を武器とする",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:6:name",
+   "jp": "ウィザード",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:6:desc",
+   "jp": "魔道を修めし術師[n]無限の魔力を[n]その身に宿す",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:7:name",
+   "jp": "プリースト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:7:desc",
+   "jp": "神に仕える僧侶[n]神の加護が[n]その身を守る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:8:name",
+   "jp": "シャーマン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:8:desc",
+   "jp": "祈りを捧げる神子[n]神と言葉を交わし[n]精霊の力を宿す",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:9:name",
+   "jp": "海賊",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:9:desc",
+   "jp": "自由を愛する者[n]常に自らのルールで[n]行動する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:10:name",
+   "jp": "バーサーカー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:10:desc",
+   "jp": "己の為に戦う者[n]不屈の闘志で[n]立ち上がる",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:11:name",
+   "jp": "魔剣士",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:11:desc",
+   "jp": "魔を宿す剣士[n]異常を持って[n]異常を制する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:12:name",
+   "jp": "サムライ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:12:desc",
+   "jp": "剣に命を捧げる者[n]その場にいるだけで[n]他の者を威圧する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:13:name",
+   "jp": "パラディン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:13:desc",
+   "jp": "誓いを捧げし聖戦士[n]誰かを護るため[n]何者にも屈しない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:14:name",
+   "jp": "スナイパー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:14:desc",
+   "jp": "非情なる仕事人[n]狙った獲物は[n]必ず仕留める",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:15:name",
+   "jp": "アサシン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:15:desc",
+   "jp": "闇夜を渡る暗殺者[n]闇に紛れて[n]敵に近寄る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:16:name",
+   "jp": "セージ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:16:desc",
+   "jp": "知識を蓄える賢者[n]知識を引き出し[n]魔力とする",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:17:name",
+   "jp": "司祭",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:17:desc",
+   "jp": "神の教えを伝える者[n]さらなる加護が[n]その身を守る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:18:name",
+   "jp": "チャンピオン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:18:desc",
+   "jp": "熱き闘士を抱く王者[n]何にも負けぬ[n]不屈の闘志を持つ",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:19:name",
+   "jp": "アルケミスト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:19:desc",
+   "jp": "未知に挑む錬金術師[n]真理を解析し[n]世界に挑む",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:20:name",
+   "jp": "忍者",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:20:desc",
+   "jp": "神出鬼没の忍び[n]主のために全ての[n]障害を乗り越える",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:21:name",
+   "jp": "冒険者",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:21:desc",
+   "jp": "冒険の初心者[n]誰でも一度は[n]通る道",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:22:name",
+   "jp": "ソルジャー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:22:desc",
+   "jp": "力自慢の戦士[n]常に前線に立ち[n]部隊の要となる",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:23:name",
+   "jp": "ナイト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:23:desc",
+   "jp": "平和を愛する騎士[n]誰かを護るため[n]その剣を振るう",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:24:name",
+   "jp": "ハンター",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:24:desc",
+   "jp": "獲物を狙う狩人[n]必殺の弓で[n]仲間を援護する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:25:name",
+   "jp": "シーフ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:25:desc",
+   "jp": "法に逆らう盗賊[n]何者にも縛られず[n]素早く行動する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:26:name",
+   "jp": "武道家",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:26:desc",
+   "jp": "戦いの探究者[n]日々の鍛錬で鍛えた[n]拳を武器とする",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:27:name",
+   "jp": "ウィッチ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:27:desc",
+   "jp": "魔道を修めし魔女[n]無限の魔力を[n]その身に宿す",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:28:name",
+   "jp": "プリースト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:28:desc",
+   "jp": "神に仕える僧侶[n]神の加護が[n]その身を守る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:29:name",
+   "jp": "シャーマン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:29:desc",
+   "jp": "祈りを捧げる巫女[n]神と言葉を交わし[n]精霊の力を宿す",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:30:name",
+   "jp": "ダンサー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:30:desc",
+   "jp": "華麗に踊る者[n]誰も彼女を射止める[n]ことはできない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:31:name",
+   "jp": "海賊",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:31:desc",
+   "jp": "自由を愛する者[n]常に自らのルールで[n]行動する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:32:name",
+   "jp": "バーサーカー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:32:desc",
+   "jp": "己の為に戦う者[n]不屈の闘志で[n]立ち上がる",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:33:name",
+   "jp": "ヴァルキリー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:33:desc",
+   "jp": "空を駆ける者[n]神秘の術法にて[n]空を駆ける",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:34:name",
+   "jp": "サムライ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:34:desc",
+   "jp": "剣に命を捧げる者[n]その場にいるだけで[n]他の者を威圧する",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:35:name",
+   "jp": "パラディン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:35:desc",
+   "jp": "誓いを捧げし聖戦士[n]誰かを護るため[n]何者にも屈しない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:36:name",
+   "jp": "スナイパー",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:36:desc",
+   "jp": "非情なる仕事人[n]狙った獲物は[n]必ず仕留める",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:37:name",
+   "jp": "アサシン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:37:desc",
+   "jp": "闇夜を渡る暗殺者[n]闇に紛れて[n]敵に近寄る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:38:name",
+   "jp": "セージ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:38:desc",
+   "jp": "知識を蓄える賢者[n]知識を引き出し[n]魔力とする",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:39:name",
+   "jp": "司祭",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:39:desc",
+   "jp": "神の教えを伝える者[n]さらなる加護が[n]その身を守る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:40:name",
+   "jp": "チャンピオン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:40:desc",
+   "jp": "熱き闘士を抱く王者[n]何にも負けぬ[n]不屈の闘志を持つ",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:41:name",
+   "jp": "アルケミスト",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:41:desc",
+   "jp": "未知に挑む錬金術師[n]真理を解析し[n]世界に挑む",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:42:name",
+   "jp": "忍者",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:42:desc",
+   "jp": "神出鬼没の忍び[n]主のために全ての[n]障害を乗り越える",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:43:name",
+   "jp": "ウルフ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:43:desc",
+   "jp": "大地を駆ける魔物[n]野生の牙が[n]獲物を引き裂く",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:44:name",
+   "jp": "赤ウルフ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:44:desc",
+   "jp": "大地を駆ける魔物[n]野生の牙が[n]獲物を引き裂く",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:45:name",
+   "jp": "ホーク",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:45:desc",
+   "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:46:name",
+   "jp": "炎ホーク",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:46:desc",
+   "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:47:name",
+   "jp": "ゴーレム",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:47:desc",
+   "jp": "そびえ立つ魔物[n]何かを守る為[n]誰も通さない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:48:name",
+   "jp": "氷ゴーレム",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:48:desc",
+   "jp": "そびえ立つ魔物[n]何かを守る為[n]誰も通さない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:49:name",
+   "jp": "ガーディアン",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:49:desc",
+   "jp": "力を宿し守護者[n]何かを守る為[n]人を捨てた者",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:50:name",
+   "jp": "ピープル",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:50:desc",
+   "jp": "戦う力なき者[n]ただ逃げ惑うのみ",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:51:name",
+   "jp": "ピープル",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:51:desc",
+   "jp": "戦う力なき者[n]ただ逃げ惑うのみ",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:52:name",
+   "jp": "狂神",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:52:desc",
+   "jp": "神に弓引く神[n]強大な力を持ち[n]何者にも屈しない",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:53:name",
+   "jp": "堕ちし魔王",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:53:desc",
+   "jp": "怒りに溺れし王[n]怒りのままに[n]強大な力を振るう",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:54:name",
+   "jp": "喰らう者",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:54:desc",
+   "jp": "飢え乾く愚者[n]満たされぬ欲望を[n]食欲とする",
+   "en": "",
+   "box": "job_desc"
+  },
+  {
+   "id": "job:55:name",
+   "jp": "黒ウルフ",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:56:name",
+   "jp": "吹雪ホーク",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:57:name",
+   "jp": "金ゴーレム",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:58:name",
+   "jp": "門番",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:59:name",
+   "jp": "敵特殊予約",
+   "en": "",
+   "box": "job_name"
+  },
+  {
+   "id": "job:60:name",
+   "jp": "敵特殊予約",
+   "en": "",
+   "box": "job_name"
+  }
+ ]
+}

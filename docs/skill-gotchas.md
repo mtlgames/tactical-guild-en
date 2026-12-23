@@ -14,3 +14,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §Lua: the global `KEYS` belongs to the driver; `--var KEYS=..` breaks it ("bad argument #1 to 'pairs'").
 - `references/emulator-qa.md`: a state saved during a wireless screen can hang DeSmuME when loaded headless; give runs a `--timeout`.
 - `references/pipeline.md` §Recon: an ASCII test ROM (every message of the first two scenes replaced) settles "does half-width Latin work and how many letters fit" in one short boot, before any engine work.
+- `references/pipeline.md` §Extract, coverage test: the strongest cheap form is "empty every extracted place, scan the whole ROM for Japanese, refill from `script/` alone, compare with the dump". It found a string outside all recorded ranges and lost trailing line breaks that a per-string roundtrip can't see; prove the scan too, by leaving one string of each kind in and expecting a hit.
+- `references/platform-nds.md`: the Download Play name and description sit in the ARM9 as UTF-16 (the MBGameRegistry entry), invisible to Shift-JIS scans; scan the ARM9 for UTF-16 kana as well.
+- `references/pipeline.md` §Extract: a scan for lead bytes (0x81-0x9F) as instruction immediates also hits the DS VRAM bank code (`mov r1,#0x81; strb` to 0x4000240-0x4000249); check the store address before chasing it.
+- `references/emulator-qa.md` §Debug tool: messages with an auto-close timer make a paged string viewer skip pages; clear the timer bytes in the viewer's copy.
+- `references/pipeline.md` §Checks: a repo check that starts one pytest process per test file in parallel needs no plugin and halved this pre-commit run.

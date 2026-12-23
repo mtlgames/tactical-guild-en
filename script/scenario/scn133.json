@@ -1,0 +1,116 @@
+{
+ "entries": [
+  {
+   "id": "scn133:0:5",
+   "jp": "プログラマ[n] 　秋田　将文　　　八木　利之[n]　 高津　俊紀",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:10",
+   "jp": "グラフィッカー[n] 　今井　駿　　　具志堅　勉[n] 　山口　功　　　吉本　　真臣",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:15",
+   "jp": "キャラクターデザイン[n]　吉本　真臣",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:20",
+   "jp": "背景[n]　具志堅　勉",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:25",
+   "jp": "キャラクターボイス[n]　世戸　さおり　　松浦　チエ[n]　細野　雅世　　　西野　陽子",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:30",
+   "jp": "キャラクターボイス[n]　小野　涼子　　櫛田　　泰道[n]　佐藤　雄大　　千々和　竜作",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:35",
+   "jp": "シナリオ／スクリプト[n]　大島　利哉",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:40",
+   "jp": "プランナー[n]　大島　利哉",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:45",
+   "jp": "サウンドコンポーサー[n]　奥　圭輔",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:50",
+   "jp": "ディレクター[n]　高津　俊紀",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:55",
+   "jp": "プロデューサー[n]　奥田　慎也",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:60",
+   "jp": "スペシャルサンクス[n]　NINJASTUDIO　ALL　STAFF",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:65",
+   "jp": "企画・製作[n]　NINJA　STUDIO",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  },
+  {
+   "id": "scn133:0:70",
+   "jp": "[n]　　THANK　YOU　FOR　[n]　　　　　　　　ALL　PLAYER",
+   "en": "",
+   "box": "msg",
+   "speaker": "",
+   "closes": 60
+  }
+ ]
+}

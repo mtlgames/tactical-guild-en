@@ -1,0 +1,1168 @@
+{
+ "entries": [
+  {
+   "id": "skill:0:name",
+   "jp": "なし",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:1:name",
+   "jp": "ダブルエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:1:desc",
+   "jp": "剣を素早く動かし[n]2回敵を斬り付ける",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:2:name",
+   "jp": "スナイプエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:2:desc",
+   "jp": "相手の手元を狙う[n]鋭い突きを放ち[n]確率で武器を弾く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:3:name",
+   "jp": "ソニックエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:3:desc",
+   "jp": "斬撃が作る衝撃波が[n]遠くの敵を打ち倒す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:4:name",
+   "jp": "トリックエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:4:desc",
+   "jp": "風と剣、二つの[n]斬撃で敵を惑わす",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:5:name",
+   "jp": "バックスタブ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:5:desc",
+   "jp": "相手の不意をつき[n]背後より斬りつけ[n]一定の確率で即死",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:6:name",
+   "jp": "トリプルソニック",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:6:desc",
+   "jp": "複数の衝撃波が[n]遠くの敵を打ち倒す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:7:name",
+   "jp": "ドラゴンエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:7:desc",
+   "jp": "灼熱の息吹を[n]剣に込め打ち放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:8:name",
+   "jp": "サンダーエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:8:desc",
+   "jp": "電光を纏わせた[n]鋭い一撃を放ち[n]一定の確率で麻痺",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:9:name",
+   "jp": "エターナルエッジ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:9:desc",
+   "jp": "一瞬を永遠に[n]思わせる連続攻撃が[n]防御を無効化させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:10:name",
+   "jp": "チャージスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:10:desc",
+   "jp": "岩さえ打ち砕く[n]激しい突撃",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:11:name",
+   "jp": "サンダースピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:11:desc",
+   "jp": "電光を纏わせた[n]鋭い一撃を放ち[n]一定の確率で麻痺",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:12:name",
+   "jp": "スウィング",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:12:desc",
+   "jp": "渾身の力を込め[n]振りぬく",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:13:name",
+   "jp": "コンボスウィング",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:13:desc",
+   "jp": "軽快なリズムで[n]敵を打ち据える",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:14:name",
+   "jp": "フレイムスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:14:desc",
+   "jp": "炎の力を纏わせた[n]鋭い一撃を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:15:name",
+   "jp": "ドレインスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:15:desc",
+   "jp": "闇の力を貫く一撃が[n]貫いた敵の[n]体力を吸収する",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:16:name",
+   "jp": "ビームスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:16:desc",
+   "jp": "鋭い付きが一条の[n]光となって敵を貫く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:17:name",
+   "jp": "ドリルスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:17:desc",
+   "jp": "回転を加えた[n]激しい突きが[n]防御を無効化させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:18:name",
+   "jp": "ギガントスピア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:18:desc",
+   "jp": "武器に込めた闘気が[n]敵を貫き[n]確率で武器を弾く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:19:name",
+   "jp": "シャドウショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:19:desc",
+   "jp": "実像と虚像の[n]矢が敵を射抜く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:20:name",
+   "jp": "ゼロショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:20:desc",
+   "jp": "至近距離から放つ[n]矢が敵を射抜く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:21:name",
+   "jp": "フレイムショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:21:desc",
+   "jp": "炎の力を纏わせた[n]矢が敵を射抜く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:22:name",
+   "jp": "アイスショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:22:desc",
+   "jp": "氷の力を纏わせた[n]矢が敵を射抜く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:23:name",
+   "jp": "スラッグショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:23:desc",
+   "jp": "至近距離から[n]特大の矢を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:24:name",
+   "jp": "ヘッドショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:24:desc",
+   "jp": "狙いすませた矢が[n]相手の頭部を射抜き[n]確率で頭防具を弾く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:25:name",
+   "jp": "バックショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:25:desc",
+   "jp": "至近距離から[n]複数の矢を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:26:name",
+   "jp": "レインショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:26:desc",
+   "jp": "雨の如く降り注ぐ[n]矢が敵を射抜く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:27:name",
+   "jp": "ダークショット",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:27:desc",
+   "jp": "闇の力を込めた[n]矢が敵を射抜き[n]一定の確率で封印",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:28:name",
+   "jp": "ヒットビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:28:desc",
+   "jp": "軽快なリズムで[n]敵を打ち据える",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:29:name",
+   "jp": "ボーンビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:29:desc",
+   "jp": "骨にまで響く[n]強力な一撃が[n]防御を無効化させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:30:name",
+   "jp": "アースビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:30:desc",
+   "jp": "大地の力を纏わせた[n]重い一撃を打ち放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:31:name",
+   "jp": "カーズビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:31:desc",
+   "jp": "闇の力を込めた[n]強力な一撃を放ち[n]一定の確率で呪い",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:32:name",
+   "jp": "ワープビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:32:desc",
+   "jp": "光の力を込めた[n]強力な一撃が[n]相手を転移させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:33:name",
+   "jp": "ハンマービート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:33:desc",
+   "jp": "渾身の力を込めた[n]強力な一撃を放ち[n]確率で体防具を弾く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:34:name",
+   "jp": "フロストビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:34:desc",
+   "jp": "氷の力を纏わせた[n]強力な一撃を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:35:name",
+   "jp": "ショックビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:35:desc",
+   "jp": "魔力の衝撃が[n]遠くの敵を打ち倒す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:36:name",
+   "jp": "ソウルビート",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:36:desc",
+   "jp": "魔力を込めた一撃を[n]連続で繰り出す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:37:name",
+   "jp": "ツインブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:37:desc",
+   "jp": "二つの拳が[n]敵を貫く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:38:name",
+   "jp": "スティールブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:38:desc",
+   "jp": "相手の不意をつく[n]鋭い一撃を放ち[n]確率で道具を盗む",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:39:name",
+   "jp": "アイシクルブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:39:desc",
+   "jp": "氷の力を纏わせた[n]拳を繰り出す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:40:name",
+   "jp": "ムーンキック",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:40:desc",
+   "jp": "丸い孤を描く[n]鋭い一撃を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:41:name",
+   "jp": "インパクトブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:41:desc",
+   "jp": "岩さえ打ち砕く[n]強力な一撃を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:42:name",
+   "jp": "バーニングブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:42:desc",
+   "jp": "炎の力を纏わせた[n]拳を繰り出す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:43:name",
+   "jp": "マウンテンブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:43:desc",
+   "jp": "大地の力を纏わせた[n]拳を繰り出す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:44:name",
+   "jp": "エアリアルブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:44:desc",
+   "jp": "風の力を纏わせた[n]拳を繰り出す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:45:name",
+   "jp": "ファイナルブロー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:45:desc",
+   "jp": "全身の闘気を[n]拳に込めた一撃が[n]防御を無効化させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:46:name",
+   "jp": "ボムフレア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:46:desc",
+   "jp": "炎の下位魔法[n]燃え盛る火球が[n]敵を打ち倒す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:47:name",
+   "jp": "フレイムウォール",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:47:desc",
+   "jp": "炎の中位魔法[n]吹き出す炎が[n]壁となり相手を包む",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:48:name",
+   "jp": "フレイムロード",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:48:desc",
+   "jp": "炎の上位魔法[n]吹き出す炎が[n]道を焼き開く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:49:name",
+   "jp": "フレイムブラスト",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:49:desc",
+   "jp": "炎の範囲魔法[n]業火と爆発が[n]全てを焼き払う",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:50:name",
+   "jp": "ブレイブアップ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:50:desc",
+   "jp": "炎の強化魔法[n]5ターンの間[n]STR/INT上昇",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:51:name",
+   "jp": "ブレイブダウン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:51:desc",
+   "jp": "炎の弱体魔法[n]5ターンの間[n]STR/INT減少",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:52:name",
+   "jp": "アイスニードル",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:52:desc",
+   "jp": "水の下位魔法[n]鋭い氷の刺が[n]敵を刺し貫く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:53:name",
+   "jp": "アイスコフィン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:53:desc",
+   "jp": "水の中位魔法[n]吹き付ける冷気が[n]敵を氷塊に変える",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:54:name",
+   "jp": "ウォーターソー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:54:desc",
+   "jp": "水の上位魔法[n]激しい水の刃が[n]阻むものを切り裂く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:55:name",
+   "jp": "ブリザード",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:55:desc",
+   "jp": "水の範囲魔法[n]荒れ狂う冷気が[n]全てを凍らせる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:56:name",
+   "jp": "スマートアップ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:56:desc",
+   "jp": "水の強化魔法[n]5ターンの間[n]DEX/SPD上昇",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:57:name",
+   "jp": "スマートダウン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:57:desc",
+   "jp": "水の弱体魔法[n]5ターンの間[n]DEX/SPD減少",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:58:name",
+   "jp": "エアーカッター",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:58:desc",
+   "jp": "風の下位魔法[n]空気の刃が[n]敵を切り裂く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:59:name",
+   "jp": "サンダーフレア",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:59:desc",
+   "jp": "風の中位魔法[n]降り注ぐ雷が[n]敵を討つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:60:name",
+   "jp": "サイクロン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:60:desc",
+   "jp": "風の上位魔法[n]荒れ狂う暴風が[n]敵を吹き飛ばす",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:61:name",
+   "jp": "トルネードダンス",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:61:desc",
+   "jp": "風の範囲魔法[n]踊るような竜巻が[n]全てをなぎ払う",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:62:name",
+   "jp": "ムーブアップ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:62:desc",
+   "jp": "風の強化魔法[n]5ターンの間[n]MOV+3",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:63:name",
+   "jp": "ムーブダウン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:63:desc",
+   "jp": "風の弱体魔法[n]5ターンの間[n]MOV-3",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:64:name",
+   "jp": "フォルロック",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:64:desc",
+   "jp": "土の下位魔法[n]飛来する岩石が[n]敵を打ち倒す",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:65:name",
+   "jp": "ストーンウォール",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:65:desc",
+   "jp": "土の中位魔法[n]隆起する大地が[n]敵を吹き飛ばす",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:66:name",
+   "jp": "アースブレイク",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:66:desc",
+   "jp": "土の上位魔法[n]荒れ狂う大地が[n]敵を押しつぶす",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:67:name",
+   "jp": "メテオレイン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:67:desc",
+   "jp": "土の範囲魔法[n]天からの流星が[n]全てを破壊する",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:68:name",
+   "jp": "ガードアップ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:68:desc",
+   "jp": "土の強化魔法[n]5ターンの間[n]VIT/MEN上昇",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:69:name",
+   "jp": "ガードダウン",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:69:desc",
+   "jp": "土の弱体魔法[n]5ターンの間[n]VIT/MEN減少",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:70:name",
+   "jp": "ブラックホール",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:70:desc",
+   "jp": "渦巻く闇が[n]敵を包み込む",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:71:name",
+   "jp": "ジャスティス",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:71:desc",
+   "jp": "降り注ぐ光が[n]敵を焼き尽くす",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:72:name",
+   "jp": "ヒール",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:72:desc",
+   "jp": "神秘の光が[n]体力を[n]少し回復させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:73:name",
+   "jp": "ヒールプラス",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:73:desc",
+   "jp": "神秘の光が[n]体力を[n]回復させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:74:name",
+   "jp": "フルヒール",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:74:desc",
+   "jp": "神秘の光が[n]体力を[n]全回復させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:75:name",
+   "jp": "リフレッシュ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:75:desc",
+   "jp": "神秘の光が[n]体内の異常を[n]取り除く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:76:name",
+   "jp": "サーチ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:76:desc",
+   "jp": "神秘の光が[n]相手の全てを探る",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:77:name",
+   "jp": "ハウリングボイス",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:77:desc",
+   "jp": "身体を貫くような[n]咆哮",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:78:name",
+   "jp": "ハウリングボム",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:78:desc",
+   "jp": "身体を貫くような[n]咆哮",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:79:name",
+   "jp": "ハウリングノイズ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:79:desc",
+   "jp": "身体を貫くような[n]咆哮",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:80:name",
+   "jp": "魔物１技",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:81:name",
+   "jp": "フェザーブレッド",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:81:desc",
+   "jp": "弾丸ような[n]鋭い羽根を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:82:name",
+   "jp": "レッドフェザー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:82:desc",
+   "jp": "弾丸ような[n]鋭い羽根を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:83:name",
+   "jp": "ホワイトフェザー",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:83:desc",
+   "jp": "弾丸ような[n]鋭い羽根を放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:84:name",
+   "jp": "魔物２技",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:85:name",
+   "jp": "ブレイクパンチ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:85:desc",
+   "jp": "勢い良く[n]拳を打ち放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:86:name",
+   "jp": "グレイトパンチ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:86:desc",
+   "jp": "勢い良く[n]拳を打ち放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:87:name",
+   "jp": "マキシマムパンチ",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:87:desc",
+   "jp": "勢い良く[n]拳を打ち放つ",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:88:name",
+   "jp": "神魔封滅",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:88:desc",
+   "jp": "神も魔も等しく[n]封じてみせよう[n]確率で封印",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:89:name",
+   "jp": "魂魄昇華",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:89:desc",
+   "jp": "我は全てを[n]開放する者なり[n]確率で鎧を弾く",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:90:name",
+   "jp": "覇王降臨",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:90:desc",
+   "jp": "我が道は覇道[n]何者も我を阻めぬ[n]防御を無効化させる",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:91:name",
+   "jp": "BOSS１技",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:92:name",
+   "jp": "スクリーム",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:92:desc",
+   "jp": "全てを焼き尽くす[n]破滅の光",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:93:name",
+   "jp": "ハイスクリーム",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:93:desc",
+   "jp": "全てを焼き尽くす[n]破滅の光",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:94:name",
+   "jp": "デススクリーム",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:94:desc",
+   "jp": "全てを焼き尽くす[n]破滅の光",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:95:name",
+   "jp": "BOSS2技",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:96:name",
+   "jp": "丸呑み",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:96:desc",
+   "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:97:name",
+   "jp": "全呑み",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:97:desc",
+   "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:98:name",
+   "jp": "一気呑み",
+   "en": "",
+   "box": "skill_name"
+  },
+  {
+   "id": "skill:98:desc",
+   "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
+   "en": "",
+   "box": "skill_desc"
+  },
+  {
+   "id": "skill:99:name",
+   "jp": "BOSS3技",
+   "en": "",
+   "box": "skill_name"
+  }
+ ]
+}

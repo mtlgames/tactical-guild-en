@@ -15,7 +15,7 @@
 |---|---|---|
 | `scenario/scenarioNNN.dat` | 10,708 messages, 230,993 characters, 106 choice labels | [scenario.md](scenario.md) |
 | `data/**/*.dat` | 3,439 Japanese fields, 21,978 characters | [data-tables.md](data-tables.md) |
-| ARM9 | 589 strings, many repeated | [arm9-strings.md](arm9-strings.md) |
+| ARM9 | 581 strings, many repeated (2 of them UTF-16), and two key tables | [arm9-strings.md](arm9-strings.md) |
 | Graphics | 75 rows, 145 cells and the logo | [graphics.md](graphics.md) |
 | ROM banner | one title, six slots | graphics.md, last section |
 

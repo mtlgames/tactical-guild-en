@@ -15,7 +15,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | encoding, where the text is, font, drawing path, free space, Download Play | encoding and font verified; drawing path read, not breakpointed; code space a guess |
 | [scenario.md](scenario.md) | `scenario/*.dat`: layout, message and choice commands, jumps | verified by roundtrip and a test ROM; some tail bytes unknown |
 | [data-tables.md](data-tables.md) | `data/**/*.dat`: record sizes, stages, places, line files | layouts verified; growing a field is a guess |
-| [arm9-strings.md](arm9-strings.md) | strings in the ARM9: pointers, inline arrays, name entry | pointers verified; copy loops only spot-checked |
+| [arm9-strings.md](arm9-strings.md) | strings in the ARM9: pointers, inline arrays, name entry | pointers verified; arrays complete, each with the function that copies it |
+| [script-format.md](script-format.md) | `script/`: ids, fields, what `tools/gametext.py check` proves and can't see | verified: `script/` alone gives the dump's bytes back |
 | [graphics.md](graphics.md) | Nitro formats and the **graphics-text survey** | static survey complete; not yet matched to screens in play |
 | [savegame.md](savegame.md) | save file layout, game data and units in RAM, event flags | verified: edited saves load in the game |
 | [debug-tool.md](debug-tool.md) | warp, scene list, viewer, save editor; scene ids and state words | verified by `tools/debug_check.py` |

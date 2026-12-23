@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "id": "arm9:020BAAAC",
+   "jp": "タクティカルギルド",
+   "en": "",
+   "box": "download",
+   "enc": "utf-16-le",
+   "notes": "game name in the Download Play list"
+  },
+  {
+   "id": "arm9:020BAAC0",
+   "jp": "タクティカルギルドのダウンロード[n]たいせんプレイ",
+   "en": "",
+   "box": "download",
+   "enc": "utf-16-le",
+   "notes": "game description in the Download Play list"
+  }
+ ]
+}

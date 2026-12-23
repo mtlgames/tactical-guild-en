@@ -1,0 +1,484 @@
+{
+ "entries": [
+  {
+   "id": "item:0:name",
+   "jp": "なし",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:1:name",
+   "jp": "キュアジェム",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:1:desc",
+   "jp": "石に宿った光の[n]力で体力を小量[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:2:name",
+   "jp": "キュアジェル",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:2:desc",
+   "jp": "光があたりを照らし[n]体力を小量[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:3:name",
+   "jp": "ハイキュアジェム",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:3:desc",
+   "jp": "石に宿った光の[n]力で体力を[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:4:name",
+   "jp": "ハイキュアジェル",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:4:desc",
+   "jp": "光があたりを照らし[n]体力を[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:5:name",
+   "jp": "フルキュア",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:5:desc",
+   "jp": "石に宿った光の[n]力で体力を完全[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:6:name",
+   "jp": "欠番",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:7:name",
+   "jp": "欠番",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:8:name",
+   "jp": "マジックアロマ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:8:desc",
+   "jp": "あたりに魔力を[n]漂わせ精神力を小量[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:9:name",
+   "jp": "マジックジェル",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:9:desc",
+   "jp": "圧縮された魔力が[n]放たれ精神力を小量[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:10:name",
+   "jp": "マジックアロマＺ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:10:desc",
+   "jp": "あたりに魔力を[n]漂わせ精神力を[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:11:name",
+   "jp": "マジックジェルＺ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:11:desc",
+   "jp": "圧縮された魔力が[n]放たれ精神力を[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:12:name",
+   "jp": "フルマジック",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:12:desc",
+   "jp": "あたりに魔力を[n]漂わせ精神力を完全[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:13:name",
+   "jp": "欠番",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:14:name",
+   "jp": "欠番",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:15:name",
+   "jp": "リフレッタ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:15:desc",
+   "jp": "体内にある毒を[n]取り除きます",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:16:name",
+   "jp": "パラライキッス",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:16:desc",
+   "jp": "麻痺した体を[n]治します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:17:name",
+   "jp": "ゲバック",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:17:desc",
+   "jp": "眠たい目を[n]覚まします",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:18:name",
+   "jp": "アイロナション",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:18:desc",
+   "jp": "目に光を[n]取り戻します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:19:name",
+   "jp": "クライナップル",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:19:desc",
+   "jp": "呪われた体を[n]浄化します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:20:name",
+   "jp": "セイエス",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:20:desc",
+   "jp": "封じられた力を[n]取り戻します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:21:name",
+   "jp": "オルクレイラ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:21:desc",
+   "jp": "体内の状態異常を[n]回復します",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:22:name",
+   "jp": "欠番",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:23:name",
+   "jp": "マイト鉱石",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:23:desc",
+   "jp": "衝撃を受けると[n]爆発する危険な鉱石",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:24:name",
+   "jp": "ヴァイプ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:24:desc",
+   "jp": "対象の体力を奪う[n]毒の状態にする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:25:name",
+   "jp": "パラムブ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:25:desc",
+   "jp": "対象の思考を奪う[n]麻痺の状態にする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:26:name",
+   "jp": "スファナ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:26:desc",
+   "jp": "対象の自由を奪う[n]眠りの状態にする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:27:name",
+   "jp": "デフィス",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:27:desc",
+   "jp": "対象の視界を奪う[n]盲目の状態にする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:28:name",
+   "jp": "シュルムナ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:28:desc",
+   "jp": "対象の力を奪う[n]封印の状態にする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:29:name",
+   "jp": "グイアット",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:29:desc",
+   "jp": "対象に呪いをかけ[n]回復が行えなくする",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:30:name",
+   "jp": "ストゥルナ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:30:desc",
+   "jp": "対象の生命を[n]奪い取る",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:31:name",
+   "jp": "デラティクス",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:31:desc",
+   "jp": "対象が持つ[n]全ての情報を奪う",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:32:name",
+   "jp": "ホィル",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:32:desc",
+   "jp": "対象を遠く離れた[n]場所へ弾き飛ばす",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:33:name",
+   "jp": "ゴトゥラ",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:33:desc",
+   "jp": "対象が持つ体力を[n]吸収する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:34:name",
+   "jp": "ナティスの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:34:desc",
+   "jp": "特別な力を持たない[n]アート　ナティス[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:35:name",
+   "jp": "プラーナルの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:35:desc",
+   "jp": "癒しの力を持つ[n]アート　プラーナル[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:36:name",
+   "jp": "オグストルの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:36:desc",
+   "jp": "束縛の力を持つ[n]アート　オグストル[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:37:name",
+   "jp": "イクストラの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:37:desc",
+   "jp": "保護の力を持つ[n]アート　イクストラ[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:38:name",
+   "jp": "クレイナルの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:38:desc",
+   "jp": "浄化の力を持つ[n]アート　クレイナル[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:39:name",
+   "jp": "ブラーサルの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:39:desc",
+   "jp": "活性の力を持つ[n]アート　ブラーサル[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:40:name",
+   "jp": "ハーティナの素",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:40:desc",
+   "jp": "迎撃の力を持つ[n]アート　ハーティナ[n]を設置する",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:41:name",
+   "jp": "木箱セット",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:41:desc",
+   "jp": "木箱を組み立てる[n]ことができる",
+   "en": "",
+   "box": "item_desc"
+  },
+  {
+   "id": "item:42:name",
+   "jp": "爆弾セット",
+   "en": "",
+   "box": "item_name"
+  },
+  {
+   "id": "item:42:desc",
+   "jp": "爆弾を組み立てる[n]ことができる",
+   "en": "",
+   "box": "item_desc"
+  }
+ ]
+}

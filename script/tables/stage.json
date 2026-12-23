@@ -1,0 +1,1120 @@
+{
+ "entries": [
+  {
+   "id": "stage000:name",
+   "jp": "出会い",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage001:name",
+   "jp": "初めてのクエスト",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage002:name",
+   "jp": "遺跡と盗掘者",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage003:name",
+   "jp": "トラブルメイカー",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage004:name",
+   "jp": "絶体絶命",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage005:name",
+   "jp": "続・遺跡と盗掘者",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage006:name",
+   "jp": "騎士団と誤解",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage007:name",
+   "jp": "少女と盗掘犯？",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage008:name",
+   "jp": "謎の少女",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage009:name",
+   "jp": "アジトの調査",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage009:unit13",
+   "jp": "EV_伝令",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage009:object10",
+   "jp": "ブラ",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage009:object11",
+   "jp": "箱",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage009:object12",
+   "jp": "箱",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage009:object13",
+   "jp": "爆",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage009:object15",
+   "jp": "グランマイト原石",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage010:name",
+   "jp": "ブレイス争奪戦",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage011:name",
+   "jp": "奥を目指して",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage012:name",
+   "jp": "裏切られた想い",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage012:object10",
+   "jp": "EVプラッツ",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage013:name",
+   "jp": "広がる混乱",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage014:name",
+   "jp": "信じる心",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage015:name",
+   "jp": "立ち塞がる者",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage016:name",
+   "jp": "神の奇跡",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage017:name",
+   "jp": "セテクの脅威",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage017:object10",
+   "jp": "EVセテク",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage018:name",
+   "jp": "襲われる街",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage019:name",
+   "jp": "荒れ狂う脅威",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage019:object10",
+   "jp": "キャラ10",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage020:name",
+   "jp": "セテク奪還作戦",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage020:unit12",
+   "jp": "EV",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage021:name",
+   "jp": "止められない争い",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage022:name",
+   "jp": "ガーディアン",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage023:name",
+   "jp": "守りたいもの",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage023:object11",
+   "jp": "EV",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage024:name",
+   "jp": "騎士団の暴走",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage024:unit28",
+   "jp": "EVシキ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage025:name",
+   "jp": "2つの主張",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage026:name",
+   "jp": "対抗勢力",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage026:unit23",
+   "jp": "EVロイ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage027:name",
+   "jp": "リアとナツ",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage028:name",
+   "jp": "助けたい人",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage029:name",
+   "jp": "剣と盾",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage030:name",
+   "jp": "ぷれぜんと",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage031:name",
+   "jp": "情報収集",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage032:name",
+   "jp": "ライバル",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage033:name",
+   "jp": "ふーどばとる？",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage034:name",
+   "jp": "許されぬ罪",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage034:unit13",
+   "jp": "EV",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage034:unit14",
+   "jp": "EV印グ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage035:name",
+   "jp": "続・許されぬ罪",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage036:name",
+   "jp": "門番",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage037:name",
+   "jp": "囚われの騎士",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage037:object13",
+   "jp": "EV格子",
+   "en": "",
+   "box": "stage_object"
+  },
+  {
+   "id": "stage038:name",
+   "jp": "騎士の使命",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage038:unit15",
+   "jp": "EV",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage039:name",
+   "jp": "秘密の修行",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage039:unit12",
+   "jp": "キャラ12",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage039:unit13",
+   "jp": "EVゴーレム",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage040:name",
+   "jp": "追跡作戦",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage041:name",
+   "jp": "届け物",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage042:name",
+   "jp": "盗賊の誇り",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage043:name",
+   "jp": "盗賊団討伐！",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage044:name",
+   "jp": "盗賊団からの護衛",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage045:name",
+   "jp": "盗賊奪還！",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage046:name",
+   "jp": "盗賊団との決着！",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage047:name",
+   "jp": "怪しい実験",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage047:unit9",
+   "jp": "素体",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage048:name",
+   "jp": "続・怪しい実験",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage048:unit15",
+   "jp": "素体",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage049:name",
+   "jp": "研究成果",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage050:name",
+   "jp": "奪還作戦",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage051:name",
+   "jp": "父と息子",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage052:name",
+   "jp": "続・父と息子",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage053:name",
+   "jp": "乗り越えるべき壁",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage054:name",
+   "jp": "防衛線",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage055:name",
+   "jp": "アジトの制圧",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage056:name",
+   "jp": "一目会いたくて…",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage057:name",
+   "jp": "不死の魔剣士",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage058:name",
+   "jp": "決着",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage058:unit18",
+   "jp": "演出用",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage059:name",
+   "jp": "巫女と魔剣士",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage059:unit12",
+   "jp": "NPC",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage060:name",
+   "jp": "陸の海賊団",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage061:name",
+   "jp": "森の薬草",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage061:unit10",
+   "jp": "ギルド",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage061:unit11",
+   "jp": "魔術師",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage062:name",
+   "jp": "ギルドの調査",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage062:unit16",
+   "jp": "EV冒険者",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage063:name",
+   "jp": "続・ギルドの調査",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage063:unit15",
+   "jp": "EV_盗賊",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage063:unit16",
+   "jp": "EV_騎士",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage064:name",
+   "jp": "コロシアム1",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage065:name",
+   "jp": "コロシアム2",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage066:name",
+   "jp": "コロシアム3",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage067:name",
+   "jp": "エキシビジョン1",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage068:name",
+   "jp": "エキシビジョン2",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage069:name",
+   "jp": "エキシビジョン3",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage070:name",
+   "jp": "エクストラバトル",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage071:name",
+   "jp": "セウス平原",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage072:name",
+   "jp": "クシナ森林",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage073:name",
+   "jp": "クラウン平原",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage074:name",
+   "jp": "ツィエラ森林",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage075:name",
+   "jp": "アース平原",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage076:name",
+   "jp": "コアトル森林",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage077:name",
+   "jp": "カルネア遺跡",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage078:name",
+   "jp": "ラッセル遺跡",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage079:name",
+   "jp": "レクガレイド遺跡",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage080:name",
+   "jp": "通信対戦１",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage081:name",
+   "jp": "通信対戦２",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage082:name",
+   "jp": "通信対戦３",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage083:name",
+   "jp": "通信対戦４",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage084:name",
+   "jp": "通信対戦５",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage085:name",
+   "jp": "フラッグ戦１",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage086:name",
+   "jp": "フラッグ戦２",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage087:name",
+   "jp": "フラッグ戦３",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage088:name",
+   "jp": "フラッグ戦４",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage089:name",
+   "jp": "協力クエスト１",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage089:unit0",
+   "jp": "マーティン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit1",
+   "jp": "イーナ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit2",
+   "jp": "クロウリ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit3",
+   "jp": "フーニャ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit4",
+   "jp": "ゴルデイア",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit5",
+   "jp": "テレサ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit6",
+   "jp": "ディアス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit7",
+   "jp": "ミン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit8",
+   "jp": "サーティン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage089:unit9",
+   "jp": "アルシェ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:name",
+   "jp": "協力クエスト２",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage090:unit0",
+   "jp": "アインツ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit1",
+   "jp": "ツヴァイ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit2",
+   "jp": "ドライ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit3",
+   "jp": "フィーア",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit4",
+   "jp": "フュンフ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit5",
+   "jp": "ゼックス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit6",
+   "jp": "ズィーベン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit7",
+   "jp": "アハト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit8",
+   "jp": "レヒツ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit9",
+   "jp": "リンクス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit10",
+   "jp": "オーベン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit11",
+   "jp": "ウンテン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit12",
+   "jp": "ファルネ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit13",
+   "jp": "ヒンテン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit14",
+   "jp": "ヴァイト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage090:unit15",
+   "jp": "ナー",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:name",
+   "jp": "協力クエスト３",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage091:unit0",
+   "jp": "グロース",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit1",
+   "jp": "フィール",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit2",
+   "jp": "クライン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit3",
+   "jp": "ヴェーニッヒ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit4",
+   "jp": "ラング",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit5",
+   "jp": "ティーフ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit6",
+   "jp": "クルツ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage091:unit7",
+   "jp": "ホーッホ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:name",
+   "jp": "協力クエスト４",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage092:unit0",
+   "jp": "ミア",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit1",
+   "jp": "ゲーツ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit2",
+   "jp": "シュレヒト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit3",
+   "jp": "ズィー",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit4",
+   "jp": "ハーベン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit5",
+   "jp": "レヒト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit6",
+   "jp": "イッヒ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit7",
+   "jp": "ズーヘ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit8",
+   "jp": "アイネ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit9",
+   "jp": "トアレッテ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit10",
+   "jp": "ビッテ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit11",
+   "jp": "ナッハ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit12",
+   "jp": "イーネン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit13",
+   "jp": "ダス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit14",
+   "jp": "イスト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit15",
+   "jp": "ニヒト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit16",
+   "jp": "マイネ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit17",
+   "jp": "シュルト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage092:unit18",
+   "jp": "アッハゾー",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:name",
+   "jp": "協力クエスト５",
+   "en": "",
+   "box": "stage_name"
+  },
+  {
+   "id": "stage093:unit1",
+   "jp": "テイルズ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit2",
+   "jp": "グリモア",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit3",
+   "jp": "フィアーバ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit4",
+   "jp": "カイアス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit5",
+   "jp": "ガスパール",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit6",
+   "jp": "フランソワ",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit7",
+   "jp": "カイアス",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit8",
+   "jp": "フォン",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit9",
+   "jp": "ダレット",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit10",
+   "jp": "ユンツト",
+   "en": "",
+   "box": "stage_unit"
+  },
+  {
+   "id": "stage093:unit11",
+   "jp": "ラーン",
+   "en": "",
+   "box": "stage_unit"
+  }
+ ]
+}

@@ -1,0 +1,1708 @@
+{
+ "entries": [
+  {
+   "id": "quest:0:title",
+   "jp": "ぷれぜんと",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:0:client",
+   "jp": "ロイ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:0:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:0:desc",
+   "jp": "誕生日プレゼントを[n]買いたいんだが、[n]怪我をしてしまって[n]いるだろう？[n]代わりに買ってきて[n]くれねぇか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:1:title",
+   "jp": "情報収集",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:1:client",
+   "jp": "情報屋",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:1:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:1:desc",
+   "jp": "とっておきの情報が[n]あります。[n]お役に立つこと[n]間違いなし。[n]お安くしますが、[n]いかがですか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:2:title",
+   "jp": "ライバル",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:2:client",
+   "jp": "ゼバラッド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:2:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:2:desc",
+   "jp": "積もり積もった[n]恨みに今度こそ[n]決着をつけてやる！[n]特別ゲストも用意[n]しているからよ。[n]少しでも度胸が[n]あるなら受けて[n]みやがれ。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:3:title",
+   "jp": "ふーどばとる？",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:3:client",
+   "jp": "ナツ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:3:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:3:desc",
+   "jp": "この前、おもしろい[n]お店見つけたの。[n]とっても料理が[n]美味しいんだよ。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:4:title",
+   "jp": "許されぬ罪",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:4:client",
+   "jp": "イングリッド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:4:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:4:desc",
+   "jp": "先日は街を救って[n]いただきありがとう[n]ございます。[n]急な依頼で申し訳[n]ありませんが、[n]アドラー様に会って[n]はもらえない[n]でしょうか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:5:title",
+   "jp": "続・許されぬ罪",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:5:client",
+   "jp": "アドラー",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:5:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:5:desc",
+   "jp": "すまない。[n]イングリッドの奴が[n]さらわれた。[n]あいつを助けるのに[n]協力して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:6:title",
+   "jp": "門番",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:6:client",
+   "jp": "ロゼッタ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:6:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:6:desc",
+   "jp": "すみません。[n]この前の戦いで、[n]剣が刃こぼれして[n]しまいましたので、[n]鍛冶屋に行きたい[n]のですが、付き合っ[n]てもらえますか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:7:title",
+   "jp": "囚われの騎士",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:7:client",
+   "jp": "騎士団",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:7:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:7:desc",
+   "jp": "騎士インナ救出の[n]ため、盗賊討伐の[n]人員を募る。[n][n]我こそはと思う者は[n]騎士団まで連絡を。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:8:title",
+   "jp": "騎士の使命",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:8:client",
+   "jp": "チェルシー村",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:8:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:8:desc",
+   "jp": "村の近くの森に[n]凶暴な魔物が出て[n]森に入ることが[n]できません。[n]誰か、魔物を退治[n]して下さい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:9:title",
+   "jp": "秘密の修行",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:9:client",
+   "jp": "ロイ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:9:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:9:desc",
+   "jp": "こう寝てばっかって[n]のは逆に体に悪い。[n]怪我もほぼ治ったし[n]ちょいと稽古を[n]つけてやる。[n][n]ただし、フィンチ[n]の奴には内緒だぜ。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:10:title",
+   "jp": "追跡作戦",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:10:client",
+   "jp": "フィンチ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:10:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:10:desc",
+   "jp": "隊長がまた街を[n]抜け出そうと[n]しているとの話を[n]聞きました。[n]早く連れ戻さないと[n]いけません。[n]協力して頂け[n]ませんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:11:title",
+   "jp": "届け物",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:11:client",
+   "jp": "ロゼッタ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:11:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:11:desc",
+   "jp": "ダール宛てに荷物が[n]届いているのですが[n]私は、騎士団への[n]定期連絡へ行かねば[n]なりません。[n]申し訳ないのですが[n]私の代わりに届けて[n]頂けませんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:12:title",
+   "jp": "盗賊の誇り",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:12:client",
+   "jp": "アシュナ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:12:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:12:desc",
+   "jp": "ちょっと、聞いてよ[n]あたしの名前を語る[n]奴が現われたのよ。[n]しかも、あたしの[n]秘技の数々が再現[n]されてるらしいし。[n]本物が誰か思い知ら[n]せてあげないとね。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:13:title",
+   "jp": "盗賊団討伐！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:13:client",
+   "jp": "バルザック",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:13:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:13:desc",
+   "jp": "最近郊外の街道で[n]盗賊団による被害[n]が多発していて、[n]商売あがったりだ[n]なんとかして[n]もらえんか？[n]報酬はきっちり[n]払う。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:14:title",
+   "jp": "父と息子",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:14:client",
+   "jp": "クラーラ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:14:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:14:desc",
+   "jp": "助けて下さい！！[n]お兄ちゃんが、[n]連れて行かれ[n]そうなんです。[n]早くしないと、[n]お兄ちゃんが……。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:15:title",
+   "jp": "森の薬草",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:15:client",
+   "jp": "ソニア",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:15:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:15:desc",
+   "jp": "娘の病気を治すため[n]にはカムヤルの森の[n]薬草がどうしても[n]必要なんです。[n]誰か私の代わりに[n]森の薬草を[n]採って来て下さい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:16:title",
+   "jp": "怪しい実験",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:16:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:16:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:16:desc",
+   "jp": "我輩は大天才[n]錬金術師フランケン[n]である。[n]我輩の偉大なる[n]研究の協力者を[n]大募集しているので[n]ある。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:17:title",
+   "jp": "森の薬草",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:17:client",
+   "jp": "ソニア",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:17:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:17:desc",
+   "jp": "娘の病気を治すため[n]にはカムヤルの森の[n]薬草がどうしても[n]必要なんです。[n]誰か私の代わりに[n]森の薬草を[n]採って来て下さい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:18:title",
+   "jp": "アジトの制圧",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:18:client",
+   "jp": "ヘルマン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:18:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:18:desc",
+   "jp": "わしの領地を荒らす[n]凶悪な盗賊団の[n]討伐を行うため[n]冒険者の募集を[n]行っておる。[n]報酬は弾むぞ。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:19:title",
+   "jp": "防衛線",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:19:client",
+   "jp": "ジャンゴ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:19:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:19:desc",
+   "jp": "こんなことを頼める[n]義理じゃないことは[n]わかっている。[n]だが、村の危機だ。[n]ヘルマンの奴を[n]撃退するのに[n]協力して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:20:title",
+   "jp": "続・父と息子",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:20:client",
+   "jp": "リカルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:20:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:20:desc",
+   "jp": "オイラの妹が[n]さらわれてしまった[n]オイラ1人じゃ妹を[n]助けられない。[n]妹を助けるため[n]手を貸して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:21:title",
+   "jp": "盗賊団からの護衛",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:21:client",
+   "jp": "バルザック",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:21:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:21:desc",
+   "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:22:title",
+   "jp": "盗賊団からの護衛",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:22:client",
+   "jp": "バルザック",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:22:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:22:desc",
+   "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:23:title",
+   "jp": "怪しい実験",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:23:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:23:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:23:desc",
+   "jp": "我輩は大天才[n]錬金術師フランケン[n]である。[n]我輩の偉大なる[n]研究の協力者を[n]大募集しているので[n]ある。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:24:title",
+   "jp": "一目会いたくて…",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:24:client",
+   "jp": "ポポムタ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:24:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:24:desc",
+   "jp": "僕は君の持っている[n]ボーンヘルムの元に[n]なった魔物だけど、[n]もう一度お母さんに[n]会いたいんだ。[n]僕のお願い聞いて[n]くれないかな？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:25:title",
+   "jp": "続・父と息子",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:25:client",
+   "jp": "リカルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:25:reward",
+   "jp": "5000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:25:desc",
+   "jp": "オイラの妹が[n]さらわれてしまった[n]オイラ1人じゃ妹を[n]助けられない。[n]妹を助けるため[n]手を貸して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:26:title",
+   "jp": "盗賊団からの護衛",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:26:client",
+   "jp": "バルザック",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:26:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:26:desc",
+   "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:27:title",
+   "jp": "盗賊団からの護衛",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:27:client",
+   "jp": "バルザック",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:27:reward",
+   "jp": "8000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:27:desc",
+   "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:28:title",
+   "jp": "盗賊奪還！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:28:client",
+   "jp": "カルディナ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:28:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:28:desc",
+   "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:29:title",
+   "jp": "欠番",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:29:client",
+   "jp": "カルディナ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:29:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:29:desc",
+   "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:30:title",
+   "jp": "ギルドの調査",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:30:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:30:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:30:desc",
+   "jp": "先日は申し訳[n]ありませんでした。[n]調査の結果を[n]ご報告したいので[n]一度来てもらえ[n]ますか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:31:title",
+   "jp": "一目会いたくて…",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:31:client",
+   "jp": "ポポムタ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:31:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:31:desc",
+   "jp": "僕は君の持っている[n]ボーンヘルムの元に[n]なった魔物だけど、[n]もう一度お母さんに[n]会いたいんだ。[n]僕のお願い聞いて[n]くれないかな？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:32:title",
+   "jp": "続・怪しい実験",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:32:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:32:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:32:desc",
+   "jp": "また、お主に我輩の[n]研究に協力して[n]欲しいのである。[n]今回は前回の失敗を[n]いかし準備は[n]万全である。[n]安心して協力して[n]ほしいのである。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:33:title",
+   "jp": "盗賊奪還！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:33:client",
+   "jp": "カルディナ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:33:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:33:desc",
+   "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:34:title",
+   "jp": "欠番",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:34:client",
+   "jp": "カルディナ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:34:reward",
+   "jp": "10000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:34:desc",
+   "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:35:title",
+   "jp": "ギルドの調査",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:35:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:35:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:35:desc",
+   "jp": "先日は申し訳[n]ありませんでした。[n]調査の結果を[n]ご報告したいので[n]一度来てもらえ[n]ますか？",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:36:title",
+   "jp": "陸の海賊団",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:36:client",
+   "jp": "デッドラン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:36:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:36:desc",
+   "jp": "最近、我輩の名前を[n]語る盗賊団が現れて[n]おる。[n]陸の海賊などと自称[n]しておるが、少々[n]お灸を据えねば[n]いかんのである。[n]協力してほしい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:37:title",
+   "jp": "続・怪しい実験",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:37:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:37:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:37:desc",
+   "jp": "また、お主に我輩の[n]研究に協力して[n]欲しいのである。[n]今回は前回の失敗を[n]いかし準備は[n]万全である。[n]安心して協力して[n]ほしいのである。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:38:title",
+   "jp": "コロシアム1",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:38:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:38:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:38:desc",
+   "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:39:title",
+   "jp": "コロシアム2",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:39:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:39:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:39:desc",
+   "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:40:title",
+   "jp": "コロシアム3",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:40:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:40:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:40:desc",
+   "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:41:title",
+   "jp": "不死の魔剣士",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:41:client",
+   "jp": "セルビオ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:41:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:41:desc",
+   "jp": "ある方を遺跡まで[n]護衛して欲しい。[n]その方は、不死の[n]呪いを受けた魔剣士[n]に狙われている。[n]急ぎであるため[n]すぐに連絡が[n]欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:42:title",
+   "jp": "盗賊団との決着！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:42:client",
+   "jp": "マルティーニ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:42:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:42:desc",
+   "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:43:title",
+   "jp": "盗賊団との決着！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:43:client",
+   "jp": "マルティーニ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:43:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:43:desc",
+   "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:44:title",
+   "jp": "乗り越えるべき壁",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:44:client",
+   "jp": "リカルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:44:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:44:desc",
+   "jp": "これ以上親父の好き[n]なようにさせない。[n]オイラは親父と[n]直接話を付ける[n]ことにした。[n]オイラが親父と会う[n]まで、護衛をして[n]欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:45:title",
+   "jp": "研究成果",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:45:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:45:reward",
+   "jp": "20000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:45:desc",
+   "jp": "ついに我輩の[n]偉大なる研究が[n]完成したのである。[n]協力のお礼に[n]お主には真っ先に[n]研究成果を見て[n]欲しいのである。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:46:title",
+   "jp": "巫女と魔剣士",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:46:client",
+   "jp": "セルビオ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:46:reward",
+   "jp": "20000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:46:desc",
+   "jp": "クシュナ様の居場所[n]が判明した。[n]クシュナ様をお助け[n]するため、お主にも[n]協力して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:47:title",
+   "jp": "コロシアム1",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:47:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:47:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:47:desc",
+   "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:48:title",
+   "jp": "コロシアム2",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:48:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:48:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:48:desc",
+   "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:49:title",
+   "jp": "コロシアム3",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:49:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:49:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:49:desc",
+   "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:50:title",
+   "jp": "続・ギルドの調査",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:50:client",
+   "jp": "謎の男",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:50:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:50:desc",
+   "jp": "ギルドについて、[n]そなたに協力して[n]欲しいことがある。[n]詳しいことは[n]会ってから説明する[n]のである。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:51:title",
+   "jp": "決着",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:51:client",
+   "jp": "セルビオ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:51:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:51:desc",
+   "jp": "クシュナ様を狙って[n]いた者の居場所が[n]判明した。[n]私達は決着を付ける[n]ためこちらから仕掛[n]けることにした。[n]お主にも協力を[n]お願いしたい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:52:title",
+   "jp": "盗賊団との決着！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:52:client",
+   "jp": "マルティーニ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:52:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:52:desc",
+   "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:53:title",
+   "jp": "盗賊団との決着！",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:53:client",
+   "jp": "マルティーニ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:53:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:53:desc",
+   "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:54:title",
+   "jp": "乗り越えるべき壁",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:54:client",
+   "jp": "リカルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:54:reward",
+   "jp": "15000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:54:desc",
+   "jp": "これ以上親父の好き[n]なようにさせない。[n]オイラは親父と[n]直接話を付ける[n]ことにした。[n]オイラが親父と会う[n]まで、護衛をして[n]欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:55:title",
+   "jp": "コロシアム1",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:55:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:55:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:55:desc",
+   "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:56:title",
+   "jp": "コロシアム2",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:56:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:56:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:56:desc",
+   "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:57:title",
+   "jp": "コロシアム3",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:57:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:57:reward",
+   "jp": "20000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:57:desc",
+   "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:58:title",
+   "jp": "巫女と魔剣士",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:58:client",
+   "jp": "セルビオ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:58:reward",
+   "jp": "20000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:58:desc",
+   "jp": "クシュナ様の居場所[n]が判明した。[n]クシュナ様をお助け[n]するため、お主にも[n]協力して欲しい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:59:title",
+   "jp": "奪還作戦",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:59:client",
+   "jp": "フランケン",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:59:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:59:desc",
+   "jp": "我輩のメアリーを[n]奪った不埒者の[n]居場所がわかったの[n]である。[n]当然、お主も協力[n]してくれるので[n]あろうな。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:60:title",
+   "jp": "続・ギルドの調査",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:60:client",
+   "jp": "謎の男",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:60:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:60:desc",
+   "jp": "ギルドについて、[n]そなたに協力して[n]欲しいことがある。[n]詳しいことは[n]会ってから説明する[n]のである。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:61:title",
+   "jp": "決着",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:61:client",
+   "jp": "セルビオ",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:61:reward",
+   "jp": "30000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:61:desc",
+   "jp": "クシュナ様を狙って[n]いた者の居場所が[n]判明した。[n]私達は決着を付ける[n]ためこちらから仕掛[n]けることにした。[n]お主にも協力を[n]お願いしたい。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:62:title",
+   "jp": "エキシビジョン1",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:62:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:62:reward",
+   "jp": "50000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:62:desc",
+   "jp": "貴方のための[n]特別勝負。[n]4人3チームで行う[n]バトルロイヤル。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:63:title",
+   "jp": "エキシビジョン2",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:63:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:63:reward",
+   "jp": "50000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:63:desc",
+   "jp": "貴方のための[n]特別勝負。[n]様々なオブジェクト[n]に囲まれた状況で[n]戦ってもらいます。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:64:title",
+   "jp": "エキシビジョン3",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:64:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:64:reward",
+   "jp": "50000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:64:desc",
+   "jp": "貴方のための[n]特別勝負。[n]封印状態で始まる[n]ハンディバトル。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:65:title",
+   "jp": "エクストラバトル",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:65:client",
+   "jp": "商人ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:65:reward",
+   "jp": "60000G[n]+難易度別賞品",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:65:desc",
+   "jp": "貴方のための[n]特別勝負。[n]当方が用意した[n]特別ゲストとの[n]小細工無しの[n]真剣勝負。[n]賞品も当然ご用意[n]してあります。",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:66:title",
+   "jp": "協力クエスト１",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:66:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:66:reward",
+   "jp": "50000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:66:desc",
+   "jp": "戦場[n]闘技場[n]勝利条件[n]敵の全滅[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:67:title",
+   "jp": "協力クエスト２",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:67:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:67:reward",
+   "jp": "60000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:67:desc",
+   "jp": "戦場[n]森[n]勝利条件[n]フラッグの破壊[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:68:title",
+   "jp": "協力クエスト３",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:68:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:68:reward",
+   "jp": "60000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:68:desc",
+   "jp": "戦場[n]街[n]勝利条件[n]10ターン防衛[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:69:title",
+   "jp": "協力クエスト４",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:69:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:69:reward",
+   "jp": "60000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:69:desc",
+   "jp": "戦場[n]遺跡[n]勝利条件[n]ゴールへの到達[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
+   "en": "",
+   "box": "quest_desc"
+  },
+  {
+   "id": "quest:70:title",
+   "jp": "協力クエスト５",
+   "en": "",
+   "box": "quest_title"
+  },
+  {
+   "id": "quest:70:client",
+   "jp": "ギルド",
+   "en": "",
+   "box": "quest_client"
+  },
+  {
+   "id": "quest:70:reward",
+   "jp": "60000G",
+   "en": "",
+   "box": "quest_reward"
+  },
+  {
+   "id": "quest:70:desc",
+   "jp": "戦場[n]城内[n]勝利条件[n]BOSSの撃破[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
+   "en": "",
+   "box": "quest_desc"
+  }
+ ]
+}
