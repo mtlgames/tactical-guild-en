@@ -229,6 +229,21 @@ def expand(code, raw):
 
 # --- ARM9 ---------------------------------------------------------------------------------------------------------------
 
+def assemble(code, advance, pool, block):
+    """Run asm/engine.asm over an unpacked ARM9 -> (the ARM9 with the hooks in it, our memory block)"""
+    with tempfile.TemporaryDirectory(prefix="tgen_") as tmp:  # of its own: builds may run side by side
+        work = Path(tmp)
+        (work / "arm9.bin").write_bytes(code)
+        (work / "adv.bin").write_bytes(bytes(advance.get(i, FULL if i >= 0x80 else 0) for i in range(256)))
+        (work / "pool.bin").write_bytes(pool)
+        shutil.copy(ASM, work / "engine.asm")
+        r = subprocess.run([str(ARMIPS), "engine.asm", "-equ", "BLOCK", f"0x{block:X}"], cwd=work,
+                           capture_output=True, text=True)
+        if r.returncode or "warning" in r.stdout.lower():
+            raise EngineError("armips: " + r.stdout + r.stderr)
+        return bytearray((work / "arm9_out.bin").read_bytes()), (work / "block.bin").read_bytes()
+
+
 def patch(code, pool):
     """Unpacked ARM9 with the texts in place -> the ARM9 with font, engine and pool (still to be packed)."""
     code = bytearray(code)
@@ -237,17 +252,7 @@ def patch(code, pool):
     data, ptrs = pool.build()
     # the start-up code copies the block from behind the other autoload data to its address, upwards: they can't overlap
     block = max(ARENA, BASE + AUTOLOAD_LIST + len(data) + CODE_ROOM + 31 & ~31)
-    with tempfile.TemporaryDirectory(prefix="tgen_") as tmp:  # of its own: builds may run side by side
-        work = Path(tmp)
-        (work / "arm9.bin").write_bytes(code)
-        (work / "adv.bin").write_bytes(bytes(advance.get(i, FULL if i >= 0x80 else 0) for i in range(256)))
-        (work / "pool.bin").write_bytes(data)
-        shutil.copy(ASM, work / "engine.asm")
-        r = subprocess.run([str(ARMIPS), "engine.asm", "-equ", "BLOCK", f"0x{block:X}"], cwd=work,
-                           capture_output=True, text=True)
-        if r.returncode or "warning" in r.stdout.lower():
-            raise EngineError("armips: " + r.stdout + r.stderr)
-        code, body = bytearray((work / "arm9_out.bin").read_bytes()), (work / "block.bin").read_bytes()
+    code, body = assemble(code, advance, data, block)
     if len(body) - len(data) > CODE_ROOM or len(body) % 32:
         raise EngineError(f"engine code is {len(body) - len(data):#x} bytes, block {len(body):#x}")
     for ptr, off in ptrs:

@@ -6,7 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`        -> build/tactical_guild_en.nds (checks the dump against `rom.sha1` first; `--identity` = no edits, fails unless it equals the dump: phase 3 check)
 - Test ROMs: `tools/build.py --markers` (every text shows its id -> build/markers.nds), `--blank`, `--text F.tsv --out X.nds` (try texts by id)
 - Widths:   `python -X utf8 tools/boxes_tsv.py check` (phase 5 check: every English line fits its box in `docs/boxes.tsv`; `widest`). Boxes: `python -X utf8 tools/boxscan.py run|steps|shots`, how: `docs/re/engine.md`
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this); all of phase 7: `tools/phase7_check.py`; the built ROM against dump and script: `tools/romcheck.py`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scene names: `tools/debug/scenes.tsv`; options: `docs/re/debug-tool.md`; menus and battles need `--frames 3600`; never ask the user to play to a scene)

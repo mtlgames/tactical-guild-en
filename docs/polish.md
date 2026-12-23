@@ -1,8 +1,12 @@
-- [ ] scn007:0:136	M	"on just now" reads awkwardly at the end; moving さっき forward makes the "gotcha" on his "I'll take it on" (0:122) land cleaner	You did just say you'd take it on, riiight?
-- [ ] scn022:1:174	M	the new "so she might know" runs into "So there you have it" in the next box (scn022:1:176), a small echo the old line didn't have; optional	And she was still awake when I passed out. She might know something.
-- [ ] scn029:20:8	M	Meaning and gender-neutral "they" are right, and "chase" now clearly rejects Ashna's "fall back". But "quick" is wedged in mid-sentence, and one long sentence is less like Natsu's short bursts	No! We gotta go after the one who took my treasure! Quick, or they'll get away!
-- [ ] scn075:0:64	M	"so guess we'll get going ahead of you" is a little clumsy, and it repeats Dahl's "Then guess I'll tag along" from eight messages earlier (scn075:0:48), so Roy briefly sounds like Dahl. The meaning is right, and the hero's "I'll go on ahead, too" (0:68) still follows.	Well then. Those two are off, so we're gonna head on out ahead of you.
-- [ ] scn232:0:26	M	"he himself", straight after "the master", can be read as the father's wish; naming the master last clears it and keeps the 自らの意思 echo	And the Young Master came to the mansion of his own free will, and made his own wishes known to the master.
-- [ ] scn257:0:49	M	"no questions asked" is a stock deal phrase: too glib for the courtly Deadran, and it blurs 何も言わずに行ってくれた (his worried wife went without objecting)	One more voyage, I said, then I retire and we live a plain life here. She went without a word of protest.
-- [ ] scn290:4:15	M	After "And the challenger!", the bare list with "..." can briefly read as if the jellyfish and squid are the challenger; a colon ties them to the tentacles	And the challenger! Jellyfish, squid, sea anemones: no tentacle is scary enough to stop this one!
-- [ ] scn184:1:38	M	"what I'm doin'... strayed from the kind of knight" compares an action with a person; optional	What I'm doin' now hasn't strayed from the kind of knight I always dreamed of bein', y'know.
+# Polish
+
+Minor notes of the reviewers. Phase 7 passes only when every box is ticked: fixed (say how if not as proposed) or left, with the reason.
+
+- [x] scn007:0:136: "on just now" read awkwardly. Fixed as proposed.
+- [x] scn022:1:174: "so she might know" ran into "So there you have it". Fixed as proposed.
+- [x] scn029:20:8: "quick" stood wedged in mid-sentence. Fixed as proposed.
+- [x] scn075:0:64: "so guess we'll" repeated Dahl. Now "so we're gonna clear out ahead of you."
+- [x] scn232:0:26: "he himself" could be read as the father's wish. Fixed as proposed.
+- [x] scn257:0:49: "no questions asked" was too glib for Deadran. Fixed as proposed.
+- [x] scn290:4:15: the list read as if the jellyfish were the challenger. Fixed as proposed.
+- [x] scn184:1:38: compared an action with a person, and so did the proposal. Now "With what I'm doin' now, I haven't strayed from the kind of knight I looked up to, y'know."

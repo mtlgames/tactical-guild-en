@@ -470,7 +470,7 @@
   {
    "id": "scn022:1:174",
    "jp": "わたしが気絶する時はまだ、[n]起きていたし。[n]何か知ってるかもしれないわ。",
-   "en": "And she was still awake when I passed[n]out, so she might know something.",
+   "en": "And she was still awake when I passed[n]out. She might know something.",
    "box": "msg",
    "speaker": "リア"
   },
