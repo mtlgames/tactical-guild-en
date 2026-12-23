@@ -192,7 +192,7 @@
   {
    "id": "arm9:020B1AFC",
    "jp": "目的地に到達",
-   "en": "reaches the goal",
+   "en": "Reaches the Goal",
    "box": "condition",
    "ptrs": [
     "0204760C"
@@ -210,7 +210,7 @@
   {
    "id": "arm9:020B1B14",
    "jp": "目的地に到達",
-   "en": "reaches the goal",
+   "en": "Reaches the Goal",
    "box": "condition",
    "ptrs": [
     "02047614"
@@ -228,7 +228,7 @@
   {
    "id": "arm9:020B1B2C",
    "jp": "目的地に到達",
-   "en": "reaches the goal",
+   "en": "Reaches the Goal",
    "box": "condition",
    "ptrs": [
     "0204761C"
@@ -264,7 +264,7 @@
   {
    "id": "arm9:020B1B64",
    "jp": "敗北条件",
-   "en": "Defeat Condition",
+   "en": "Loss Condition",
    "box": "condition",
    "ptrs": [
     "0204762C"
@@ -291,7 +291,7 @@
   {
    "id": "arm9:020B1B84",
    "jp": "誰かが",
-   "en": "Anyone",
+   "en": "A Foe",
    "box": "condition",
    "ptrs": [
     "02047638"
@@ -300,7 +300,7 @@
   {
    "id": "arm9:020B1B8C",
    "jp": "目的地に到達",
-   "en": "reaches the goal",
+   "en": "Reaches the Goal",
    "box": "condition",
    "ptrs": [
     "0204763C"
@@ -318,7 +318,7 @@
   {
    "id": "arm9:020B1BA4",
    "jp": "目的地に到達",
-   "en": "reaches the goal",
+   "en": "Reaches the Goal",
    "box": "condition",
    "ptrs": [
     "02047644"

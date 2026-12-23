@@ -129,7 +129,7 @@
   {
    "id": "scn007:0:41",
    "jp": "なんで…こんな素人を……。[n]……わたし一人だけ反対して……[n]わたしが悪いみたいじゃない……。",
-   "en": "Why... some amateur... ...I'm the only[n]one against it... ...so now I look like[n]the bad one...",
+   "en": "Why... some amateur... I'm the only one[n]against it, so now I look like the bad one...",
    "box": "msg",
    "speaker": "リア"
   },
@@ -283,14 +283,14 @@
   {
    "id": "scn007:0:83",
    "jp": "あん、お嬢が不満そうだから、[n]実際に仕事をやって、坊主が[n]ちゃんと働くことがわかれば",
-   "en": "Huh? Well, you don't look happy, missy.[n]So we do a real job, you see the kid can[n]pull his weight,",
+   "en": "Huh? Well, you don't look happy, missy. So[n]we do a real job, and you get to see the[n]kid can pull his weight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:84",
    "jp": "お嬢の不満も解決するだろう？",
-   "en": "and then you've got nothing to be[n]unhappy about, right?",
+   "en": "Then you've got nothing to be unhappy[n]about, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -479,14 +479,14 @@
   {
    "id": "scn007:0:130",
    "jp": "さらに、金が無い、装備が足りない、[n]修行が足りないと思ったら、ギルドで[n]適当な依頼を引き受けてくるのも",
-   "en": "And if you figure we're short on money,[n]gear or training, then picking up some[n]job at the Guild",
+   "en": "And if you figure we're short on[n]money, gear or training, go pick up[n]some job at the Guild.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:131",
    "jp": "お前の仕事だ。",
-   "en": "is your job too.",
+   "en": "That's your job too.",
    "box": "msg",
    "speaker": "ロイ"
   },

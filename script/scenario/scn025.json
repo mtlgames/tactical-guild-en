@@ -556,7 +556,7 @@
   {
    "id": "scn025:5:34",
    "jp": "そのはずだけど……。[n]………住んでいた街とか村の[n]名前とか場所ってわかるかな？",
-   "en": "It should be... ...Do you know the[n]name of the town or village you lived[n]in, or where it is?",
+   "en": "It should be... Do you know the name[n]of the town or village you lived in,[n]or where it is?",
    "box": "msg",
    "speaker": "(hero)"
   },

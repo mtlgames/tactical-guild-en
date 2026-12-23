@@ -178,7 +178,7 @@
   {
    "id": "scn005:7:65",
    "jp": "そうだ。さっき実戦は初めてだって[n]言ってたけど、まさか、戦い方も[n]知らないなんて、言わないわよね？",
-   "en": "Wait. You just said this is your first[n]real fight. You do at least know how to[n]fight, don't you?",
+   "en": "Wait. You just said this is your first real[n]fight. Does that mean you don't even[n]know how to fight?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -197,7 +197,7 @@
   {
    "id": "scn005:7:72",
    "jp": "うん。[n]それは大丈夫だよ。",
-   "en": "Yeah. That much I can do.",
+   "en": "No, don't worry. That much I can do.",
    "box": "msg",
    "speaker": "(hero)"
   },

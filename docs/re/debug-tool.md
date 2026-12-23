@@ -8,6 +8,7 @@ Everything runs on the original ROM and on any build, from a cold boot, without 
 | One scene, by hand | the Warp line in AGENTS.md; every scene name: `tools/debug/scenes.tsv` |
 | A string by id, in the message box | `python -X utf8 tools/debug/view.py scn004:1:6 item:5:desc arm9:020B1848 [--rom build/..]`: any id in `script/`, or a table path |
 | An edited save | `python -X utf8 tools/debug/save.py edit work/saves/base.dsv out.dsv chapter=9 money=1` (`docs/re/savegame.md`) |
+| Win a battle by hand quickly | `play.py` with `--script tools/debug/cheat.lua` (own units stay at full HP, enemies at 1); start states, controls and report form: `docs/playtester-brief.md` |
 
 Scene names: `scnNNN` story scenario, `stgNN` battle NN, `winNN`/`loseNN` its result banner, `afterNN` the scene after
 winning it, `chNN` the map in chapter NN, `placeN` the map with the cursor's place N open, `endingNN`, and the menus by name. Options (`--var`): `LV`, `GOD=1`, `TEXTLOG=1`,

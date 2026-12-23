@@ -50,3 +50,10 @@ One line each: the reference file it belongs in, then the fact.
 - `assets/batches.py` lint: conversions are compared per text, not per line. A line file whose lines are fetched and filled one by one showed a raw "%s." on every quest reward: compare them line by line.
 - `references/pipeline.md` §Marker: a message box can take only one line of a two-line text and write the other itself (money rewards). Shoot the reward screen, not only the string viewer.
 - `references/platform-nds.md`: in a proportional font the hyphen and printf's minus need different widths; give the text's hyphen its own code.
+- `assets/release.py`: xdelta3 writes the full local paths of source and target (user name included) into the patch header. Pass `-A=`, and check the patch for the user's folder name.
+- `assets/release.py`: xdelta3 3.1.0 compresses with lzma by default, which web patchers (RomPatcher.js) can't read. Pass `-S none` when the README names one (here 654 KB instead of 550 KB).
+- `assets/release.py`, `references/pipeline.md` §Release: on a 16 MB ROM whose files all moved, the deep search `-C 8,1,4,65536,..` took 135 s and still stored 390 KB of unchanged sound data. One target window over the whole ROM (`-B 64M -W 16M`) took 2 s, and the audit passed.
+- `assets/release.py`: gates that write the same work files (width gate, coverage, story chapters) must not run side by side; two groups one after the other are safe.
+- `references/emulator-qa.md` §Long runs: with three projects on one disk a tour filled it to 0 bytes. NTFS compression needs free space itself, and DeSmuME savestates don't compress. Check the free space before a round.
+- emulator-qa.md: a sheet another tool draws (our `labels_seen.py`) must be made before `qa_gate.py init`: made after it, the gate calls the sheet changed and the release stops.
+- emulator-qa.md §Agent playtest: a warp start state sets no story flags, so half the first sessions ended on an empty map. Dispatch testers with one state per battle and per ending, not one per chapter.

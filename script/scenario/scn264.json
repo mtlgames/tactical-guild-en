@@ -3,7 +3,7 @@
   {
    "id": "scn264:0:7",
    "jp": "%sさんも、[n]すみませんでした。",
-   "en": "I'm so sorry to you too, %s-san.",
+   "en": "I owe you an apology too,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },

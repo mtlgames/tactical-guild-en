@@ -13,7 +13,7 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue, story, quests | Translated, not yet played through |
+| Dialogue, story, quests | Translated; every chapter play-tested by AI agents, not yet played from start to end by a person |
 | Menus, items, skills, system messages | Translated |
 | Title logo, buttons, banners (text drawn as pictures) | Redrawn in English |
 | Name entry | Latin keyboard, 10 letters |
@@ -46,7 +46,8 @@ cd tactical-guild-en
 pip install ndspy pytest pillow
 # armips v0.11.0 (https://github.com/Kingcom/armips/releases) goes into tools/armips/
 # copy your dump to: rom/Tactical Guild (Japan).nds
-#   (16777216 bytes, SHA-1 e0fcf6b1d4f2a8ab86e8ed6042a9838946e019cf; the build refuses any other dump, see rom.sha1)
+#   (16777216 bytes, CRC32 0067A69B, MD5 7bf15c4249964f74d36e17b6ffd7e07f,
+#   SHA-1 e0fcf6b1d4f2a8ab86e8ed6042a9838946e019cf; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/tactical_guild_en.nds
 python -X utf8 tools/check.py                          # tests + text lint
 ```

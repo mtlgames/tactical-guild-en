@@ -57,8 +57,8 @@ def templates(rom):
             x0, y0, w, h = s.box(c)
             if cls == "banner":  # the words: the band reaches behind the buttons
                 box = 64, 16, 196, 48
-            elif cls == "keys":  # the key's own tile in the keyboard window: 189 Case, 191 Clear
-                o = next(o for o in s.objs[c] if o[5] == {"Case": 189, "Clear": 191}[text])
+            elif cls == "keys":  # the key's own tile in the keyboard window: 189 Case, 191 Delete
+                o = next(o for o in s.objs[c] if o[5] == {"Case": 189, "Delete": 191}[text])
                 box = o[1] - x0, o[2] - y0, o[1] - x0 + 32, o[2] - y0 + 14
             else:
                 box = 0, 0, w, h

@@ -87,7 +87,7 @@
   {
    "id": "scn055:0:29",
    "jp": "そこで謝らないでよ……。[n]……わたしが一人で…[n]…馬鹿みたいじゃない。",
-   "en": "Don't apologize now... ...You make me look[n]like... the only idiot here.",
+   "en": "Don't apologize now... You make me look[n]like... the only idiot here.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -199,7 +199,7 @@
   {
    "id": "scn055:0:59",
    "jp": "………[n]……[n]…",
-   "en": "...... ... ...",
+   "en": "......[n]...[n]..",
    "box": "msg",
    "speaker": "リア"
   },
@@ -276,7 +276,7 @@
   {
    "id": "scn055:0:81",
    "jp": "男だったら、もっと自分を[n]出したらどうなの？[n]いつもいつも、言われてばっかりで…",
-   "en": "If you're a boy, how about showing some[n]backbone? You always, always just take[n]what people say...",
+   "en": "You're a guy, so how about showing some[n]backbone? You always, always just take[n]what people say...",
    "box": "msg",
    "speaker": "リア"
   },

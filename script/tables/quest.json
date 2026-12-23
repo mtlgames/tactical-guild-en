@@ -699,7 +699,7 @@
   {
    "id": "quest:29:title",
    "jp": "欠番",
-   "en": "Unused",
+   "en": "Free the Bandit!",
    "box": "quest_title"
   },
   {
@@ -819,7 +819,7 @@
   {
    "id": "quest:34:title",
    "jp": "欠番",
-   "en": "Unused",
+   "en": "Free the Bandit!",
    "box": "quest_title"
   },
   {
@@ -1605,7 +1605,7 @@
   {
    "id": "quest:66:desc",
    "jp": "戦場[n]闘技場[n]勝利条件[n]敵の全滅[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Arena[n]Victory Condition[n]Defeat All Foes[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Arena[n]Victory Condition[n]Defeat All Foes[n][n]Loss Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1629,7 +1629,7 @@
   {
    "id": "quest:67:desc",
    "jp": "戦場[n]森[n]勝利条件[n]フラッグの破壊[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Forest[n]Victory Condition[n]Break the Flag[n]Defeat All Foes[n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Forest[n]Victory Condition[n]Break the Flag[n]Defeat All Foes[n]Loss Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1653,7 +1653,7 @@
   {
    "id": "quest:68:desc",
    "jp": "戦場[n]街[n]勝利条件[n]10ターン防衛[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Town[n]Victory Condition[n]Defend for 10 Turns[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Town[n]Victory Condition[n]Defend for 10 Turns[n][n]Loss Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1677,7 +1677,7 @@
   {
    "id": "quest:69:desc",
    "jp": "戦場[n]遺跡[n]勝利条件[n]ゴールへの到達[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Ruins[n]Victory Condition[n]Reach the Goal[n]Defeat All Foes[n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Ruins[n]Victory Condition[n]Reach the Goal[n]Defeat All Foes[n]Loss Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1701,7 +1701,7 @@
   {
    "id": "quest:70:desc",
    "jp": "戦場[n]城内[n]勝利条件[n]BOSSの撃破[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Castle[n]Victory Condition[n]Defeat the Boss[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Castle[n]Victory Condition[n]Defeat the Boss[n][n]Loss Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   }
  ]

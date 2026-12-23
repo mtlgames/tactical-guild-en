@@ -38,7 +38,7 @@
   {
    "id": "scn100:0:42",
    "jp": "こ、この馬鹿野郎！！！[n]なんでちっこいのを[n]坊主が庇ってんだ！！",
-   "en": "Y-You damn fool!!! What are you shielding[n]short stuff for, kid!!",
+   "en": "Y-You damn fool!!! What are you shielding[n]short stuff for, kid!?",
    "box": "shout",
    "speaker": "ロイ"
   },
@@ -164,7 +164,7 @@
   {
    "id": "scn100:0:96",
    "jp": "ナツさん！！[n]あなたは、%sさんが[n]好きなんじゃないんですか！！",
-   "en": "Natsu-san!! Do you not love[n]%s-san!!",
+   "en": "Natsu-san!! Do you not love[n]%s-san!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
@@ -206,14 +206,14 @@
   {
    "id": "scn100:0:114",
    "jp": "…%s……[n]……ボクを……殺して……。[n]…なにを言って…",
-   "en": "...%s... Kill... me... ...What[n]am I... saying...?",
+   "en": "...%s... Kill... me... What[n]am I... saying...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:116",
    "jp": "…ボクこんなの嫌だよ……[n]……ボクは…誰も殺したくないよ…。[n]…違う…マスターのため…。",
-   "en": "...I don't want this... I don't... wanna kill[n]anybody... ...No... It's for Master...",
+   "en": "...I don't want this... I don't... wanna kill[n]anybody... No... It's for Master...",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -871,7 +871,7 @@
   {
    "id": "scn100:0:349",
    "jp": "な、リアさん！！[n]どういうことですか！！",
-   "en": "Wh... Lia-san!! What does this mean!!",
+   "en": "Wh... Lia-san!! What does this mean!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },

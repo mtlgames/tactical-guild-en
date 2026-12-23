@@ -73,7 +73,7 @@
   {
    "id": "scn102:3:15",
    "jp": "ナツ、だめ！！[n]何をする気！！",
-   "en": "Natsu, no!! What are you going to do!!",
+   "en": "Natsu, no!! What are you going to do!?",
    "box": "shout",
    "speaker": "リア"
   },
@@ -186,7 +186,7 @@
   {
    "id": "scn102:3:76",
    "jp": "リア！！[n]ナツはどうなってしまうんだ！！",
-   "en": "Lia!! What's going to happen to Natsu!!",
+   "en": "Lia!! What's going to happen to Natsu!?",
    "box": "shout",
    "speaker": "(hero)"
   },

@@ -129,7 +129,7 @@
   {
    "id": "scn129:3:62",
    "jp": "お前が僕に敵うはずがないじゃないか[n]そうさ敵うはずないんだよ……。",
-   "en": "There's no way you could match me that's[n]right there's just no way...",
+   "en": "There's no way you could match me,[n]that's right, there's just no way...",
    "box": "msg",
    "speaker": "フロイ"
   },
@@ -381,14 +381,14 @@
   {
    "id": "scn129:3:136",
    "jp": "だが、そのお陰で我が一族は[n]ガーディアンやレティアートについて[n]神の知識に負けぬだけの情報を",
-   "en": "Yet thanks to that, my family learned as[n]much of Guardians and Letiarts as the[n]Knowledge of God",
+   "en": "Yet thanks to that, my family learned as[n]much of Guardians and Letiarts as the[n]Knowledge of God itself holds.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:138",
    "jp": "得ることが出来た。[n]尊い犠牲というものだ。",
-   "en": "itself could have told us. A noble[n]sacrifice, one might say.",
+   "en": "A noble sacrifice, one might say.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },

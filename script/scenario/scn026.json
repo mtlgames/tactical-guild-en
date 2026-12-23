@@ -74,7 +74,7 @@
   {
    "id": "scn026:0:27",
    "jp": "ベルベラードから東の街道を進むと[n]王都があるでしょ、その北の森にある[n]『ラッセル遺跡』だよ。",
-   "en": "Take the road east from Belberard and[n]you get to the capital, right? Russell[n]Ruins is in the forest north of it.",
+   "en": "Take the road east from Belberard and[n]you get to the capital, right? The Russell[n]Ruins are in the forest north of it.",
    "box": "msg",
    "speaker": "アシュナ"
   },

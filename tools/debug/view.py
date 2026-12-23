@@ -160,6 +160,8 @@ def blob(rom, cmds):
 def run(path, rom, out, part, hero=None):
     """hero: a name to put into %s instead of the one the game starts with"""
     k, items = part
+    if hero:  # joining gives the hero his own name back just before the first page: show that page twice, drop the first
+        items = [items[0], *items]
     d = out / "_run" / str(k)
     shutil.rmtree(d, ignore_errors=True)
     d.mkdir(parents=True)
@@ -173,6 +175,11 @@ def run(path, rom, out, part, hero=None):
     drawn = {}
     for m in re.finditer(rb"^PAGE (\d+) (.*?)\r?$", log, re.M):
         drawn.setdefault(int(m[1]), []).append(m[2])
+    if hero:
+        drawn = {n - 1: got for n, got in drawn.items() if n > 1}
+        for n in range(1, len(items) + 1):  # page 1 is overwritten by page 2, and so on
+            if (d / f"page{n + 1}.png").exists():
+                (d / f"page{n + 1}.png").replace(d / f"page{n}.png")
     return k, r.returncode, drawn
 
 

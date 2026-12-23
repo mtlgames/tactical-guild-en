@@ -73,7 +73,7 @@
   {
    "id": "scn132:0:34",
    "jp": "行ってしまいましたね。",
-   "en": "Shiki-san has gone already.",
+   "en": "Shiki has gone already.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -255,7 +255,7 @@
   {
    "id": "scn132:0:105",
    "jp": "%sさん…。[n]…どうしてそこまで…？",
-   "en": "%s-san... ...Why would[n]you go so far...?",
+   "en": "%s-san... Why would[n]you go so far...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },

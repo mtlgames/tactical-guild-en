@@ -493,7 +493,7 @@
   {
    "id": "scn044:1:97",
    "jp": "%sさん。[n]これ以上は……。",
-   "en": "%s-san. Please, no[n]more than that...",
+   "en": "%s-san. Please,[n]leave it at that...",
    "box": "msg",
    "speaker": "フィンチ"
   },

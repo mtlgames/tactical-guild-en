@@ -40,7 +40,7 @@ Letters: `tbl/font_plate.txt` (plates, keys, turn), Lilita One (title buttons, q
 | gra/common.NCER | 21,22 | 48x24 | Y ひら | Y ABC (shown on the small letters page) | done |
 | gra/common.NCER | 23,24 | 64x24 | はい | Yes | done |
 | gra/common.NCER | 25,26 | 64x24 | いいえ | No | done |
-| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Case (swaps the case of the last letter), Clear | done |
+| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Case (swaps the case of the last letter), Delete (クリア takes away one letter only) | done |
 | gra/common.NCER | 184,185,186 | 112x16 | 出撃決定 (184, 185 dim, 186 lit with crossed swords) | Deploy | done |
 | gra/SubCommon_Title.NCER | 1,2 | 160x32 | スタート | Start | done |
 | gra/SubCommon_Title.NCER | 3,4 | 160x32 | ロード | Load | done |

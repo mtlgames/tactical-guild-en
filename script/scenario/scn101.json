@@ -38,7 +38,7 @@
   {
    "id": "scn101:3:22",
    "jp": "ふざけるな！！[n]ナツをなんだと思ってるんだ！！",
-   "en": "This isn't a joke!! What do you[n]think Natsu is!!",
+   "en": "This isn't a joke!! What do you[n]think Natsu is!?",
    "box": "shout",
    "speaker": "(hero)"
   },
@@ -164,7 +164,7 @@
   {
    "id": "scn101:3:62",
    "jp": "てめぇら！！[n]騎士団の目的は、民を守ることじゃ[n]なかったのかよ！",
-   "en": "You bastards!! Weren't the Knights[n]supposed to protect the people!",
+   "en": "You bastards!! Weren't the Knights[n]supposed to protect the people!?",
    "box": "shout",
    "speaker": "ロイ"
   },
@@ -283,7 +283,7 @@
   {
    "id": "scn101:3:104",
    "jp": "ふん、剣の錆としてくれるわ。",
-   "en": "Hmph. I shall make you rust on my blade.",
+   "en": "Hmph. I shall cut you down[n]where you stand.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
@@ -367,7 +367,7 @@
   {
    "id": "scn101:13:54",
    "jp": "き、貴様！！[n]何をする！！",
-   "en": "Wh-What are you doing, you wretch!!",
+   "en": "Wh-What are you doing, you wretch!?",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
@@ -941,21 +941,21 @@
   {
    "id": "scn101:24:19",
    "jp": "そのためならば、どんなことをも[n]すると私は決めたのだ！！[n]我が剣の錆となれ！！",
-   "en": "For that, I resolved to stop at nothing!![n]Become rust on my blade!!",
+   "en": "For that, I resolved to stop at nothing!![n]Now fall to my blade!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:25:9",
    "jp": "どうして！　",
-   "en": "Why!",
+   "en": "Why!?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:11",
    "jp": "わかんないよ。[n]どうして支配されるのが[n]救いになるっていうの！！",
-   "en": "I don't get it. Why would being ruled[n]save anybody!!",
+   "en": "I don't get it. Why would being ruled[n]save anybody!?",
    "box": "shout",
    "speaker": "ナツ"
   },

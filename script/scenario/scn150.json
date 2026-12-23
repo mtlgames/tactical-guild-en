@@ -38,7 +38,7 @@
   {
    "id": "scn150:1:24",
    "jp": "%s。%s。[n]面白そうだね。",
-   "en": "%s,[n]%s! This looks fun!",
+   "en": "Hey, hey, %s! This looks fun!",
    "box": "msg",
    "speaker": "ナツ"
   },

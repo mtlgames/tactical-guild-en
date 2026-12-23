@@ -13,7 +13,7 @@ common	21,22	small	ABC
 common	23,24	yesno	Yes
 common	25,26	yesno	No
 common	167	keys	Case
-common	167	keys	Clear
+common	167	keys	Delete
 common	184,185,186	deploy	Deploy
 SubCommon_Title	1,2	title	Start
 SubCommon_Title	3,4	title	Load
