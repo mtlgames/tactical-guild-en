@@ -3,7 +3,7 @@
   {
    "id": "weapon:0:name",
    "jp": "ショートソード",
-   "en": "",
+   "en": "Short Sword",
    "box": "weapon_name"
   },
   {
@@ -15,7 +15,7 @@
   {
    "id": "weapon:1:name",
    "jp": "ロングソード",
-   "en": "",
+   "en": "Long Sword",
    "box": "weapon_name"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "weapon:2:name",
    "jp": "シミター",
-   "en": "",
+   "en": "Scimitar",
    "box": "weapon_name"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "weapon:3:name",
    "jp": "木刀",
-   "en": "",
+   "en": "Wooden Sword",
    "box": "weapon_name"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "weapon:4:name",
    "jp": "パラライズナイフ",
-   "en": "",
+   "en": "Paralyze Knife",
    "box": "weapon_name"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "weapon:5:name",
    "jp": "ソードブレイカー",
-   "en": "",
+   "en": "Swordbreaker",
    "box": "weapon_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "weapon:6:name",
    "jp": "グラディウス",
-   "en": "",
+   "en": "Gladius",
    "box": "weapon_name"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "weapon:7:name",
    "jp": "コビス",
-   "en": "",
+   "en": "Kopis",
    "box": "weapon_name"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "weapon:8:name",
    "jp": "サムライソード",
-   "en": "",
+   "en": "Samurai Sword",
    "box": "weapon_name"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "weapon:9:name",
    "jp": "マジックソード",
-   "en": "",
+   "en": "Magic Sword",
    "box": "weapon_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "weapon:10:name",
    "jp": "フレイムソード",
-   "en": "",
+   "en": "Flame Sword",
    "box": "weapon_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "weapon:11:name",
    "jp": "デーモンソード",
-   "en": "",
+   "en": "Demon Sword",
    "box": "weapon_name"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "weapon:12:name",
    "jp": "ブロードソード",
-   "en": "",
+   "en": "Broadsword",
    "box": "weapon_name"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "weapon:13:name",
    "jp": "氷雪刀",
-   "en": "",
+   "en": "Ice Snow Blade",
    "box": "weapon_name"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "weapon:14:name",
    "jp": "ショウグンソード",
-   "en": "",
+   "en": "Shogun Sword",
    "box": "weapon_name"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "weapon:15:name",
    "jp": "ブラッドソード",
-   "en": "",
+   "en": "Blood Sword",
    "box": "weapon_name"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "weapon:16:name",
    "jp": "サンダーソード",
-   "en": "",
+   "en": "Thunder Sword",
    "box": "weapon_name"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "weapon:17:name",
    "jp": "ガードブレイカー",
-   "en": "",
+   "en": "Guardbreaker",
    "box": "weapon_name"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "weapon:18:name",
    "jp": "グリームソード",
-   "en": "",
+   "en": "Gleam Sword",
    "box": "weapon_name"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "weapon:19:name",
    "jp": "ファルシオン",
-   "en": "",
+   "en": "Falchion",
    "box": "weapon_name"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "weapon:20:name",
    "jp": "黒金",
-   "en": "",
+   "en": "Black Steel",
    "box": "weapon_name"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "weapon:21:name",
    "jp": "ルインソード",
-   "en": "",
+   "en": "Ruin Sword",
    "box": "weapon_name"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "weapon:22:name",
    "jp": "ヴェノムナイフ",
-   "en": "",
+   "en": "Venom Knife",
    "box": "weapon_name"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "weapon:23:name",
    "jp": "スリープナイフ",
-   "en": "",
+   "en": "Sleep Knife",
    "box": "weapon_name"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "weapon:24:name",
    "jp": "誓いの剣",
-   "en": "",
+   "en": "Oath Sword",
    "box": "weapon_name"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "weapon:25:name",
    "jp": "ゴールドサムライ",
-   "en": "",
+   "en": "Gold Samurai",
    "box": "weapon_name"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "weapon:26:name",
    "jp": "ホーリーソード",
-   "en": "",
+   "en": "Holy Sword",
    "box": "weapon_name"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "weapon:27:name",
    "jp": "アイスソード",
-   "en": "",
+   "en": "Ice Sword",
    "box": "weapon_name"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "weapon:28:name",
    "jp": "イモータルソード",
-   "en": "",
+   "en": "Immortal Sword",
    "box": "weapon_name"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "weapon:29:name",
    "jp": "スペルブレイカー",
-   "en": "",
+   "en": "Spellbreaker",
    "box": "weapon_name"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "weapon:30:name",
    "jp": "ショートスピア",
-   "en": "",
+   "en": "Short Spear",
    "box": "weapon_name"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "weapon:31:name",
    "jp": "グレイブ",
-   "en": "",
+   "en": "Glaive",
    "box": "weapon_name"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "weapon:32:name",
    "jp": "トライデント",
-   "en": "",
+   "en": "Trident",
    "box": "weapon_name"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "weapon:33:name",
    "jp": "ランス",
-   "en": "",
+   "en": "Lance",
    "box": "weapon_name"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "weapon:34:name",
    "jp": "ブルーム",
-   "en": "",
+   "en": "Broom",
    "box": "weapon_name"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "weapon:35:name",
    "jp": "グリームグレイブ",
-   "en": "",
+   "en": "Gleam Glaive",
    "box": "weapon_name"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "weapon:36:name",
    "jp": "薙刀",
-   "en": "",
+   "en": "Naginata",
    "box": "weapon_name"
   },
   {
@@ -447,7 +447,7 @@
   {
    "id": "weapon:37:name",
    "jp": "ハルバート",
-   "en": "",
+   "en": "Halberd",
    "box": "weapon_name"
   },
   {
@@ -459,7 +459,7 @@
   {
    "id": "weapon:38:name",
    "jp": "バンブースピア",
-   "en": "",
+   "en": "Bamboo Spear",
    "box": "weapon_name"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "weapon:39:name",
    "jp": "ウィンドスピア",
-   "en": "",
+   "en": "Wind Spear",
    "box": "weapon_name"
   },
   {
@@ -483,7 +483,7 @@
   {
    "id": "weapon:40:name",
    "jp": "輝鉱のハルバート",
-   "en": "",
+   "en": "Bright Ore Halberd",
    "box": "weapon_name"
   },
   {
@@ -495,7 +495,7 @@
   {
    "id": "weapon:41:name",
    "jp": "トライスピア",
-   "en": "",
+   "en": "Tri-Spear",
    "box": "weapon_name"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "weapon:42:name",
    "jp": "アイススピア",
-   "en": "",
+   "en": "Ice Spear",
    "box": "weapon_name"
   },
   {
@@ -519,7 +519,7 @@
   {
    "id": "weapon:43:name",
    "jp": "オールドブルーム",
-   "en": "",
+   "en": "Old Broom",
    "box": "weapon_name"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "weapon:44:name",
    "jp": "グリームスピア",
-   "en": "",
+   "en": "Gleam Spear",
    "box": "weapon_name"
   },
   {
@@ -543,7 +543,7 @@
   {
    "id": "weapon:45:name",
    "jp": "偃月刀",
-   "en": "",
+   "en": "Crescent Blade",
    "box": "weapon_name"
   },
   {
@@ -555,7 +555,7 @@
   {
    "id": "weapon:46:name",
    "jp": "トライボルク",
-   "en": "",
+   "en": "Tri-Bolg",
    "box": "weapon_name"
   },
   {
@@ -567,7 +567,7 @@
   {
    "id": "weapon:47:name",
    "jp": "ミスリルランス",
-   "en": "",
+   "en": "Mithril Lance",
    "box": "weapon_name"
   },
   {
@@ -579,7 +579,7 @@
   {
    "id": "weapon:48:name",
    "jp": "フレイムスピア",
-   "en": "",
+   "en": "Flame Spear",
    "box": "weapon_name"
   },
   {
@@ -591,7 +591,7 @@
   {
    "id": "weapon:49:name",
    "jp": "ミスリルグレイブ",
-   "en": "",
+   "en": "Mithril Glaive",
    "box": "weapon_name"
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "weapon:50:name",
    "jp": "花鳥風月",
-   "en": "",
+   "en": "Beauty of Nature",
    "box": "weapon_name"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "weapon:51:name",
    "jp": "魔銀のハルバート",
-   "en": "",
+   "en": "Mithril Halberd",
    "box": "weapon_name"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "weapon:52:name",
    "jp": "ブレイブランス",
-   "en": "",
+   "en": "Brave Lance",
    "box": "weapon_name"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "weapon:53:name",
    "jp": "ウィッチブルーム",
-   "en": "",
+   "en": "Witch Broom",
    "box": "weapon_name"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "weapon:54:name",
    "jp": "ショートボウ",
-   "en": "",
+   "en": "Short Bow",
    "box": "weapon_name"
   },
   {
@@ -663,7 +663,7 @@
   {
    "id": "weapon:55:name",
    "jp": "ハンティングボウ",
-   "en": "",
+   "en": "Hunting Bow",
    "box": "weapon_name"
   },
   {
@@ -675,7 +675,7 @@
   {
    "id": "weapon:56:name",
    "jp": "ロングボウ",
-   "en": "",
+   "en": "Longbow",
    "box": "weapon_name"
   },
   {
@@ -687,7 +687,7 @@
   {
    "id": "weapon:57:name",
    "jp": "スネークボウ",
-   "en": "",
+   "en": "Snake Bow",
    "box": "weapon_name"
   },
   {
@@ -699,7 +699,7 @@
   {
    "id": "weapon:58:name",
    "jp": "グリームボウ",
-   "en": "",
+   "en": "Gleam Bow",
    "box": "weapon_name"
   },
   {
@@ -711,7 +711,7 @@
   {
    "id": "weapon:59:name",
    "jp": "ミスリルボウ",
-   "en": "",
+   "en": "Mithril Bow",
    "box": "weapon_name"
   },
   {
@@ -723,7 +723,7 @@
   {
    "id": "weapon:60:name",
    "jp": "マルチパチンコ",
-   "en": "",
+   "en": "Multi Slingshot",
    "box": "weapon_name"
   },
   {
@@ -735,7 +735,7 @@
   {
    "id": "weapon:61:name",
    "jp": "バトルボウ",
-   "en": "",
+   "en": "Battle Bow",
    "box": "weapon_name"
   },
   {
@@ -747,7 +747,7 @@
   {
    "id": "weapon:62:name",
    "jp": "グリームパチンコ",
-   "en": "",
+   "en": "Gleam Slingshot",
    "box": "weapon_name"
   },
   {
@@ -759,7 +759,7 @@
   {
    "id": "weapon:63:name",
    "jp": "ダークボウ",
-   "en": "",
+   "en": "Dark Bow",
    "box": "weapon_name"
   },
   {
@@ -771,7 +771,7 @@
   {
    "id": "weapon:64:name",
    "jp": "梓弓",
-   "en": "",
+   "en": "Azusa Bow",
    "box": "weapon_name"
   },
   {
@@ -783,7 +783,7 @@
   {
    "id": "weapon:65:name",
    "jp": "不屈のパチンコ",
-   "en": "",
+   "en": "Resolute Slingshot",
    "box": "weapon_name"
   },
   {
@@ -795,7 +795,7 @@
   {
    "id": "weapon:66:name",
    "jp": "木の杖",
-   "en": "",
+   "en": "Wooden Staff",
    "box": "weapon_name"
   },
   {
@@ -807,7 +807,7 @@
   {
    "id": "weapon:67:name",
    "jp": "クリスタルロッド",
-   "en": "",
+   "en": "Crystal Rod",
    "box": "weapon_name"
   },
   {
@@ -819,7 +819,7 @@
   {
    "id": "weapon:68:name",
    "jp": "髑髏の杖",
-   "en": "",
+   "en": "Skull Staff",
    "box": "weapon_name"
   },
   {
@@ -831,7 +831,7 @@
   {
    "id": "weapon:69:name",
    "jp": "メイス",
-   "en": "",
+   "en": "Mace",
    "box": "weapon_name"
   },
   {
@@ -843,7 +843,7 @@
   {
    "id": "weapon:70:name",
    "jp": "タートの杖",
-   "en": "",
+   "en": "Tarot Staff",
    "box": "weapon_name"
   },
   {
@@ -855,7 +855,7 @@
   {
    "id": "weapon:71:name",
    "jp": "モーニングスター",
-   "en": "",
+   "en": "Morning Star",
    "box": "weapon_name"
   },
   {
@@ -867,7 +867,7 @@
   {
    "id": "weapon:72:name",
    "jp": "ワンダーハンマー",
-   "en": "",
+   "en": "Wonder Hammer",
    "box": "weapon_name"
   },
   {
@@ -879,7 +879,7 @@
   {
    "id": "weapon:73:name",
    "jp": "エメラルドロッド",
-   "en": "",
+   "en": "Emerald Rod",
    "box": "weapon_name"
   },
   {
@@ -891,7 +891,7 @@
   {
    "id": "weapon:74:name",
    "jp": "グリームメイス",
-   "en": "",
+   "en": "Gleam Mace",
    "box": "weapon_name"
   },
   {
@@ -903,7 +903,7 @@
   {
    "id": "weapon:75:name",
    "jp": "グリームスパイク",
-   "en": "",
+   "en": "Gleam Spike",
    "box": "weapon_name"
   },
   {
@@ -915,7 +915,7 @@
   {
    "id": "weapon:76:name",
    "jp": "ミスリルの杖",
-   "en": "",
+   "en": "Mithril Staff",
    "box": "weapon_name"
   },
   {
@@ -927,7 +927,7 @@
   {
    "id": "weapon:77:name",
    "jp": "死霊の杖",
-   "en": "",
+   "en": "Wraith Staff",
    "box": "weapon_name"
   },
   {
@@ -939,7 +939,7 @@
   {
    "id": "weapon:78:name",
    "jp": "グラビティメイス",
-   "en": "",
+   "en": "Gravity Mace",
    "box": "weapon_name"
   },
   {
@@ -951,7 +951,7 @@
   {
    "id": "weapon:79:name",
    "jp": "マジカルハンマー",
-   "en": "",
+   "en": "Magical Hammer",
    "box": "weapon_name"
   },
   {
@@ -963,7 +963,7 @@
   {
    "id": "weapon:80:name",
    "jp": "ルビーロッド",
-   "en": "",
+   "en": "Ruby Rod",
    "box": "weapon_name"
   },
   {
@@ -975,7 +975,7 @@
   {
    "id": "weapon:81:name",
    "jp": "死神の杖",
-   "en": "",
+   "en": "Reaper Staff",
    "box": "weapon_name"
   },
   {
@@ -987,7 +987,7 @@
   {
    "id": "weapon:82:name",
    "jp": "ミスリルスパイク",
-   "en": "",
+   "en": "Mithril Spike",
    "box": "weapon_name"
   },
   {
@@ -999,7 +999,7 @@
   {
    "id": "weapon:83:name",
    "jp": "ピコピコハンマー",
-   "en": "",
+   "en": "Squeaky Hammer",
    "box": "weapon_name"
   },
   {
@@ -1011,7 +1011,7 @@
   {
    "id": "weapon:84:name",
    "jp": "素手",
-   "en": "",
+   "en": "Bare Hands",
    "box": "weapon_name"
   },
   {
@@ -1023,7 +1023,7 @@
   {
    "id": "weapon:85:name",
    "jp": "グリームクロー",
-   "en": "",
+   "en": "Gleam Claw",
    "box": "weapon_name"
   },
   {
@@ -1035,7 +1035,7 @@
   {
    "id": "weapon:86:name",
    "jp": "ブラスナックル",
-   "en": "",
+   "en": "Brass Knuckles",
    "box": "weapon_name"
   },
   {
@@ -1047,7 +1047,7 @@
   {
    "id": "weapon:87:name",
    "jp": "グローブ",
-   "en": "",
+   "en": "Gloves",
    "box": "weapon_name"
   },
   {
@@ -1059,7 +1059,7 @@
   {
    "id": "weapon:88:name",
    "jp": "ミスリルグローブ",
-   "en": "",
+   "en": "Mithril Gloves",
    "box": "weapon_name"
   },
   {
@@ -1071,7 +1071,7 @@
   {
    "id": "weapon:89:name",
    "jp": "グリームナックル",
-   "en": "",
+   "en": "Gleam Knuckles",
    "box": "weapon_name"
   },
   {
@@ -1083,7 +1083,7 @@
   {
    "id": "weapon:90:name",
    "jp": "ヴェノムクロー",
-   "en": "",
+   "en": "Venom Claw",
    "box": "weapon_name"
   },
   {
@@ -1095,7 +1095,7 @@
   {
    "id": "weapon:91:name",
    "jp": "ミスリルナックル",
-   "en": "",
+   "en": "Mithril Knuckles",
    "box": "weapon_name"
   },
   {
@@ -1107,7 +1107,7 @@
   {
    "id": "weapon:92:name",
    "jp": "ミスリルクロー",
-   "en": "",
+   "en": "Mithril Claw",
    "box": "weapon_name"
   },
   {
@@ -1119,7 +1119,7 @@
   {
    "id": "weapon:93:name",
    "jp": "漢の拳",
-   "en": "",
+   "en": "Manly Fist",
    "box": "weapon_name"
   },
   {
@@ -1131,7 +1131,7 @@
   {
    "id": "weapon:94:name",
    "jp": "ワイルドファング",
-   "en": "",
+   "en": "Wild Fang",
    "box": "weapon_name"
   },
   {
@@ -1143,7 +1143,7 @@
   {
    "id": "weapon:95:name",
    "jp": "レッドファング",
-   "en": "",
+   "en": "Red Fang",
    "box": "weapon_name"
   },
   {
@@ -1155,7 +1155,7 @@
   {
    "id": "weapon:96:name",
    "jp": "ブラックファング",
-   "en": "",
+   "en": "Black Fang",
    "box": "weapon_name"
   },
   {
@@ -1167,7 +1167,7 @@
   {
    "id": "weapon:97:name",
    "jp": "ビッグビーク",
-   "en": "",
+   "en": "Big Beak",
    "box": "weapon_name"
   },
   {
@@ -1179,7 +1179,7 @@
   {
    "id": "weapon:98:name",
    "jp": "バーニングビーク",
-   "en": "",
+   "en": "Burning Beak",
    "box": "weapon_name"
   },
   {
@@ -1191,7 +1191,7 @@
   {
    "id": "weapon:99:name",
    "jp": "ブリザードビーク",
-   "en": "",
+   "en": "Blizzard Beak",
    "box": "weapon_name"
   },
   {
@@ -1203,7 +1203,7 @@
   {
    "id": "weapon:100:name",
    "jp": "ストーンアーム",
-   "en": "",
+   "en": "Stone Arm",
    "box": "weapon_name"
   },
   {
@@ -1215,7 +1215,7 @@
   {
    "id": "weapon:101:name",
    "jp": "アイスアーム",
-   "en": "",
+   "en": "Ice Arm",
    "box": "weapon_name"
   },
   {
@@ -1227,7 +1227,7 @@
   {
    "id": "weapon:102:name",
    "jp": "ゴールデンアーム",
-   "en": "",
+   "en": "Golden Arm",
    "box": "weapon_name"
   },
   {
@@ -1239,7 +1239,7 @@
   {
    "id": "weapon:103:name",
    "jp": "慈悲",
-   "en": "",
+   "en": "Mercy",
    "box": "weapon_name"
   },
   {
@@ -1251,7 +1251,7 @@
   {
    "id": "weapon:104:name",
    "jp": "断罪",
-   "en": "",
+   "en": "Condemnation",
    "box": "weapon_name"
   },
   {
@@ -1263,7 +1263,7 @@
   {
    "id": "weapon:105:name",
    "jp": "神罰",
-   "en": "",
+   "en": "Divine Punishment",
    "box": "weapon_name"
   },
   {
@@ -1275,7 +1275,7 @@
   {
    "id": "weapon:106:name",
    "jp": "暴君の爪",
-   "en": "",
+   "en": "Tyrant Claw",
    "box": "weapon_name"
   },
   {
@@ -1287,7 +1287,7 @@
   {
    "id": "weapon:107:name",
    "jp": "修羅の爪",
-   "en": "",
+   "en": "Asura Claw",
    "box": "weapon_name"
   },
   {
@@ -1299,7 +1299,7 @@
   {
    "id": "weapon:108:name",
    "jp": "破滅の爪",
-   "en": "",
+   "en": "Ruin Claw",
    "box": "weapon_name"
   },
   {
@@ -1311,7 +1311,7 @@
   {
    "id": "weapon:109:name",
    "jp": "飢え",
-   "en": "",
+   "en": "Hunger",
    "box": "weapon_name"
   },
   {
@@ -1323,7 +1323,7 @@
   {
    "id": "weapon:110:name",
    "jp": "暴食",
-   "en": "",
+   "en": "Gluttony",
    "box": "weapon_name"
   },
   {
@@ -1335,7 +1335,7 @@
   {
    "id": "weapon:111:name",
    "jp": "混沌",
-   "en": "",
+   "en": "Chaos",
    "box": "weapon_name"
   },
   {

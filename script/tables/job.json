@@ -3,7 +3,7 @@
   {
    "id": "job:0:name",
    "jp": "冒険者",
-   "en": "",
+   "en": "Adventurer",
    "box": "job_name"
   },
   {
@@ -15,7 +15,7 @@
   {
    "id": "job:1:name",
    "jp": "ソルジャー",
-   "en": "",
+   "en": "Soldier",
    "box": "job_name"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "job:2:name",
    "jp": "ナイト",
-   "en": "",
+   "en": "Knight",
    "box": "job_name"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "job:3:name",
    "jp": "ハンター",
-   "en": "",
+   "en": "Hunter",
    "box": "job_name"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "job:4:name",
    "jp": "シーフ",
-   "en": "",
+   "en": "Thief",
    "box": "job_name"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "job:5:name",
    "jp": "武道家",
-   "en": "",
+   "en": "Martial Artist",
    "box": "job_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "job:6:name",
    "jp": "ウィザード",
-   "en": "",
+   "en": "Wizard",
    "box": "job_name"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "job:7:name",
    "jp": "プリースト",
-   "en": "",
+   "en": "Priest",
    "box": "job_name"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "job:8:name",
    "jp": "シャーマン",
-   "en": "",
+   "en": "Shaman",
    "box": "job_name"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "job:9:name",
    "jp": "海賊",
-   "en": "",
+   "en": "Pirate",
    "box": "job_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "job:10:name",
    "jp": "バーサーカー",
-   "en": "",
+   "en": "Berserker",
    "box": "job_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "job:11:name",
    "jp": "魔剣士",
-   "en": "",
+   "en": "Spellsword",
    "box": "job_name"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "job:12:name",
    "jp": "サムライ",
-   "en": "",
+   "en": "Samurai",
    "box": "job_name"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "job:13:name",
    "jp": "パラディン",
-   "en": "",
+   "en": "Paladin",
    "box": "job_name"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "job:14:name",
    "jp": "スナイパー",
-   "en": "",
+   "en": "Sniper",
    "box": "job_name"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "job:15:name",
    "jp": "アサシン",
-   "en": "",
+   "en": "Assassin",
    "box": "job_name"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "job:16:name",
    "jp": "セージ",
-   "en": "",
+   "en": "Sage",
    "box": "job_name"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "job:17:name",
    "jp": "司祭",
-   "en": "",
+   "en": "High Priest",
    "box": "job_name"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "job:18:name",
    "jp": "チャンピオン",
-   "en": "",
+   "en": "Champion",
    "box": "job_name"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "job:19:name",
    "jp": "アルケミスト",
-   "en": "",
+   "en": "Alchemist",
    "box": "job_name"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "job:20:name",
    "jp": "忍者",
-   "en": "",
+   "en": "Ninja",
    "box": "job_name"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "job:21:name",
    "jp": "冒険者",
-   "en": "",
+   "en": "Adventurer",
    "box": "job_name"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "job:22:name",
    "jp": "ソルジャー",
-   "en": "",
+   "en": "Soldier",
    "box": "job_name"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "job:23:name",
    "jp": "ナイト",
-   "en": "",
+   "en": "Knight",
    "box": "job_name"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "job:24:name",
    "jp": "ハンター",
-   "en": "",
+   "en": "Hunter",
    "box": "job_name"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "job:25:name",
    "jp": "シーフ",
-   "en": "",
+   "en": "Thief",
    "box": "job_name"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "job:26:name",
    "jp": "武道家",
-   "en": "",
+   "en": "Martial Artist",
    "box": "job_name"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "job:27:name",
    "jp": "ウィッチ",
-   "en": "",
+   "en": "Witch",
    "box": "job_name"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "job:28:name",
    "jp": "プリースト",
-   "en": "",
+   "en": "Priest",
    "box": "job_name"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "job:29:name",
    "jp": "シャーマン",
-   "en": "",
+   "en": "Shaman",
    "box": "job_name"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "job:30:name",
    "jp": "ダンサー",
-   "en": "",
+   "en": "Dancer",
    "box": "job_name"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "job:31:name",
    "jp": "海賊",
-   "en": "",
+   "en": "Pirate",
    "box": "job_name"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "job:32:name",
    "jp": "バーサーカー",
-   "en": "",
+   "en": "Berserker",
    "box": "job_name"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "job:33:name",
    "jp": "ヴァルキリー",
-   "en": "",
+   "en": "Valkyrie",
    "box": "job_name"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "job:34:name",
    "jp": "サムライ",
-   "en": "",
+   "en": "Samurai",
    "box": "job_name"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "job:35:name",
    "jp": "パラディン",
-   "en": "",
+   "en": "Paladin",
    "box": "job_name"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "job:36:name",
    "jp": "スナイパー",
-   "en": "",
+   "en": "Sniper",
    "box": "job_name"
   },
   {
@@ -447,7 +447,7 @@
   {
    "id": "job:37:name",
    "jp": "アサシン",
-   "en": "",
+   "en": "Assassin",
    "box": "job_name"
   },
   {
@@ -459,7 +459,7 @@
   {
    "id": "job:38:name",
    "jp": "セージ",
-   "en": "",
+   "en": "Sage",
    "box": "job_name"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "job:39:name",
    "jp": "司祭",
-   "en": "",
+   "en": "High Priest",
    "box": "job_name"
   },
   {
@@ -483,7 +483,7 @@
   {
    "id": "job:40:name",
    "jp": "チャンピオン",
-   "en": "",
+   "en": "Champion",
    "box": "job_name"
   },
   {
@@ -495,7 +495,7 @@
   {
    "id": "job:41:name",
    "jp": "アルケミスト",
-   "en": "",
+   "en": "Alchemist",
    "box": "job_name"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "job:42:name",
    "jp": "忍者",
-   "en": "",
+   "en": "Ninja",
    "box": "job_name"
   },
   {
@@ -519,7 +519,7 @@
   {
    "id": "job:43:name",
    "jp": "ウルフ",
-   "en": "",
+   "en": "Wolf",
    "box": "job_name"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "job:44:name",
    "jp": "赤ウルフ",
-   "en": "",
+   "en": "Red Wolf",
    "box": "job_name"
   },
   {
@@ -543,7 +543,7 @@
   {
    "id": "job:45:name",
    "jp": "ホーク",
-   "en": "",
+   "en": "Hawk",
    "box": "job_name"
   },
   {
@@ -555,7 +555,7 @@
   {
    "id": "job:46:name",
    "jp": "炎ホーク",
-   "en": "",
+   "en": "Flame Hawk",
    "box": "job_name"
   },
   {
@@ -567,7 +567,7 @@
   {
    "id": "job:47:name",
    "jp": "ゴーレム",
-   "en": "",
+   "en": "Golem",
    "box": "job_name"
   },
   {
@@ -579,7 +579,7 @@
   {
    "id": "job:48:name",
    "jp": "氷ゴーレム",
-   "en": "",
+   "en": "Ice Golem",
    "box": "job_name"
   },
   {
@@ -591,7 +591,7 @@
   {
    "id": "job:49:name",
    "jp": "ガーディアン",
-   "en": "",
+   "en": "Guardian",
    "box": "job_name"
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "job:50:name",
    "jp": "ピープル",
-   "en": "",
+   "en": "Civilian",
    "box": "job_name"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "job:51:name",
    "jp": "ピープル",
-   "en": "",
+   "en": "Civilian",
    "box": "job_name"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "job:52:name",
    "jp": "狂神",
-   "en": "",
+   "en": "Mad God",
    "box": "job_name"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "job:53:name",
    "jp": "堕ちし魔王",
-   "en": "",
+   "en": "Fallen King",
    "box": "job_name"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "job:54:name",
    "jp": "喰らう者",
-   "en": "",
+   "en": "Devourer",
    "box": "job_name"
   },
   {
@@ -663,37 +663,37 @@
   {
    "id": "job:55:name",
    "jp": "黒ウルフ",
-   "en": "",
+   "en": "Black Wolf",
    "box": "job_name"
   },
   {
    "id": "job:56:name",
    "jp": "吹雪ホーク",
-   "en": "",
+   "en": "Blizzard Hawk",
    "box": "job_name"
   },
   {
    "id": "job:57:name",
    "jp": "金ゴーレム",
-   "en": "",
+   "en": "Gold Golem",
    "box": "job_name"
   },
   {
    "id": "job:58:name",
    "jp": "門番",
-   "en": "",
+   "en": "Gatekeeper",
    "box": "job_name"
   },
   {
    "id": "job:59:name",
    "jp": "敵特殊予約",
-   "en": "",
+   "en": "Reserved",
    "box": "job_name"
   },
   {
    "id": "job:60:name",
    "jp": "敵特殊予約",
-   "en": "",
+   "en": "Reserved",
    "box": "job_name"
   }
  ]

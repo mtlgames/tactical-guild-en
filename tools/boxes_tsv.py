@@ -25,7 +25,8 @@ NAME_PX = 60  # widest hero name: ten letters of 6 px
 FIELD_PX = {"性別": 40, "得意地形": 58, "間合い": 58, "対象": 58, "効果": 60, "condition": 66, "reward_prefix": 96, "confirm": 96}
 FIELD = re.compile(r"%%|%[-+ 0#]*\d*[a-zA-Z]?")
 FORMATTED = ("msg", "shout", "dead")  # every line goes through sprintf, with the hero's name as its only value
-OTHER_FONT =("banner", "download")  # UTF-16, drawn by the DS menu: no box of ours (limits in bytes, tools/gametext.py)
+PLAIN = ("jobskill_name",)  # drawn as it is, no printf: "10%UP"
+OTHER_FONT = ("banner", "download")  # UTF-16, drawn by the DS menu: no box of ours (limits in bytes, tools/gametext.py)
 
 
 def load():
@@ -58,30 +59,38 @@ def line_width(line, field=NAME_PX):
     return engine.text_width(line.replace("%s", "").replace("%d", "0000")) + n * field
 
 
+def problems(b, group, jp, en, most=None):
+    """-> what is wrong with one English text in box b (a row of load()); most: lines the code fetches, if fewer"""
+    bad, lines = [], en.split(gametext.BREAK)
+    want, have = ([m for m in FIELD.findall(x) if m != "%%"] for x in (jp, en))
+    if group not in PLAIN and (want or group in FORMATTED) and have != want[:len(have)]:  # no value: reads garbage
+        bad.append(f"fields {have}, the game fills {want} in that order (a percent sign is %%)")
+    if group in FORMATTED and any(x.count("%s") > 1 for x in lines) and not any(
+            x.count("%s") > 1 for x in jp.split(gametext.BREAK)):  # each line is a sprintf of its own with one value
+        bad.append("two %s in one line: the second has no value")
+    if group == "typed_name" and not re.fullmatch(r"[A-Za-z0-9 .'&-]{1,10}", en):
+        bad.append(f"{en!r} can't be typed: ten characters of the drawn keyboard at most")
+    if len(lines) > min(b["lines"], most or 99):
+        bad.append(f"{len(lines)} lines, {group} takes {min(b['lines'], most or 99)}")
+    for line in lines:
+        try:
+            w = line_width(line, field_px(group, jp))
+        except (engine.EngineError, UnicodeEncodeError) as e:
+            bad.append(str(e))
+            continue
+        if w > b["px"]:
+            bad.append(f"{w} px, {group} takes {b['px']}: {line}")
+    return bad
+
+
 def lint(texts=None):
     """-> problems of the English lines against docs/boxes.tsv"""
     boxes, bad = {b["group"]: b for b in load()}, []
     for ident, group, jp, en in rows():
         en = (texts or {}).get(ident, en)
         b = boxes.get(group)
-        if not en or not b:
-            continue
-        lines = en.split(gametext.BREAK)
-        want, have = ([m for m in FIELD.findall(x) if m != "%%"] for x in (jp, en))
-        if (want or group in FORMATTED) and have != want[:len(have)]:  # a field without a value reads garbage
-            bad.append(f"{ident}: fields {have}, the game fills {want} in that order (a percent sign is %%)")
-        if group == "typed_name" and not re.fullmatch(r"[A-Za-z0-9 .'&-]{1,10}", en):
-            bad.append(f"{ident}: {en!r} can't be typed: ten characters of the drawn keyboard at most")
-        if len(lines) > b["lines"]:
-            bad.append(f"{ident}: {len(lines)} lines, {group} takes {b['lines']}")
-        for line in lines:
-            try:
-                w = line_width(line, field_px(group, jp))
-            except (engine.EngineError, UnicodeEncodeError) as e:
-                bad.append(f"{ident}: {e}")
-                continue
-            if w > b["px"]:
-                bad.append(f"{ident}: {w} px, {group} takes {b['px']}: {line}")
+        if en and b:
+            bad += [f"{ident}: {p}" for p in problems(b, group, jp, en)]
     return bad
 
 

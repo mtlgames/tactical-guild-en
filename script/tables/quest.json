@@ -3,13 +3,13 @@
   {
    "id": "quest:0:title",
    "jp": "ぷれぜんと",
-   "en": "",
+   "en": "A Present",
    "box": "quest_title"
   },
   {
    "id": "quest:0:client",
    "jp": "ロイ",
-   "en": "",
+   "en": "Roy",
    "box": "quest_client"
   },
   {
@@ -27,13 +27,13 @@
   {
    "id": "quest:1:title",
    "jp": "情報収集",
-   "en": "",
+   "en": "Gathering Intel",
    "box": "quest_title"
   },
   {
    "id": "quest:1:client",
    "jp": "情報屋",
-   "en": "",
+   "en": "Informant",
    "box": "quest_client"
   },
   {
@@ -51,13 +51,13 @@
   {
    "id": "quest:2:title",
    "jp": "ライバル",
-   "en": "",
+   "en": "Rival",
    "box": "quest_title"
   },
   {
    "id": "quest:2:client",
    "jp": "ゼバラッド",
-   "en": "",
+   "en": "Zebarat",
    "box": "quest_client"
   },
   {
@@ -75,13 +75,13 @@
   {
    "id": "quest:3:title",
    "jp": "ふーどばとる？",
-   "en": "",
+   "en": "Food Battle?",
    "box": "quest_title"
   },
   {
    "id": "quest:3:client",
    "jp": "ナツ",
-   "en": "",
+   "en": "Natsu",
    "box": "quest_client"
   },
   {
@@ -99,13 +99,13 @@
   {
    "id": "quest:4:title",
    "jp": "許されぬ罪",
-   "en": "",
+   "en": "Unforgivable Sin",
    "box": "quest_title"
   },
   {
    "id": "quest:4:client",
    "jp": "イングリッド",
-   "en": "",
+   "en": "Ingrid",
    "box": "quest_client"
   },
   {
@@ -123,13 +123,13 @@
   {
    "id": "quest:5:title",
    "jp": "続・許されぬ罪",
-   "en": "",
+   "en": "Unforgivable Sin 2",
    "box": "quest_title"
   },
   {
    "id": "quest:5:client",
    "jp": "アドラー",
-   "en": "",
+   "en": "Adler",
    "box": "quest_client"
   },
   {
@@ -147,13 +147,13 @@
   {
    "id": "quest:6:title",
    "jp": "門番",
-   "en": "",
+   "en": "The Gatekeeper",
    "box": "quest_title"
   },
   {
    "id": "quest:6:client",
    "jp": "ロゼッタ",
-   "en": "",
+   "en": "Rosetta",
    "box": "quest_client"
   },
   {
@@ -171,13 +171,13 @@
   {
    "id": "quest:7:title",
    "jp": "囚われの騎士",
-   "en": "",
+   "en": "The Captive Knight",
    "box": "quest_title"
   },
   {
    "id": "quest:7:client",
    "jp": "騎士団",
-   "en": "",
+   "en": "The Knights",
    "box": "quest_client"
   },
   {
@@ -195,13 +195,13 @@
   {
    "id": "quest:8:title",
    "jp": "騎士の使命",
-   "en": "",
+   "en": "A Knight's Duty",
    "box": "quest_title"
   },
   {
    "id": "quest:8:client",
    "jp": "チェルシー村",
-   "en": "",
+   "en": "Chelsea Village",
    "box": "quest_client"
   },
   {
@@ -219,13 +219,13 @@
   {
    "id": "quest:9:title",
    "jp": "秘密の修行",
-   "en": "",
+   "en": "Secret Training",
    "box": "quest_title"
   },
   {
    "id": "quest:9:client",
    "jp": "ロイ",
-   "en": "",
+   "en": "Roy",
    "box": "quest_client"
   },
   {
@@ -243,13 +243,13 @@
   {
    "id": "quest:10:title",
    "jp": "追跡作戦",
-   "en": "",
+   "en": "Operation Pursuit",
    "box": "quest_title"
   },
   {
    "id": "quest:10:client",
    "jp": "フィンチ",
-   "en": "",
+   "en": "Finch",
    "box": "quest_client"
   },
   {
@@ -267,13 +267,13 @@
   {
    "id": "quest:11:title",
    "jp": "届け物",
-   "en": "",
+   "en": "Special Delivery",
    "box": "quest_title"
   },
   {
    "id": "quest:11:client",
    "jp": "ロゼッタ",
-   "en": "",
+   "en": "Rosetta",
    "box": "quest_client"
   },
   {
@@ -291,13 +291,13 @@
   {
    "id": "quest:12:title",
    "jp": "盗賊の誇り",
-   "en": "",
+   "en": "A Thief's Pride",
    "box": "quest_title"
   },
   {
    "id": "quest:12:client",
    "jp": "アシュナ",
-   "en": "",
+   "en": "Ashna",
    "box": "quest_client"
   },
   {
@@ -315,13 +315,13 @@
   {
    "id": "quest:13:title",
    "jp": "盗賊団討伐！",
-   "en": "",
+   "en": "Rout the Bandits!",
    "box": "quest_title"
   },
   {
    "id": "quest:13:client",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "quest_client"
   },
   {
@@ -339,13 +339,13 @@
   {
    "id": "quest:14:title",
    "jp": "父と息子",
-   "en": "",
+   "en": "Father and Son",
    "box": "quest_title"
   },
   {
    "id": "quest:14:client",
    "jp": "クラーラ",
-   "en": "",
+   "en": "Clara",
    "box": "quest_client"
   },
   {
@@ -363,13 +363,13 @@
   {
    "id": "quest:15:title",
    "jp": "森の薬草",
-   "en": "",
+   "en": "Forest Herbs",
    "box": "quest_title"
   },
   {
    "id": "quest:15:client",
    "jp": "ソニア",
-   "en": "",
+   "en": "Sonia",
    "box": "quest_client"
   },
   {
@@ -387,13 +387,13 @@
   {
    "id": "quest:16:title",
    "jp": "怪しい実験",
-   "en": "",
+   "en": "Shady Experiment",
    "box": "quest_title"
   },
   {
    "id": "quest:16:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -411,13 +411,13 @@
   {
    "id": "quest:17:title",
    "jp": "森の薬草",
-   "en": "",
+   "en": "Forest Herbs",
    "box": "quest_title"
   },
   {
    "id": "quest:17:client",
    "jp": "ソニア",
-   "en": "",
+   "en": "Sonia",
    "box": "quest_client"
   },
   {
@@ -435,13 +435,13 @@
   {
    "id": "quest:18:title",
    "jp": "アジトの制圧",
-   "en": "",
+   "en": "Seize the Hideout",
    "box": "quest_title"
   },
   {
    "id": "quest:18:client",
    "jp": "ヘルマン",
-   "en": "",
+   "en": "Hermann",
    "box": "quest_client"
   },
   {
@@ -459,13 +459,13 @@
   {
    "id": "quest:19:title",
    "jp": "防衛線",
-   "en": "",
+   "en": "Line of Defense",
    "box": "quest_title"
   },
   {
    "id": "quest:19:client",
    "jp": "ジャンゴ",
-   "en": "",
+   "en": "Django",
    "box": "quest_client"
   },
   {
@@ -483,13 +483,13 @@
   {
    "id": "quest:20:title",
    "jp": "続・父と息子",
-   "en": "",
+   "en": "Father and Son 2",
    "box": "quest_title"
   },
   {
    "id": "quest:20:client",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "quest_client"
   },
   {
@@ -507,13 +507,13 @@
   {
    "id": "quest:21:title",
    "jp": "盗賊団からの護衛",
-   "en": "",
+   "en": "Escort Duty",
    "box": "quest_title"
   },
   {
    "id": "quest:21:client",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "quest_client"
   },
   {
@@ -531,13 +531,13 @@
   {
    "id": "quest:22:title",
    "jp": "盗賊団からの護衛",
-   "en": "",
+   "en": "Escort Duty",
    "box": "quest_title"
   },
   {
    "id": "quest:22:client",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "quest_client"
   },
   {
@@ -555,13 +555,13 @@
   {
    "id": "quest:23:title",
    "jp": "怪しい実験",
-   "en": "",
+   "en": "Shady Experiment",
    "box": "quest_title"
   },
   {
    "id": "quest:23:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -579,13 +579,13 @@
   {
    "id": "quest:24:title",
    "jp": "一目会いたくて…",
-   "en": "",
+   "en": "Just One Glimpse...",
    "box": "quest_title"
   },
   {
    "id": "quest:24:client",
    "jp": "ポポムタ",
-   "en": "",
+   "en": "Popomuta",
    "box": "quest_client"
   },
   {
@@ -603,13 +603,13 @@
   {
    "id": "quest:25:title",
    "jp": "続・父と息子",
-   "en": "",
+   "en": "Father and Son 2",
    "box": "quest_title"
   },
   {
    "id": "quest:25:client",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "quest_client"
   },
   {
@@ -627,13 +627,13 @@
   {
    "id": "quest:26:title",
    "jp": "盗賊団からの護衛",
-   "en": "",
+   "en": "Escort Duty",
    "box": "quest_title"
   },
   {
    "id": "quest:26:client",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "quest_client"
   },
   {
@@ -651,13 +651,13 @@
   {
    "id": "quest:27:title",
    "jp": "盗賊団からの護衛",
-   "en": "",
+   "en": "Escort Duty",
    "box": "quest_title"
   },
   {
    "id": "quest:27:client",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "quest_client"
   },
   {
@@ -675,13 +675,13 @@
   {
    "id": "quest:28:title",
    "jp": "盗賊奪還！",
-   "en": "",
+   "en": "Free the Bandit!",
    "box": "quest_title"
   },
   {
    "id": "quest:28:client",
    "jp": "カルディナ",
-   "en": "",
+   "en": "Cardina",
    "box": "quest_client"
   },
   {
@@ -699,13 +699,13 @@
   {
    "id": "quest:29:title",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "quest_title"
   },
   {
    "id": "quest:29:client",
    "jp": "カルディナ",
-   "en": "",
+   "en": "Cardina",
    "box": "quest_client"
   },
   {
@@ -723,13 +723,13 @@
   {
    "id": "quest:30:title",
    "jp": "ギルドの調査",
-   "en": "",
+   "en": "Guild Inquiry",
    "box": "quest_title"
   },
   {
    "id": "quest:30:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -747,13 +747,13 @@
   {
    "id": "quest:31:title",
    "jp": "一目会いたくて…",
-   "en": "",
+   "en": "Just One Glimpse...",
    "box": "quest_title"
   },
   {
    "id": "quest:31:client",
    "jp": "ポポムタ",
-   "en": "",
+   "en": "Popomuta",
    "box": "quest_client"
   },
   {
@@ -771,13 +771,13 @@
   {
    "id": "quest:32:title",
    "jp": "続・怪しい実験",
-   "en": "",
+   "en": "Shady Experiment 2",
    "box": "quest_title"
   },
   {
    "id": "quest:32:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -795,13 +795,13 @@
   {
    "id": "quest:33:title",
    "jp": "盗賊奪還！",
-   "en": "",
+   "en": "Free the Bandit!",
    "box": "quest_title"
   },
   {
    "id": "quest:33:client",
    "jp": "カルディナ",
-   "en": "",
+   "en": "Cardina",
    "box": "quest_client"
   },
   {
@@ -819,13 +819,13 @@
   {
    "id": "quest:34:title",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "quest_title"
   },
   {
    "id": "quest:34:client",
    "jp": "カルディナ",
-   "en": "",
+   "en": "Cardina",
    "box": "quest_client"
   },
   {
@@ -843,13 +843,13 @@
   {
    "id": "quest:35:title",
    "jp": "ギルドの調査",
-   "en": "",
+   "en": "Guild Inquiry",
    "box": "quest_title"
   },
   {
    "id": "quest:35:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -867,13 +867,13 @@
   {
    "id": "quest:36:title",
    "jp": "陸の海賊団",
-   "en": "",
+   "en": "Landlocked Pirates",
    "box": "quest_title"
   },
   {
    "id": "quest:36:client",
    "jp": "デッドラン",
-   "en": "",
+   "en": "Deadran",
    "box": "quest_client"
   },
   {
@@ -891,13 +891,13 @@
   {
    "id": "quest:37:title",
    "jp": "続・怪しい実験",
-   "en": "",
+   "en": "Shady Experiment 2",
    "box": "quest_title"
   },
   {
    "id": "quest:37:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -915,19 +915,19 @@
   {
    "id": "quest:38:title",
    "jp": "コロシアム1",
-   "en": "",
+   "en": "Colosseum 1",
    "box": "quest_title"
   },
   {
    "id": "quest:38:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:38:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -939,19 +939,19 @@
   {
    "id": "quest:39:title",
    "jp": "コロシアム2",
-   "en": "",
+   "en": "Colosseum 2",
    "box": "quest_title"
   },
   {
    "id": "quest:39:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:39:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -963,19 +963,19 @@
   {
    "id": "quest:40:title",
    "jp": "コロシアム3",
-   "en": "",
+   "en": "Colosseum 3",
    "box": "quest_title"
   },
   {
    "id": "quest:40:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:40:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -987,13 +987,13 @@
   {
    "id": "quest:41:title",
    "jp": "不死の魔剣士",
-   "en": "",
+   "en": "Undying Spellsword",
    "box": "quest_title"
   },
   {
    "id": "quest:41:client",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "quest_client"
   },
   {
@@ -1011,13 +1011,13 @@
   {
    "id": "quest:42:title",
    "jp": "盗賊団との決着！",
-   "en": "",
+   "en": "Bandit Showdown!",
    "box": "quest_title"
   },
   {
    "id": "quest:42:client",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "quest_client"
   },
   {
@@ -1035,13 +1035,13 @@
   {
    "id": "quest:43:title",
    "jp": "盗賊団との決着！",
-   "en": "",
+   "en": "Bandit Showdown!",
    "box": "quest_title"
   },
   {
    "id": "quest:43:client",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "quest_client"
   },
   {
@@ -1059,13 +1059,13 @@
   {
    "id": "quest:44:title",
    "jp": "乗り越えるべき壁",
-   "en": "",
+   "en": "A Wall to Overcome",
    "box": "quest_title"
   },
   {
    "id": "quest:44:client",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "quest_client"
   },
   {
@@ -1083,13 +1083,13 @@
   {
    "id": "quest:45:title",
    "jp": "研究成果",
-   "en": "",
+   "en": "Fruits of Research",
    "box": "quest_title"
   },
   {
    "id": "quest:45:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -1107,13 +1107,13 @@
   {
    "id": "quest:46:title",
    "jp": "巫女と魔剣士",
-   "en": "",
+   "en": "Her Spellsword",
    "box": "quest_title"
   },
   {
    "id": "quest:46:client",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "quest_client"
   },
   {
@@ -1131,19 +1131,19 @@
   {
    "id": "quest:47:title",
    "jp": "コロシアム1",
-   "en": "",
+   "en": "Colosseum 1",
    "box": "quest_title"
   },
   {
    "id": "quest:47:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:47:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1155,19 +1155,19 @@
   {
    "id": "quest:48:title",
    "jp": "コロシアム2",
-   "en": "",
+   "en": "Colosseum 2",
    "box": "quest_title"
   },
   {
    "id": "quest:48:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:48:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1179,19 +1179,19 @@
   {
    "id": "quest:49:title",
    "jp": "コロシアム3",
-   "en": "",
+   "en": "Colosseum 3",
    "box": "quest_title"
   },
   {
    "id": "quest:49:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:49:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1203,13 +1203,13 @@
   {
    "id": "quest:50:title",
    "jp": "続・ギルドの調査",
-   "en": "",
+   "en": "Guild Inquiry 2",
    "box": "quest_title"
   },
   {
    "id": "quest:50:client",
    "jp": "謎の男",
-   "en": "",
+   "en": "Mystery Man",
    "box": "quest_client"
   },
   {
@@ -1227,13 +1227,13 @@
   {
    "id": "quest:51:title",
    "jp": "決着",
-   "en": "",
+   "en": "The Reckoning",
    "box": "quest_title"
   },
   {
    "id": "quest:51:client",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "quest_client"
   },
   {
@@ -1251,13 +1251,13 @@
   {
    "id": "quest:52:title",
    "jp": "盗賊団との決着！",
-   "en": "",
+   "en": "Bandit Showdown!",
    "box": "quest_title"
   },
   {
    "id": "quest:52:client",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "quest_client"
   },
   {
@@ -1275,13 +1275,13 @@
   {
    "id": "quest:53:title",
    "jp": "盗賊団との決着！",
-   "en": "",
+   "en": "Bandit Showdown!",
    "box": "quest_title"
   },
   {
    "id": "quest:53:client",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "quest_client"
   },
   {
@@ -1299,13 +1299,13 @@
   {
    "id": "quest:54:title",
    "jp": "乗り越えるべき壁",
-   "en": "",
+   "en": "A Wall to Overcome",
    "box": "quest_title"
   },
   {
    "id": "quest:54:client",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "quest_client"
   },
   {
@@ -1323,19 +1323,19 @@
   {
    "id": "quest:55:title",
    "jp": "コロシアム1",
-   "en": "",
+   "en": "Colosseum 1",
    "box": "quest_title"
   },
   {
    "id": "quest:55:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:55:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1347,19 +1347,19 @@
   {
    "id": "quest:56:title",
    "jp": "コロシアム2",
-   "en": "",
+   "en": "Colosseum 2",
    "box": "quest_title"
   },
   {
    "id": "quest:56:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:56:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1371,19 +1371,19 @@
   {
    "id": "quest:57:title",
    "jp": "コロシアム3",
-   "en": "",
+   "en": "Colosseum 3",
    "box": "quest_title"
   },
   {
    "id": "quest:57:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:57:reward",
    "jp": "20000G[n]+難易度別賞品",
-   "en": "",
+   "en": "20000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1395,13 +1395,13 @@
   {
    "id": "quest:58:title",
    "jp": "巫女と魔剣士",
-   "en": "",
+   "en": "Her Spellsword",
    "box": "quest_title"
   },
   {
    "id": "quest:58:client",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "quest_client"
   },
   {
@@ -1419,13 +1419,13 @@
   {
    "id": "quest:59:title",
    "jp": "奪還作戦",
-   "en": "",
+   "en": "Recovery Mission",
    "box": "quest_title"
   },
   {
    "id": "quest:59:client",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "quest_client"
   },
   {
@@ -1443,13 +1443,13 @@
   {
    "id": "quest:60:title",
    "jp": "続・ギルドの調査",
-   "en": "",
+   "en": "Guild Inquiry 2",
    "box": "quest_title"
   },
   {
    "id": "quest:60:client",
    "jp": "謎の男",
-   "en": "",
+   "en": "Mystery Man",
    "box": "quest_client"
   },
   {
@@ -1467,13 +1467,13 @@
   {
    "id": "quest:61:title",
    "jp": "決着",
-   "en": "",
+   "en": "The Reckoning",
    "box": "quest_title"
   },
   {
    "id": "quest:61:client",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "quest_client"
   },
   {
@@ -1491,19 +1491,19 @@
   {
    "id": "quest:62:title",
    "jp": "エキシビジョン1",
-   "en": "",
+   "en": "Exhibition 1",
    "box": "quest_title"
   },
   {
    "id": "quest:62:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:62:reward",
    "jp": "50000G[n]+難易度別賞品",
-   "en": "",
+   "en": "50000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1515,19 +1515,19 @@
   {
    "id": "quest:63:title",
    "jp": "エキシビジョン2",
-   "en": "",
+   "en": "Exhibition 2",
    "box": "quest_title"
   },
   {
    "id": "quest:63:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:63:reward",
    "jp": "50000G[n]+難易度別賞品",
-   "en": "",
+   "en": "50000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1539,19 +1539,19 @@
   {
    "id": "quest:64:title",
    "jp": "エキシビジョン3",
-   "en": "",
+   "en": "Exhibition 3",
    "box": "quest_title"
   },
   {
    "id": "quest:64:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:64:reward",
    "jp": "50000G[n]+難易度別賞品",
-   "en": "",
+   "en": "50000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1563,19 +1563,19 @@
   {
    "id": "quest:65:title",
    "jp": "エクストラバトル",
-   "en": "",
+   "en": "Extra Battle",
    "box": "quest_title"
   },
   {
    "id": "quest:65:client",
    "jp": "商人ギルド",
-   "en": "",
+   "en": "Merchants' Guild",
    "box": "quest_client"
   },
   {
    "id": "quest:65:reward",
    "jp": "60000G[n]+難易度別賞品",
-   "en": "",
+   "en": "60000G[n]+ Difficulty Prize",
    "box": "quest_reward"
   },
   {
@@ -1587,13 +1587,13 @@
   {
    "id": "quest:66:title",
    "jp": "協力クエスト１",
-   "en": "",
+   "en": "Co-op Quest 1",
    "box": "quest_title"
   },
   {
    "id": "quest:66:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -1611,13 +1611,13 @@
   {
    "id": "quest:67:title",
    "jp": "協力クエスト２",
-   "en": "",
+   "en": "Co-op Quest 2",
    "box": "quest_title"
   },
   {
    "id": "quest:67:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -1635,13 +1635,13 @@
   {
    "id": "quest:68:title",
    "jp": "協力クエスト３",
-   "en": "",
+   "en": "Co-op Quest 3",
    "box": "quest_title"
   },
   {
    "id": "quest:68:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -1659,13 +1659,13 @@
   {
    "id": "quest:69:title",
    "jp": "協力クエスト４",
-   "en": "",
+   "en": "Co-op Quest 4",
    "box": "quest_title"
   },
   {
    "id": "quest:69:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {
@@ -1683,13 +1683,13 @@
   {
    "id": "quest:70:title",
    "jp": "協力クエスト５",
-   "en": "",
+   "en": "Co-op Quest 5",
    "box": "quest_title"
   },
   {
    "id": "quest:70:client",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "quest_client"
   },
   {

@@ -3,13 +3,13 @@
   {
    "id": "item:0:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "item_name"
   },
   {
    "id": "item:1:name",
    "jp": "キュアジェム",
-   "en": "",
+   "en": "Cure Gem",
    "box": "item_name"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "item:2:name",
    "jp": "キュアジェル",
-   "en": "",
+   "en": "Cure Gel",
    "box": "item_name"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "item:3:name",
    "jp": "ハイキュアジェム",
-   "en": "",
+   "en": "High Cure Gem",
    "box": "item_name"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "item:4:name",
    "jp": "ハイキュアジェル",
-   "en": "",
+   "en": "High Cure Gel",
    "box": "item_name"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "item:5:name",
    "jp": "フルキュア",
-   "en": "",
+   "en": "Full Cure",
    "box": "item_name"
   },
   {
@@ -69,19 +69,19 @@
   {
    "id": "item:6:name",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "item_name"
   },
   {
    "id": "item:7:name",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "item_name"
   },
   {
    "id": "item:8:name",
    "jp": "マジックアロマ",
-   "en": "",
+   "en": "Magic Aroma",
    "box": "item_name"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "item:9:name",
    "jp": "マジックジェル",
-   "en": "",
+   "en": "Magic Gel",
    "box": "item_name"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "item:10:name",
    "jp": "マジックアロマＺ",
-   "en": "",
+   "en": "Magic Aroma Z",
    "box": "item_name"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "item:11:name",
    "jp": "マジックジェルＺ",
-   "en": "",
+   "en": "Magic Gel Z",
    "box": "item_name"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "item:12:name",
    "jp": "フルマジック",
-   "en": "",
+   "en": "Full Magic",
    "box": "item_name"
   },
   {
@@ -141,19 +141,19 @@
   {
    "id": "item:13:name",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "item_name"
   },
   {
    "id": "item:14:name",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "item_name"
   },
   {
    "id": "item:15:name",
    "jp": "リフレッタ",
-   "en": "",
+   "en": "Refletta",
    "box": "item_name"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "item:16:name",
    "jp": "パラライキッス",
-   "en": "",
+   "en": "Paralykiss",
    "box": "item_name"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "item:17:name",
    "jp": "ゲバック",
-   "en": "",
+   "en": "Getback",
    "box": "item_name"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "item:18:name",
    "jp": "アイロナション",
-   "en": "",
+   "en": "Eyelonation",
    "box": "item_name"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "item:19:name",
    "jp": "クライナップル",
-   "en": "",
+   "en": "Cleanapple",
    "box": "item_name"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "item:20:name",
    "jp": "セイエス",
-   "en": "",
+   "en": "Seyes",
    "box": "item_name"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "item:21:name",
    "jp": "オルクレイラ",
-   "en": "",
+   "en": "Allcleira",
    "box": "item_name"
   },
   {
@@ -237,13 +237,13 @@
   {
    "id": "item:22:name",
    "jp": "欠番",
-   "en": "",
+   "en": "Unused",
    "box": "item_name"
   },
   {
    "id": "item:23:name",
    "jp": "マイト鉱石",
-   "en": "",
+   "en": "Mite Ore",
    "box": "item_name"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "item:24:name",
    "jp": "ヴァイプ",
-   "en": "",
+   "en": "Vaip",
    "box": "item_name"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "item:25:name",
    "jp": "パラムブ",
-   "en": "",
+   "en": "Paramb",
    "box": "item_name"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "item:26:name",
    "jp": "スファナ",
-   "en": "",
+   "en": "Sfana",
    "box": "item_name"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "item:27:name",
    "jp": "デフィス",
-   "en": "",
+   "en": "Defis",
    "box": "item_name"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "item:28:name",
    "jp": "シュルムナ",
-   "en": "",
+   "en": "Schrumna",
    "box": "item_name"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "item:29:name",
    "jp": "グイアット",
-   "en": "",
+   "en": "Guiat",
    "box": "item_name"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "item:30:name",
    "jp": "ストゥルナ",
-   "en": "",
+   "en": "Sturna",
    "box": "item_name"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "item:31:name",
    "jp": "デラティクス",
-   "en": "",
+   "en": "Deratix",
    "box": "item_name"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "item:32:name",
    "jp": "ホィル",
-   "en": "",
+   "en": "Hwyl",
    "box": "item_name"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "item:33:name",
    "jp": "ゴトゥラ",
-   "en": "",
+   "en": "Gotura",
    "box": "item_name"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "item:34:name",
    "jp": "ナティスの素",
-   "en": "",
+   "en": "Natis Seed",
    "box": "item_name"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "item:35:name",
    "jp": "プラーナルの素",
-   "en": "",
+   "en": "Pranal Seed",
    "box": "item_name"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "item:36:name",
    "jp": "オグストルの素",
-   "en": "",
+   "en": "Ogstor Seed",
    "box": "item_name"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "item:37:name",
    "jp": "イクストラの素",
-   "en": "",
+   "en": "Ixtra Seed",
    "box": "item_name"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "item:38:name",
    "jp": "クレイナルの素",
-   "en": "",
+   "en": "Kreinal Seed",
    "box": "item_name"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "item:39:name",
    "jp": "ブラーサルの素",
-   "en": "",
+   "en": "Brasal Seed",
    "box": "item_name"
   },
   {
@@ -447,7 +447,7 @@
   {
    "id": "item:40:name",
    "jp": "ハーティナの素",
-   "en": "",
+   "en": "Hartina Seed",
    "box": "item_name"
   },
   {
@@ -459,7 +459,7 @@
   {
    "id": "item:41:name",
    "jp": "木箱セット",
-   "en": "",
+   "en": "Crate Kit",
    "box": "item_name"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "item:42:name",
    "jp": "爆弾セット",
-   "en": "",
+   "en": "Bomb Kit",
    "box": "item_name"
   },
   {

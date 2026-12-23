@@ -3,112 +3,112 @@
   {
    "id": "scn004:1:5",
    "jp": "[n]新大陸、ヴァレスロア。",
-   "en": "",
+   "en": "[n]The new continent, Valesroa.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:6",
    "jp": "天然の要塞とでも呼ぶべき[n]絶壁に覆われた広大な大陸。",
-   "en": "",
+   "en": "A vast land ringed by sheer cliffs, like a[n]fortress built by nature itself.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:7",
    "jp": "[n]大陸が発見されて、早100年。",
-   "en": "",
+   "en": "[n]A hundred years have passed since[n]its discovery.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:8",
    "jp": "人々はこの大陸で見つかった[n]ある『もの』を求め、先を争うように[n]新大陸へと訪れた。",
-   "en": "",
+   "en": "People raced one another to the new[n]continent, all seeking a certain thing[n]that had been found there.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:9",
    "jp": "それは、まさしく神の遺物とでも[n]呼ぶべき不可思議な道具。",
-   "en": "",
+   "en": "Mysterious tools that could only be[n]called the relics of a god.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:10",
    "jp": "[n]　　　　　『アート』。",
-   "en": "",
+   "en": "[n]                             'Arts'.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:11",
    "jp": "『アート』と名付けられた道具は、[n]誰にでも扱え、魔法では説明の[n]つかない多くの奇跡を生み出した。",
-   "en": "",
+   "en": "Anyone could use these tools they[n]named 'Arts', and they worked countless[n]miracles that magic could not explain.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:12",
    "jp": "多くの人々がアートを求めて[n]大陸中を旅し、いくつもの伝説と[n]奇跡を生み出した。",
-   "en": "",
+   "en": "Many crossed the continent in search[n]of Arts, leaving legends and miracles[n]in their wake.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:13",
    "jp": "アートが生みだす莫大な富と、[n]冒険者が紡いだ物語が、さらに次の[n]冒険者を新大陸へと誘う",
-   "en": "",
+   "en": "The vast riches of the Arts and the[n]tales the adventurers spun drew ever[n]more adventurers to the new land.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:14",
    "jp": "絶壁に覆われた新大陸と[n]外の世界とを繋ぐ唯一の道。[n]海洋都市『ベルベラード』。",
-   "en": "",
+   "en": "One road alone joins the cliffbound[n]continent to the world outside: the port[n]city of 'Belberard'.",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:1:15",
    "jp": "そして、今日もまた[n]冒険に憬れを持つ若者が、[n]新大陸の地へと足を踏み入れた…",
-   "en": "",
+   "en": "And today, once again, a youth who[n]dreams of adventure has set foot on the[n]new continent...",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn004:2:13",
    "jp": "ふぅ～やっと着いた。",
-   "en": "",
+   "en": "Phew! Here at last.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:2:14",
    "jp": "さすがに一ヶ月以上も船の中にいると[n]揺れない地面がありがたく感じるよ。",
-   "en": "",
+   "en": "After more than a month on a ship, I'm[n]grateful for ground that doesn't sway.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:2:15",
    "jp": "ここが、ベルベラードか……[n]それにしてもすごい人の数。",
-   "en": "",
+   "en": "So this is Belberard... What a crowd!",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:2:16",
    "jp": "見える範囲だけでも、村より[n]人が多いんじゃないかな？",
-   "en": "",
+   "en": "I bet I can see more people from here[n]than live in my whole village.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:2:18",
    "jp": "これ、これ。[n]そこのお兄さん。[n]あんた、不思議な相を持っているね。",
-   "en": "",
+   "en": "You there, dearie. Yes, you, young man.[n]That's a curious face you've got.",
    "box": "msg",
    "speaker": "占い師"
   },
@@ -247,7 +247,7 @@
   {
    "id": "scn004:4:72",
    "jp": "剣や拳を使う、近距離[n]槍で相手を迎え撃つ、中距離[n]弓や魔法を使った、遠距離",
-   "en": "",
+   "en": "Swords or fists: Close range[n]Meeting foes with a spear: Middle range[n]Bows or magic: Long range",
    "box": "msg",
    "speaker": ""
   },

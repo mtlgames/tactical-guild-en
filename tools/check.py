@@ -4,6 +4,7 @@
     python -X utf8 tools/check.py --slow     # also the slow tests (full rebuilds)
 
 Runs pytest over tests/, one process per test file side by side, and tools/batches.py lint once the script exists."""
+import json
 import os
 import subprocess
 import sys
@@ -27,7 +28,9 @@ def main():
         jobs.append(["-m", "pytest", "-q", str(f)] + ([] if "--slow" in sys.argv else ["-m", "not slow"]))
     batches = ROOT / "tools" / "batches.py"
     if batches.exists() and (ROOT / "script").exists():
-        jobs.append([str(batches), "lint"])
+        phases = json.loads((ROOT / "docs" / "status.json").read_text(encoding="utf-8"))["phases"]
+        done = next(p["passes"] for p in phases if p["phase"] == 6)  # until all is translated: only what there is
+        jobs.append([str(batches), "lint" if done else "check"])
     with ThreadPoolExecutor(max(1, min(4, (os.cpu_count() or 2) // 2))) as pool:
         done = list(pool.map(run, jobs))
     bad = 0

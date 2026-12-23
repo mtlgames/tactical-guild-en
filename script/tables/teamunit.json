@@ -3,67 +3,67 @@
   {
    "id": "teamunit:0:name",
    "jp": "主人公チーム",
-   "en": "",
+   "en": "Hero's Team",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:1:name",
    "jp": "バランス",
-   "en": "",
+   "en": "Balanced",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:2:name",
    "jp": "アタッカー",
-   "en": "",
+   "en": "Attackers",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:3:name",
    "jp": "ディフェンス",
-   "en": "",
+   "en": "Defenders",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:4:name",
    "jp": "マジック",
-   "en": "",
+   "en": "Magic",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:5:name",
    "jp": "モンスターズ",
-   "en": "",
+   "en": "Monsters",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:6:name",
    "jp": "DLバランス",
-   "en": "",
+   "en": "DL Balanced",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:7:name",
    "jp": "DLアタック",
-   "en": "",
+   "en": "DL Attack",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:8:name",
    "jp": "DLガード",
-   "en": "",
+   "en": "DL Guard",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:9:name",
    "jp": "DLマジック",
-   "en": "",
+   "en": "DL Magic",
    "box": "teamunit_name"
   },
   {
    "id": "teamunit:10:name",
    "jp": "DLトリック",
-   "en": "",
+   "en": "DL Trick",
    "box": "teamunit_name"
   }
  ]

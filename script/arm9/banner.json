@@ -3,7 +3,7 @@
   {
    "id": "banner:0",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, Japanese"
@@ -11,7 +11,7 @@
   {
    "id": "banner:1",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, English"
@@ -19,7 +19,7 @@
   {
    "id": "banner:2",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, French"
@@ -27,7 +27,7 @@
   {
    "id": "banner:3",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, German"
@@ -35,7 +35,7 @@
   {
    "id": "banner:4",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, Italian"
@@ -43,7 +43,7 @@
   {
    "id": "banner:5",
    "jp": "タクティカルギルド[n]SUCCESS",
-   "en": "",
+   "en": "Tactical Guild[n]SUCCESS",
    "box": "banner",
    "enc": "utf-16-le",
    "notes": "DS menu title, Spanish"

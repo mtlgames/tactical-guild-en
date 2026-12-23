@@ -3,13 +3,13 @@
   {
    "id": "object:0:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "object_name"
   },
   {
    "id": "object:1:name",
    "jp": "宝箱",
-   "en": "",
+   "en": "Treasure Chest",
    "box": "object_name"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "object:2:name",
    "jp": "宝箱",
-   "en": "",
+   "en": "Treasure Chest",
    "box": "object_name"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "object:3:name",
    "jp": "樽",
-   "en": "",
+   "en": "Barrel",
    "box": "object_name"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "object:4:name",
    "jp": "木箱",
-   "en": "",
+   "en": "Crate",
    "box": "object_name"
   },
   {
@@ -57,13 +57,13 @@
   {
    "id": "object:5:name",
    "jp": "宝箱-予約",
-   "en": "",
+   "en": "Chest (Reserved)",
    "box": "object_name"
   },
   {
    "id": "object:6:name",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "box": "object_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "object:7:name",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "box": "object_name"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "object:8:name",
    "jp": "鉄格子",
-   "en": "",
+   "en": "Iron Bars",
    "box": "object_name"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "object:9:name",
    "jp": "樽",
-   "en": "",
+   "en": "Barrel",
    "box": "object_name"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "object:10:name",
    "jp": "木箱",
-   "en": "",
+   "en": "Crate",
    "box": "object_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "object:11:name",
    "jp": "オグストル",
-   "en": "",
+   "en": "Ogstor",
    "box": "object_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "object:12:name",
    "jp": "オグストル",
-   "en": "",
+   "en": "Ogstor",
    "box": "object_name"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "object:13:name",
    "jp": "オグストル",
-   "en": "",
+   "en": "Ogstor",
    "box": "object_name"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "object:14:name",
    "jp": "ハーティナ",
-   "en": "",
+   "en": "Hartina",
    "box": "object_name"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "object:15:name",
    "jp": "ハーティナ",
-   "en": "",
+   "en": "Hartina",
    "box": "object_name"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "object:16:name",
    "jp": "ハーティナ",
-   "en": "",
+   "en": "Hartina",
    "box": "object_name"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "object:17:name",
    "jp": "プラーナル",
-   "en": "",
+   "en": "Pranal",
    "box": "object_name"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "object:18:name",
    "jp": "プラーナル",
-   "en": "",
+   "en": "Pranal",
    "box": "object_name"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "object:19:name",
    "jp": "プラーナル",
-   "en": "",
+   "en": "Pranal",
    "box": "object_name"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "object:20:name",
    "jp": "ブラーサル",
-   "en": "",
+   "en": "Brasal",
    "box": "object_name"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "object:21:name",
    "jp": "ブラーサル",
-   "en": "",
+   "en": "Brasal",
    "box": "object_name"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "object:22:name",
    "jp": "ブラーサル",
-   "en": "",
+   "en": "Brasal",
    "box": "object_name"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "object:23:name",
    "jp": "クレイナル",
-   "en": "",
+   "en": "Kreinal",
    "box": "object_name"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "object:24:name",
    "jp": "クレイナル",
-   "en": "",
+   "en": "Kreinal",
    "box": "object_name"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "object:25:name",
    "jp": "クレイナル",
-   "en": "",
+   "en": "Kreinal",
    "box": "object_name"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "object:26:name",
    "jp": "コラスナ",
-   "en": "",
+   "en": "Korasna",
    "box": "object_name"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "object:27:name",
    "jp": "コラスナ",
-   "en": "",
+   "en": "Korasna",
    "box": "object_name"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "object:28:name",
    "jp": "召喚機",
-   "en": "",
+   "en": "Summoner",
    "box": "object_name"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "object:29:name",
    "jp": "イクストラ",
-   "en": "",
+   "en": "Ixtra",
    "box": "object_name"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "object:30:name",
    "jp": "イクストラ",
-   "en": "",
+   "en": "Ixtra",
    "box": "object_name"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "object:31:name",
    "jp": "イクストラ",
-   "en": "",
+   "en": "Ixtra",
    "box": "object_name"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "object:32:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "object:33:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "object:34:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "object:35:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "object:36:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "object:37:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -447,7 +447,7 @@
   {
    "id": "object:38:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -459,7 +459,7 @@
   {
    "id": "object:39:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "object:40:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -483,7 +483,7 @@
   {
    "id": "object:41:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -495,7 +495,7 @@
   {
    "id": "object:42:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "object:43:name",
    "jp": "クロスボウ",
-   "en": "",
+   "en": "Crossbow",
    "box": "object_name"
   },
   {
@@ -519,7 +519,7 @@
   {
    "id": "object:44:name",
    "jp": "樽？",
-   "en": "",
+   "en": "Barrel?",
    "box": "object_name"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "object:45:name",
    "jp": "木箱？",
-   "en": "",
+   "en": "Crate?",
    "box": "object_name"
   },
   {
@@ -543,7 +543,7 @@
   {
    "id": "object:46:name",
    "jp": "木箱？",
-   "en": "",
+   "en": "Crate?",
    "box": "object_name"
   },
   {
@@ -555,7 +555,7 @@
   {
    "id": "object:47:name",
    "jp": "スイッチ",
-   "en": "",
+   "en": "Switch",
    "box": "object_name"
   },
   {
@@ -567,7 +567,7 @@
   {
    "id": "object:48:name",
    "jp": "スイッチ",
-   "en": "",
+   "en": "Switch",
    "box": "object_name"
   },
   {
@@ -579,7 +579,7 @@
   {
    "id": "object:49:name",
    "jp": "レバー",
-   "en": "",
+   "en": "Lever",
    "box": "object_name"
   },
   {
@@ -591,7 +591,7 @@
   {
    "id": "object:50:name",
    "jp": "レバー",
-   "en": "",
+   "en": "Lever",
    "box": "object_name"
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "object:51:name",
    "jp": "フラッグ",
-   "en": "",
+   "en": "Flag",
    "box": "object_name"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "object:52:name",
    "jp": "ナティス",
-   "en": "",
+   "en": "Natis",
    "box": "object_name"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "object:53:name",
    "jp": "封印器",
-   "en": "",
+   "en": "Sealing Device",
    "box": "object_name"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "object:54:name",
    "jp": "謎の宝石",
-   "en": "",
+   "en": "Mystery Gem",
    "box": "object_name"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "object:55:name",
    "jp": "料理",
-   "en": "",
+   "en": "Dish",
    "box": "object_name"
   },
   {
@@ -663,7 +663,7 @@
   {
    "id": "object:56:name",
    "jp": "謎の装置",
-   "en": "",
+   "en": "Mystery Device",
    "box": "object_name"
   },
   {
@@ -675,7 +675,7 @@
   {
    "id": "object:57:name",
    "jp": "通行止め",
-   "en": "",
+   "en": "Roadblock",
    "box": "object_name"
   },
   {
@@ -687,7 +687,7 @@
   {
    "id": "object:58:name",
    "jp": "セテク",
-   "en": "",
+   "en": "Setek",
    "box": "object_name"
   },
   {
@@ -699,7 +699,7 @@
   {
    "id": "object:59:name",
    "jp": "花",
-   "en": "",
+   "en": "Flower",
    "box": "object_name"
   },
   {

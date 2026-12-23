@@ -3,7 +3,7 @@
   {
    "id": "pos000:name",
    "jp": "ベルベラード",
-   "en": "",
+   "en": "Belberard",
    "box": "pos_name"
   },
   {
@@ -15,7 +15,7 @@
   {
    "id": "pos001:name",
    "jp": "アルンヘレム",
-   "en": "",
+   "en": "Arnhelem",
    "box": "pos_name"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "pos002:name",
    "jp": "バドレーネ",
-   "en": "",
+   "en": "Badrene",
    "box": "pos_name"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "pos003:name",
    "jp": "ヴァイス",
-   "en": "",
+   "en": "Weiss",
    "box": "pos_name"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "pos004:name",
    "jp": "フィズレット村",
-   "en": "",
+   "en": "Fizlet Village",
    "box": "pos_name"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "pos005:name",
    "jp": "森の中の屋敷",
-   "en": "",
+   "en": "Mansion in the Woods",
    "box": "pos_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "pos006:name",
    "jp": "チェルシー村",
-   "en": "",
+   "en": "Chelsea Village",
    "box": "pos_name"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "pos007:name",
    "jp": "郊外の屋敷",
-   "en": "",
+   "en": "Suburban Mansion",
    "box": "pos_name"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "pos008:name",
    "jp": "カルネア遺跡",
-   "en": "",
+   "en": "Carnea Ruins",
    "box": "pos_name"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "pos009:name",
    "jp": "ラッセル遺跡",
-   "en": "",
+   "en": "Russell Ruins",
    "box": "pos_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "pos010:name",
    "jp": "レクガレイド遺跡",
-   "en": "",
+   "en": "Rekgareid Ruins",
    "box": "pos_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "pos011:name",
    "jp": "カーネバンク遺跡",
-   "en": "",
+   "en": "Carnebank Ruins",
    "box": "pos_name"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "pos012:name",
    "jp": "ラーネバイト遺跡",
-   "en": "",
+   "en": "Larnebite Ruins",
    "box": "pos_name"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "pos013:name",
    "jp": "セウス平原",
-   "en": "",
+   "en": "Seus Plains",
    "box": "pos_name"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "pos014:name",
    "jp": "クシナ森林",
-   "en": "",
+   "en": "Kushina Forest",
    "box": "pos_name"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "pos015:name",
    "jp": "クラウン平原",
-   "en": "",
+   "en": "Crown Plains",
    "box": "pos_name"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "pos016:name",
    "jp": "ツィエラ森林",
-   "en": "",
+   "en": "Ziera Forest",
    "box": "pos_name"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "pos017:name",
    "jp": "アース平原",
-   "en": "",
+   "en": "Earth Plains",
    "box": "pos_name"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "pos018:name",
    "jp": "コアトル森林",
-   "en": "",
+   "en": "Coatl Forest",
    "box": "pos_name"
   },
   {

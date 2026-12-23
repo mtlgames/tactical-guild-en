@@ -3,7 +3,7 @@
   {
    "id": "arm9:020B9010",
    "jp": "セーブデータなし",
-   "en": "",
+   "en": "No Save Data",
    "box": "save_title",
    "ptrs": [
     "02083C68"
@@ -12,7 +12,7 @@
   {
    "id": "arm9:020B9024",
    "jp": "中断データ",
-   "en": "",
+   "en": "Suspended Game",
    "box": "save_title",
    "ptrs": [
     "02083C6C"
@@ -21,7 +21,7 @@
   {
    "id": "arm9:020B9030",
    "jp": "クリアデータ",
-   "en": "",
+   "en": "Cleared Game",
    "box": "save_title",
    "ptrs": [
     "02083C70"
@@ -30,7 +30,7 @@
   {
    "id": "arm9:020B9040",
    "jp": "セーブデータなし",
-   "en": "",
+   "en": "No Save Data",
    "box": "save_title",
    "ptrs": [
     "020845A4"
@@ -39,7 +39,7 @@
   {
    "id": "arm9:020B9054",
    "jp": "中断データ",
-   "en": "",
+   "en": "Suspended Game",
    "box": "save_title",
    "ptrs": [
     "020845AC"
@@ -48,7 +48,7 @@
   {
    "id": "arm9:020B9060",
    "jp": "クリアデータ",
-   "en": "",
+   "en": "Cleared Game",
    "box": "save_title",
    "ptrs": [
     "020845B0"
@@ -57,7 +57,7 @@
   {
    "id": "arm9:020B9088",
    "jp": "クエストクリア数",
-   "en": "",
+   "en": "Quests Cleared",
    "box": "save_label",
    "ptrs": [
     "020845BC"
@@ -66,7 +66,7 @@
   {
    "id": "arm9:020B909C",
    "jp": "ユニット数",
-   "en": "",
+   "en": "Units",
    "box": "save_label",
    "ptrs": [
     "020845C0"
@@ -75,7 +75,7 @@
   {
    "id": "arm9:020B90A8",
    "jp": "所持金",
-   "en": "",
+   "en": "Money",
    "box": "save_label",
    "ptrs": [
     "020845C4"
@@ -84,7 +84,7 @@
   {
    "id": "arm9:020B90B0",
    "jp": "セーブするデータを選んで下さい",
-   "en": "",
+   "en": "Choose a file to save to.",
    "box": "save_prompt",
    "ptrs": [
     "020845C8"
@@ -93,7 +93,7 @@
   {
    "id": "arm9:020B90D0",
    "jp": "ロードするデータを選んで下さい",
-   "en": "",
+   "en": "Choose a file to load.",
    "box": "save_prompt",
    "ptrs": [
     "020845CC"
@@ -102,7 +102,7 @@
   {
    "id": "arm9:020B9120",
    "jp": "クエストクリア数",
-   "en": "",
+   "en": "Quests Cleared",
    "box": "save_label",
    "ptrs": [
     "020845E0"
@@ -111,7 +111,7 @@
   {
    "id": "arm9:020B9134",
    "jp": "ユニット数",
-   "en": "",
+   "en": "Units",
    "box": "save_label",
    "ptrs": [
     "020845E4"
@@ -120,7 +120,7 @@
   {
    "id": "arm9:020B9140",
    "jp": "所持金",
-   "en": "",
+   "en": "Money",
    "box": "save_label",
    "ptrs": [
     "020845E8"
@@ -129,7 +129,7 @@
   {
    "id": "arm9:020B9148",
    "jp": "セーブするデータを選んで下さい",
-   "en": "",
+   "en": "Choose a file to save to.",
    "box": "save_prompt",
    "ptrs": [
     "020845EC"
@@ -138,7 +138,7 @@
   {
    "id": "arm9:020B9168",
    "jp": "ロードするデータを選んで下さい",
-   "en": "",
+   "en": "Choose a file to load.",
    "box": "save_prompt",
    "ptrs": [
     "020845F0"
@@ -147,7 +147,7 @@
   {
    "id": "arm9:020B91DC",
    "jp": "セーブ中",
-   "en": "",
+   "en": "Saving...",
    "box": "save_notice",
    "ptrs": [
     "02085188"
@@ -156,7 +156,7 @@
   {
    "id": "arm9:020B91E8",
    "jp": "セーブ中",
-   "en": "",
+   "en": "Saving...",
    "box": "save_notice",
    "ptrs": [
     "0208518C"
@@ -165,7 +165,7 @@
   {
    "id": "arm9:020C7250",
    "jp": "セーブデータを初期化しています",
-   "en": "",
+   "en": "Initializing save data...",
    "box": "save_notice",
    "ptrs": [
     "020990BC"

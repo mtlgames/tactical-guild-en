@@ -3,13 +3,13 @@
   {
    "id": "skill:0:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "skill_name"
   },
   {
    "id": "skill:1:name",
    "jp": "ダブルエッジ",
-   "en": "",
+   "en": "Double Edge",
    "box": "skill_name"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "skill:2:name",
    "jp": "スナイプエッジ",
-   "en": "",
+   "en": "Snipe Edge",
    "box": "skill_name"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "skill:3:name",
    "jp": "ソニックエッジ",
-   "en": "",
+   "en": "Sonic Edge",
    "box": "skill_name"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "skill:4:name",
    "jp": "トリックエッジ",
-   "en": "",
+   "en": "Trick Edge",
    "box": "skill_name"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "skill:5:name",
    "jp": "バックスタブ",
-   "en": "",
+   "en": "Backstab",
    "box": "skill_name"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "skill:6:name",
    "jp": "トリプルソニック",
-   "en": "",
+   "en": "Triple Sonic",
    "box": "skill_name"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "skill:7:name",
    "jp": "ドラゴンエッジ",
-   "en": "",
+   "en": "Dragon Edge",
    "box": "skill_name"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "skill:8:name",
    "jp": "サンダーエッジ",
-   "en": "",
+   "en": "Thunder Edge",
    "box": "skill_name"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "skill:9:name",
    "jp": "エターナルエッジ",
-   "en": "",
+   "en": "Eternal Edge",
    "box": "skill_name"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "skill:10:name",
    "jp": "チャージスピア",
-   "en": "",
+   "en": "Charge Spear",
    "box": "skill_name"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "skill:11:name",
    "jp": "サンダースピア",
-   "en": "",
+   "en": "Thunder Spear",
    "box": "skill_name"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "skill:12:name",
    "jp": "スウィング",
-   "en": "",
+   "en": "Swing",
    "box": "skill_name"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "skill:13:name",
    "jp": "コンボスウィング",
-   "en": "",
+   "en": "Combo Swing",
    "box": "skill_name"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "skill:14:name",
    "jp": "フレイムスピア",
-   "en": "",
+   "en": "Flame Spear",
    "box": "skill_name"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "skill:15:name",
    "jp": "ドレインスピア",
-   "en": "",
+   "en": "Drain Spear",
    "box": "skill_name"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "skill:16:name",
    "jp": "ビームスピア",
-   "en": "",
+   "en": "Beam Spear",
    "box": "skill_name"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "skill:17:name",
    "jp": "ドリルスピア",
-   "en": "",
+   "en": "Drill Spear",
    "box": "skill_name"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "skill:18:name",
    "jp": "ギガントスピア",
-   "en": "",
+   "en": "Gigant Spear",
    "box": "skill_name"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "skill:19:name",
    "jp": "シャドウショット",
-   "en": "",
+   "en": "Shadow Shot",
    "box": "skill_name"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "skill:20:name",
    "jp": "ゼロショット",
-   "en": "",
+   "en": "Zero Shot",
    "box": "skill_name"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "skill:21:name",
    "jp": "フレイムショット",
-   "en": "",
+   "en": "Flame Shot",
    "box": "skill_name"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "skill:22:name",
    "jp": "アイスショット",
-   "en": "",
+   "en": "Ice Shot",
    "box": "skill_name"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "skill:23:name",
    "jp": "スラッグショット",
-   "en": "",
+   "en": "Slug Shot",
    "box": "skill_name"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "skill:24:name",
    "jp": "ヘッドショット",
-   "en": "",
+   "en": "Head Shot",
    "box": "skill_name"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "skill:25:name",
    "jp": "バックショット",
-   "en": "",
+   "en": "Buckshot",
    "box": "skill_name"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "skill:26:name",
    "jp": "レインショット",
-   "en": "",
+   "en": "Rain Shot",
    "box": "skill_name"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "skill:27:name",
    "jp": "ダークショット",
-   "en": "",
+   "en": "Dark Shot",
    "box": "skill_name"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "skill:28:name",
    "jp": "ヒットビート",
-   "en": "",
+   "en": "Hit Beat",
    "box": "skill_name"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "skill:29:name",
    "jp": "ボーンビート",
-   "en": "",
+   "en": "Bone Beat",
    "box": "skill_name"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "skill:30:name",
    "jp": "アースビート",
-   "en": "",
+   "en": "Earth Beat",
    "box": "skill_name"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "skill:31:name",
    "jp": "カーズビート",
-   "en": "",
+   "en": "Curse Beat",
    "box": "skill_name"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "skill:32:name",
    "jp": "ワープビート",
-   "en": "",
+   "en": "Warp Beat",
    "box": "skill_name"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "skill:33:name",
    "jp": "ハンマービート",
-   "en": "",
+   "en": "Hammer Beat",
    "box": "skill_name"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "skill:34:name",
    "jp": "フロストビート",
-   "en": "",
+   "en": "Frost Beat",
    "box": "skill_name"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "skill:35:name",
    "jp": "ショックビート",
-   "en": "",
+   "en": "Shock Beat",
    "box": "skill_name"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "skill:36:name",
    "jp": "ソウルビート",
-   "en": "",
+   "en": "Soul Beat",
    "box": "skill_name"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "skill:37:name",
    "jp": "ツインブロー",
-   "en": "",
+   "en": "Twin Blow",
    "box": "skill_name"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "skill:38:name",
    "jp": "スティールブロー",
-   "en": "",
+   "en": "Steel Blow",
    "box": "skill_name"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "skill:39:name",
    "jp": "アイシクルブロー",
-   "en": "",
+   "en": "Icicle Blow",
    "box": "skill_name"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "skill:40:name",
    "jp": "ムーンキック",
-   "en": "",
+   "en": "Moon Kick",
    "box": "skill_name"
   },
   {
@@ -489,7 +489,7 @@
   {
    "id": "skill:41:name",
    "jp": "インパクトブロー",
-   "en": "",
+   "en": "Impact Blow",
    "box": "skill_name"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "skill:42:name",
    "jp": "バーニングブロー",
-   "en": "",
+   "en": "Burning Blow",
    "box": "skill_name"
   },
   {
@@ -513,7 +513,7 @@
   {
    "id": "skill:43:name",
    "jp": "マウンテンブロー",
-   "en": "",
+   "en": "Mountain Blow",
    "box": "skill_name"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "skill:44:name",
    "jp": "エアリアルブロー",
-   "en": "",
+   "en": "Aerial Blow",
    "box": "skill_name"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "skill:45:name",
    "jp": "ファイナルブロー",
-   "en": "",
+   "en": "Final Blow",
    "box": "skill_name"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "skill:46:name",
    "jp": "ボムフレア",
-   "en": "",
+   "en": "Bomb Flare",
    "box": "skill_name"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "skill:47:name",
    "jp": "フレイムウォール",
-   "en": "",
+   "en": "Flame Wall",
    "box": "skill_name"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "skill:48:name",
    "jp": "フレイムロード",
-   "en": "",
+   "en": "Flame Road",
    "box": "skill_name"
   },
   {
@@ -585,7 +585,7 @@
   {
    "id": "skill:49:name",
    "jp": "フレイムブラスト",
-   "en": "",
+   "en": "Flame Blast",
    "box": "skill_name"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "skill:50:name",
    "jp": "ブレイブアップ",
-   "en": "",
+   "en": "Brave Up",
    "box": "skill_name"
   },
   {
@@ -609,7 +609,7 @@
   {
    "id": "skill:51:name",
    "jp": "ブレイブダウン",
-   "en": "",
+   "en": "Brave Down",
    "box": "skill_name"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "skill:52:name",
    "jp": "アイスニードル",
-   "en": "",
+   "en": "Ice Needle",
    "box": "skill_name"
   },
   {
@@ -633,7 +633,7 @@
   {
    "id": "skill:53:name",
    "jp": "アイスコフィン",
-   "en": "",
+   "en": "Ice Coffin",
    "box": "skill_name"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "skill:54:name",
    "jp": "ウォーターソー",
-   "en": "",
+   "en": "Water Saw",
    "box": "skill_name"
   },
   {
@@ -657,7 +657,7 @@
   {
    "id": "skill:55:name",
    "jp": "ブリザード",
-   "en": "",
+   "en": "Blizzard",
    "box": "skill_name"
   },
   {
@@ -669,7 +669,7 @@
   {
    "id": "skill:56:name",
    "jp": "スマートアップ",
-   "en": "",
+   "en": "Smart Up",
    "box": "skill_name"
   },
   {
@@ -681,7 +681,7 @@
   {
    "id": "skill:57:name",
    "jp": "スマートダウン",
-   "en": "",
+   "en": "Smart Down",
    "box": "skill_name"
   },
   {
@@ -693,7 +693,7 @@
   {
    "id": "skill:58:name",
    "jp": "エアーカッター",
-   "en": "",
+   "en": "Air Cutter",
    "box": "skill_name"
   },
   {
@@ -705,7 +705,7 @@
   {
    "id": "skill:59:name",
    "jp": "サンダーフレア",
-   "en": "",
+   "en": "Thunder Flare",
    "box": "skill_name"
   },
   {
@@ -717,7 +717,7 @@
   {
    "id": "skill:60:name",
    "jp": "サイクロン",
-   "en": "",
+   "en": "Cyclone",
    "box": "skill_name"
   },
   {
@@ -729,7 +729,7 @@
   {
    "id": "skill:61:name",
    "jp": "トルネードダンス",
-   "en": "",
+   "en": "Tornado Dance",
    "box": "skill_name"
   },
   {
@@ -741,7 +741,7 @@
   {
    "id": "skill:62:name",
    "jp": "ムーブアップ",
-   "en": "",
+   "en": "Move Up",
    "box": "skill_name"
   },
   {
@@ -753,7 +753,7 @@
   {
    "id": "skill:63:name",
    "jp": "ムーブダウン",
-   "en": "",
+   "en": "Move Down",
    "box": "skill_name"
   },
   {
@@ -765,7 +765,7 @@
   {
    "id": "skill:64:name",
    "jp": "フォルロック",
-   "en": "",
+   "en": "Fall Rock",
    "box": "skill_name"
   },
   {
@@ -777,7 +777,7 @@
   {
    "id": "skill:65:name",
    "jp": "ストーンウォール",
-   "en": "",
+   "en": "Stone Wall",
    "box": "skill_name"
   },
   {
@@ -789,7 +789,7 @@
   {
    "id": "skill:66:name",
    "jp": "アースブレイク",
-   "en": "",
+   "en": "Earth Break",
    "box": "skill_name"
   },
   {
@@ -801,7 +801,7 @@
   {
    "id": "skill:67:name",
    "jp": "メテオレイン",
-   "en": "",
+   "en": "Meteor Rain",
    "box": "skill_name"
   },
   {
@@ -813,7 +813,7 @@
   {
    "id": "skill:68:name",
    "jp": "ガードアップ",
-   "en": "",
+   "en": "Guard Up",
    "box": "skill_name"
   },
   {
@@ -825,7 +825,7 @@
   {
    "id": "skill:69:name",
    "jp": "ガードダウン",
-   "en": "",
+   "en": "Guard Down",
    "box": "skill_name"
   },
   {
@@ -837,7 +837,7 @@
   {
    "id": "skill:70:name",
    "jp": "ブラックホール",
-   "en": "",
+   "en": "Black Hole",
    "box": "skill_name"
   },
   {
@@ -849,7 +849,7 @@
   {
    "id": "skill:71:name",
    "jp": "ジャスティス",
-   "en": "",
+   "en": "Justice",
    "box": "skill_name"
   },
   {
@@ -861,7 +861,7 @@
   {
    "id": "skill:72:name",
    "jp": "ヒール",
-   "en": "",
+   "en": "Heal",
    "box": "skill_name"
   },
   {
@@ -873,7 +873,7 @@
   {
    "id": "skill:73:name",
    "jp": "ヒールプラス",
-   "en": "",
+   "en": "Heal Plus",
    "box": "skill_name"
   },
   {
@@ -885,7 +885,7 @@
   {
    "id": "skill:74:name",
    "jp": "フルヒール",
-   "en": "",
+   "en": "Full Heal",
    "box": "skill_name"
   },
   {
@@ -897,7 +897,7 @@
   {
    "id": "skill:75:name",
    "jp": "リフレッシュ",
-   "en": "",
+   "en": "Refresh",
    "box": "skill_name"
   },
   {
@@ -909,7 +909,7 @@
   {
    "id": "skill:76:name",
    "jp": "サーチ",
-   "en": "",
+   "en": "Search",
    "box": "skill_name"
   },
   {
@@ -921,7 +921,7 @@
   {
    "id": "skill:77:name",
    "jp": "ハウリングボイス",
-   "en": "",
+   "en": "Howling Voice",
    "box": "skill_name"
   },
   {
@@ -933,7 +933,7 @@
   {
    "id": "skill:78:name",
    "jp": "ハウリングボム",
-   "en": "",
+   "en": "Howling Bomb",
    "box": "skill_name"
   },
   {
@@ -945,7 +945,7 @@
   {
    "id": "skill:79:name",
    "jp": "ハウリングノイズ",
-   "en": "",
+   "en": "Howling Noise",
    "box": "skill_name"
   },
   {
@@ -957,13 +957,13 @@
   {
    "id": "skill:80:name",
    "jp": "魔物１技",
-   "en": "",
+   "en": "Monster 1 Skill",
    "box": "skill_name"
   },
   {
    "id": "skill:81:name",
    "jp": "フェザーブレッド",
-   "en": "",
+   "en": "Feather Bullet",
    "box": "skill_name"
   },
   {
@@ -975,7 +975,7 @@
   {
    "id": "skill:82:name",
    "jp": "レッドフェザー",
-   "en": "",
+   "en": "Red Feather",
    "box": "skill_name"
   },
   {
@@ -987,7 +987,7 @@
   {
    "id": "skill:83:name",
    "jp": "ホワイトフェザー",
-   "en": "",
+   "en": "White Feather",
    "box": "skill_name"
   },
   {
@@ -999,13 +999,13 @@
   {
    "id": "skill:84:name",
    "jp": "魔物２技",
-   "en": "",
+   "en": "Monster 2 Skill",
    "box": "skill_name"
   },
   {
    "id": "skill:85:name",
    "jp": "ブレイクパンチ",
-   "en": "",
+   "en": "Break Punch",
    "box": "skill_name"
   },
   {
@@ -1017,7 +1017,7 @@
   {
    "id": "skill:86:name",
    "jp": "グレイトパンチ",
-   "en": "",
+   "en": "Great Punch",
    "box": "skill_name"
   },
   {
@@ -1029,7 +1029,7 @@
   {
    "id": "skill:87:name",
    "jp": "マキシマムパンチ",
-   "en": "",
+   "en": "Maximum Punch",
    "box": "skill_name"
   },
   {
@@ -1041,7 +1041,7 @@
   {
    "id": "skill:88:name",
    "jp": "神魔封滅",
-   "en": "",
+   "en": "Godfiend Sealing",
    "box": "skill_name"
   },
   {
@@ -1053,7 +1053,7 @@
   {
    "id": "skill:89:name",
    "jp": "魂魄昇華",
-   "en": "",
+   "en": "Soul Sublimation",
    "box": "skill_name"
   },
   {
@@ -1065,7 +1065,7 @@
   {
    "id": "skill:90:name",
    "jp": "覇王降臨",
-   "en": "",
+   "en": "Overlord Descends",
    "box": "skill_name"
   },
   {
@@ -1077,13 +1077,13 @@
   {
    "id": "skill:91:name",
    "jp": "BOSS１技",
-   "en": "",
+   "en": "Boss 1 Skill",
    "box": "skill_name"
   },
   {
    "id": "skill:92:name",
    "jp": "スクリーム",
-   "en": "",
+   "en": "Scream",
    "box": "skill_name"
   },
   {
@@ -1095,7 +1095,7 @@
   {
    "id": "skill:93:name",
    "jp": "ハイスクリーム",
-   "en": "",
+   "en": "High Scream",
    "box": "skill_name"
   },
   {
@@ -1107,7 +1107,7 @@
   {
    "id": "skill:94:name",
    "jp": "デススクリーム",
-   "en": "",
+   "en": "Death Scream",
    "box": "skill_name"
   },
   {
@@ -1119,13 +1119,13 @@
   {
    "id": "skill:95:name",
    "jp": "BOSS2技",
-   "en": "",
+   "en": "Boss 2 Skill",
    "box": "skill_name"
   },
   {
    "id": "skill:96:name",
    "jp": "丸呑み",
-   "en": "",
+   "en": "Swallow Whole",
    "box": "skill_name"
   },
   {
@@ -1137,7 +1137,7 @@
   {
    "id": "skill:97:name",
    "jp": "全呑み",
-   "en": "",
+   "en": "Swallow All",
    "box": "skill_name"
   },
   {
@@ -1149,7 +1149,7 @@
   {
    "id": "skill:98:name",
    "jp": "一気呑み",
-   "en": "",
+   "en": "Single Gulp",
    "box": "skill_name"
   },
   {
@@ -1161,7 +1161,7 @@
   {
    "id": "skill:99:name",
    "jp": "BOSS3技",
-   "en": "",
+   "en": "Boss 3 Skill",
    "box": "skill_name"
   }
  ]

@@ -3,7 +3,7 @@
   {
    "id": "protector:0:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "protector_name"
   },
   {
@@ -15,7 +15,7 @@
   {
    "id": "protector:1:name",
    "jp": "闘士の魂",
-   "en": "",
+   "en": "Fighter's Soul",
    "box": "protector_name"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "protector:2:name",
    "jp": "ワイルドヘア",
-   "en": "",
+   "en": "Wild Hair",
    "box": "protector_name"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "protector:3:name",
    "jp": "狐面",
-   "en": "",
+   "en": "Fox Mask",
    "box": "protector_name"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "protector:4:name",
    "jp": "スタンダートヘア",
-   "en": "",
+   "en": "Standard Hair",
    "box": "protector_name"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "protector:5:name",
    "jp": "ハンターハット",
-   "en": "",
+   "en": "Hunter Hat",
    "box": "protector_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "protector:6:name",
    "jp": "プレートヘルム",
-   "en": "",
+   "en": "Plate Helm",
    "box": "protector_name"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "protector:7:name",
    "jp": "ビレタ",
-   "en": "",
+   "en": "Biretta",
    "box": "protector_name"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "protector:8:name",
    "jp": "ボーンヘルム",
-   "en": "",
+   "en": "Bone Helm",
    "box": "protector_name"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "protector:9:name",
    "jp": "ビアード",
-   "en": "",
+   "en": "Beard",
    "box": "protector_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "protector:10:name",
    "jp": "ウルフキャップ",
-   "en": "",
+   "en": "Wolf Cap",
    "box": "protector_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "protector:11:name",
    "jp": "ウィッチハット",
-   "en": "",
+   "en": "Witch Hat",
    "box": "protector_name"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "protector:12:name",
    "jp": "ラフヘア",
-   "en": "",
+   "en": "Rough Hair",
    "box": "protector_name"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "protector:13:name",
    "jp": "ダークネスマスク",
-   "en": "",
+   "en": "Darkness Mask",
    "box": "protector_name"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "protector:14:name",
    "jp": "キャプテンハット",
-   "en": "",
+   "en": "Captain Hat",
    "box": "protector_name"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "protector:15:name",
    "jp": "レッドボーン",
-   "en": "",
+   "en": "Red Bone",
    "box": "protector_name"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "protector:16:name",
    "jp": "魔獣の兜",
-   "en": "",
+   "en": "Fiend Helm",
    "box": "protector_name"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "protector:17:name",
    "jp": "神子帽子",
-   "en": "",
+   "en": "Shaman Hat",
    "box": "protector_name"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "protector:18:name",
    "jp": "クラウン",
-   "en": "",
+   "en": "Crown",
    "box": "protector_name"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "protector:19:name",
    "jp": "ヘアバンド",
-   "en": "",
+   "en": "Headband",
    "box": "protector_name"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "protector:20:name",
    "jp": "レッドキャップ",
-   "en": "",
+   "en": "Red Cap",
    "box": "protector_name"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "protector:21:name",
    "jp": "ティアラ",
-   "en": "",
+   "en": "Tiara",
    "box": "protector_name"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "protector:22:name",
    "jp": "王者の魂",
-   "en": "",
+   "en": "Champion's Soul",
    "box": "protector_name"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "protector:23:name",
    "jp": "ノーブルヘア",
-   "en": "",
+   "en": "Noble Hair",
    "box": "protector_name"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "protector:24:name",
    "jp": "スナイパーハット",
-   "en": "",
+   "en": "Sniper Hat",
    "box": "protector_name"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "protector:25:name",
    "jp": "パイレーツハット",
-   "en": "",
+   "en": "Pirate Hat",
    "box": "protector_name"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "protector:26:name",
    "jp": "聖騎士の兜",
-   "en": "",
+   "en": "Paladin Helm",
    "box": "protector_name"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "protector:27:name",
    "jp": "司祭のビレタ",
-   "en": "",
+   "en": "High Priest Biretta",
    "box": "protector_name"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "protector:28:name",
    "jp": "ブロンドビアード",
-   "en": "",
+   "en": "Blond Beard",
    "box": "protector_name"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "protector:29:name",
    "jp": "水霊の帽子",
-   "en": "",
+   "en": "Water Spirit Hat",
    "box": "protector_name"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "protector:30:name",
    "jp": "紅玉のクラウン",
-   "en": "",
+   "en": "Ruby Crown",
    "box": "protector_name"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "protector:31:name",
    "jp": "ブラウンハット",
-   "en": "",
+   "en": "Brown Hat",
    "box": "protector_name"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "protector:32:name",
    "jp": "大地のティアラ",
-   "en": "",
+   "en": "Earth Tiara",
    "box": "protector_name"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "protector:33:name",
    "jp": "フリーダムヘア",
-   "en": "",
+   "en": "Freedom Hair",
    "box": "protector_name"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "protector:34:name",
    "jp": "ロイヤルヘア",
-   "en": "",
+   "en": "Royal Hair",
    "box": "protector_name"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "protector:35:name",
    "jp": "ブルーハット",
-   "en": "",
+   "en": "Blue Hat",
    "box": "protector_name"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "protector:36:name",
    "jp": "法王のビレタ",
-   "en": "",
+   "en": "Pontiff Biretta",
    "box": "protector_name"
   },
   {
@@ -447,7 +447,7 @@
   {
    "id": "protector:37:name",
    "jp": "炎魔の兜",
-   "en": "",
+   "en": "Fire Demon Helm",
    "box": "protector_name"
   },
   {
@@ -459,7 +459,7 @@
   {
    "id": "protector:38:name",
    "jp": "父神の帽子",
-   "en": "",
+   "en": "Father God Hat",
    "box": "protector_name"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "protector:39:name",
    "jp": "紫水晶のクラウン",
-   "en": "",
+   "en": "Amethyst Crown",
    "box": "protector_name"
   },
   {
@@ -483,7 +483,7 @@
   {
    "id": "protector:40:name",
    "jp": "パープルバンド",
-   "en": "",
+   "en": "Purple Band",
    "box": "protector_name"
   },
   {
@@ -495,7 +495,7 @@
   {
    "id": "protector:41:name",
    "jp": "女神のティアラ",
-   "en": "",
+   "en": "Goddess Tiara",
    "box": "protector_name"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "protector:42:name",
    "jp": "修羅の魂",
-   "en": "",
+   "en": "Asura Soul",
    "box": "protector_name"
   },
   {
@@ -519,7 +519,7 @@
   {
    "id": "protector:43:name",
    "jp": "謎の面",
-   "en": "",
+   "en": "Mystery Mask",
    "box": "protector_name"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "protector:44:name",
    "jp": "自由の証",
-   "en": "",
+   "en": "Proof of Freedom",
    "box": "protector_name"
   },
   {
@@ -543,7 +543,7 @@
   {
    "id": "protector:45:name",
    "jp": "ゴールドヘルム",
-   "en": "",
+   "en": "Gold Helm",
    "box": "protector_name"
   },
   {
@@ -555,7 +555,7 @@
   {
    "id": "protector:46:name",
    "jp": "キングヘルム",
-   "en": "",
+   "en": "King Helm",
    "box": "protector_name"
   },
   {
@@ -567,7 +567,7 @@
   {
    "id": "protector:47:name",
    "jp": "獣王の兜",
-   "en": "",
+   "en": "Beast King Helm",
    "box": "protector_name"
   },
   {
@@ -579,7 +579,7 @@
   {
    "id": "protector:48:name",
    "jp": "エルダービアード",
-   "en": "",
+   "en": "Elder Beard",
    "box": "protector_name"
   },
   {
@@ -591,7 +591,7 @@
   {
    "id": "protector:49:name",
    "jp": "ホワイトバンド",
-   "en": "",
+   "en": "White Band",
    "box": "protector_name"
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "protector:50:name",
    "jp": "キングキャップ",
-   "en": "",
+   "en": "King Cap",
    "box": "protector_name"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "protector:51:name",
    "jp": "エルダーハット",
-   "en": "",
+   "en": "Elder Hat",
    "box": "protector_name"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "protector:52:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "protector_name"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "protector:53:name",
    "jp": "ハンターベスト",
-   "en": "",
+   "en": "Hunter Vest",
    "box": "protector_name"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "protector:54:name",
    "jp": "プレートアーマー",
-   "en": "",
+   "en": "Plate Armor",
    "box": "protector_name"
   },
   {
@@ -663,7 +663,7 @@
   {
    "id": "protector:55:name",
    "jp": "ボーンアーマー",
-   "en": "",
+   "en": "Bone Armor",
    "box": "protector_name"
   },
   {
@@ -675,7 +675,7 @@
   {
    "id": "protector:56:name",
    "jp": "シャーマンローブ",
-   "en": "",
+   "en": "Shaman Robe",
    "box": "protector_name"
   },
   {
@@ -687,7 +687,7 @@
   {
    "id": "protector:57:name",
    "jp": "ジャケット",
-   "en": "",
+   "en": "Jacket",
    "box": "protector_name"
   },
   {
@@ -699,7 +699,7 @@
   {
    "id": "protector:58:name",
    "jp": "ナイトマント",
-   "en": "",
+   "en": "Knight Cape",
    "box": "protector_name"
   },
   {
@@ -711,7 +711,7 @@
   {
    "id": "protector:59:name",
    "jp": "ナイトブラウス",
-   "en": "",
+   "en": "Knight Blouse",
    "box": "protector_name"
   },
   {
@@ -723,7 +723,7 @@
   {
    "id": "protector:60:name",
    "jp": "ウィッチドレス",
-   "en": "",
+   "en": "Witch Dress",
    "box": "protector_name"
   },
   {
@@ -735,7 +735,7 @@
   {
    "id": "protector:61:name",
    "jp": "アサシンスーツ",
-   "en": "",
+   "en": "Assassin Suit",
    "box": "protector_name"
   },
   {
@@ -747,7 +747,7 @@
   {
    "id": "protector:62:name",
    "jp": "レッドアーマー",
-   "en": "",
+   "en": "Red Armor",
    "box": "protector_name"
   },
   {
@@ -759,7 +759,7 @@
   {
    "id": "protector:63:name",
    "jp": "祖霊の衣",
-   "en": "",
+   "en": "Ancestral Garb",
    "box": "protector_name"
   },
   {
@@ -771,7 +771,7 @@
   {
    "id": "protector:64:name",
    "jp": "大地のジャケット",
-   "en": "",
+   "en": "Earth Jacket",
    "box": "protector_name"
   },
   {
@@ -783,7 +783,7 @@
   {
    "id": "protector:65:name",
    "jp": "キャプテンマント",
-   "en": "",
+   "en": "Captain Cape",
    "box": "protector_name"
   },
   {
@@ -795,7 +795,7 @@
   {
    "id": "protector:66:name",
    "jp": "魔獣の鎧",
-   "en": "",
+   "en": "Fiend Armor",
    "box": "protector_name"
   },
   {
@@ -807,7 +807,7 @@
   {
    "id": "protector:67:name",
    "jp": "キャプテンベスト",
-   "en": "",
+   "en": "Captain Vest",
    "box": "protector_name"
   },
   {
@@ -819,7 +819,7 @@
   {
    "id": "protector:68:name",
    "jp": "ウィングマント",
-   "en": "",
+   "en": "Wing Cape",
    "box": "protector_name"
   },
   {
@@ -831,7 +831,7 @@
   {
    "id": "protector:69:name",
    "jp": "ダークネススーツ",
-   "en": "",
+   "en": "Darkness Suit",
    "box": "protector_name"
   },
   {
@@ -843,7 +843,7 @@
   {
    "id": "protector:70:name",
    "jp": "スナイパーベスト",
-   "en": "",
+   "en": "Sniper Vest",
    "box": "protector_name"
   },
   {
@@ -855,7 +855,7 @@
   {
    "id": "protector:71:name",
    "jp": "聖騎士の鎧",
-   "en": "",
+   "en": "Paladin Armor",
    "box": "protector_name"
   },
   {
@@ -867,7 +867,7 @@
   {
    "id": "protector:72:name",
    "jp": "ノーブルマント",
-   "en": "",
+   "en": "Noble Cape",
    "box": "protector_name"
   },
   {
@@ -879,7 +879,7 @@
   {
    "id": "protector:73:name",
    "jp": "炎魔の鎧",
-   "en": "",
+   "en": "Fire Demon Armor",
    "box": "protector_name"
   },
   {
@@ -891,7 +891,7 @@
   {
    "id": "protector:74:name",
    "jp": "ノーブルブラウス",
-   "en": "",
+   "en": "Noble Blouse",
    "box": "protector_name"
   },
   {
@@ -903,7 +903,7 @@
   {
    "id": "protector:75:name",
    "jp": "パイレーツベスト",
-   "en": "",
+   "en": "Pirate Vest",
    "box": "protector_name"
   },
   {
@@ -915,7 +915,7 @@
   {
    "id": "protector:76:name",
    "jp": "ブラウンドレス",
-   "en": "",
+   "en": "Brown Dress",
    "box": "protector_name"
   },
   {
@@ -927,7 +927,7 @@
   {
    "id": "protector:77:name",
    "jp": "ニンジャスーツ",
-   "en": "",
+   "en": "Ninja Suit",
    "box": "protector_name"
   },
   {
@@ -939,7 +939,7 @@
   {
    "id": "protector:78:name",
    "jp": "キングアーマー",
-   "en": "",
+   "en": "King Armor",
    "box": "protector_name"
   },
   {
@@ -951,7 +951,7 @@
   {
    "id": "protector:79:name",
    "jp": "疾風のジャケット",
-   "en": "",
+   "en": "Gale Jacket",
    "box": "protector_name"
   },
   {
@@ -963,7 +963,7 @@
   {
    "id": "protector:80:name",
    "jp": "ロイヤルマント",
-   "en": "",
+   "en": "Royal Cape",
    "box": "protector_name"
   },
   {
@@ -975,7 +975,7 @@
   {
    "id": "protector:81:name",
    "jp": "パイレーツマント",
-   "en": "",
+   "en": "Pirate Cape",
    "box": "protector_name"
   },
   {
@@ -987,7 +987,7 @@
   {
    "id": "protector:82:name",
    "jp": "ロイヤルブラウス",
-   "en": "",
+   "en": "Royal Blouse",
    "box": "protector_name"
   },
   {
@@ -999,7 +999,7 @@
   {
    "id": "protector:83:name",
    "jp": "パープルウィング",
-   "en": "",
+   "en": "Purple Wing",
    "box": "protector_name"
   },
   {
@@ -1011,7 +1011,7 @@
   {
    "id": "protector:84:name",
    "jp": "ブルーベスト",
-   "en": "",
+   "en": "Blue Vest",
    "box": "protector_name"
   },
   {
@@ -1023,7 +1023,7 @@
   {
    "id": "protector:85:name",
    "jp": "ゴールドアーマー",
-   "en": "",
+   "en": "Gold Armor",
    "box": "protector_name"
   },
   {
@@ -1035,7 +1035,7 @@
   {
    "id": "protector:86:name",
    "jp": "精霊の衣",
-   "en": "",
+   "en": "Spirit Garb",
    "box": "protector_name"
   },
   {
@@ -1047,7 +1047,7 @@
   {
    "id": "protector:87:name",
    "jp": "海神のマント",
-   "en": "",
+   "en": "Sea God Cape",
    "box": "protector_name"
   },
   {
@@ -1059,7 +1059,7 @@
   {
    "id": "protector:88:name",
    "jp": "獣王の鎧",
-   "en": "",
+   "en": "Beast King Armor",
    "box": "protector_name"
   },
   {
@@ -1071,7 +1071,7 @@
   {
    "id": "protector:89:name",
    "jp": "海神のベスト",
-   "en": "",
+   "en": "Sea God Vest",
    "box": "protector_name"
   },
   {
@@ -1083,7 +1083,7 @@
   {
    "id": "protector:90:name",
    "jp": "ホワイトウィング",
-   "en": "",
+   "en": "White Wing",
    "box": "protector_name"
   },
   {
@@ -1095,7 +1095,7 @@
   {
    "id": "protector:91:name",
    "jp": "エルダードレス",
-   "en": "",
+   "en": "Elder Dress",
    "box": "protector_name"
   },
   {
@@ -1107,7 +1107,7 @@
   {
    "id": "protector:92:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "protector_name"
   },
   {
@@ -1119,7 +1119,7 @@
   {
    "id": "protector:93:name",
    "jp": "ハンターズボン",
-   "en": "",
+   "en": "Hunter Trousers",
    "box": "protector_name"
   },
   {
@@ -1131,7 +1131,7 @@
   {
    "id": "protector:94:name",
    "jp": "プレートグリーブ",
-   "en": "",
+   "en": "Plate Greaves",
    "box": "protector_name"
   },
   {
@@ -1143,7 +1143,7 @@
   {
    "id": "protector:95:name",
    "jp": "ブーツ",
-   "en": "",
+   "en": "Boots",
    "box": "protector_name"
   },
   {
@@ -1155,7 +1155,7 @@
   {
    "id": "protector:96:name",
    "jp": "ナイトブーツ",
-   "en": "",
+   "en": "Knight Boots",
    "box": "protector_name"
   },
   {
@@ -1167,7 +1167,7 @@
   {
    "id": "protector:97:name",
    "jp": "キャプテンブーツ",
-   "en": "",
+   "en": "Captain Boots",
    "box": "protector_name"
   },
   {
@@ -1179,7 +1179,7 @@
   {
    "id": "protector:98:name",
    "jp": "ナイトスカート",
-   "en": "",
+   "en": "Knight Skirt",
    "box": "protector_name"
   },
   {
@@ -1191,7 +1191,7 @@
   {
    "id": "protector:99:name",
    "jp": "キャプテンパンツ",
-   "en": "",
+   "en": "Captain Pants",
    "box": "protector_name"
   },
   {
@@ -1203,7 +1203,7 @@
   {
    "id": "protector:100:name",
    "jp": "ウィッチスカート",
-   "en": "",
+   "en": "Witch Skirt",
    "box": "protector_name"
   },
   {
@@ -1215,7 +1215,7 @@
   {
    "id": "protector:101:name",
    "jp": "アサシンブーツ",
-   "en": "",
+   "en": "Assassin Boots",
    "box": "protector_name"
   },
   {
@@ -1227,7 +1227,7 @@
   {
    "id": "protector:102:name",
    "jp": "ボーングリーブ",
-   "en": "",
+   "en": "Bone Greaves",
    "box": "protector_name"
   },
   {
@@ -1239,7 +1239,7 @@
   {
    "id": "protector:103:name",
    "jp": "パイレーツブーツ",
-   "en": "",
+   "en": "Pirate Boots",
    "box": "protector_name"
   },
   {
@@ -1251,7 +1251,7 @@
   {
    "id": "protector:104:name",
    "jp": "魔獣の脛当て",
-   "en": "",
+   "en": "Fiend Greaves",
    "box": "protector_name"
   },
   {
@@ -1263,7 +1263,7 @@
   {
    "id": "protector:105:name",
    "jp": "シャーマンパンツ",
-   "en": "",
+   "en": "Shaman Pants",
    "box": "protector_name"
   },
   {
@@ -1275,7 +1275,7 @@
   {
    "id": "protector:106:name",
    "jp": "パイレーツパンツ",
-   "en": "",
+   "en": "Pirate Pants",
    "box": "protector_name"
   },
   {
@@ -1287,7 +1287,7 @@
   {
    "id": "protector:107:name",
    "jp": "ウィングスカート",
-   "en": "",
+   "en": "Wing Skirt",
    "box": "protector_name"
   },
   {
@@ -1299,7 +1299,7 @@
   {
    "id": "protector:108:name",
    "jp": "シャーマンズボン",
-   "en": "",
+   "en": "Shaman Trousers",
    "box": "protector_name"
   },
   {
@@ -1311,7 +1311,7 @@
   {
    "id": "protector:109:name",
    "jp": "ダークネスブーツ",
-   "en": "",
+   "en": "Darkness Boots",
    "box": "protector_name"
   },
   {
@@ -1323,7 +1323,7 @@
   {
    "id": "protector:110:name",
    "jp": "スナイパーズボン",
-   "en": "",
+   "en": "Sniper Trousers",
    "box": "protector_name"
   },
   {
@@ -1335,7 +1335,7 @@
   {
    "id": "protector:111:name",
    "jp": "聖騎士の脛当て",
-   "en": "",
+   "en": "Paladin Greaves",
    "box": "protector_name"
   },
   {
@@ -1347,7 +1347,7 @@
   {
    "id": "protector:112:name",
    "jp": "レッドグリーブ",
-   "en": "",
+   "en": "Red Greaves",
    "box": "protector_name"
   },
   {
@@ -1359,7 +1359,7 @@
   {
    "id": "protector:113:name",
    "jp": "ノーブルブーツ",
-   "en": "",
+   "en": "Noble Boots",
    "box": "protector_name"
   },
   {
@@ -1371,7 +1371,7 @@
   {
    "id": "protector:114:name",
    "jp": "祖霊のパンツ",
-   "en": "",
+   "en": "Ancestral Pants",
    "box": "protector_name"
   },
   {
@@ -1383,7 +1383,7 @@
   {
    "id": "protector:115:name",
    "jp": "ノーブルスカート",
-   "en": "",
+   "en": "Noble Skirt",
    "box": "protector_name"
   },
   {
@@ -1395,7 +1395,7 @@
   {
    "id": "protector:116:name",
    "jp": "パープルスカート",
-   "en": "",
+   "en": "Purple Skirt",
    "box": "protector_name"
   },
   {
@@ -1407,7 +1407,7 @@
   {
    "id": "protector:117:name",
    "jp": "ブラウンスカート",
-   "en": "",
+   "en": "Brown Skirt",
    "box": "protector_name"
   },
   {
@@ -1419,7 +1419,7 @@
   {
    "id": "protector:118:name",
    "jp": "祖霊の袴",
-   "en": "",
+   "en": "Ancestral Hakama",
    "box": "protector_name"
   },
   {
@@ -1431,7 +1431,7 @@
   {
    "id": "protector:119:name",
    "jp": "キンググリーブ",
-   "en": "",
+   "en": "King Greaves",
    "box": "protector_name"
   },
   {
@@ -1443,7 +1443,7 @@
   {
    "id": "protector:120:name",
    "jp": "大地のブーツ",
-   "en": "",
+   "en": "Earth Boots",
    "box": "protector_name"
   },
   {
@@ -1455,7 +1455,7 @@
   {
    "id": "protector:121:name",
    "jp": "ロイヤルブーツ",
-   "en": "",
+   "en": "Royal Boots",
    "box": "protector_name"
   },
   {
@@ -1467,7 +1467,7 @@
   {
    "id": "protector:122:name",
    "jp": "海神のブーツ",
-   "en": "",
+   "en": "Sea God Boots",
    "box": "protector_name"
   },
   {
@@ -1479,7 +1479,7 @@
   {
    "id": "protector:123:name",
    "jp": "炎魔の脛当て",
-   "en": "",
+   "en": "Fire Demon Greaves",
    "box": "protector_name"
   },
   {
@@ -1491,7 +1491,7 @@
   {
    "id": "protector:124:name",
    "jp": "ロイヤルスカート",
-   "en": "",
+   "en": "Royal Skirt",
    "box": "protector_name"
   },
   {
@@ -1503,7 +1503,7 @@
   {
    "id": "protector:125:name",
    "jp": "海神のパンツ",
-   "en": "",
+   "en": "Sea God Pants",
    "box": "protector_name"
   },
   {
@@ -1515,7 +1515,7 @@
   {
    "id": "protector:126:name",
    "jp": "エルダースカート",
-   "en": "",
+   "en": "Elder Skirt",
    "box": "protector_name"
   },
   {
@@ -1527,7 +1527,7 @@
   {
    "id": "protector:127:name",
    "jp": "ニンジャブーツ",
-   "en": "",
+   "en": "Ninja Boots",
    "box": "protector_name"
   },
   {
@@ -1539,7 +1539,7 @@
   {
    "id": "protector:128:name",
    "jp": "ブルーズボン",
-   "en": "",
+   "en": "Blue Trousers",
    "box": "protector_name"
   },
   {
@@ -1551,7 +1551,7 @@
   {
    "id": "protector:129:name",
    "jp": "ゴールドグリーブ",
-   "en": "",
+   "en": "Gold Greaves",
    "box": "protector_name"
   },
   {
@@ -1563,7 +1563,7 @@
   {
    "id": "protector:130:name",
    "jp": "疾風のブーツ",
-   "en": "",
+   "en": "Gale Boots",
    "box": "protector_name"
   },
   {
@@ -1575,7 +1575,7 @@
   {
    "id": "protector:131:name",
    "jp": "獣王の脛当て",
-   "en": "",
+   "en": "Beast King Greaves",
    "box": "protector_name"
   },
   {
@@ -1587,7 +1587,7 @@
   {
    "id": "protector:132:name",
    "jp": "精霊のパンツ",
-   "en": "",
+   "en": "Spirit Pants",
    "box": "protector_name"
   },
   {
@@ -1599,7 +1599,7 @@
   {
    "id": "protector:133:name",
    "jp": "ホワイトスカート",
-   "en": "",
+   "en": "White Skirt",
    "box": "protector_name"
   },
   {
@@ -1611,7 +1611,7 @@
   {
    "id": "protector:134:name",
    "jp": "精霊の袴",
-   "en": "",
+   "en": "Spirit Hakama",
    "box": "protector_name"
   },
   {
@@ -1623,7 +1623,7 @@
   {
    "id": "protector:135:name",
    "jp": "武闘着",
-   "en": "",
+   "en": "Martial Garb",
    "box": "protector_name"
   },
   {
@@ -1635,7 +1635,7 @@
   {
    "id": "protector:136:name",
    "jp": "ウィザードローブ",
-   "en": "",
+   "en": "Wizard Robe",
    "box": "protector_name"
   },
   {
@@ -1647,7 +1647,7 @@
   {
    "id": "protector:137:name",
    "jp": "ウールストール",
-   "en": "",
+   "en": "Wool Stole",
    "box": "protector_name"
   },
   {
@@ -1659,7 +1659,7 @@
   {
    "id": "protector:138:name",
    "jp": "ホーリーローブ",
-   "en": "",
+   "en": "Holy Robe",
    "box": "protector_name"
   },
   {
@@ -1671,7 +1671,7 @@
   {
    "id": "protector:139:name",
    "jp": "ダンサースーツ",
-   "en": "",
+   "en": "Dancer Suit",
    "box": "protector_name"
   },
   {
@@ -1683,7 +1683,7 @@
   {
    "id": "protector:140:name",
    "jp": "司祭の法衣",
-   "en": "",
+   "en": "High Priest Robes",
    "box": "protector_name"
   },
   {
@@ -1695,7 +1695,7 @@
   {
    "id": "protector:141:name",
    "jp": "セージローブ",
-   "en": "",
+   "en": "Sage Robe",
    "box": "protector_name"
   },
   {
@@ -1707,7 +1707,7 @@
   {
    "id": "protector:142:name",
    "jp": "アイスストール",
-   "en": "",
+   "en": "Ice Stole",
    "box": "protector_name"
   },
   {
@@ -1719,7 +1719,7 @@
   {
    "id": "protector:143:name",
    "jp": "王者の武闘着",
-   "en": "",
+   "en": "Champion Garb",
    "box": "protector_name"
   },
   {
@@ -1731,7 +1731,7 @@
   {
    "id": "protector:144:name",
    "jp": "法王の法衣",
-   "en": "",
+   "en": "Pontiff Robes",
    "box": "protector_name"
   },
   {
@@ -1743,7 +1743,7 @@
   {
    "id": "protector:145:name",
    "jp": "セクシーダンサー",
-   "en": "",
+   "en": "Sexy Dancer",
    "box": "protector_name"
   },
   {
@@ -1755,7 +1755,7 @@
   {
    "id": "protector:146:name",
    "jp": "フレイムストール",
-   "en": "",
+   "en": "Flame Stole",
    "box": "protector_name"
   },
   {
@@ -1767,7 +1767,7 @@
   {
    "id": "protector:147:name",
    "jp": "修羅の武闘着",
-   "en": "",
+   "en": "Asura Garb",
    "box": "protector_name"
   },
   {
@@ -1779,7 +1779,7 @@
   {
    "id": "protector:148:name",
    "jp": "エルダーローブ",
-   "en": "",
+   "en": "Elder Robe",
    "box": "protector_name"
   },
   {
@@ -1791,7 +1791,7 @@
   {
    "id": "protector:149:name",
    "jp": "スターダンサー",
-   "en": "",
+   "en": "Star Dancer",
    "box": "protector_name"
   },
   {
@@ -1803,109 +1803,109 @@
   {
    "id": "protector:150:name",
    "jp": "ワイルドウルフ",
-   "en": "",
+   "en": "Wild Wolf",
    "box": "protector_name"
   },
   {
    "id": "protector:151:name",
    "jp": "レッドウルフ",
-   "en": "",
+   "en": "Red Wolf",
    "box": "protector_name"
   },
   {
    "id": "protector:152:name",
    "jp": "ブラックウルフ",
-   "en": "",
+   "en": "Black Wolf",
    "box": "protector_name"
   },
   {
    "id": "protector:153:name",
    "jp": "ビッグホーク",
-   "en": "",
+   "en": "Big Hawk",
    "box": "protector_name"
   },
   {
    "id": "protector:154:name",
    "jp": "バーニングホーク",
-   "en": "",
+   "en": "Burning Hawk",
    "box": "protector_name"
   },
   {
    "id": "protector:155:name",
    "jp": "ブリザードホーク",
-   "en": "",
+   "en": "Blizzard Hawk",
    "box": "protector_name"
   },
   {
    "id": "protector:156:name",
    "jp": "ロックゴーレム",
-   "en": "",
+   "en": "Rock Golem",
    "box": "protector_name"
   },
   {
    "id": "protector:157:name",
    "jp": "アイスゴーレム",
-   "en": "",
+   "en": "Ice Golem",
    "box": "protector_name"
   },
   {
    "id": "protector:158:name",
    "jp": "ゴールドゴーレム",
-   "en": "",
+   "en": "Gold Golem",
    "box": "protector_name"
   },
   {
    "id": "protector:159:name",
    "jp": "狂神",
-   "en": "",
+   "en": "Mad God",
    "box": "protector_name"
   },
   {
    "id": "protector:160:name",
    "jp": "サードアイ",
-   "en": "",
+   "en": "Third Eye",
    "box": "protector_name"
   },
   {
    "id": "protector:161:name",
    "jp": "時の傍観者",
-   "en": "",
+   "en": "Time Watcher",
    "box": "protector_name"
   },
   {
    "id": "protector:162:name",
    "jp": "サヴァイア",
-   "en": "",
+   "en": "Savaia",
    "box": "protector_name"
   },
   {
    "id": "protector:163:name",
    "jp": "ダブルフェイス",
-   "en": "",
+   "en": "Double Face",
    "box": "protector_name"
   },
   {
    "id": "protector:164:name",
    "jp": "滅ぼす者",
-   "en": "",
+   "en": "The Destroyer",
    "box": "protector_name"
   },
   {
    "id": "protector:165:name",
    "jp": "ベルゼロフ",
-   "en": "",
+   "en": "Belzelof",
    "box": "protector_name"
   },
   {
    "id": "protector:166:name",
    "jp": "暴食皇帝",
-   "en": "",
+   "en": "Emperor Gorge",
    "box": "protector_name"
   },
   {
    "id": "protector:167:name",
    "jp": "満たされぬ者",
-   "en": "",
+   "en": "The Insatiable",
    "box": "protector_name"
   }
  ]

@@ -3,7 +3,7 @@
   {
    "id": "arm9:020B9814",
    "jp": "ダウンロードプレイ終了",
-   "en": "",
+   "en": "Download Play has ended.",
    "box": "error_text",
    "ptrs": [
     "020897EC"
@@ -12,7 +12,7 @@
   {
    "id": "arm9:020B982C",
    "jp": "電源ボタンから電源を切って",
-   "en": "",
+   "en": "Turn the power off with",
    "box": "error_text",
    "ptrs": [
     "020897F0"
@@ -21,7 +21,7 @@
   {
    "id": "arm9:020B9848",
    "jp": "ゲームを終了してください。",
-   "en": "",
+   "en": "the Power Button to quit the game.",
    "box": "error_text",
    "ptrs": [
     "020897F4"
@@ -30,7 +30,7 @@
   {
    "id": "arm9:020B9960",
    "jp": "%d.ルームを作成する",
-   "en": "",
+   "en": "%d. Create a Room",
    "box": "room_row",
    "ptrs": [
     "0208B774"
@@ -39,7 +39,7 @@
   {
    "id": "arm9:020B9978",
    "jp": "クエスト名",
-   "en": "",
+   "en": "Quest",
    "box": "room_label",
    "ptrs": [
     "0208B78C"
@@ -48,7 +48,7 @@
   {
    "id": "arm9:020B9984",
    "jp": "依頼主",
-   "en": "",
+   "en": "Client",
    "box": "room_label",
    "ptrs": [
     "0208B790"
@@ -57,7 +57,7 @@
   {
    "id": "arm9:020B998C",
    "jp": "難易度",
-   "en": "",
+   "en": "Difficulty",
    "box": "room_label",
    "ptrs": [
     "0208B794"
@@ -66,7 +66,7 @@
   {
    "id": "arm9:020B9994",
    "jp": "報酬",
-   "en": "",
+   "en": "Reward",
    "box": "room_label",
    "ptrs": [
     "0208B798"
@@ -75,7 +75,7 @@
   {
    "id": "arm9:020B99A8",
    "jp": "ユニット名",
-   "en": "",
+   "en": "Unit",
    "box": "sortie_head",
    "ptrs": [
     "0208B7A4"
@@ -84,7 +84,7 @@
   {
    "id": "arm9:020B99B4",
    "jp": "ジョブ名",
-   "en": "",
+   "en": "Job",
    "box": "sortie_job_head",
    "ptrs": [
     "0208B7A8"
@@ -93,7 +93,7 @@
   {
    "id": "arm9:020B9A10",
    "jp": "%d.ロードデータ",
-   "en": "",
+   "en": "%d. Load Data",
    "box": "room_row",
    "ptrs": [
     "0208C1C8"
@@ -102,7 +102,7 @@
   {
    "id": "arm9:020B9A20",
    "jp": "クエスト変更",
-   "en": "",
+   "en": "Change Quest",
    "box": "room_row",
    "ptrs": [
     "0208C1D0"
@@ -111,7 +111,7 @@
   {
    "id": "arm9:020B9A30",
    "jp": "通信中です。",
-   "en": "",
+   "en": "Communicating...",
    "box": "turn_banner",
    "ptrs": [
     "0208C1D4"
@@ -120,7 +120,7 @@
   {
    "id": "arm9:020B9A40",
    "jp": "通信エラー",
-   "en": "",
+   "en": "Communication Error",
    "box": "error_title",
    "ptrs": [
     "0208C1D8"
@@ -129,7 +129,7 @@
   {
    "id": "arm9:020B9A4C",
    "jp": "通信エラーが発生しました。",
-   "en": "",
+   "en": "A communication error occurred.",
    "box": "error_text",
    "ptrs": [
     "0208C1DC"
@@ -138,7 +138,7 @@
   {
    "id": "arm9:020B9A68",
    "jp": "データが受信できません。　",
-   "en": "",
+   "en": "No data can be received.",
    "box": "error_text",
    "ptrs": [
     "0208C1E0"
@@ -147,7 +147,7 @@
   {
    "id": "arm9:020B9A84",
    "jp": "Ａボタンを押すことで　　　",
-   "en": "",
+   "en": "Press the A Button",
    "box": "error_text",
    "ptrs": [
     "0208C1E4"
@@ -156,7 +156,7 @@
   {
    "id": "arm9:020B9AA0",
    "jp": "タイトルに戻ります。　　　",
-   "en": "",
+   "en": "to return to the title screen.",
    "box": "error_text",
    "ptrs": [
     "0208C1E8"
@@ -165,7 +165,7 @@
   {
    "id": "arm9:020B9ABC",
    "jp": "通信エラー",
-   "en": "",
+   "en": "Communication Error",
    "box": "error_title",
    "ptrs": [
     "0208C1EC"
@@ -174,7 +174,7 @@
   {
    "id": "arm9:020B9AC8",
    "jp": "通信エラーが発生しました。",
-   "en": "",
+   "en": "A communication error occurred.",
    "box": "error_text",
    "ptrs": [
     "0208C1F0"
@@ -183,7 +183,7 @@
   {
    "id": "arm9:020B9AE4",
    "jp": "データが受信できません。　",
-   "en": "",
+   "en": "No data can be received.",
    "box": "error_text",
    "ptrs": [
     "0208C1F4"
@@ -192,7 +192,7 @@
   {
    "id": "arm9:020B9B00",
    "jp": "電源ボタンから電源を切って",
-   "en": "",
+   "en": "Turn the power off with",
    "box": "error_text",
    "ptrs": [
     "0208C1F8"
@@ -201,7 +201,7 @@
   {
    "id": "arm9:020B9B1C",
    "jp": "ゲームを終了してください。",
-   "en": "",
+   "en": "the Power Button to quit the game.",
    "box": "error_text",
    "ptrs": [
     "0208C1FC"
@@ -210,7 +210,7 @@
   {
    "id": "arm9:020B9B38",
    "jp": "通信エラー",
-   "en": "",
+   "en": "Communication Error",
    "box": "error_title",
    "ptrs": [
     "0208C200"
@@ -219,7 +219,7 @@
   {
    "id": "arm9:020B9B44",
    "jp": "DSワイヤレス通信を　　",
-   "en": "",
+   "en": "DS Wireless Communications",
    "box": "error_text",
    "ptrs": [
     "0208C204"
@@ -228,7 +228,7 @@
   {
    "id": "arm9:020B9B5C",
    "jp": "行うことができません。",
-   "en": "",
+   "en": "are not available.",
    "box": "error_text",
    "ptrs": [
     "0208C208"
@@ -237,7 +237,7 @@
   {
    "id": "arm9:020B9B74",
    "jp": "Ａボタンを押すことで　",
-   "en": "",
+   "en": "Press the A Button",
    "box": "error_text",
    "ptrs": [
     "0208C20C"
@@ -246,7 +246,7 @@
   {
    "id": "arm9:020B9B8C",
    "jp": "タイトルに戻ります。　",
-   "en": "",
+   "en": "to return to the title screen.",
    "box": "error_text",
    "ptrs": [
     "0208C210"
@@ -264,7 +264,7 @@
   {
    "id": "arm9:020B9C08",
    "jp": "%sを",
-   "en": "",
+   "en": "%s",
    "box": "reward_prefix",
    "ptrs": [
     "0208F144"
@@ -273,7 +273,7 @@
   {
    "id": "arm9:020B9C10",
    "jp": "%sを",
-   "en": "",
+   "en": "%s",
    "box": "reward_prefix",
    "ptrs": [
     "0208F148"
@@ -282,7 +282,7 @@
   {
    "id": "arm9:020B9C18",
    "jp": "%sを",
-   "en": "",
+   "en": "%s",
    "box": "reward_prefix",
    "ptrs": [
     "0208F14C"
@@ -291,7 +291,7 @@
   {
    "id": "arm9:020B9C20",
    "jp": "%sを",
-   "en": "",
+   "en": "%s",
    "box": "reward_prefix",
    "ptrs": [
     "0208F150"
@@ -300,7 +300,7 @@
   {
    "id": "arm9:020B9C28",
    "jp": "%dGを",
-   "en": "",
+   "en": "%dG",
    "box": "reward_prefix",
    "ptrs": [
     "0208F154"
@@ -309,7 +309,7 @@
   {
    "id": "arm9:020B9C30",
    "jp": "たくてぃかる",
-   "en": "",
+   "en": "Tactical",
    "box": "typed_name",
    "ptrs": [
     "0208F564"
@@ -336,7 +336,7 @@
   {
    "id": "arm9:020B9E40",
    "jp": "キャンセル",
-   "en": "",
+   "en": "Cancel",
    "box": "key_button",
    "ptrs": [
     "020912BC"
@@ -345,7 +345,7 @@
   {
    "id": "arm9:020B9E4C",
    "jp": "決定",
-   "en": "",
+   "en": "OK",
    "box": "key_button",
    "ptrs": [
     "020912C0"

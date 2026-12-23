@@ -3,84 +3,84 @@
   {
    "id": "arm9:020A0220",
    "jp": "リア",
-   "en": "",
+   "en": "Lia",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0240",
    "jp": "ナツ",
-   "en": "",
+   "en": "Natsu",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0260",
    "jp": "ロゼッタ",
-   "en": "",
+   "en": "Rosetta",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0280",
    "jp": "ロイ",
-   "en": "",
+   "en": "Roy",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A02A0",
    "jp": "フィンチ",
-   "en": "",
+   "en": "Finch",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A02C0",
    "jp": "ダール",
-   "en": "",
+   "en": "Dahl",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A02E0",
    "jp": "アシュナ",
-   "en": "",
+   "en": "Ashna",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0300",
    "jp": "シキ",
-   "en": "",
+   "en": "Shiki",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0320",
    "jp": "フロイ",
-   "en": "",
+   "en": "Floy",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0340",
    "jp": "ヴァーラ",
-   "en": "",
+   "en": "Vaara",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0360",
    "jp": "ノーラ",
-   "en": "",
+   "en": "Nora",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0380",
    "jp": "シン",
-   "en": "",
+   "en": "Shin",
    "box": "speaker",
    "slot": 32
   },
@@ -94,511 +94,511 @@
   {
    "id": "arm9:020A03C0",
    "jp": "男",
-   "en": "",
+   "en": "Man",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A03E0",
    "jp": "女",
-   "en": "",
+   "en": "Woman",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0400",
    "jp": "盗賊",
-   "en": "",
+   "en": "Bandit",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0420",
    "jp": "ゼバラット",
-   "en": "",
+   "en": "Zebarat",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0440",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0460",
    "jp": "アニキ",
-   "en": "",
+   "en": "Boss",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0480",
    "jp": "ボブ",
-   "en": "",
+   "en": "Bob",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A04A0",
    "jp": "ビル",
-   "en": "",
+   "en": "Bill",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A04C0",
    "jp": "アドラー",
-   "en": "",
+   "en": "Adler",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A04E0",
    "jp": "占い師",
-   "en": "",
+   "en": "Fortune Teller",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0500",
    "jp": "受け付け",
-   "en": "",
+   "en": "Receptionist",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0520",
    "jp": "ジャンゴ",
-   "en": "",
+   "en": "Django",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0540",
    "jp": "魔物",
-   "en": "",
+   "en": "Monster",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0560",
    "jp": "兵士",
-   "en": "",
+   "en": "Soldier",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0580",
    "jp": "観客",
-   "en": "",
+   "en": "Spectator",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A05A0",
    "jp": "騎士",
-   "en": "",
+   "en": "Knight",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A05C0",
    "jp": "シュタイナー",
-   "en": "",
+   "en": "Steiner",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A05E0",
    "jp": "イングリッド",
-   "en": "",
+   "en": "Ingrid",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0600",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0620",
    "jp": "自警団",
-   "en": "",
+   "en": "Town Watch",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0640",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0660",
    "jp": "マスター",
-   "en": "",
+   "en": "Barkeep",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0680",
    "jp": "一般客",
-   "en": "",
+   "en": "Customer",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A06A0",
    "jp": "通な客",
-   "en": "",
+   "en": "Connoisseur",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A06C0",
    "jp": "常連客",
-   "en": "",
+   "en": "Regular",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A06E0",
    "jp": "観客",
-   "en": "",
+   "en": "Spectator",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0700",
    "jp": "実況",
-   "en": "",
+   "en": "Announcer",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0720",
    "jp": "鍛冶屋",
-   "en": "",
+   "en": "Blacksmith",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0740",
    "jp": "店長",
-   "en": "",
+   "en": "Shopkeeper",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0760",
    "jp": "ロベルト",
-   "en": "",
+   "en": "Roberto",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0780",
    "jp": "ディエゴ",
-   "en": "",
+   "en": "Diego",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A07A0",
    "jp": "魔法使い",
-   "en": "",
+   "en": "Mage",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A07C0",
    "jp": "ソニア",
-   "en": "",
+   "en": "Sonia",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A07E0",
    "jp": "クラーラ",
-   "en": "",
+   "en": "Clara",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0800",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0820",
    "jp": "フランケン",
-   "en": "",
+   "en": "Franken",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0840",
    "jp": "ヴィクター",
-   "en": "",
+   "en": "Victor",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0860",
    "jp": "メアリー",
-   "en": "",
+   "en": "Mary",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0880",
    "jp": "試作ゴーレム",
-   "en": "",
+   "en": "Test Golem",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A08A0",
    "jp": "カルディナ",
-   "en": "",
+   "en": "Cardina",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A08C0",
    "jp": "マッスル一号",
-   "en": "",
+   "en": "Muscle No. 1",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A08E0",
    "jp": "マッスル二号",
-   "en": "",
+   "en": "Muscle No. 2",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0900",
    "jp": "マッスル三号",
-   "en": "",
+   "en": "Muscle No. 3",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0920",
    "jp": "トーマス",
-   "en": "",
+   "en": "Thomas",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0940",
    "jp": "アルフォンソ",
-   "en": "",
+   "en": "Alfonso",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0960",
    "jp": "情報屋",
-   "en": "",
+   "en": "Informant",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0980",
    "jp": "サーラ",
-   "en": "",
+   "en": "Sarah",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A09A0",
    "jp": "インナ",
-   "en": "",
+   "en": "Inna",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A09C0",
    "jp": "リカルド父",
-   "en": "",
+   "en": "Ricardo's Dad",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A09E0",
    "jp": "ヘルマン",
-   "en": "",
+   "en": "Hermann",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0A00",
    "jp": "ポポムタ",
-   "en": "",
+   "en": "Popomuta",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0A20",
    "jp": "ポポムタ母",
-   "en": "",
+   "en": "Popomuta's Mom",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0A40",
    "jp": "密猟者",
-   "en": "",
+   "en": "Poacher",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0A60",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0A80",
    "jp": "クシュナ",
-   "en": "",
+   "en": "Kushna",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0AA0",
    "jp": "アトラ",
-   "en": "",
+   "en": "Atra",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0AC0",
    "jp": "ゼドギア",
-   "en": "",
+   "en": "Zedgia",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0AE0",
    "jp": "デッドラン",
-   "en": "",
+   "en": "Deadran",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0B00",
    "jp": "ネーネ",
-   "en": "",
+   "en": "Nene",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0B20",
    "jp": "マッド",
-   "en": "",
+   "en": "Mad",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0B40",
    "jp": "謎の男",
-   "en": "",
+   "en": "Mystery Man",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0B60",
    "jp": "謎の男2号",
-   "en": "",
+   "en": "Mystery Man 2",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0B80",
    "jp": "謎の男3号",
-   "en": "",
+   "en": "Mystery Man 3",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0BA0",
    "jp": "謎の男4号",
-   "en": "",
+   "en": "Mystery Man 4",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0BC0",
    "jp": "ルナイ",
-   "en": "",
+   "en": "Lunai",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0BE0",
    "jp": "クイック",
-   "en": "",
+   "en": "Quick",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0C00",
    "jp": "サイゾウ",
-   "en": "",
+   "en": "Saizo",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0C20",
    "jp": "冒険者",
-   "en": "",
+   "en": "Adventurer",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0C40",
    "jp": "ギルド員",
-   "en": "",
+   "en": "Guild Clerk",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0C60",
    "jp": "ギルド員？",
-   "en": "",
+   "en": "Guild Clerk?",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0C80",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0CA0",
    "jp": "街人",
-   "en": "",
+   "en": "Townsperson",
    "box": "speaker",
    "slot": 32
   },
   {
    "id": "arm9:020A0CC0",
    "jp": "運搬ゴーレム",
-   "en": "",
+   "en": "Hauler Golem",
    "box": "speaker",
    "slot": 32
   }

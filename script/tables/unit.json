@@ -3,1789 +3,1789 @@
   {
    "id": "unit:0:name",
    "jp": "なし",
-   "en": "",
+   "en": "None",
    "box": "unit_name"
   },
   {
    "id": "unit:1:name",
    "jp": "グウィン",
-   "en": "",
+   "en": "Gwyn",
    "box": "typed_name"
   },
   {
    "id": "unit:2:name",
    "jp": "リア",
-   "en": "",
+   "en": "Lia",
    "box": "unit_name"
   },
   {
    "id": "unit:3:name",
    "jp": "ナツ",
-   "en": "",
+   "en": "Natsu",
    "box": "unit_name"
   },
   {
    "id": "unit:4:name",
    "jp": "ロゼッタ",
-   "en": "",
+   "en": "Rosetta",
    "box": "unit_name"
   },
   {
    "id": "unit:5:name",
    "jp": "ロイ",
-   "en": "",
+   "en": "Roy",
    "box": "unit_name"
   },
   {
    "id": "unit:6:name",
    "jp": "フィンチ",
-   "en": "",
+   "en": "Finch",
    "box": "unit_name"
   },
   {
    "id": "unit:7:name",
    "jp": "ダール",
-   "en": "",
+   "en": "Dahl",
    "box": "unit_name"
   },
   {
    "id": "unit:8:name",
    "jp": "アシュナ",
-   "en": "",
+   "en": "Ashna",
    "box": "unit_name"
   },
   {
    "id": "unit:9:name",
    "jp": "シキ",
-   "en": "",
+   "en": "Shiki",
    "box": "unit_name"
   },
   {
    "id": "unit:10:name",
    "jp": "フロイ",
-   "en": "",
+   "en": "Floy",
    "box": "unit_name"
   },
   {
    "id": "unit:11:name",
    "jp": "ヴァーラ",
-   "en": "",
+   "en": "Vaara",
    "box": "unit_name"
   },
   {
    "id": "unit:12:name",
    "jp": "ノーラ",
-   "en": "",
+   "en": "Nora",
    "box": "unit_name"
   },
   {
    "id": "unit:13:name",
    "jp": "シン",
-   "en": "",
+   "en": "Shin",
    "box": "unit_name"
   },
   {
    "id": "unit:14:name",
    "jp": "ヴァーラ",
-   "en": "",
+   "en": "Vaara",
    "box": "unit_name"
   },
   {
    "id": "unit:15:name",
    "jp": "フロイ",
-   "en": "",
+   "en": "Floy",
    "box": "unit_name"
   },
   {
    "id": "unit:16:name",
    "jp": "マッシュ",
-   "en": "",
+   "en": "Mash",
    "box": "unit_name"
   },
   {
    "id": "unit:17:name",
    "jp": "エスメラルダ",
-   "en": "",
+   "en": "Esmeralda",
    "box": "unit_name"
   },
   {
    "id": "unit:18:name",
    "jp": "クラウ",
-   "en": "",
+   "en": "Clau",
    "box": "unit_name"
   },
   {
    "id": "unit:19:name",
    "jp": "ジャンゴ",
-   "en": "",
+   "en": "Django",
    "box": "unit_name"
   },
   {
    "id": "unit:20:name",
    "jp": "ゼバラット",
-   "en": "",
+   "en": "Zebarat",
    "box": "unit_name"
   },
   {
    "id": "unit:21:name",
    "jp": "マルティーニ",
-   "en": "",
+   "en": "Martini",
    "box": "unit_name"
   },
   {
    "id": "unit:22:name",
    "jp": "アニキ",
-   "en": "",
+   "en": "Boss",
    "box": "unit_name"
   },
   {
    "id": "unit:23:name",
    "jp": "ボブ",
-   "en": "",
+   "en": "Bob",
    "box": "unit_name"
   },
   {
    "id": "unit:24:name",
    "jp": "ビル",
-   "en": "",
+   "en": "Bill",
    "box": "unit_name"
   },
   {
    "id": "unit:25:name",
    "jp": "アドラー",
-   "en": "",
+   "en": "Adler",
    "box": "unit_name"
   },
   {
    "id": "unit:26:name",
    "jp": "シュタイナー",
-   "en": "",
+   "en": "Steiner",
    "box": "unit_name"
   },
   {
    "id": "unit:27:name",
    "jp": "イングリッド",
-   "en": "",
+   "en": "Ingrid",
    "box": "unit_name"
   },
   {
    "id": "unit:28:name",
    "jp": "キングウルフ",
-   "en": "",
+   "en": "King Wolf",
    "box": "unit_name"
   },
   {
    "id": "unit:29:name",
    "jp": "鍛冶屋",
-   "en": "",
+   "en": "Blacksmith",
    "box": "unit_name"
   },
   {
    "id": "unit:30:name",
    "jp": "運搬ゴーレム",
-   "en": "",
+   "en": "Hauler Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:31:name",
    "jp": "アルフォンソ",
-   "en": "",
+   "en": "Alfonso",
    "box": "unit_name"
   },
   {
    "id": "unit:32:name",
    "jp": "新品ゴーレム",
-   "en": "",
+   "en": "New Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:33:name",
    "jp": "怪鳥",
-   "en": "",
+   "en": "Monster Bird",
    "box": "unit_name"
   },
   {
    "id": "unit:34:name",
    "jp": "トーマス",
-   "en": "",
+   "en": "Thomas",
    "box": "unit_name"
   },
   {
    "id": "unit:35:name",
    "jp": "マッスル一号",
-   "en": "",
+   "en": "Muscle No. 1",
    "box": "unit_name"
   },
   {
    "id": "unit:36:name",
    "jp": "マッスル二号",
-   "en": "",
+   "en": "Muscle No. 2",
    "box": "unit_name"
   },
   {
    "id": "unit:37:name",
    "jp": "マッスル三号",
-   "en": "",
+   "en": "Muscle No. 3",
    "box": "unit_name"
   },
   {
    "id": "unit:38:name",
    "jp": "試作ゴーレム",
-   "en": "",
+   "en": "Test Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:39:name",
    "jp": "ロベルト",
-   "en": "",
+   "en": "Roberto",
    "box": "unit_name"
   },
   {
    "id": "unit:40:name",
    "jp": "リカルド",
-   "en": "",
+   "en": "Ricardo",
    "box": "unit_name"
   },
   {
    "id": "unit:42:name",
    "jp": "バルザック",
-   "en": "",
+   "en": "Balzac",
    "box": "unit_name"
   },
   {
    "id": "unit:43:name",
    "jp": "ポポムタ母",
-   "en": "",
+   "en": "Popomuta's Mom",
    "box": "unit_name"
   },
   {
    "id": "unit:44:name",
    "jp": "セルビオ",
-   "en": "",
+   "en": "Servio",
    "box": "unit_name"
   },
   {
    "id": "unit:45:name",
    "jp": "ディエゴ",
-   "en": "",
+   "en": "Diego",
    "box": "unit_name"
   },
   {
    "id": "unit:46:name",
    "jp": "ソニア",
-   "en": "",
+   "en": "Sonia",
    "box": "unit_name"
   },
   {
    "id": "unit:47:name",
    "jp": "デッドラン",
-   "en": "",
+   "en": "Deadran",
    "box": "unit_name"
   },
   {
    "id": "unit:48:name",
    "jp": "ネーネ",
-   "en": "",
+   "en": "Nene",
    "box": "unit_name"
   },
   {
    "id": "unit:49:name",
    "jp": "マッド",
-   "en": "",
+   "en": "Mad",
    "box": "unit_name"
   },
   {
    "id": "unit:50:name",
    "jp": "インナ",
-   "en": "",
+   "en": "Inna",
    "box": "unit_name"
   },
   {
    "id": "unit:51:name",
    "jp": "ヘルマン",
-   "en": "",
+   "en": "Hermann",
    "box": "unit_name"
   },
   {
    "id": "unit:52:name",
    "jp": "サーラ",
-   "en": "",
+   "en": "Sarah",
    "box": "unit_name"
   },
   {
    "id": "unit:53:name",
    "jp": "リカルド父",
-   "en": "",
+   "en": "Ricardo's Dad",
    "box": "unit_name"
   },
   {
    "id": "unit:54:name",
    "jp": "クシュナ",
-   "en": "",
+   "en": "Kushna",
    "box": "unit_name"
   },
   {
    "id": "unit:55:name",
    "jp": "アトラ",
-   "en": "",
+   "en": "Atra",
    "box": "unit_name"
   },
   {
    "id": "unit:56:name",
    "jp": "ゼドギア",
-   "en": "",
+   "en": "Zedgia",
    "box": "unit_name"
   },
   {
    "id": "unit:57:name",
    "jp": "受け付け",
-   "en": "",
+   "en": "Receptionist",
    "box": "unit_name"
   },
   {
    "id": "unit:58:name",
    "jp": "謎の男",
-   "en": "",
+   "en": "Mystery Man",
    "box": "unit_name"
   },
   {
    "id": "unit:59:name",
    "jp": "ルナイ",
-   "en": "",
+   "en": "Lunai",
    "box": "unit_name"
   },
   {
    "id": "unit:60:name",
    "jp": "不死ゴーレム",
-   "en": "",
+   "en": "Undying Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:61:name",
    "jp": "門番",
-   "en": "",
+   "en": "Gatekeeper",
    "box": "unit_name"
   },
   {
    "id": "unit:62:name",
    "jp": "街人",
-   "en": "",
+   "en": "Townsperson",
    "box": "unit_name"
   },
   {
    "id": "unit:63:name",
    "jp": "街人",
-   "en": "",
+   "en": "Townsperson",
    "box": "unit_name"
   },
   {
    "id": "unit:64:name",
    "jp": "運び役",
-   "en": "",
+   "en": "Porter",
    "box": "unit_name"
   },
   {
    "id": "unit:65:name",
    "jp": "メアリー",
-   "en": "",
+   "en": "Mary",
    "box": "unit_name"
   },
   {
    "id": "unit:66:name",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "box": "unit_name"
   },
   {
    "id": "unit:67:name",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "box": "unit_name"
   },
   {
    "id": "unit:68:name",
    "jp": "サードアイ",
-   "en": "",
+   "en": "Third Eye",
    "box": "unit_name"
   },
   {
    "id": "unit:69:name",
    "jp": "時の傍観者",
-   "en": "",
+   "en": "Time Watcher",
    "box": "unit_name"
   },
   {
    "id": "unit:70:name",
    "jp": "暴食皇帝",
-   "en": "",
+   "en": "Emperor Gorge",
    "box": "unit_name"
   },
   {
    "id": "unit:71:name",
    "jp": "満たされぬ者",
-   "en": "",
+   "en": "The Insatiable",
    "box": "unit_name"
   },
   {
    "id": "unit:72:name",
    "jp": "ダブルン",
-   "en": "",
+   "en": "Dubbles",
    "box": "unit_name"
   },
   {
    "id": "unit:73:name",
    "jp": "滅ぼす者",
-   "en": "",
+   "en": "The Destroyer",
    "box": "unit_name"
   },
   {
    "id": "unit:74:name",
    "jp": "キングウルフ",
-   "en": "",
+   "en": "King Wolf",
    "box": "unit_name"
   },
   {
    "id": "unit:75:name",
    "jp": "村人",
-   "en": "",
+   "en": "Villager",
    "box": "unit_name"
   },
   {
    "id": "unit:76:name",
    "jp": "街人",
-   "en": "",
+   "en": "Townsperson",
    "box": "unit_name"
   },
   {
    "id": "unit:78:name",
    "jp": "ナイト",
-   "en": "",
+   "en": "Knight",
    "box": "unit_name"
   },
   {
    "id": "unit:79:name",
    "jp": "ナイト",
-   "en": "",
+   "en": "Knight",
    "box": "unit_name"
   },
   {
    "id": "unit:80:name",
    "jp": "ソルジャー",
-   "en": "",
+   "en": "Soldier",
    "box": "unit_name"
   },
   {
    "id": "unit:81:name",
    "jp": "ソルジャー",
-   "en": "",
+   "en": "Soldier",
    "box": "unit_name"
   },
   {
    "id": "unit:82:name",
    "jp": "ウィザード",
-   "en": "",
+   "en": "Wizard",
    "box": "unit_name"
   },
   {
    "id": "unit:83:name",
    "jp": "ウィッチ",
-   "en": "",
+   "en": "Witch",
    "box": "unit_name"
   },
   {
    "id": "unit:84:name",
    "jp": "ハンター",
-   "en": "",
+   "en": "Hunter",
    "box": "unit_name"
   },
   {
    "id": "unit:85:name",
    "jp": "ハンター",
-   "en": "",
+   "en": "Hunter",
    "box": "unit_name"
   },
   {
    "id": "unit:86:name",
    "jp": "シーフ",
-   "en": "",
+   "en": "Thief",
    "box": "unit_name"
   },
   {
    "id": "unit:87:name",
    "jp": "シーフ",
-   "en": "",
+   "en": "Thief",
    "box": "unit_name"
   },
   {
    "id": "unit:88:name",
    "jp": "プリースト",
-   "en": "",
+   "en": "Priest",
    "box": "unit_name"
   },
   {
    "id": "unit:89:name",
    "jp": "プリースト",
-   "en": "",
+   "en": "Priest",
    "box": "unit_name"
   },
   {
    "id": "unit:90:name",
    "jp": "武道家",
-   "en": "",
+   "en": "Martial Artist",
    "box": "unit_name"
   },
   {
    "id": "unit:91:name",
    "jp": "武道家",
-   "en": "",
+   "en": "Martial Artist",
    "box": "unit_name"
   },
   {
    "id": "unit:92:name",
    "jp": "魔剣士",
-   "en": "",
+   "en": "Spellsword",
    "box": "unit_name"
   },
   {
    "id": "unit:93:name",
    "jp": "ヴァルキリー",
-   "en": "",
+   "en": "Valkyrie",
    "box": "unit_name"
   },
   {
    "id": "unit:94:name",
    "jp": "ウルフ",
-   "en": "",
+   "en": "Wolf",
    "box": "unit_name"
   },
   {
    "id": "unit:95:name",
    "jp": "赤ウルフ",
-   "en": "",
+   "en": "Red Wolf",
    "box": "unit_name"
   },
   {
    "id": "unit:96:name",
    "jp": "ホーク",
-   "en": "",
+   "en": "Hawk",
    "box": "unit_name"
   },
   {
    "id": "unit:97:name",
    "jp": "炎ホーク",
-   "en": "",
+   "en": "Flame Hawk",
    "box": "unit_name"
   },
   {
    "id": "unit:98:name",
    "jp": "ゴーレム",
-   "en": "",
+   "en": "Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:99:name",
    "jp": "氷ゴーレム",
-   "en": "",
+   "en": "Ice Golem",
    "box": "unit_name"
   },
   {
    "id": "unit:100:name",
    "jp": "アーサー",
-   "en": "",
+   "en": "Arthur",
    "box": "typed_name"
   },
   {
    "id": "unit:101:name",
    "jp": "アイザック",
-   "en": "",
+   "en": "Isaac",
    "box": "typed_name"
   },
   {
    "id": "unit:102:name",
    "jp": "アウグスト",
-   "en": "",
+   "en": "August",
    "box": "typed_name"
   },
   {
    "id": "unit:103:name",
    "jp": "アクセル",
-   "en": "",
+   "en": "Axel",
    "box": "typed_name"
   },
   {
    "id": "unit:104:name",
    "jp": "アラン",
-   "en": "",
+   "en": "Alan",
    "box": "typed_name"
   },
   {
    "id": "unit:105:name",
    "jp": "アルノー",
-   "en": "",
+   "en": "Arnaud",
    "box": "typed_name"
   },
   {
    "id": "unit:106:name",
    "jp": "アルフレード",
-   "en": "",
+   "en": "Alfredo",
    "box": "typed_name"
   },
   {
    "id": "unit:107:name",
    "jp": "アルベルト",
-   "en": "",
+   "en": "Albert",
    "box": "typed_name"
   },
   {
    "id": "unit:108:name",
    "jp": "アレクセイ",
-   "en": "",
+   "en": "Alexei",
    "box": "typed_name"
   },
   {
    "id": "unit:109:name",
    "jp": "アントニオ",
-   "en": "",
+   "en": "Antonio",
    "box": "typed_name"
   },
   {
    "id": "unit:110:name",
    "jp": "イグナシオ",
-   "en": "",
+   "en": "Ignacio",
    "box": "typed_name"
   },
   {
    "id": "unit:111:name",
    "jp": "イサーク",
-   "en": "",
+   "en": "Isak",
    "box": "typed_name"
   },
   {
    "id": "unit:112:name",
    "jp": "イリヤ",
-   "en": "",
+   "en": "Ilya",
    "box": "typed_name"
   },
   {
    "id": "unit:113:name",
    "jp": "ヴァレリー",
-   "en": "",
+   "en": "Valery",
    "box": "typed_name"
   },
   {
    "id": "unit:114:name",
    "jp": "ヴェルナー",
-   "en": "",
+   "en": "Werner",
    "box": "typed_name"
   },
   {
    "id": "unit:115:name",
    "jp": "ヴォルフ",
-   "en": "",
+   "en": "Wolf",
    "box": "typed_name"
   },
   {
    "id": "unit:116:name",
    "jp": "エゴール",
-   "en": "",
+   "en": "Egor",
    "box": "typed_name"
   },
   {
    "id": "unit:117:name",
    "jp": "エドガー",
-   "en": "",
+   "en": "Edgar",
    "box": "typed_name"
   },
   {
    "id": "unit:118:name",
    "jp": "エミリオ",
-   "en": "",
+   "en": "Emilio",
    "box": "typed_name"
   },
   {
    "id": "unit:119:name",
    "jp": "エリック",
-   "en": "",
+   "en": "Eric",
    "box": "typed_name"
   },
   {
    "id": "unit:120:name",
    "jp": "エルンスト",
-   "en": "",
+   "en": "Ernst",
    "box": "typed_name"
   },
   {
    "id": "unit:121:name",
    "jp": "オスカル",
-   "en": "",
+   "en": "Oskar",
    "box": "typed_name"
   },
   {
    "id": "unit:122:name",
    "jp": "オレグ",
-   "en": "",
+   "en": "Oleg",
    "box": "typed_name"
   },
   {
    "id": "unit:123:name",
    "jp": "カール",
-   "en": "",
+   "en": "Karl",
    "box": "typed_name"
   },
   {
    "id": "unit:124:name",
    "jp": "カイザー",
-   "en": "",
+   "en": "Kaiser",
    "box": "typed_name"
   },
   {
    "id": "unit:125:name",
    "jp": "ガストン",
-   "en": "",
+   "en": "Gaston",
    "box": "typed_name"
   },
   {
    "id": "unit:126:name",
    "jp": "カスパル",
-   "en": "",
+   "en": "Kaspar",
    "box": "typed_name"
   },
   {
    "id": "unit:127:name",
    "jp": "カルロス",
-   "en": "",
+   "en": "Carlos",
    "box": "typed_name"
   },
   {
    "id": "unit:128:name",
    "jp": "ギュスターヴ",
-   "en": "",
+   "en": "Gustave",
    "box": "typed_name"
   },
   {
    "id": "unit:129:name",
    "jp": "グスタフ",
-   "en": "",
+   "en": "Gustav",
    "box": "typed_name"
   },
   {
    "id": "unit:130:name",
    "jp": "クラウス",
-   "en": "",
+   "en": "Klaus",
    "box": "typed_name"
   },
   {
    "id": "unit:131:name",
    "jp": "グリゴリー",
-   "en": "",
+   "en": "Grigory",
    "box": "typed_name"
   },
   {
    "id": "unit:132:name",
    "jp": "クルト",
-   "en": "",
+   "en": "Kurt",
    "box": "typed_name"
   },
   {
    "id": "unit:133:name",
    "jp": "グレン",
-   "en": "",
+   "en": "Glen",
    "box": "typed_name"
   },
   {
    "id": "unit:134:name",
    "jp": "ゴンザレス",
-   "en": "",
+   "en": "Gonzalez",
    "box": "typed_name"
   },
   {
    "id": "unit:135:name",
    "jp": "サイラス",
-   "en": "",
+   "en": "Silas",
    "box": "typed_name"
   },
   {
    "id": "unit:136:name",
    "jp": "ジークムント",
-   "en": "",
+   "en": "Siegmund",
    "box": "typed_name"
   },
   {
    "id": "unit:137:name",
    "jp": "ジェフ",
-   "en": "",
+   "en": "Jeff",
    "box": "typed_name"
   },
   {
    "id": "unit:138:name",
    "jp": "ジャック",
-   "en": "",
+   "en": "Jack",
    "box": "typed_name"
   },
   {
    "id": "unit:139:name",
    "jp": "ジャン",
-   "en": "",
+   "en": "Jean",
    "box": "typed_name"
   },
   {
    "id": "unit:140:name",
    "jp": "シリル",
-   "en": "",
+   "en": "Cyril",
    "box": "typed_name"
   },
   {
    "id": "unit:141:name",
    "jp": "スヴェン",
-   "en": "",
+   "en": "Sven",
    "box": "typed_name"
   },
   {
    "id": "unit:142:name",
    "jp": "ステン",
-   "en": "",
+   "en": "Sten",
    "box": "typed_name"
   },
   {
    "id": "unit:143:name",
    "jp": "セドリック",
-   "en": "",
+   "en": "Cedric",
    "box": "typed_name"
   },
   {
    "id": "unit:144:name",
    "jp": "セルゲイ",
-   "en": "",
+   "en": "Sergei",
    "box": "typed_name"
   },
   {
    "id": "unit:145:name",
    "jp": "ダーヴィド",
-   "en": "",
+   "en": "David",
    "box": "typed_name"
   },
   {
    "id": "unit:146:name",
    "jp": "チェスター",
-   "en": "",
+   "en": "Chester",
    "box": "typed_name"
   },
   {
    "id": "unit:147:name",
    "jp": "ティボー",
-   "en": "",
+   "en": "Thibault",
    "box": "typed_name"
   },
   {
    "id": "unit:148:name",
    "jp": "ディルク",
-   "en": "",
+   "en": "Dirk",
    "box": "typed_name"
   },
   {
    "id": "unit:149:name",
    "jp": "ドナルド",
-   "en": "",
+   "en": "Donald",
    "box": "typed_name"
   },
   {
    "id": "unit:150:name",
    "jp": "トマス",
-   "en": "",
+   "en": "Tomas",
    "box": "typed_name"
   },
   {
    "id": "unit:151:name",
    "jp": "ドミニク",
-   "en": "",
+   "en": "Dominic",
    "box": "typed_name"
   },
   {
    "id": "unit:152:name",
    "jp": "ニキータ",
-   "en": "",
+   "en": "Nikita",
    "box": "typed_name"
   },
   {
    "id": "unit:153:name",
    "jp": "ニクラス",
-   "en": "",
+   "en": "Niklas",
    "box": "typed_name"
   },
   {
    "id": "unit:154:name",
    "jp": "ノエル",
-   "en": "",
+   "en": "Noel",
    "box": "typed_name"
   },
   {
    "id": "unit:155:name",
    "jp": "バート",
-   "en": "",
+   "en": "Bart",
    "box": "typed_name"
   },
   {
    "id": "unit:156:name",
    "jp": "ハインツ",
-   "en": "",
+   "en": "Heinz",
    "box": "typed_name"
   },
   {
    "id": "unit:157:name",
    "jp": "バジル",
-   "en": "",
+   "en": "Basil",
    "box": "typed_name"
   },
   {
    "id": "unit:158:name",
    "jp": "ハリー",
-   "en": "",
+   "en": "Harry",
    "box": "typed_name"
   },
   {
    "id": "unit:159:name",
    "jp": "ハンス",
-   "en": "",
+   "en": "Hans",
    "box": "typed_name"
   },
   {
    "id": "unit:160:name",
    "jp": "ピエール",
-   "en": "",
+   "en": "Pierre",
    "box": "typed_name"
   },
   {
    "id": "unit:161:name",
    "jp": "ファウスト",
-   "en": "",
+   "en": "Faust",
    "box": "typed_name"
   },
   {
    "id": "unit:162:name",
    "jp": "フーゴ",
-   "en": "",
+   "en": "Hugo",
    "box": "typed_name"
   },
   {
    "id": "unit:163:name",
    "jp": "フェリックス",
-   "en": "",
+   "en": "Felix",
    "box": "typed_name"
   },
   {
    "id": "unit:164:name",
    "jp": "フランク",
-   "en": "",
+   "en": "Frank",
    "box": "typed_name"
   },
   {
    "id": "unit:165:name",
    "jp": "フリオ",
-   "en": "",
+   "en": "Julio",
    "box": "typed_name"
   },
   {
    "id": "unit:166:name",
    "jp": "フリッツ",
-   "en": "",
+   "en": "Fritz",
    "box": "typed_name"
   },
   {
    "id": "unit:167:name",
    "jp": "ブルーノ",
-   "en": "",
+   "en": "Bruno",
    "box": "typed_name"
   },
   {
    "id": "unit:168:name",
    "jp": "ベイセル",
-   "en": "",
+   "en": "Beisel",
    "box": "typed_name"
   },
   {
    "id": "unit:169:name",
    "jp": "ベルンハルト",
-   "en": "",
+   "en": "Bernhard",
    "box": "typed_name"
   },
   {
    "id": "unit:170:name",
    "jp": "ボー",
-   "en": "",
+   "en": "Bo",
    "box": "typed_name"
   },
   {
    "id": "unit:171:name",
    "jp": "ボリス",
-   "en": "",
+   "en": "Boris",
    "box": "typed_name"
   },
   {
    "id": "unit:172:name",
    "jp": "マックス",
-   "en": "",
+   "en": "Max",
    "box": "typed_name"
   },
   {
    "id": "unit:173:name",
    "jp": "マリオ",
-   "en": "",
+   "en": "Mario",
    "box": "typed_name"
   },
   {
    "id": "unit:174:name",
    "jp": "マルク",
-   "en": "",
+   "en": "Mark",
    "box": "typed_name"
   },
   {
    "id": "unit:175:name",
    "jp": "マルセル",
-   "en": "",
+   "en": "Marcel",
    "box": "typed_name"
   },
   {
    "id": "unit:176:name",
    "jp": "ミゲル",
-   "en": "",
+   "en": "Miguel",
    "box": "typed_name"
   },
   {
    "id": "unit:177:name",
    "jp": "ミック",
-   "en": "",
+   "en": "Mick",
    "box": "typed_name"
   },
   {
    "id": "unit:178:name",
    "jp": "ミハイル",
-   "en": "",
+   "en": "Mikhail",
    "box": "typed_name"
   },
   {
    "id": "unit:179:name",
    "jp": "モーリス",
-   "en": "",
+   "en": "Maurice",
    "box": "typed_name"
   },
   {
    "id": "unit:180:name",
    "jp": "ヤン",
-   "en": "",
+   "en": "Jan",
    "box": "typed_name"
   },
   {
    "id": "unit:181:name",
    "jp": "ユーグ",
-   "en": "",
+   "en": "Hugues",
    "box": "typed_name"
   },
   {
    "id": "unit:182:name",
    "jp": "ユージン",
-   "en": "",
+   "en": "Eugene",
    "box": "typed_name"
   },
   {
    "id": "unit:183:name",
    "jp": "ユーリー",
-   "en": "",
+   "en": "Yuri",
    "box": "typed_name"
   },
   {
    "id": "unit:184:name",
    "jp": "ユリウス",
-   "en": "",
+   "en": "Julius",
    "box": "typed_name"
   },
   {
    "id": "unit:185:name",
    "jp": "ヨアキム",
-   "en": "",
+   "en": "Joakim",
    "box": "typed_name"
   },
   {
    "id": "unit:186:name",
    "jp": "ライオネル",
-   "en": "",
+   "en": "Lionel",
    "box": "typed_name"
   },
   {
    "id": "unit:187:name",
    "jp": "ラインハルト",
-   "en": "",
+   "en": "Reinhard",
    "box": "typed_name"
   },
   {
    "id": "unit:188:name",
    "jp": "ラビ",
-   "en": "",
+   "en": "Rabi",
    "box": "typed_name"
   },
   {
    "id": "unit:189:name",
    "jp": "ラモン",
-   "en": "",
+   "en": "Ramon",
    "box": "typed_name"
   },
   {
    "id": "unit:190:name",
    "jp": "リュイス",
-   "en": "",
+   "en": "Lluis",
    "box": "typed_name"
   },
   {
    "id": "unit:191:name",
    "jp": "ルッツ",
-   "en": "",
+   "en": "Lutz",
    "box": "typed_name"
   },
   {
    "id": "unit:192:name",
    "jp": "レオポルト",
-   "en": "",
+   "en": "Leopold",
    "box": "typed_name"
   },
   {
    "id": "unit:193:name",
    "jp": "レオン",
-   "en": "",
+   "en": "Leon",
    "box": "typed_name"
   },
   {
    "id": "unit:194:name",
    "jp": "レックス",
-   "en": "",
+   "en": "Rex",
    "box": "typed_name"
   },
   {
    "id": "unit:195:name",
    "jp": "レナルド",
-   "en": "",
+   "en": "Leonard",
    "box": "typed_name"
   },
   {
    "id": "unit:196:name",
    "jp": "ローラン",
-   "en": "",
+   "en": "Roland",
    "box": "typed_name"
   },
   {
    "id": "unit:197:name",
    "jp": "ロジャー",
-   "en": "",
+   "en": "Roger",
    "box": "typed_name"
   },
   {
    "id": "unit:198:name",
    "jp": "ロマン",
-   "en": "",
+   "en": "Roman",
    "box": "typed_name"
   },
   {
    "id": "unit:199:name",
    "jp": "ロルフ",
-   "en": "",
+   "en": "Rolf",
    "box": "typed_name"
   },
   {
    "id": "unit:200:name",
    "jp": "アイリーン",
-   "en": "",
+   "en": "Eileen",
    "box": "typed_name"
   },
   {
    "id": "unit:201:name",
    "jp": "アナスタシヤ",
-   "en": "",
+   "en": "Anastasia",
    "box": "typed_name"
   },
   {
    "id": "unit:202:name",
    "jp": "アニエス",
-   "en": "",
+   "en": "Agnes",
    "box": "typed_name"
   },
   {
    "id": "unit:203:name",
    "jp": "アニタ",
-   "en": "",
+   "en": "Anita",
    "box": "typed_name"
   },
   {
    "id": "unit:204:name",
    "jp": "アネット",
-   "en": "",
+   "en": "Annette",
    "box": "typed_name"
   },
   {
    "id": "unit:205:name",
    "jp": "アメリア",
-   "en": "",
+   "en": "Amelia",
    "box": "typed_name"
   },
   {
    "id": "unit:206:name",
    "jp": "アリス",
-   "en": "",
+   "en": "Alice",
    "box": "typed_name"
   },
   {
    "id": "unit:207:name",
    "jp": "アンナ",
-   "en": "",
+   "en": "Anna",
    "box": "typed_name"
   },
   {
    "id": "unit:208:name",
    "jp": "イヴ",
-   "en": "",
+   "en": "Eve",
    "box": "typed_name"
   },
   {
    "id": "unit:209:name",
    "jp": "イヴォンヌ",
-   "en": "",
+   "en": "Yvonne",
    "box": "typed_name"
   },
   {
    "id": "unit:210:name",
    "jp": "イザベル",
-   "en": "",
+   "en": "Isabel",
    "box": "typed_name"
   },
   {
    "id": "unit:211:name",
    "jp": "イリーナ",
-   "en": "",
+   "en": "Irina",
    "box": "typed_name"
   },
   {
    "id": "unit:212:name",
    "jp": "イルヴァ",
-   "en": "",
+   "en": "Ylva",
    "box": "typed_name"
   },
   {
    "id": "unit:213:name",
    "jp": "イレーネ",
-   "en": "",
+   "en": "Irene",
    "box": "typed_name"
   },
   {
    "id": "unit:214:name",
    "jp": "インマ",
-   "en": "",
+   "en": "Inma",
    "box": "typed_name"
   },
   {
    "id": "unit:215:name",
    "jp": "ヴィオレット",
-   "en": "",
+   "en": "Violette",
    "box": "typed_name"
   },
   {
    "id": "unit:216:name",
    "jp": "エイダ",
-   "en": "",
+   "en": "Ada",
    "box": "typed_name"
   },
   {
    "id": "unit:217:name",
    "jp": "エイプリル",
-   "en": "",
+   "en": "April",
    "box": "typed_name"
   },
   {
    "id": "unit:218:name",
    "jp": "エイミー",
-   "en": "",
+   "en": "Amy",
    "box": "typed_name"
   },
   {
    "id": "unit:219:name",
    "jp": "エヴァ",
-   "en": "",
+   "en": "Eva",
    "box": "typed_name"
   },
   {
    "id": "unit:220:name",
    "jp": "エカテリーナ",
-   "en": "",
+   "en": "Ekaterina",
    "box": "typed_name"
   },
   {
    "id": "unit:221:name",
    "jp": "エマ",
-   "en": "",
+   "en": "Emma",
    "box": "typed_name"
   },
   {
    "id": "unit:222:name",
    "jp": "エミリー",
-   "en": "",
+   "en": "Emily",
    "box": "typed_name"
   },
   {
    "id": "unit:223:name",
    "jp": "エリーゼ",
-   "en": "",
+   "en": "Elise",
    "box": "typed_name"
   },
   {
    "id": "unit:224:name",
    "jp": "エルザ",
-   "en": "",
+   "en": "Elsa",
    "box": "typed_name"
   },
   {
    "id": "unit:225:name",
    "jp": "エレオノーラ",
-   "en": "",
+   "en": "Eleonora",
    "box": "typed_name"
   },
   {
    "id": "unit:226:name",
    "jp": "エレナ",
-   "en": "",
+   "en": "Elena",
    "box": "typed_name"
   },
   {
    "id": "unit:227:name",
    "jp": "カミーユ",
-   "en": "",
+   "en": "Camille",
    "box": "typed_name"
   },
   {
    "id": "unit:228:name",
    "jp": "カルラ",
-   "en": "",
+   "en": "Carla",
    "box": "typed_name"
   },
   {
    "id": "unit:229:name",
    "jp": "カレン",
-   "en": "",
+   "en": "Karen",
    "box": "typed_name"
   },
   {
    "id": "unit:230:name",
    "jp": "カロリーヌ",
-   "en": "",
+   "en": "Caroline",
    "box": "typed_name"
   },
   {
    "id": "unit:231:name",
    "jp": "キャラ",
-   "en": "",
+   "en": "Cara",
    "box": "typed_name"
   },
   {
    "id": "unit:232:name",
    "jp": "クラリス",
-   "en": "",
+   "en": "Clarice",
    "box": "typed_name"
   },
   {
    "id": "unit:233:name",
    "jp": "グレース",
-   "en": "",
+   "en": "Grace",
    "box": "typed_name"
   },
   {
    "id": "unit:234:name",
    "jp": "グレーテル",
-   "en": "",
+   "en": "Gretel",
    "box": "typed_name"
   },
   {
    "id": "unit:235:name",
    "jp": "クロエ",
-   "en": "",
+   "en": "Chloe",
    "box": "typed_name"
   },
   {
    "id": "unit:236:name",
    "jp": "ケイト",
-   "en": "",
+   "en": "Kate",
    "box": "typed_name"
   },
   {
    "id": "unit:237:name",
    "jp": "ゲルダ",
-   "en": "",
+   "en": "Gerda",
    "box": "typed_name"
   },
   {
    "id": "unit:238:name",
    "jp": "コニー",
-   "en": "",
+   "en": "Connie",
    "box": "typed_name"
   },
   {
    "id": "unit:239:name",
    "jp": "コレット",
-   "en": "",
+   "en": "Colette",
    "box": "typed_name"
   },
   {
    "id": "unit:240:name",
    "jp": "サラ",
-   "en": "",
+   "en": "Sara",
    "box": "typed_name"
   },
   {
    "id": "unit:241:name",
    "jp": "シーマ",
-   "en": "",
+   "en": "Sima",
    "box": "typed_name"
   },
   {
    "id": "unit:242:name",
    "jp": "ジェニファー",
-   "en": "",
+   "en": "Jennifer",
    "box": "typed_name"
   },
   {
    "id": "unit:243:name",
    "jp": "シモーヌ",
-   "en": "",
+   "en": "Simone",
    "box": "typed_name"
   },
   {
    "id": "unit:244:name",
    "jp": "シャーロット",
-   "en": "",
+   "en": "Charlotte",
    "box": "typed_name"
   },
   {
    "id": "unit:245:name",
    "jp": "ジャネット",
-   "en": "",
+   "en": "Janet",
    "box": "typed_name"
   },
   {
    "id": "unit:246:name",
    "jp": "シャルロット",
-   "en": "",
+   "en": "Charlotta",
    "box": "typed_name"
   },
   {
    "id": "unit:247:name",
    "jp": "ジャンヌ",
-   "en": "",
+   "en": "Jeanne",
    "box": "typed_name"
   },
   {
    "id": "unit:248:name",
    "jp": "ジュリア",
-   "en": "",
+   "en": "Julia",
    "box": "typed_name"
   },
   {
    "id": "unit:249:name",
    "jp": "シルヴィ",
-   "en": "",
+   "en": "Sylvie",
    "box": "typed_name"
   },
   {
    "id": "unit:250:name",
    "jp": "シンシア",
-   "en": "",
+   "en": "Cynthia",
    "box": "typed_name"
   },
   {
    "id": "unit:251:name",
    "jp": "ステファニー",
-   "en": "",
+   "en": "Stephanie",
    "box": "typed_name"
   },
   {
    "id": "unit:252:name",
    "jp": "ステラ",
-   "en": "",
+   "en": "Stella",
    "box": "typed_name"
   },
   {
    "id": "unit:253:name",
    "jp": "セシリー",
-   "en": "",
+   "en": "Cecily",
    "box": "typed_name"
   },
   {
    "id": "unit:254:name",
    "jp": "ソフィア",
-   "en": "",
+   "en": "Sophia",
    "box": "typed_name"
   },
   {
    "id": "unit:255:name",
    "jp": "ティアナ",
-   "en": "",
+   "en": "Tiana",
    "box": "typed_name"
   },
   {
    "id": "unit:256:name",
    "jp": "デルフィーヌ",
-   "en": "",
+   "en": "Delphine",
    "box": "typed_name"
   },
   {
    "id": "unit:257:name",
    "jp": "テレジア",
-   "en": "",
+   "en": "Teresia",
    "box": "typed_name"
   },
   {
    "id": "unit:258:name",
    "jp": "ドリス",
-   "en": "",
+   "en": "Doris",
    "box": "typed_name"
   },
   {
    "id": "unit:259:name",
    "jp": "ドロテ",
-   "en": "",
+   "en": "Dorothee",
    "box": "typed_name"
   },
   {
    "id": "unit:260:name",
    "jp": "ナタリア",
-   "en": "",
+   "en": "Natalia",
    "box": "typed_name"
   },
   {
    "id": "unit:261:name",
    "jp": "ニーナ",
-   "en": "",
+   "en": "Nina",
    "box": "typed_name"
   },
   {
    "id": "unit:262:name",
    "jp": "ネリー",
-   "en": "",
+   "en": "Nellie",
    "box": "typed_name"
   },
   {
    "id": "unit:263:name",
    "jp": "ノエル",
-   "en": "",
+   "en": "Noel",
    "box": "typed_name"
   },
   {
    "id": "unit:264:name",
    "jp": "パトリシア",
-   "en": "",
+   "en": "Patricia",
    "box": "typed_name"
   },
   {
    "id": "unit:265:name",
    "jp": "パメラ",
-   "en": "",
+   "en": "Pamela",
    "box": "typed_name"
   },
   {
    "id": "unit:266:name",
    "jp": "バルバラ",
-   "en": "",
+   "en": "Barbara",
    "box": "typed_name"
   },
   {
    "id": "unit:267:name",
    "jp": "ハンナ",
-   "en": "",
+   "en": "Hannah",
    "box": "typed_name"
   },
   {
    "id": "unit:268:name",
    "jp": "ビアンカ",
-   "en": "",
+   "en": "Bianca",
    "box": "typed_name"
   },
   {
    "id": "unit:269:name",
    "jp": "ヒルデ",
-   "en": "",
+   "en": "Hilde",
    "box": "typed_name"
   },
   {
    "id": "unit:270:name",
    "jp": "ブランカ",
-   "en": "",
+   "en": "Blanca",
    "box": "typed_name"
   },
   {
    "id": "unit:271:name",
    "jp": "フランシーヌ",
-   "en": "",
+   "en": "Francine",
    "box": "typed_name"
   },
   {
    "id": "unit:272:name",
    "jp": "ブリジット",
-   "en": "",
+   "en": "Bridget",
    "box": "typed_name"
   },
   {
    "id": "unit:273:name",
    "jp": "ベアトリクス",
-   "en": "",
+   "en": "Beatrix",
    "box": "typed_name"
   },
   {
    "id": "unit:274:name",
    "jp": "ベッテ",
-   "en": "",
+   "en": "Bette",
    "box": "typed_name"
   },
   {
    "id": "unit:275:name",
    "jp": "ペリーヌ",
-   "en": "",
+   "en": "Perrine",
    "box": "typed_name"
   },
   {
    "id": "unit:276:name",
    "jp": "ポーラ",
-   "en": "",
+   "en": "Paula",
    "box": "typed_name"
   },
   {
    "id": "unit:277:name",
    "jp": "マイア",
-   "en": "",
+   "en": "Maia",
    "box": "typed_name"
   },
   {
    "id": "unit:278:name",
    "jp": "マドロン",
-   "en": "",
+   "en": "Madelon",
    "box": "typed_name"
   },
   {
    "id": "unit:279:name",
    "jp": "マリー",
-   "en": "",
+   "en": "Marie",
    "box": "typed_name"
   },
   {
    "id": "unit:280:name",
    "jp": "マリオン",
-   "en": "",
+   "en": "Marion",
    "box": "typed_name"
   },
   {
    "id": "unit:281:name",
    "jp": "ミミ",
-   "en": "",
+   "en": "Mimi",
    "box": "typed_name"
   },
   {
    "id": "unit:282:name",
    "jp": "ミュリエル",
-   "en": "",
+   "en": "Muriel",
    "box": "typed_name"
   },
   {
    "id": "unit:283:name",
    "jp": "ミレーヌ",
-   "en": "",
+   "en": "Mylene",
    "box": "typed_name"
   },
   {
    "id": "unit:284:name",
    "jp": "メイ",
-   "en": "",
+   "en": "May",
    "box": "typed_name"
   },
   {
    "id": "unit:285:name",
    "jp": "モニカ",
-   "en": "",
+   "en": "Monica",
    "box": "typed_name"
   },
   {
    "id": "unit:286:name",
    "jp": "モモ",
-   "en": "",
+   "en": "Momo",
    "box": "typed_name"
   },
   {
    "id": "unit:287:name",
    "jp": "モルガン",
-   "en": "",
+   "en": "Morgan",
    "box": "typed_name"
   },
   {
    "id": "unit:288:name",
    "jp": "ユリヤ",
-   "en": "",
+   "en": "Yulia",
    "box": "typed_name"
   },
   {
    "id": "unit:289:name",
    "jp": "ライラ",
-   "en": "",
+   "en": "Laila",
    "box": "typed_name"
   },
   {
    "id": "unit:290:name",
    "jp": "リーザ",
-   "en": "",
+   "en": "Lisa",
    "box": "typed_name"
   },
   {
    "id": "unit:291:name",
    "jp": "リディヤ",
-   "en": "",
+   "en": "Lidia",
    "box": "typed_name"
   },
   {
    "id": "unit:292:name",
    "jp": "リリー",
-   "en": "",
+   "en": "Lily",
    "box": "typed_name"
   },
   {
    "id": "unit:293:name",
    "jp": "リンマ",
-   "en": "",
+   "en": "Rimma",
    "box": "typed_name"
   },
   {
    "id": "unit:294:name",
    "jp": "ルイーザ",
-   "en": "",
+   "en": "Luisa",
    "box": "typed_name"
   },
   {
    "id": "unit:295:name",
    "jp": "ルーシー",
-   "en": "",
+   "en": "Lucy",
    "box": "typed_name"
   },
   {
    "id": "unit:296:name",
    "jp": "ルネ",
-   "en": "",
+   "en": "Renee",
    "box": "typed_name"
   },
   {
    "id": "unit:297:name",
    "jp": "レイラ",
-   "en": "",
+   "en": "Leila",
    "box": "typed_name"
   },
   {
    "id": "unit:298:name",
    "jp": "ローズ",
-   "en": "",
+   "en": "Rose",
    "box": "typed_name"
   },
   {
    "id": "unit:299:name",
    "jp": "ロザリー",
-   "en": "",
+   "en": "Rosalie",
    "box": "typed_name"
   }
  ]

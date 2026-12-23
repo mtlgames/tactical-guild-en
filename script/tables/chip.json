@@ -3,289 +3,289 @@
   {
    "id": "chip:0:name",
    "jp": "地肌",
-   "en": "",
+   "en": "Bare Earth",
    "box": "chip_name"
   },
   {
    "id": "chip:1:name",
    "jp": "石畳",
-   "en": "",
+   "en": "Paving",
    "box": "chip_name"
   },
   {
    "id": "chip:2:name",
    "jp": "草地",
-   "en": "",
+   "en": "Grass",
    "box": "chip_name"
   },
   {
    "id": "chip:3:name",
    "jp": "茂み",
-   "en": "",
+   "en": "Thicket",
    "box": "chip_name"
   },
   {
    "id": "chip:4:name",
    "jp": "花",
-   "en": "",
+   "en": "Flowers",
    "box": "chip_name"
   },
   {
    "id": "chip:5:name",
    "jp": "ござ",
-   "en": "",
+   "en": "Straw Mat",
    "box": "chip_name"
   },
   {
    "id": "chip:6:name",
    "jp": "床",
-   "en": "",
+   "en": "Floor",
    "box": "chip_name"
   },
   {
    "id": "chip:7:name",
    "jp": "階段",
-   "en": "",
+   "en": "Stairs",
    "box": "chip_name"
   },
   {
    "id": "chip:8:name",
    "jp": "フロア",
-   "en": "",
+   "en": "Tiles",
    "box": "chip_name"
   },
   {
    "id": "chip:9:name",
    "jp": "絨毯",
-   "en": "",
+   "en": "Carpet",
    "box": "chip_name"
   },
   {
    "id": "chip:10:name",
    "jp": "川",
-   "en": "",
+   "en": "River",
    "box": "chip_name"
   },
   {
    "id": "chip:11:name",
    "jp": "橋",
-   "en": "",
+   "en": "Bridge",
    "box": "chip_name"
   },
   {
    "id": "chip:12:name",
    "jp": "瓦礫",
-   "en": "",
+   "en": "Rubble",
    "box": "chip_name"
   },
   {
    "id": "chip:13:name",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "box": "chip_name"
   },
   {
    "id": "chip:14:name",
    "jp": "木",
-   "en": "",
+   "en": "Tree",
    "box": "chip_name"
   },
   {
    "id": "chip:15:name",
    "jp": "台座",
-   "en": "",
+   "en": "Pedestal",
    "box": "chip_name"
   },
   {
    "id": "chip:16:name",
    "jp": "切り株",
-   "en": "",
+   "en": "Stump",
    "box": "chip_name"
   },
   {
    "id": "chip:17:name",
    "jp": "看板",
-   "en": "",
+   "en": "Signboard",
    "box": "chip_name"
   },
   {
    "id": "chip:18:name",
    "jp": "石柱",
-   "en": "",
+   "en": "Pillar",
    "box": "chip_name"
   },
   {
    "id": "chip:19:name",
    "jp": "石像",
-   "en": "",
+   "en": "Statue",
    "box": "chip_name"
   },
   {
    "id": "chip:20:name",
    "jp": "家",
-   "en": "",
+   "en": "House",
    "box": "chip_name"
   },
   {
    "id": "chip:21:name",
    "jp": "城壁",
-   "en": "",
+   "en": "Rampart",
    "box": "chip_name"
   },
   {
    "id": "chip:22:name",
    "jp": "ベンチ",
-   "en": "",
+   "en": "Bench",
    "box": "chip_name"
   },
   {
    "id": "chip:23:name",
    "jp": "屋台",
-   "en": "",
+   "en": "Stall",
    "box": "chip_name"
   },
   {
    "id": "chip:24:name",
    "jp": "柵",
-   "en": "",
+   "en": "Fence",
    "box": "chip_name"
   },
   {
    "id": "chip:25:name",
    "jp": "岩",
-   "en": "",
+   "en": "Rock",
    "box": "chip_name"
   },
   {
    "id": "chip:26:name",
    "jp": "隆起",
-   "en": "",
+   "en": "Rise",
    "box": "chip_name"
   },
   {
    "id": "chip:27:name",
    "jp": "ベッド",
-   "en": "",
+   "en": "Bed",
    "box": "chip_name"
   },
   {
    "id": "chip:28:name",
    "jp": "棚",
-   "en": "",
+   "en": "Shelf",
    "box": "chip_name"
   },
   {
    "id": "chip:29:name",
    "jp": "柱",
-   "en": "",
+   "en": "Column",
    "box": "chip_name"
   },
   {
    "id": "chip:30:name",
    "jp": "花壇",
-   "en": "",
+   "en": "Flowerbed",
    "box": "chip_name"
   },
   {
    "id": "chip:31:name",
    "jp": "木箱",
-   "en": "",
+   "en": "Crate",
    "box": "chip_name"
   },
   {
    "id": "chip:32:name",
    "jp": "桶",
-   "en": "",
+   "en": "Bucket",
    "box": "chip_name"
   },
   {
    "id": "chip:33:name",
    "jp": "樽",
-   "en": "",
+   "en": "Barrel",
    "box": "chip_name"
   },
   {
    "id": "chip:34:name",
    "jp": "街灯",
-   "en": "",
+   "en": "Streetlamp",
    "box": "chip_name"
   },
   {
    "id": "chip:35:name",
    "jp": "壷",
-   "en": "",
+   "en": "Pot",
    "box": "chip_name"
   },
   {
    "id": "chip:36:name",
    "jp": "果物",
-   "en": "",
+   "en": "Fruit",
    "box": "chip_name"
   },
   {
    "id": "chip:37:name",
    "jp": "外壁",
-   "en": "",
+   "en": "Outer Wall",
    "box": "chip_name"
   },
   {
    "id": "chip:38:name",
    "jp": "暖炉",
-   "en": "",
+   "en": "Fireplace",
    "box": "chip_name"
   },
   {
    "id": "chip:39:name",
    "jp": "机",
-   "en": "",
+   "en": "Desk",
    "box": "chip_name"
   },
   {
    "id": "chip:40:name",
    "jp": "玉座",
-   "en": "",
+   "en": "Throne",
    "box": "chip_name"
   },
   {
    "id": "chip:41:name",
    "jp": "手すり",
-   "en": "",
+   "en": "Railing",
    "box": "chip_name"
   },
   {
    "id": "chip:42:name",
    "jp": "引出",
-   "en": "",
+   "en": "Drawers",
    "box": "chip_name"
   },
   {
    "id": "chip:43:name",
    "jp": "井戸",
-   "en": "",
+   "en": "Well",
    "box": "chip_name"
   },
   {
    "id": "chip:44:name",
    "jp": "荷車",
-   "en": "",
+   "en": "Cart",
    "box": "chip_name"
   },
   {
    "id": "chip:45:name",
    "jp": "崖",
-   "en": "",
+   "en": "Cliff",
    "box": "chip_name"
   },
   {
    "id": "chip:46:name",
    "jp": "装置",
-   "en": "",
+   "en": "Device",
    "box": "chip_name"
   },
   {
    "id": "chip:47:name",
    "jp": "段差",
-   "en": "",
+   "en": "Ledge",
    "box": "chip_name"
   }
  ]
