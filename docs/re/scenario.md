@@ -1,0 +1,43 @@
+# Scenario files
+
+`scenario/scenarioNNN.dat`, 325 files. Codec: `tools/scenario.py` (no options = roundtrip of every file; `--dump NNN`;
+`--stats`). **Verified:** 325 of 325 files decode and encode back to the same bytes.
+
+## Layout (numbers are big-endian)
+
+```
+u16 blocks
+per block: u8 a, u8 b, u8 c, u16 commands, then the commands
+command:   u8 opcode (00-39), then a fixed number of argument bytes (ARGS in tools/scenario.py)
+```
+
+Block loader 0x0207EEE0. Command factory 0x0207E070 makes one object per opcode; the third vtable entry parses it.
+There are **no pointers or byte offsets**: jumps name a command by its index in the block. Text may change length
+without moving anything, as long as commands are not added or removed.
+
+## Commands with text (verified: decoded, and changed text shown in-game)
+
+`00` MSG, 109 bytes: 3 lines of 0x22 bytes, then 7 bytes.
+
+| Byte | Meaning | State |
+|---|---|---|
+| 0 | stored at +C4, nearly always 0 | unknown |
+| 1 | box style: 0 normal, 1 shout | guess, from the two frames in `common` |
+| 2 | stored at +CC, 0 or 1 | unknown |
+| 3-4 | s16, 0 or 10-90; 60 on every credits line | guess: closes by itself after that many frames |
+| 5 | name plate: 0 right, 1 left, 2 none | left verified (scenario 4, 占い師); right and none from the handler |
+| 6 | speaker, index into the name table at 020A01E0; 1 is the player, empty in the table | verified (24 = 占い師) |
+
+- Handler 0x0207F19C, message box 0x0207D9DC. Each line goes through sprintf with the player name as `%s`.
+- A 34-byte line has no NUL (1,116 lines are that long). In RAM each line has 0x40 bytes, so lines can grow to 63 bytes
+  if the 0x22 constants in the parser (0x0207F118) and the files change together (guess until phase 5 tries it).
+- 4,910 messages use two lines, 2,818 one, 2,736 three, 177 none. 600 `%s`.
+
+`01` CHOICE: 6 entries of 0x22 bytes label + u16 command index to jump to. Parser 0x0207F7DC. 106 labels.
+
+## Other commands
+
+`0A` jump (u16 index). `0B` conditional jump: variable, value, one unknown byte, u16 index. `02` portrait. `18` loads a
+background by index from the names at 020A0CE0. `34` ends a step. The rest are not labelled; the codec keeps their bytes.
+
+`scenario133` is the staff roll. `scenario004` holds the opening narration.

@@ -12,4 +12,11 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, where the text is, font, drawing path, free space, Download Play | encoding and font verified; drawing path read, not breakpointed; code space a guess |
+| [scenario.md](scenario.md) | `scenario/*.dat`: layout, message and choice commands, jumps | verified by roundtrip and a test ROM; some tail bytes unknown |
+| [data-tables.md](data-tables.md) | `data/**/*.dat`: record sizes, stages, places, line files | layouts verified; growing a field is a guess |
+| [arm9-strings.md](arm9-strings.md) | strings in the ARM9: pointers, inline arrays, name entry | pointers verified; copy loops only spot-checked |
+| [graphics.md](graphics.md) | Nitro formats and the **graphics-text survey** | static survey complete; not yet matched to screens in play |
+
+Tools: `unpack.py` (files and ARM9 to `work/unpacked/`), `sjis_strings.py`, `nftr_info.py`, `fn.py` (ARM9 functions),
+`scenario.py`, `tables.py`, `nitro_gfx.py`, and `recon_check.py`, which re-tests what these notes claim.

@@ -1,0 +1,9 @@
+# Gotchas for the skill
+
+One line each: the reference file it belongs in, then the fact.
+
+- `references/platform-nds.md`: NCGR/NCBR "kind" word bit 8 (0x100) = VRAM-transfer set: tile numbers count from a per-cell source offset, listed at KBEC+0x14 in the NCER (max bytes, table offset, then offset and size per cell). Without it unit and effect cells render as scrambled strips, which can pass for "no text here".
+- `references/platform-nds.md`: NCER label names can drift from the cell numbers (sets with unnamed cells); identify cells by picture, not label index.
+- `references/platform-nds.md`: a small sprite set can sit inside the ARM9 (RGCN, RLCN, RECN magic with a FF FE byte-order mark) with its own copy of a UI plate; scan the unpacked ARM9 for the magics during the survey.
+- `references/graphics.md` §Survey: a file-by-file render of a game with a normal file system was faster and more complete than `tiles.py sweep`: every cell of all UI sets and effects took under 3 seconds.
+- `references/pipeline.md` §Recon: an ASCII test ROM (every message of the first two scenes replaced) settles "does half-width Latin work and how many letters fit" in one short boot, before any engine work.
