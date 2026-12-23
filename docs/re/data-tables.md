@@ -48,4 +48,4 @@ These names already have a length byte, so they can change length.
 `next_message` (74): CRLF text looked up by **line number**. Keep the number of lines; their length is free. A message is
 a run of non-blank lines. The code fetches each line by its own number (getters 02098D74 confirm, 02098CD0 help, 02098EC8
 dead) and mostly asks only for the non-blank ones, so an extra English line would need a new call; `rows` in the script
-is that count. The help loops at 0208AAA8, 0208B024 and 0208BDF0 (versus menus) walk line numbers instead.
+is that count. For dead it is always three (02045790), in blocks of four lines. The help loops at 0208AAA8, 0208B024 and 0208BDF0 (versus menus) walk line numbers instead.

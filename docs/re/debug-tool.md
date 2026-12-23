@@ -11,7 +11,9 @@ Everything runs on the original ROM and on any build, from a cold boot, without 
 
 Scene names: `scnNNN` story scenario, `stgNN` battle NN, `winNN`/`loseNN` its result banner, `afterNN` the scene after
 winning it, `chNN` the map in chapter NN, `endingNN`, and the menus by name. Options (`--var`): `LV`, `GOD=1`, `TEXTLOG=1`,
-`STEPS='a > 120 L300'` (more input after arrival), `STAY=1` (keep running), in the header of `tools/debug/warp.lua`.
+`STEPS='a > 120 L300'` (more input after arrival), `STAY=1` (keep running), `TEXTLOG=2` (also x, y and flags of each
+string), `SCREEN=n` (below), `RAM=frame` (main memory to `ram.bin`), in the header of `tools/debug/warp.lua`.
+`tools/boxscan.py` runs the whole list, and the longer paths in `tools/debug/steps.tsv`, for the text log.
 States with proof shots land in `work/states/`.
 
 ## How the warp works
@@ -40,11 +42,15 @@ translated builds pass the same list. The proof shot still has to be looked at w
 | 3 | shop | 020B7D70 | +2B4: 0/1 menu, 2-4 buy weapon/armour/item, 5 skills, 6 magic, 7 sell |
 | 4 | talk, guild | 020B7EEC | +2B4: 0 menu, 1 quests, 2 hire, 3 naming |
 | 5 | base | 020B8058 | +2B4: 0 menu, 1 units, 2 unit menu, 3 items, 4-5 equip, 7-8 job change |
-| 6 | title | 020B95CC | +2B4: 2 menu, 3 load, 5 versus, 6 rooms, 8 download play |
-| 7 | logos | 020B91FC | |
+| 6 | title | 020B95CC | +2B4: 2 menu, 3 load, 4 difficulty, 5 versus menu, 6 rooms, 8/9 communicating, 12 versus modes, 13 rules, 14 co-op quest, 15 team, 17 again? |
+| 7 | logos | 020B91FC | +2B8: 1 = the save chip failed (scene `card_error`, which writes that word itself: `poke`) |
 | 8 | staff roll | 020B9C48 | loads scenario 133 |
 
-Message box object: +C open, +2DC three lines of 0x40 bytes (after sprintf), +3A4 line being typed (3 = done). Choice
+`SCREEN=n` on the title replaces the state at the next change of screen (0x0208A0CC sets the screen up), so the versus
+screens open without a second console; what the other player sent is missing on them. The base shows the current goal
+(目的) when flag 0x76 is set; the `chNN` scenes set it.
+
+Message box object (battle: pointer at +37FC): +C open, +2DC three lines of 0x40 bytes (after sprintf), +3A4 line being typed (3 = done). Choice
 window: six labels at +19, 0x40 bytes each. Battle command menu: battle +37F8 (+4 its window, +1C cursor).
 
 ## Not covered
@@ -52,6 +58,6 @@ window: six labels at +19, 0x40 bytes each. Battle command menu: battle +37F8 (+
 - No `after42`: its scenario 187 goes straight on to 188 (`scn188`). No `after71`-`after93`: those stages (versus maps) go on to scenarios 310-324, which hold no text. No game over
   screen exists; a lost quest shows クエスト失敗 and the story goes on.
 - コンティニュー with suspend data: it resumes the battle and shows no screen of its own.
-- Wireless versus play past the room list, and Download Play: they need a second console.
-- The viewer puts table and ARM9 strings into the message box, not into the menu they belong to. Real menu boxes are
-  measured in phase 5.
+- A real wireless match and Download Play: they need a second console. `SCREEN` shows the versus menus only.
+- The viewer puts table and ARM9 strings into the message box, not into the menu they belong to. For the real boxes see
+  [engine.md](engine.md) and the shots `docs/boxes.tsv` names.

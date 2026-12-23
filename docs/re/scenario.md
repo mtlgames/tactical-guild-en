@@ -29,8 +29,8 @@ without moving anything, as long as commands are not added or removed.
 | 6 | speaker, index into the name table at 020A01E0; 1 is the player, empty in the table | verified (24 = 占い師) |
 
 - Handler 0x0207F19C, message box 0x0207D9DC. Each line goes through sprintf with the player name as `%s`.
-- A 34-byte line has no NUL (1,116 lines are that long). In RAM each line has 0x40 bytes, so lines can grow to 63 bytes
-  if the 0x22 constants in the parser (0x0207F118) and the files change together (guess until phase 5 tries it).
+- A 34-byte line has no NUL (1,116 lines are that long). In RAM each line has 0x40 bytes. English builds end each line and
+  choice label with a NUL instead, up to 63 bytes, and patch the parsers to match (verified; `CSTR` in `tools/scenario.py`).
 - 4,910 messages use two lines, 2,818 one, 2,736 three, 177 none. 600 `%s`.
 
 `01` CHOICE: 6 entries of 0x22 bytes label + u16 command index to jump to. Parser 0x0207F7DC. 106 labels.

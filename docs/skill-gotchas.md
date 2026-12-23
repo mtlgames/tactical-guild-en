@@ -18,4 +18,16 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-nds.md`: the Download Play name and description sit in the ARM9 as UTF-16 (the MBGameRegistry entry), invisible to Shift-JIS scans; scan the ARM9 for UTF-16 kana as well.
 - `references/pipeline.md` §Extract: a scan for lead bytes (0x81-0x9F) as instruction immediates also hits the DS VRAM bank code (`mov r1,#0x81; strb` to 0x4000240-0x4000249); check the store address before chasing it.
 - `references/emulator-qa.md` §Debug tool: messages with an auto-close timer make a paged string viewer skip pages; clear the timer bytes in the viewer's copy.
+- `references/platform-nds.md`: with the Nitro 2D library one hook on the Shift-JIS character reader serves measuring and drawing in every menu; a token there that jumps to a string pool frees all fixed-size text places at once, printf formats too if only the text between the fields moves.
+- `references/platform-nds.md`: such tokens get copied into saves with any name the game stores (unit names). Give those strings fixed pool numbers before the first release.
+- `references/platform-nds.md`: extra ARM9 code fits as one more autoload block behind BSS; raise the arena start literal and the module parameters with it.
+- `references/platform-nds.md`: the DTCM (027E0000) holds the stack, so a text log that only accepts 02xxxxxx pointers misses every sprintf result.
+- `references/platform-nds.md`: armips 0.11 rejects the register names `sb` and `fp` that disassemblers print; write r9 and r11.
+- `references/pipeline.md` §Identity: longer lines padded to a fixed size pushed this ROM past 16 MB; NUL-terminated lines in the files with a small parser patch kept the size.
+- `references/pipeline.md` §Width gate: to measure panels, tour a second build whose labels are all blank and take the text's x, y from the first build's log; edges found on pictures with text on them are guesses.
+- `references/pipeline.md` §Width gate: look at every proof shot. A gate that only wants a file accepted an old faded shot and one without the text; the second hid a real bug (a string-pool token typed out letter by letter in the message box).
+- `references/pipeline.md` §Marker: for every way into a typewriter-style box, check that it copies text the engine can handle; menus drawn whole and typed boxes need separate proof.
+- `references/pipeline.md` §Marker: compare odd behaviour in the marker build with the original, same keys, before calling it a bug (here: the confirm window starts on "no").
+- `SKILL.md` ground rules: an Edit whose old and new strings both end in a tab also loses that tab in the middle of a line, and glues two columns together. End TSV edits inside a column.
+- `references/emulator-qa.md`: don't edit Python modules while a background tour is starting processes that import them.
 - `references/pipeline.md` §Checks: a repo check that starts one pytest process per test file in parallel needs no plugin and halved this pre-commit run.

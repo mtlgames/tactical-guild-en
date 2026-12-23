@@ -1,0 +1,81 @@
+# The width gate (phase 5): group (`box` in script/), wrap, widest line in pixels of the English font, shot, note (x, y as
+# the game draws it), most lines. Checked by tools/boxes_tsv.py; how each was measured: docs/re/engine.md §Boxes.
+# The shots are of build/markers.nds; `python -X utf8 tools/boxscan.py shots` takes them again.
+msg	px	204	work/qa/shots/boxes/msg.png	message box, x 26; the book icon starts at x 232 on the third line	3
+shout	px	204	work/qa/shots/boxes/shout.png	the same box with a jagged border	3
+dead	px	204	work/qa/shots/boxes/dead.png	last words, in the message box	3
+choice	px	216	work/qa/shots/boxes/choice.png	answers in the message box, x 26, 15 px apart	1
+speaker	px	76	work/qa/shots/boxes/speaker.png	name plate over the message box, x 12 or 172	1
+confirm	px	196	work/qa/shots/boxes/confirm.png	yes/no window, centred on x 128, y 58 and 74	2
+card_error	px	248	work/qa/shots/boxes/card_error.png	whole lower screen, centred	10
+help	px	108	work/qa/shots/boxes/help.png	lower left panel, x 14, y 146	3
+help_wide	px	194	work/qa/shots/boxes/help_wide.png	versus menus, x 32, y 84	6
+next	px	93	work/qa/shots/boxes/next.png	goal at the base, x 150, y 153 and 168	2
+goal_label	px	93	work/qa/shots/boxes/goal_label.png	its heading	1
+weapon_name	px	96	work/qa/shots/boxes/weapon_name.png	shop and item lists x 18 and 48, equipment x 32, detail panel x 148	1
+protector_name	px	96	work/qa/shots/boxes/protector_name.png	as weapon_name	1
+item_name	px	96	work/qa/shots/boxes/item_name.png	as weapon_name, battle list x 104	1
+skill_name	px	96	work/qa/shots/boxes/skill_name.png	as weapon_name, battle list x 64	1
+list_name	px	96	work/qa/shots/boxes/list_name.png	the dashes of an empty slot, "take off"	1
+weapon_desc	px	118	work/qa/shots/boxes/weapon_desc.png	left panel, x 12, y 138	3
+protector_desc	px	118	work/qa/shots/boxes/protector_desc.png	left panel, x 12, y 138	3
+job_desc	px	118	work/qa/shots/boxes/job_desc.png	left panel, x 12, y 138	3
+item_desc	px	109	work/qa/shots/boxes/item_desc.png	left panel, narrower in battle, x 12, y 144	3
+skill_desc	px	109	work/qa/shots/boxes/skill_desc.png	left panel, narrower in battle, x 12, y 144	3
+object_name	px	101	work/qa/shots/boxes/object_name.png	battle, upper right panel, x 141, y 18	1
+object_desc	px	101	work/qa/shots/boxes/object_desc.png	battle, upper right panel, x 141, y 36, 18 px apart	3
+stage_object	px	101	work/qa/shots/boxes/object_name.png	an object's own name in one stage, in object_name's place	1
+unit_name	px	76	work/qa/shots/boxes/unit_name.png	sortie list x 40 up to the divider at 117; panels x 140 to 150 have 94	1
+stage_unit	px	76	work/qa/shots/boxes/stage_unit.png	a unit's own name in one stage, in unit_name's place	1
+typed_name	px	60	work/qa/shots/boxes/typed_name.png	default name in the name entry (hero, hired adventurers): at most ten letters	1
+job_name	px	81	work/qa/shots/boxes/job_name.png	job list x 34 up to the divider at 117; elsewhere 94 to 96	1
+jobskill_name	px	95	work/qa/shots/boxes/jobskill_name.png	job details, x 148, y 142 and 158	2
+chip_name	px	58	work/qa/shots/boxes/chip_name.png	terrain in battle, x 185, y 137	1
+terrain	px	96	work/qa/shots/boxes/terrain.png	battle, x 147, y 158 and 172, with its number	1
+pos_name	px	117	work/qa/shots/boxes/pos_name.png	map, top right, x 126; save list x 52	1
+pos_desc	px	196	work/qa/shots/boxes/pos_desc.png	map, x 32, y 72, 14 px apart	6
+stage_name	px	102	work/qa/shots/boxes/stage_name.png	title card at the start of a battle, centred on x 128; map heading x 9 has 114	1
+quest_title	px	96	work/qa/shots/boxes/quest_title.png	quest list x 52, up to the divider at 149	1
+quest_client	px	97	work/qa/shots/boxes/quest_client.png	quest details, x 146, y 68	1
+quest_reward	px	97	work/qa/shots/boxes/quest_reward.png	quest details, x 146, y 140 and 156	2
+quest_desc	px	117	work/qa/shots/boxes/quest_desc.png	quest details, x 14, y 66, 14 px apart	8
+quest_label	px	97	work/qa/shots/boxes/quest_label.png	headings of the quest details, x 146	1
+teamunit_name	px	160	work/qa/shots/boxes/room_row.png	ready-made versus teams, in the list of room_row after "1."; needs a second console	1
+category	px	100	work/qa/shots/boxes/category.png	heading of a list, centred on x 64, y 31	1
+list_head	px	106	work/qa/shots/boxes/list_head.png	heading of the guild's lists, x 40, y 30	1
+fee_head	px	60	work/qa/shots/boxes/fee_head.png	heading of the fees, x 180, y 30	1
+price_head	px	36	work/qa/shots/boxes/price_head.png	shop, x 138, next heading at 178	1
+count_head	px	34	work/qa/shots/boxes/count_head.png	shop, x 178, next heading at 216	1
+owned_head	px	25	work/qa/shots/boxes/price_head.png	shop, x 216, box ends at 242 (its marker is cut to four letters)	1
+total_label	px	100	work/qa/shots/boxes/total_label.png	shop, centred on x 64, y 149	1
+detail	px	95	work/qa/shots/boxes/detail.png	lines of the detail panel, x 148; a value goes into the same line	1
+icon_label	px	58	work/qa/shots/boxes/icon_label.png	"favoured weapon", x 148; the weapon's icon stands at x 210	1
+range	px	58	work/qa/shots/boxes/detail.png	value in a detail line	1
+target	px	58	work/qa/shots/boxes/detail.png	value in a detail line	1
+gender	px	40	work/qa/shots/boxes/detail.png	value in a detail line	1
+effect	px	60	work/qa/shots/boxes/detail.png	value in a detail line	1
+hidden	px	57	work/qa/shots/boxes/hidden.png	the ??? of unknown things, in names' and jobs' places	1
+equip_head	px	80	work/qa/shots/boxes/equip_head.png	two column headings in one string (equipped, owned), x 160	1
+condition_head	px	80	work/qa/shots/boxes/condition_head.png	job change, x 160, y 30	1
+job_condition	px	108	work/qa/shots/boxes/job_condition.png	job change, x 132	1
+condition	px	102	work/qa/shots/boxes/condition.png	battle goals, upper right panel, x 141; a unit or object named in one: 66 px	1
+forecast_command	px	56	work/qa/shots/boxes/forecast_command.png	what each side does, attack forecast, x 177	1
+turn_banner	px	108	work/qa/shots/boxes/turn_banner.png	scroll at the start of a turn, centred on x 128, y 90	1
+sortie_count	px	112	work/qa/shots/boxes/sortie_count.png	sortie, x 128, y 149	1
+sortie_head	px	73	work/qa/shots/boxes/sortie_head.png	sortie list x 40; versus team list ends at 113	1
+sortie_job_head	px	90	work/qa/shots/boxes/sortie_job_head.png	sortie list, x 128, up to the LV heading	1
+setting	px	110	work/qa/shots/boxes/setting.png	settings, centred on x 128	1
+reward_prefix	px	178	work/qa/shots/boxes/reward_prefix.png	reward window, x 48 behind an icon; money x 32	1
+save_title	px	136	work/qa/shots/boxes/save_title.png	what a save slot holds, x 52, up to the play time	1
+save_label	px	140	work/qa/shots/boxes/save_label.png	save details, x 40, up to the number	1
+save_prompt	px	194	work/qa/shots/boxes/save_prompt.png	heading of the save list, x 16	1
+save_notice	px	196	work/qa/shots/boxes/save_notice.png	"saving" window, centred	1
+saveslot	px	140	work/qa/shots/boxes/saveslot.png	save list, centred on x 160, behind DATA1; details x 40	1
+error_title	px	196	work/qa/shots/boxes/save_notice.png	wireless error, centred in a window as wide as save_notice's; needs a second console	1
+error_text	px	196	work/qa/shots/boxes/save_notice.png	wireless error, centred in a window as wide as save_notice's; needs a second console	1
+room_row	px	194	work/qa/shots/boxes/room_row.png	wireless rooms and teams, x 32	1
+room_label	px	97	work/qa/shots/boxes/room_label.png	co-op quest details, x 146	1
+versus	px	126	work/qa/shots/boxes/versus.png	versus rules, x 32, up to the arrow before the value	1
+versus_value	px	48	work/qa/shots/boxes/versus_value.png	versus rules, centred on x 188 between two arrows	1
+key_switch	px	40	work/qa/shots/boxes/key_switch.png	name entry, centred on x 215, y 44	1
+key_button	px	74	work/qa/shots/boxes/key_button.png	name entry, centred on x 62 and 153, y 145	1

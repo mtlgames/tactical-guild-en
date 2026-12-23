@@ -4,6 +4,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/tactical_guild_en.nds (checks the dump against `rom.sha1` first; `--identity` = no edits, fails unless it equals the dump: phase 3 check)
+- Test ROMs: `tools/build.py --markers` (every text shows its id -> build/markers.nds), `--blank`, `--text F.tsv --out X.nds` (try texts by id)
+- Widths:   `python -X utf8 tools/boxes_tsv.py check` (phase 5 check: every English line fits its box in `docs/boxes.tsv`; `widest`). Boxes: `python -X utf8 tools/boxscan.py run|steps|shots`, how: `docs/re/engine.md`
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
@@ -17,8 +19,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 
 ## Paths
-- Original ROM: `rom/Tactical Guild (Japan).nds` (game code YYQJ; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork qa-5 in `tools/desmume/` (gitignored; URL in its `SOURCE.txt`; `python "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5`); xdelta3 v3.1.0 in `tools/xdelta3/`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Original ROM: `rom/Tactical Guild (Japan).nds` (game code YYQJ; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork qa-5 in `tools/desmume/` (gitignored; URL in its `SOURCE.txt`; `python "$(python tools/skill.py)/scripts/fetch_emu.py" desmume --version qa-5`); xdelta3 v3.1.0 in `tools/xdelta3/`; armips v0.11.0 in `tools/armips/` (same script, `armips`; the build needs it). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Text: `script/`. Engine: `asm/engine.asm`, `tools/engine.py`. Glyphs and box tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

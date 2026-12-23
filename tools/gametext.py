@@ -7,6 +7,7 @@
 Every source has one walk_*() that visits each text place as (id, raw lines, facts) and writes back what the visitor
 returns, so reading and writing can't disagree about where the text is."""
 import copy
+import functools
 import json
 import re
 import struct
@@ -16,6 +17,7 @@ from pathlib import Path
 import ndspy.rom
 
 sys.path.append(str(Path(__file__).resolve().parent))
+import engine  # noqa: E402
 import repack  # noqa: E402
 import scenario  # noqa: E402
 import tables  # noqa: E402
@@ -23,7 +25,12 @@ from unpack import walk  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
+ARM9_BOXES = ROOT / "tbl" / "arm9_boxes.tsv"
+TYPED_UNITS = 100  # unit 1 and the units from here on (names for hired adventurers) fill the name entry, letter by letter
+# messages of the line files that are drawn in another box than the rest of their file
+LINE_BOXES = {**{("help", n): "help_wide" for n in range(55, 146)}, ("confirm", 57): "card_error", ("confirm", 68): "card_error"}
 BASE = 0x02000000
+LINE_RAM = 0x40  # bytes the game keeps per message line and choice label, NUL included
 BREAK = "[n]"  # between two lines of an entry
 ESCAPE = re.compile(r"\[([0-9A-F]{2})\]")
 
@@ -33,6 +40,9 @@ ALIAS = {"data/jobskill/jobskill.dat": "jobskill", "data/job/jobdata.dat": "job"
          "data/quest/questdata.dat": "quest", "data/object/objdata.dat": "object",
          "data/teamunit/team_unit.dat": "teamunit", "data/confirm_message.dat": "confirm",
          "data/help_message.dat": "help", "data/next_message.dat": "next", "data/dead_message.dat": "dead"}
+# line files shown in the message box, which types its own copy byte by byte: no tokens. Battle (02045790) always hands
+# it three lines
+TYPED_LINES = ("data/dead_message.dat",)
 
 # --- ARM9 ------------------------------------------------------------------------------------------------------------
 
@@ -55,17 +65,18 @@ ARRAYS = [
     (0x0209FD90, 16, 3, 0x0207AD38, "target"), (0x0209FDF0, 16, 3, 0x0207A1C4, "target"),
     (0x0209FE50, 16, 3, 0x0207AD38, "range"), (0x0209FE80, 16, 6, 0x0207BCD8, "category"),
     (0x0209FEE0, 16, 24, 0x0207AD38, "effect"), (0x020A0060, 16, 24, 0x0207A1C4, "effect"),
-    (0x020A01E0, 32, 88, 0x0207D9DC, "speaker"), (0x020A0F50, 32, 2, 0x0208A0CC, "versus"),
-    (0x020A0FD4, 32, 3, 0x0208A0CC, "versus"), (0x020A1034, 32, 5, 0x0208A0CC, "versus"),
-    (0x020A10D4, 32, 5, 0x0208A0CC, "versus"), (0x020A1174, 32, 5, 0x0208A0CC, "versus")]
+    (0x020A01E0, 32, 88, 0x0207D9DC, "speaker"), (0x020A0F50, 32, 2, 0x0208A0CC, "versus_value"),
+    (0x020A0FD4, 32, 3, 0x0208A0CC, "versus_value"), (0x020A1034, 32, 5, 0x0208A0CC, "versus"),
+    (0x020A10D4, 32, 5, 0x0208A0CC, "versus"), (0x020A1174, 32, 5, 0x0208A0CC, "versus_value")]
 SPEAKERS = 0x020A01E0
 
 # name-entry keys: a blank, then two pages (hiragana, katakana) of 22 rows of 10; the game reads 2 of each 4 bytes
 KEYS = [0x020A1244, 0x020A1928]
 KEY_CELLS = 441
 
-UTF16 = [(0x020BAAAC, 0x14, "game name in the Download Play list"),  # MBGameRegistry at 020A227C
-         (0x020BAAC0, 0x34, "game description in the Download Play list")]
+# (address, bytes, note, address of the pointer, bytes the DS menu takes), MBGameRegistry at 020A227C
+UTF16 = [(0x020BAAAC, 0x14, "game name in the Download Play list", 0x020A2284, 48 * 2),
+         (0x020BAAC0, 0x34, "game description in the Download Play list", 0x020A2288, 96 * 2)]
 
 # Bytes of the ARM9 data area that hold no text for the player. The leftover scan skips them.
 NOT_TEXT = [(0x020A200C,0x020AE500, "library tables: SHA, Unicode/Shift-JIS maps"),
@@ -132,10 +143,13 @@ def cut(raw):
     return t
 
 
-def pad(ident, lines, count, size):
+def pad(ident, lines, count, size, pool=None, fmt=False):
+    """Lines -> NUL-padded fields. With a pool, a line that is too long for its field becomes a token (engine.py)."""
     lines = lines + [b""] * (count - len(lines))
     if len(lines) > count:
         raise TextError(f"{ident}: {len(lines)} lines, there is room for {count}")
+    if pool:
+        lines = [pool.fit(x, size, fmt) for x in lines]
     for x in lines:
         if len(x) > size:
             raise TextError(f"{ident}: line of {len(x)} bytes, there is room for {size}")
@@ -151,23 +165,25 @@ class Game:
         self.arm9 = repack.arm9_unpack(rom)
         self.arm7 = bytes(rom.arm7)
         self.banner = bytes(rom.iconBanner)
-        self.groups = {n: line_groups(self.files[n]) for n in tables.LINES}
+        self.groups = {n: line_groups(self.files[n], 3 if n in TYPED_LINES else None) for n in tables.LINES}
         self.pointed = pointed(self.arm9)
+        self.line = self.line_out = scenario.line_size(self.arm9)  # bytes per scenario line: as read, as written
+        self.pool = None  # engine.Pool while English goes in: takes what is too long for its place
 
     @classmethod
     def load(cls, path=repack.ROM):
         return cls(ndspy.rom.NintendoDSRom.fromFile(path))
 
 
-def line_groups(d):
-    """-> [(first line, lines)]: the code fetches each non-blank line of a message by its number."""
+def line_groups(d, rows=None):
+    """-> [(first line, lines)]: the code fetches each non-blank line of a message by its number, or always `rows`."""
     out = []
     for i, x in enumerate(d.split(b"\r\n")):
         if x and out and sum(out[-1]) == i:
             out[-1] = (out[-1][0], out[-1][1] + 1)
         elif x:
             out.append((i, 1))
-    return out
+    return [(i, rows or n) for i, n in out]
 
 
 def pointed(code):
@@ -196,28 +212,36 @@ def speaker_names(code):
 
 def walk_scenario(g, visit):
     names = speaker_names(g.arm9)
+
+    def fields(ident, lines, count):
+        if g.line_out == scenario.CSTR:
+            return [x.rstrip(b"\0") + b"\0" for x in pad(ident, lines, count, LINE_RAM - 1)]
+        return pad(ident, lines, count, g.line_out)
+
     for name in sorted(n for n in g.files if n.startswith("scenario/")):
-        blocks, stem = scenario.decode(g.files[name]), "scn" + name[-7:-4]
+        blocks, stem = scenario.decode(g.files[name], g.line), "scn" + name[-7:-4]
         for b, (_a, _b, _c, cmds) in enumerate(blocks):
             for c, (off, op, args) in enumerate(cmds):
                 ident = f"{stem}:{b}:{c}"
                 if op == scenario.MSG:
-                    lines, tail = scenario.msg_lines(args)
+                    lines, tail = scenario.msg_lines(args, g.line)
+                    lines = [cut(x) for x in lines]
                     facts = dict(file=f"scenario/{stem}", box="shout" if tail[1] else "msg", speaker=names[tail[6]])
                     timer = struct.unpack_from(">h", tail, 3)[0]
                     if timer > 0:
                         facts["closes"] = timer  # by itself, without a button: the English has to be read in time
-                    new = visit(ident, used([cut(x) for x in lines]), facts)
-                    if new is not None:
-                        cmds[c] = (off, op, b"".join(pad(ident, new, 3, scenario.LINE)) + tail)
+                    new = visit(ident, used(lines), facts)
+                    # no tokens here: the message box types its own copy byte by byte
+                    cmds[c] = (off, op, b"".join(fields(ident, lines if new is None else new, 3)) + tail)
                 elif op == scenario.CHOICE:
                     out = b""
-                    for i, (raw, jump) in enumerate(scenario.choices(args)):
+                    for i, (raw, jump) in enumerate(scenario.choices(args, g.line)):
                         new = visit(f"{ident}:{i}", [cut(raw)], dict(file=f"scenario/{stem}", box="choice"))
-                        raw = raw if new is None else pad(f"{ident}:{i}", new, 1, scenario.LINE)[0]
-                        out += raw + struct.pack(">H", jump)
+                        out += fields(f"{ident}:{i}", [cut(raw)] if new is None else new, 1)[0]
+                        out += struct.pack(">H", jump)
                     cmds[c] = (off, op, out)
         g.files[name] = scenario.encode(blocks)
+    g.line = g.line_out
 
 
 def table_file(name):
@@ -240,16 +264,18 @@ def walk_tables(g, visit):
         for (rec, field), ks in entries.items():
             ident = f"{prefix}:{rec}:{field}" if name in tables.FIXED else f"{prefix}:{field}"
             box = file + "_" + field.rstrip("0123456789")
+            if box == "unit_name" and (rec == 1 or rec >= TYPED_UNITS):
+                box = "typed_name"
             new = visit(ident, used([cut(pieces[k][2]) for k in ks]), dict(file=f"tables/{file}", box=box))
             if new is None:
                 continue
             if pieces[ks[0]][0] == "pstr":
-                pieces[ks[0]][2] = pad(ident, new, 1, 31)[0].rstrip(b"\0")
+                pieces[ks[0]][2] = pad(ident, new, 1, 31, g.pool)[0].rstrip(b"\0")
                 continue
             if len(new) > len(ks):
                 raise TextError(f"{ident}: {len(new)} lines, there is room for {len(ks)}")
             for k, x in zip(ks, new + [b""] * (len(ks) - len(new))):
-                pieces[k][2] = pad(ident, [x], 1, pieces[k][1][2])[0]
+                pieces[k][2] = pad(ident, [x], 1, pieces[k][1][2], g.pool)[0]
         g.files[name] = tables.join(pieces)
 
 
@@ -258,10 +284,17 @@ def walk_lines(g, visit):
         lines = g.files[name].split(b"\r\n")
         for first, n in g.groups[name]:
             ident = f"{ALIAS[name]}:{first}"
-            new = visit(ident, used(lines[first:first + n]), dict(file=f"tables/{ALIAS[name]}", box=ALIAS[name], rows=n))
+            box = LINE_BOXES.get((ALIAS[name], first), ALIAS[name])
+            new = visit(ident, used(lines[first:first + n]), dict(file=f"tables/{ALIAS[name]}", box=box, rows=n))
             if new is not None:
                 if len(new) > n:
                     raise TextError(f"{ident}: {len(new)} lines, the game fetches {n}")
+                if name in TYPED_LINES:
+                    if max(map(len, new)) >= LINE_RAM:
+                        raise TextError(f"{ident}: line of {max(map(len, new))} bytes, there is room for {LINE_RAM - 1}")
+                elif g.pool:  # the game formats some of them into a buffer sized for the Japanese
+                    fmt = any(b"%" in x for x in lines[first:first + n])
+                    new = [g.pool.fit(x, max(map(len, lines[first:first + n])), fmt) for x in new]
                 lines[first:first + n] = new + [b""] * (n - len(new))
         g.files[name] = b"\r\n".join(lines)
 
@@ -272,23 +305,42 @@ def put(code, ident, addr, room, raw):
     code[addr - BASE:addr - BASE + room] = raw.ljust(room, b"\0")
 
 
+@functools.cache
+def arm9_boxes():
+    rows = [x.split("\t") for x in ARM9_BOXES.read_text(encoding="utf-8").splitlines() if x and x[0] != "#"]
+    return [(int(lo, 16), int(hi, 16), box) for lo, hi, box in rows]
+
+
+def arm9_box(addr):
+    """The box a pointed string is drawn in (tbl/arm9_boxes.tsv)"""
+    box = next((b for lo, hi, b in arm9_boxes() if lo <= addr <= hi), None)
+    if not box:
+        raise TextError(f"arm9:{addr:08X}: not in {ARM9_BOXES.name}")
+    return box
+
+
 def walk_arm9(g, visit):
     code = g.arm9
     for a, raw, ptrs, group in g.pointed:
         room = len(raw) + 1 + (-(len(raw) + 1) % 4)
         now = cut(code[a - BASE:a - BASE + room])
         file = "arm9/keyboard" if a in KEYBOARD_STRINGS else "arm9/" + group
-        new = visit(f"arm9:{a:08X}", now.split(b"\n"), dict(file=file, box="arm9_" + group,
+        box = "keyboard" if a in KEYBOARD_STRINGS else arm9_box(a)
+        new = visit(f"arm9:{a:08X}", now.split(b"\n"), dict(file=file, box=box,
                                                              ptrs=[f"{p:08X}" for p in ptrs]))
         if new is not None:
-            put(code, f"arm9:{a:08X}", a, room, b"\n".join(new) + b"\0")
+            raw = b"\n".join(new)
+            if g.pool:
+                raw = g.pool.fit(raw, room - 1, b"%" in now)
+            put(code, f"arm9:{a:08X}", a, room, raw + b"\0")
     for start, size, count, _fn, group in ARRAYS:
         for a in range(start, start + size * count, size):
             new = visit(f"arm9:{a:08X}", [cut(code[a - BASE:a - BASE + size])],
                         dict(file="arm9/speakers" if group == "speaker" else "arm9/labels", box=group, slot=size))
             if new is not None:
-                put(code, f"arm9:{a:08X}", a, size, b"\n".join(new) + b"\0")
-    for a, room, note in UTF16:
+                raw = b"\n".join(new)
+                put(code, f"arm9:{a:08X}", a, size, (g.pool.fit(raw, size - 1) if g.pool else raw) + b"\0")
+    for a, room, note, ptr, most in UTF16:
         raw = bytes(code[a - BASE:a - BASE + room]).decode("utf-16-le")
         text = raw.split("\0")[0]
         if raw[len(text):].strip("\0"):
@@ -296,7 +348,13 @@ def walk_arm9(g, visit):
         new = visit(f"arm9:{a:08X}", [x.encode("utf-16-le") for x in text.split("\n")],
                     dict(file="arm9/download", box="download", enc="utf-16-le", notes=note))
         if new is not None:
-            put(code, f"arm9:{a:08X}", a, room, "\n".encode("utf-16-le").join(new) + b"\0\0")
+            raw = "\n".encode("utf-16-le").join(new) + b"\0\0"
+            if g.pool and len(raw) > room:
+                if len(raw) > most:
+                    raise TextError(f"arm9:{a:08X}: {len(raw)} bytes, the DS takes {most}")
+                g.pool.moved.append((ptr, raw))
+            else:
+                put(code, f"arm9:{a:08X}", a, room, raw)
 
 
 def walk_banner(g, visit):
@@ -373,6 +431,36 @@ def insert(g, texts, keys=None):
         raise TextError(f"unknown ids: {sorted(left)[:5]} ({len(left)})")
     if keys:
         write_keys(g.arm9, keys)
+
+
+def insert_english(g, texts):
+    """Write English {id: text} into the game for the English engine: longer scenario lines, new glyph codes, and a
+    pool for what is too long. -> the pool, which engine.patch() puts into the ARM9."""
+    names = [engine.encode(texts.get(f"unit:{n}:name") or "?") for n in range(TYPED_UNITS)]
+    g.line_out, g.pool, left = scenario.CSTR, engine.Pool(names), set(texts)
+
+    def visit(ident, _lines, facts):
+        if ident not in texts:
+            return None
+        left.discard(ident)
+        try:
+            return [x.encode(facts["enc"]) if "enc" in facts else engine.encode(x) for x in texts[ident].split(BREAK)]
+        except (UnicodeEncodeError, engine.EngineError) as e:
+            raise TextError(f"{ident}: {e}") from e
+
+    for w in WALKERS:
+        try:
+            w(g, visit)
+        except engine.EngineError as e:
+            raise TextError(str(e)) from e
+    if left:
+        raise TextError(f"unknown ids: {sorted(left)[:5]} ({len(left)})")
+    return g.pool
+
+
+def english():
+    """{id: English} of every translated entry on disk"""
+    return {e["id"]: e["en"] for d in load().values() for e in entries(d) if e.get("en")}
 
 
 def entries(doc):

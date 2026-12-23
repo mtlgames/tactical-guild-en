@@ -1,0 +1,53 @@
+# Paths past the scenes of scenes.tsv, for the text log of tools/boxscan.py: name, scene to warp to, more input
+# (shorthand in scene_defs.lua), frames in all.
+sortie_pages	battle_sortie	r 60 r 60 y 60 d 60 x 60 b 60	2700
+deploy_menu	battle_deploy	x 90 > 60 > 60 b 60 y 90 b 60 r 60 a 60	3000
+enemy_turn	battle_end_turn	a 2600	6500
+attack_forecast	battle_attack	a 60 y 60 u 30 a 90 a 240	3600
+attack_ally	battle_attack	d a 90 a 90 b 60	3600
+special_target	battle_special	a 90 a 90 a 240	3800
+item_target	battle_item	a 90 a 90 a 240	3800
+ability_pages	battle_ability	d 40 d 40 d 40 y 60 r 60 b 60	3300
+units_pages	battle_units	y 60 y 60 a 90 b 60 r 60	3300
+settings_change	battle_settings	> 40 a 60 d 40 > 40 a 60 d 40 a 60	3300
+suspend_yes	battle_suspend	a 600	4000
+move_cursor	battle_move	> > > > > 60 u u 60 a 120	3600
+base_items_pages	base_items	r 60 r 60 r 60 r 60 r 60 r 60 y 60	2700
+base_equip_pages	base_equip	d 40 d 40 d 40 y 60 a 60 b 60 r 60	2700
+base_equip_armour	base_equip	d 40 a 60 d 40 d 40 y 60	2700
+base_equip_shield	base_equip	d d 40 a 60 d 40 d 40 b d a 60	2700
+base_job_more	base_job_pick	d 40 d 40 d 40 y 60 a 90	2700
+base_dismiss	base_unit_menu	> > a 90 b	2400
+weapon_pages	weapon_buy	r 60 r 60 r 60 r 60 r 60 d 40 y 60	2700
+armour_pages	armour_buy	r 60 r 60 r 60 r 60 r 60 r 60 y 60	2700
+item_pages	item_buy	r 60 r 60 r 60 r 60 y 60	2700
+item_down	item_buy	d 40 d 40 d 40 d 40 d 40 d 40 d 40 a 60	2700
+skill_pages	skill_buy	r 60 d 40 r 60 d 40 r 60 d 40 r 60 r 60 y 60	2700
+magic_pages	magic_buy	r 60 d 40 r 60 d 40 r 60 d 40 r 60 r 60 y 60	2700
+sell_pages	weapon_sell	r 60 r 60 r 60 r 60 r 60 a 60 y 60	2700
+buy_count	weapon_buy	> > > 40 a 60 s 60 a 120	2700
+quest_pages	guild_quests	d 40 d 40 y 60 r 60 a 60 a 240	2700
+hire_pages	guild_hire	d 40 d 40 y 60 r 60 y 60	2700
+hire_done	guild_hire_name	s 60 a 240 a 120	3000
+save_done	map_save	a 60 a 300 a 120	3000
+save_after	battle_sortie	b 60 > > 60 a 60 a 60 a 240	3600
+menu_status	map	x 60 b 60 y 60 s 60 r 60	2400
+place_other	map	> 60 d 60 < 60 u 60 a 120	2700
+download_wait	title_download	1500	3600
+rooms_make	title_rooms	a 200 a 200 a 200 a 200 b 60 a 200	3600
+rooms_make2	title_rooms	a 600 d a 200 > a 200 b b 100 a 200	3600
+duel	battle_level_up	60	4300
+free_cursor	battle_menu	b 60 > 40 > 40 > 60 u 40 u 40 u 60 r 60 y 60 a 60	3900
+free_cursor2	battle_menu	b 60 s 60 < 60 < 60 < 60 l 60 a 60	3900
+stage0_turn	stg00	a 60 a 60 a 60 x 60 b 60 > 60 > 60	3600
+stage5	stg05	L600 60 r 60 a 60 a 60 y 60 x 60	3600
+stage12	stg12	L600 60 r 60 a 60 a 60 y 60 x 60	3600
+vs_difficulty	title_versus@4	a 120	1100
+vs_modes	title_versus@12	a 120	1100
+vs_rules	title_versus@13	a 120 > 40 d 40 > 40	1300
+vs_quest	title_versus@14	a 120	1100
+vs_team	title_versus@15	a 120 r 60 r 60	1300
+vs_again	title_versus@17	a 120	1100
+objects	stg90	L300 a 60 d a d a d a d d d d d a 60 > > > > d d 90 > > > u u u 90	2400
+choices	stg00	L700 60	1500
+reward	after00	60 a 400	900

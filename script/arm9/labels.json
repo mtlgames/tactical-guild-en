@@ -1404,35 +1404,35 @@
    "id": "arm9:020A0F50",
    "jp": "自分",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A0F70",
    "jp": "相手",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A0FD4",
    "jp": "イージー",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A0FF4",
    "jp": "ノーマル",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A1014",
    "jp": "ハード",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
@@ -1509,35 +1509,35 @@
    "id": "arm9:020A1174",
    "jp": "闘技場",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A1194",
    "jp": "街",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A11B4",
    "jp": "平原",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A11D4",
    "jp": "森",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   },
   {
    "id": "arm9:020A11F4",
    "jp": "遺跡",
    "en": "",
-   "box": "versus",
+   "box": "versus_value",
    "slot": 32
   }
  ]

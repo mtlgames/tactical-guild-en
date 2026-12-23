@@ -29,7 +29,8 @@ Slot (writer 0x0204F630, loader 0x0204D9B4):
 
 Unit (writer 0x0202A3C0): level, EXP, u16 id, **name (12 bytes)**, eight u16 and two u8 stats, then 10 bytes of job, skills
 and equipment ids. The name is stored: a hero named in Japanese stays Japanese after patching, and so do hired units.
-Other text in saves: none.
+Other text in saves: none. Under the patch a long name is saved as its pool token, so the pool numbers of unit names are
+fixed for good ([engine.md](engine.md)).
 
 ## Game data in RAM
 

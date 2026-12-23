@@ -23,6 +23,7 @@ import ndspy.rom
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+import engine  # noqa: E402
 import gametext  # noqa: E402
 import scenario  # noqa: E402
 import tables  # noqa: E402
@@ -42,6 +43,22 @@ class Rom:
         self.ids = dict(walk(rom.filenames))
         self.files = rom.files
         self.arm9 = ndspy.codeCompression.decompress(rom.arm9)
+        self.line = scenario.line_size(self.arm9)  # the event has to be in the format this ROM's parser reads
+
+    def message(self, lines, tail):
+        return bytes([MSG]) + b"".join(self.field(x) for x in lines) + tail
+
+    def choice(self, labels, jumps):
+        return bytes([CHOICE]) + b"".join(self.field(x) + j.to_bytes(2, "big") for x, j in zip(labels, jumps))
+
+    def field(self, raw):
+        return raw.rstrip(b"\0") + b"\0" if self.line == scenario.CSTR else raw.ljust(self.line, b"\0")
+
+    def texts(self, cmd):
+        """The strings the game should draw for one command."""
+        raw = (scenario.msg_lines(cmd[1:], self.line)[0] if cmd[0] == MSG
+               else [t for t, _j in scenario.choices(cmd[1:], self.line)])
+        return [x.split(b"\0")[0].replace(b"%%", b"%") for x in raw if x.strip(b"\0")]
 
     def file(self, name):
         if name not in self.ids:
@@ -66,12 +83,12 @@ def split(raw):
     return [x for x in out if x]
 
 
-def plain(raw):
-    """One string -> MSG argument blocks. % is doubled: messages go through sprintf."""
-    lines = split(raw.split(b"\0")[0].replace(b"%", b"%%"))
+def plain(rom, raw):
+    """One string -> messages. % is doubled: messages go through sprintf. Tokens of a build are resolved: the box
+    types its text byte by byte and never follows them."""
+    lines = split(engine.expand(rom.arm9, raw.split(b"\0")[0]).replace(b"%", b"%%"))
     for i in range(0, len(lines), LINES):
-        page = (lines[i:i + LINES] + [b""] * LINES)[:LINES]
-        yield b"".join(x.ljust(LINE, b"\0") for x in page) + PLAIN_TAIL
+        yield rom.message((lines[i:i + LINES] + [b""] * LINES)[:LINES], PLAIN_TAIL)
 
 
 def match(want, got):
@@ -92,21 +109,22 @@ def pages(rom, ident):
     out = []
     if m := re.fullmatch(r"scn(\d+)(?::(\d+))?(?::(\d+))?(?::\d)?", ident):
         n, block, cmd = m.groups()
-        for b, (_a, _b, _c, cmds) in enumerate(scenario.decode(rom.file(f"scenario/scenario{int(n):03d}.dat"))):
+        blocks = scenario.decode(rom.file(f"scenario/scenario{int(n):03d}.dat"), rom.line)
+        for b, (_a, _b, _c, cmds) in enumerate(blocks):
             for c, (_off, op, args) in enumerate(cmds):
                 if not (match(block, str(b)) and match(cmd, str(c))):
                     continue
-                if op == MSG and args[:LINE * LINES].strip(b"\0"):
-                    t = LINE * LINES  # tail bytes 2-4 close the box by itself, which would skip pages here
-                    out.append((f"scn{int(n):03d}:{b}:{c}",
-                                bytes([MSG]) + bytes(args[:t + 2]) + bytes(3) + bytes(args[t + 5:])))
+                if op == MSG:
+                    lines, tail = scenario.msg_lines(args, rom.line)
+                    if any(x.strip(b"\0") for x in lines):  # tail bytes 2-4 close the box by itself: pages would be lost
+                        out.append((f"scn{int(n):03d}:{b}:{c}", rom.message(lines, tail[:2] + bytes(3) + tail[5:])))
                 elif op == CHOICE:
                     out.append((f"scn{int(n):03d}:{b}:{c}", bytes([CHOICE]) + bytes(args)))
     elif m := re.fullmatch(r"arm9:(?:0x)?([0-9A-Fa-f]{7,8})", ident):
         a = int(m[1], 16) - 0x02000000
         if not 0 <= a < len(rom.arm9):
             sys.exit(f"view.py: {ident} is outside the ARM9")
-        out += [(ident, bytes([MSG]) + p) for p in plain(bytes(rom.arm9[a:a + 0x200]))]
+        out += [(ident, p) for p in plain(rom, bytes(rom.arm9[a:a + 0x200]))]
     else:
         path, rec, field = table_id(rom, ident)
         d = rom.file(path)
@@ -121,38 +139,31 @@ def pages(rom, ident):
             elif match(rec, str(r)) and (match(field, f) or field == stem):
                 entries.setdefault(f"{r}:{f if field == f or stem in ('unit', 'object') else stem}", []).append(raw)
         for k, lines in entries.items():
-            out += [(f"{ident.partition(':')[0]}:{k}", bytes([MSG]) + p) for p in plain(b"\n".join(lines))]
+            out += [(f"{ident.partition(':')[0]}:{k}", p) for p in plain(rom, b"\n".join(lines))]
     if not out:
         print(f"view.py: {ident}: no text there, skipped")
     return out
 
 
-def blob(cmds):
+def blob(rom, cmds):
     """One event block that starts by itself: the hero joins (%s = his name), then the messages. A choice's six
     answers all go on to the next command."""
     body = b""
     cmds = [JOIN_HERO, *cmds]
     for i, c in enumerate(cmds):
         if c[0] == CHOICE:
-            c = bytes([CHOICE]) + b"".join(c[1 + k * 36:1 + k * 36 + LINE] + (i + 1).to_bytes(2, "big") for k in range(6))
+            c = rom.choice([t for t, _j in scenario.choices(c[1:], rom.line)], [i + 1] * 6)
         body += c
     return bytes(3) + (len(cmds) + 1).to_bytes(2, "big") + body + bytes([END])
 
 
-def texts(cmd):
-    """The strings the game should draw for one command."""
-    n, size = (LINES, LINE) if cmd[0] == MSG else (6, 36)
-    raw = [cmd[1 + i * size:1 + i * size + LINE].split(b"\0")[0] for i in range(n)]
-    return [x.replace(b"%%", b"%") for x in raw if x]
-
-
-def run(rom, out, part):
+def run(path, rom, out, part):
     k, items = part
     d = out / "_run" / str(k)
     shutil.rmtree(d, ignore_errors=True)
     d.mkdir(parents=True)
-    (d / "event.bin").write_bytes(blob([c for _i, c in items]))
-    cmd = [sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", str(rom), "--out", str(d),
+    (d / "event.bin").write_bytes(blob(rom, [c for _i, c in items]))
+    cmd = [sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", str(path), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(ROOT / "tools/debug/view.lua"),
            "--var", f"BLOB='{(d / 'event.bin').as_posix()}'", "--var", f"PAGES={len(items)}",
            "--frames", str(1200 + 420 * len(items))]
@@ -178,17 +189,17 @@ def main():
         return 1
     if a.list:
         for i, c in items:
-            print(i, " / ".join(t.decode("cp932", "backslashreplace") for t in texts(c)), sep="\t")
+            print(i, " / ".join(t.decode("cp932", "backslashreplace") for t in rom.texts(c)), sep="\t")
         return 0
     out = ROOT / a.out
     out.mkdir(parents=True, exist_ok=True)
     parts = [(k, items[k * PAGES:(k + 1) * PAGES]) for k in range((len(items) + PAGES - 1) // PAGES)]
     bad, index = [], []
     with ThreadPoolExecutor(a.jobs) as ex:
-        for k, rc, drawn in ex.map(lambda p: run(Path(a.rom).resolve(), out, p), parts):
+        for k, rc, drawn in ex.map(lambda p: run(Path(a.rom).resolve(), rom, out, p), parts):
             for n, (ident, cmd) in enumerate(parts[k][1]):
                 page, shot = k * PAGES + n + 1, out / "_run" / str(k) / f"page{n + 1}.png"
-                want, got = texts(cmd), drawn.get(n + 1, [])
+                want, got = rom.texts(cmd), drawn.get(n + 1, [])
                 hero = [re.escape(w).replace(b"%s", b".+") for w in want]
                 ok = shot.exists() and all(any(re.fullmatch(h, g, re.S) for g in got) for h in hero)
                 if shot.exists():

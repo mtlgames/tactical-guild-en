@@ -2,8 +2,9 @@
 -- Fields: scene = scene id to end on; from = scene id where the input starts (default: scene); scenario, stage = numbers
 -- that must be loaded; event = bootstrap event (list of commands, given LV); via = change to the scene after that event;
 -- setup = RAM writes on the freshly cleared game data; battle_event = replaces the battle's opening event; steps = input;
--- duel = frame (after arrival) at which an enemy with 1 HP is put beside the hero; title = no new game;
--- hold = frames it must last (default 90); check = { {offset.., value}.. }: follow the pointers from the scene object, the last word must equal value.
+-- duel = put an enemy with 1 HP beside the hero (true: reached only once the hero has gained a level); title = no new game;
+-- poke = { offset, value } written to the scene object while it runs; hold = frames it must last (default 90);
+-- check = { {offset.., value}.. }: follow the pointers from the scene object, the last word must equal value.
 local D = {}
 
 -- scene id -> vtable of the scene object the manager holds
@@ -51,9 +52,10 @@ end
 local function shop_kind(k) -- 0 skills, 1 weapons
   return function(g, w8, w32) stock(g, w8, w32); w32(g + SHOP_KIND, k) end
 end
--- chapter c on the map: flag 0 = chapter, 0x5A = place, 0x63.. and 0x79 = places open, 0x77 = shop level
+-- chapter c on the map: flag 0 = chapter, 0x5A = place, 0x63.. and 0x79 = places open, 0x77 = shop level, 0x76 = the goal
+-- shown at the base (next:3 * (flag - 1))
 local function chapter(c, place)
-  local f = { { 0, c }, { 0x5A, place or 0 }, { 0x79, 1 }, { 0x77, 16 } }
+  local f = { { 0, c }, { 0x5A, place or 0 }, { 0x79, 1 }, { 0x77, 16 }, { 0x76, c } }
   for i = 0, 17 do f[#f + 1] = { 0x63 + i, 1 } end
   return with_party(f)
 end
@@ -92,6 +94,8 @@ D.named = {
   title_versus = title("d d d a 100", 5),
   title_rooms = title("d d d a 100 a 100", 6),
   title_download = title("d d d a 100 d a 100", 8),
+  -- the logo scene, told that the save chip failed: "the data couldn't be read"
+  card_error = { scene = 7, via = true, event = with_party(), poke = { 0x2B8, 1 }, check = { { 0x2B8, 1 } } },
   -- the roll fades between pages, so it never holds long; the endings below go on to the clear-data save after it
   staff_roll = { scene = CREDITS, scenario = 133, via = true, event = with_party(), steps = "150", hold = 30 },
   -- map
@@ -146,6 +150,8 @@ D.named = {
   battle_suspend = fight(TURN .. " b x > > > a", { { MENU, 0, SYSMENU }, { MENU, 4, 0, YESNO }, { MENU, 0x1C, 3 } }),
   -- the hero kills an enemy and gains a level, which also clears the quest and hands out its reward
   battle_level_up = fight(TURN .. " > a > a a 200 L400 30 330", nil, { duel = true }),
+  -- the loser's last words: L (skip) is let go before them, and they wait for a button. +37FC is the message box
+  battle_dying = fight(TURN .. " > a > a a 200 L200 260", { { 0x37FC, 0xC, 1 } }, { duel = "no level up" }),
 }
 for _, n in ipairs({ 74, 75, 103, 104, 131, 132 }) do D.named["ending" .. n] = ending(n) end
 

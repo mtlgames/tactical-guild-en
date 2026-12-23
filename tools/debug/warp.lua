@@ -6,9 +6,11 @@
 -- after winning it), chNN (map in chapter NN), or a named one in tools/debug/scene_defs.lua. tools/debug/scenes.tsv
 -- lists them all.
 -- Options, each --var NAME=VALUE: LV (party level, default 30), GOD=1 (our battle units keep their HP), TEXTLOG=1 (log
--- every string drawn as "TEXT <address> <string>"), BLOB='file' (event built by tools/debug/view.py instead of a
--- scene), STEPS='a > 120 L300' (more input once the scene is up; shorthand in scene_defs.lua), STAY=1 (don't stop when
--- the scene is reached).
+-- every string drawn as "TEXT <address> <string>"; 2: "AT <frame> <canvas> <x> <y> <flags> <string>"), BLOB='file' (event
+-- built by tools/debug/view.py instead of a scene), STEPS='a > 120 L300' (more input once the scene is up; shorthand in
+-- scene_defs.lua), STAY=1 (don't stop when the scene is reached), SCREEN=12 (on the title: the next change of
+-- screen, made with STEPS, puts up that one, for a look at the versus menus; list in docs/re/debug-tool.md),
+-- RAM=1500 (write main memory to ram.bin in that frame).
 -- scene_states.py passes SCENE_FLAG=1 SCENE_VAL=1: "address" 1 is this script's own check result, 1 only while every
 -- condition of the scene holds in the game's memory (scene object, scenario and stage number, screen state, windows).
 -- No condition is a text, so the same list works on the original and on every build. Lua 5.1.
@@ -82,11 +84,13 @@ L.on_exec(LOAD_BLOCK, function()
   end
 end)
 
+local now = 0 -- frame
 if TEXTLOG then
   local seen = {}
   L.on_exec(DRAW_STRING, function()
     local a = r32(reg(13) + 4)
-    if a < 0x02000000 or a >= 0x02400000 then return end
+    -- main memory, or the stack in DTCM, where the game formats its strings
+    if (a < 0x02000000 or a >= 0x02400000) and (a < 0x027E0000 or a >= 0x027E4000) then return end
     local b = {}
     for i = 0, 127 do
       local c = r8(a + i)
@@ -94,6 +98,12 @@ if TEXTLOG then
       b[#b + 1] = string.char(c)
     end
     local s = table.concat(b)
+    if TEXTLOG == 2 then -- every place too: frame, canvas, x, y (tools/boxscan.py)
+      local at = string.format("%08X %d %d %X", reg(0), reg(1), reg(2), r32(reg(13))) -- flags: 10h centred, 20h right
+      if s ~= "" and #s > 2 and not seen[at .. s] then L.log("AT " .. now .. " " .. at .. " " .. s) end
+      seen[at .. s] = true
+      return
+    end
     if s ~= "" and seen[a] ~= s then L.log(string.format("TEXT %08X %s", a, s)) end
     seen[a] = s
   end)
@@ -147,7 +157,7 @@ local function reached()
   if id ~= def.scene or fading() or not lit() then return false end
   if def.scenario and (scenario == def.scenario) == (def.after or false) then return false end
   if def.stage and r8(r32(GAME) + G_STAGE) ~= def.stage then return false end
-  if def.duel and not (hero and DEFS.level(hero) == (LV or 30) + 1) then return false end
+  if def.duel == true and not (hero and DEFS.level(hero) == (LV or 30) + 1) then return false end
   for _, c in ipairs(def.check or {}) do if not chain(obj, c) then return false end end
   return true
 end
@@ -168,9 +178,36 @@ local function goto_scene(id, event_file) -- what the game's own "go to scene" d
   w32(m + 12, 1)
 end
 
+local swap
+if SCREEN then -- the title's "set up the screen in +2B4": the next change goes to SCREEN instead
+  L.on_exec(0x0208A0CC, function()
+    if swap then w32(reg(0) + 0x2B4, swap) end
+    swap = nil
+  end)
+end
+
+-- TEXTLOG=2: a message typed to its end is drawn letter by letter, so its first line is logged from the message box
+local BOX, typed = { 0x37FC, 0xD58 }, nil -- battle, map: where the scene object keeps the pointer to the box
+local function log_typed(n, id, obj)
+  local box = BOX[id] and r32(obj + BOX[id]) or 0
+  if not pointer(box) or r32(box + 0xC) ~= 1 or r32(box + 0x3A4) ~= 3 then return end
+  local b = {}
+  for i = 0, 63 do
+    local c = r8(box + 0x2DC + i)
+    if c == 0 then break end
+    b[#b + 1] = string.char(c)
+  end
+  local s = table.concat(b)
+  if s ~= "" and s ~= typed then L.log("AT " .. n .. " 00000000 26 138 0 " .. s) end
+  typed = s
+end
+
 local lastid, last, wait, held, primed, leaving, arrived = -1, nil, 0, 0, false, false, false
 L.on_frame(function(n)
+  now = n
+  if n == RAM then L.dump_ram("ram.bin") end
   local id, obj = current()
+  if TEXTLOG == 2 then log_typed(n, id, obj) end
   if id ~= lastid then
     L.log("AT " .. NAMES[id] .. " (" .. id .. ") frame " .. n)
     lastid = id
@@ -196,8 +233,12 @@ L.on_frame(function(n)
       arrived = true
       L.log("ARRIVED frame " .. n)
       if def and def.steps then press(def.steps) end
-      if STEPS then press(STEPS) end
+      if STEPS and not SCREEN then press(STEPS) end
     end
+  end
+  if arrived and SCREEN and L.route_done() then
+    swap, SCREEN = SCREEN, nil
+    if STEPS then press(STEPS) end
   end
   if arrived and def and def.after and scenario == def.scenario and L.route_done() then
     L.press("a", 6)
@@ -205,6 +246,7 @@ L.on_frame(function(n)
   end
   if arrived and def and def.duel and not hero and chain(obj, { 0x37F8, 0, 0x020B2050 }) then hero = DEFS.duel(obj) end
   if GOD and arrived and id == 1 then DEFS.god(obj) end
+  if warped and def and def.poke and id == def.scene then w32(obj + def.poke[1], def.poke[2]) end
   if SCENE_FLAG then
     local ok = (reached() and 1 or 0) == SCENE_VAL
     if ok ~= last then

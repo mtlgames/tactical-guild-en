@@ -17,3 +17,13 @@ D1-D8 are the owner's standing answers, given up front for this unattended run.
 | D7 | 2026-12-24 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-24 | Review agent | claude, codex, opencode, antigravity | `claude:claude-opus-5-6:high`, run with the skill's `scripts/review_agent.py`. |
 | D9 | 2026-12-24 | Release | - | Stop at a built and verified release zip: no `gh release create`, no change of repo visibility. |
+
+The rows below were decided by the agent under D6, not asked. The owner can overrule them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D10 | 2026-12-24 | Font | half-width letters at 6 px each, proportional widths, new font | Proportional widths on the game's own font: the library reads a width per glyph, more letters fit a line, and the look stays the game's. |
+| D11 | 2026-12-24 | Long texts outside the scenario | shorten, bigger records, string pool | String pool behind a 3-byte token: one hook serves every screen, no text has to be shortened for bytes, only for pixels. |
+| D12 | 2026-12-24 | Player's name | 6 letters as in the original, more | 10 letters: that fits the 12 bytes in the save and the name plate. |
+| D13 | 2026-12-24 | Typing speed of messages | one letter per frame as in the original, two | Two: an English line has about twice as many letters, so a message takes as long as before. |
+| D14 | 2026-12-24 | `^` and `` ` `` | keep, give up | Given up for `—` and `é`, which the script needs more. |

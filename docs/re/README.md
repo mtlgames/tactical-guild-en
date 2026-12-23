@@ -12,7 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [text.md](text.md) | encoding, where the text is, font, drawing path, free space, Download Play | encoding and font verified; drawing path read, not breakpointed; code space a guess |
+| [engine.md](engine.md) | **what the patch changes**: proportional font, string pool, message box, name entry, how the boxes were measured | verified with the marker build |
+| [text.md](text.md) | the original: encoding, where the text is, font, drawing path, free space, Download Play | verified, except how Download Play sends the game |
 | [scenario.md](scenario.md) | `scenario/*.dat`: layout, message and choice commands, jumps | verified by roundtrip and a test ROM; some tail bytes unknown |
 | [data-tables.md](data-tables.md) | `data/**/*.dat`: record sizes, stages, places, line files | layouts verified; growing a field is a guess |
 | [arm9-strings.md](arm9-strings.md) | strings in the ARM9: pointers, inline arrays, name entry | pointers verified; arrays complete, each with the function that copies it |

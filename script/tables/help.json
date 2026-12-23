@@ -172,105 +172,105 @@
    "id": "help:55",
    "jp": "対戦を行なうルームを[n]選択して下さい。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:58",
    "jp": "フラッグ対戦[n]ステージ上に設置された[n]フラッグを、どちらが先に[n]破壊することができるか[n]を競います。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 5
   },
   {
    "id": "help:65",
    "jp": "通常対戦[n]プレイヤー同士で[n]対戦を行います。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:72",
    "jp": "協力クエスト[n]2人で同じクエストに挑戦し、[n]協力してクエストの[n]クリアを目指します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:79",
    "jp": "難易度[n]フラッグの耐久力が変化。[n]イージー：耐久力　１[n]ノーマル：耐久力　３[n]ハード　：耐久力　５[n]※フラッグ対戦のみ有効",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 6
   },
   {
    "id": "help:86",
    "jp": "ステージ[n]戦うステージを選択します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:93",
    "jp": "出撃ユニット数[n]ステージに出撃可能な[n]ユニットの数を設定します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:100",
    "jp": "先攻、後攻を設定します。[n]先攻側は、先に行動を行う[n]ことができますが、後攻は[n]先攻の配置を確認してから[n]ユニットを配置することが[n]できます。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 6
   },
   {
    "id": "help:107",
    "jp": "このルールで決定します",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 1
   },
   {
    "id": "help:109",
    "jp": "再戦[n]同じルールで[n]もう一度戦闘を開始します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:116",
    "jp": "チーム変更[n]対戦ルールを変更せず[n]チームのみを変更します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:123",
    "jp": "ルール変更[n]対戦ルールを変更します。[n]ルール変更後、再度チームを[n]選択する必要があります。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:130",
    "jp": "クエスト変更[n]クエストを変更します。[n]クエスト変更後、再度チームを[n]選択する必要があります。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:137",
    "jp": "モード変更[n]対戦モードを変更します。",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:144",
    "jp": "ゲーム終了",
    "en": "",
-   "box": "help",
+   "box": "help_wide",
    "rows": 1
   },
   {

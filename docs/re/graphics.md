@@ -36,11 +36,11 @@ the cell (the NCER can be edited) or use a narrower letter style.
 | gra/common.NCER | 13,14 | 48x24 | A 入力 | A Enter | todo |
 | gra/common.NCER | 15,16 | 48x24 | B 消去 | B Delete | todo |
 | gra/common.NCER | 17,18 | 48x24 | Y 所属 | Y Team | todo |
-| gra/common.NCER | 19,20 | 48x24 | Y カナ | keyboard page name (phase 5) | todo |
-| gra/common.NCER | 21,22 | 48x24 | Y ひら | keyboard page name (phase 5) | todo |
+| gra/common.NCER | 19,20 | 48x24 | Y カナ | Y abc (shown on the capitals page) | todo |
+| gra/common.NCER | 21,22 | 48x24 | Y ひら | Y ABC (shown on the small letters page) | todo |
 | gra/common.NCER | 23,24 | 64x24 | はい | Yes | todo |
 | gra/common.NCER | 25,26 | 64x24 | いいえ | No | todo |
-| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Lowercase, Clear | todo |
+| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Case (swaps the case of the last letter), Clear | todo |
 | gra/common.NCER | 184,185,186 | 112x16 | 出撃決定 (184, 185 dim, 186 lit with crossed swords) | Deploy | todo |
 | gra/SubCommon_Title.NCER | 1,2 | 160x32 | スタート | Start | todo |
 | gra/SubCommon_Title.NCER | 3,4 | 160x32 | ロード | Load | todo |

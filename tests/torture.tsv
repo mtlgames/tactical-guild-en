@@ -1,0 +1,7 @@
+# Glyph torture (phase 5): every printable character of the English font, double spaces, a full box, the hero's name.
+# python -X utf8 tools/build.py --text tests/torture.tsv --out build/torture.nds, then
+# python -X utf8 tools/debug/view.py scn004:1:5 scn004:1:6 item:5:name confirm:21 --rom build/torture.nds
+scn004:1:5	!"#$%%&'()*+,-./0123456789:;<=>?@[n]ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]_[n]abcdefghijklmnopqrstuvwxyz{|}~ —é
+scn004:1:6	Two  spaces,  three   spaces.  End.[n]“Curly”  and  ‘single’  quotes…  café —[n]iiiiiiiiii llllllllll ''''''''' ,,,,,,,,, WWWWWWWW
+item:5:name	Il1| fjt!
+confirm:21	Would you like to buy one of these[n]for 1234 G? Yes, it's a “bargain”.

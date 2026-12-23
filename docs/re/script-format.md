@@ -21,7 +21,7 @@ English line changed.
 |---|---|
 | `id` | below; `tools/debug/view.py ID` shows it in the game |
 | `jp`, `en` | `[n]` = next line; `[XX]` = a raw byte (`[5B]` for a real `[`; the original needs none). `%s`, `%d` are printf |
-| `box` | where it is drawn: the group for the width gate |
+| `box` | where it is drawn: the group for the width gate, with its pixels and lines in `docs/boxes.tsv` |
 | `speaker` | name plate; `(hero)` = the player's name, empty = narration |
 | `closes` | the message closes by itself after that many frames |
 | `rows` | line files: how many lines the code fetches. More lines need a code change |

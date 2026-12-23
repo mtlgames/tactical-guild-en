@@ -27,14 +27,14 @@ Many are printf formats (`%s撃破`, `%dターン経過`): keep the arguments in
   pages of 22 rows of 10 (hiragana, katakana; voiced and small letters from the 7th row on, with unused empty cells). Read by 02091E88
   and 02091F98, which copy the table to the stack and build the 6-character name at object +678, 2 bytes per character;
   the key number of each character is at +638.
-- English players need a Latin keyboard: engine work for phase 5 (strings, key table and the two bytes per character),
-  with the two graphics rows for the keyboard buttons. `script/arm9/keyboard.json` holds both, outside the batches.
+- That is the original. English builds have a Latin keyboard and ten letters ([engine.md](engine.md)); its strings are in
+  `script/arm9/keyboard.json`, outside the batches. The buttons drawn as graphics are rows in graphics.md.
 
 ## Inline arrays, no pointers to the entries (30 arrays, 306 strings)
 
 Fixed slots, NUL-padded. One literal holds the address of the first slot; the function named in `ARRAYS` copies the whole
-array to its stack and indexes it there. A longer entry needs a new slot size in the code (copy length, index shift,
-stack room), or the copy replaced by a table elsewhere.
+array to its stack and indexes it there. A longer entry goes to the string pool; its slot holds the token
+([engine.md](engine.md)).
 
 | Range | Slot | What | Functions |
 |---|---|---|---|

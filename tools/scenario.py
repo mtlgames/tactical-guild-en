@@ -26,7 +26,26 @@ ARGS = {
 }
 
 
-def decode(d):
+CSTR = 0  # line size that stands for "NUL-terminated": the files of the English build
+
+
+def args_size(op, line, d, p):
+    """Bytes of a command's arguments, which start at d[p]"""
+    if line == CSTR and op in (MSG, CHOICE):
+        q = p
+        for _ in range(3 if op == MSG else 6):
+            q = d.index(0, q) + 1 + (2 if op == CHOICE else 0)
+        return q - p + (7 if op == MSG else 0)
+    return ARGS[op]
+
+
+def line_size(arm9):
+    """LINE or CSTR: how the scenario files of a ROM keep their lines, from its unpacked ARM9 (the message parser's
+    "mov r6, #22h", which asm/engine.asm replaces by a call)."""
+    return LINE if arm9[0x7F12C:0x7F130] == b"\x22\x60\xa0\xe3" else CSTR
+
+
+def decode(d, line=LINE):
     """-> [(a, b, c, [(offset, opcode, args)])]; ValueError when the file is not consumed exactly."""
     n = struct.unpack_from(">H", d, 0)[0]
     p, blocks = 2, []
@@ -38,7 +57,7 @@ def decode(d):
             op = d[p]
             if op not in ARGS:
                 raise ValueError(f"unknown opcode {op:02X} at {p:#x}")
-            size = ARGS[op]
+            size = args_size(op, line, d, p + 1)
             if p + 1 + size > len(d):
                 raise ValueError(f"command {op:02X} at {p:#x} runs past the end")
             cmds.append((p, op, d[p + 1:p + 1 + size]))
@@ -59,13 +78,24 @@ def encode(blocks):
     return bytes(out)
 
 
-def msg_lines(args):
-    return [args[i * LINE:(i + 1) * LINE] for i in range(3)], args[3 * LINE:]
+def msg_lines(args, line=LINE):
+    if line == CSTR:
+        *lines, tail = args.split(b"\0", 3)
+        return lines, tail
+    return [args[i * line:(i + 1) * line] for i in range(3)], args[3 * line:]
 
 
-def choices(args):
+def choices(args, line=LINE):
     """-> [(raw text, jump target)] x 6"""
-    return [(args[i * 36:i * 36 + LINE], struct.unpack_from(">H", args, i * 36 + LINE)[0]) for i in range(6)]
+    if line == CSTR:
+        out, p = [], 0
+        for _ in range(6):
+            q = args.index(0, p)
+            out.append((args[p:q], struct.unpack_from(">H", args, q + 1)[0]))
+            p = q + 3
+        return out
+    n = line + 2
+    return [(args[i * n:i * n + line], struct.unpack_from(">H", args, i * n + line)[0]) for i in range(6)]
 
 
 def text(raw):
