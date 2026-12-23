@@ -3,6 +3,7 @@
 usage: python -X utf8 tools/fn.py dis ADDR [--max N]     whole function holding ADDR, literals resolved
        python -X utf8 tools/fn.py callers ADDR           BL sites (with their function) and pointer words
        python -X utf8 tools/fn.py refs LO [HI]           literal words in LO..HI and the functions that load them
+       python -X utf8 tools/fn.py rng LO [HI]            compact listing of LO..HI (default: to the function's end)
 Function starts are guessed from BL targets, code pointers in data and code after a return.
 """
 import argparse
@@ -93,15 +94,53 @@ def dis(addr, mx):
         a += 4
 
 
+SHORT = (("#0x", "#"), (", ", ","), ("lsl #", "<<"), ("lsr #", ">>"), ("[pc,", "[pc "))
+
+
+def compact(lo, hi):
+    """Several instructions a line, a new line at every branch target; literal loads show the value."""
+    md = capstone.Cs(capstone.CS_ARCH_ARM, capstone.CS_MODE_ARM)
+    code = {i.address: i for i in (next(md.disasm(struct.pack("<I", W[(a - BASE) // 4]), a), None)
+                                   for a in range(lo, hi, 4)) if i}
+    targets = {int(i.op_str.split("#")[-1], 16) for i in code.values()
+               if i.mnemonic[0] == "b" and i.mnemonic[:3] != "bic" and "#0x" in i.op_str}
+    lits, line = set(), ""
+    for a in range(lo, hi, 4):
+        w = W[(a - BASE) // 4]
+        if a in lits:
+            continue
+        i = code.get(a)
+        t = f".word {w:X}" if i is None else f"{i.mnemonic} {i.op_str}"
+        for old, new in SHORT:
+            t = t.replace(old, new)
+        t = t.replace("#20", "2") if i is not None and i.mnemonic[0] == "b" else t
+        if (w & 0x0F7F0000) == 0x051F0000:
+            la = a + 8 + ((w & 0xFFF) if w & 0x800000 else -(w & 0xFFF))
+            lits.add(la)
+            v = W[(la - BASE) // 4]
+            s = cstr(v)
+            t = f"{i.mnemonic} {i.op_str.split(',')[0]}=${v:X}" + (f"{s!r}" if s else "")
+        if a in targets or len(line) > 110 or not line:
+            if line:
+                print(line)
+            line = f"{a & 0xFFFFFF:X}{':' if a in targets else ' '} {t}"
+        else:
+            line += "; " + t
+    print(line)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["dis", "callers", "refs"])
+    ap.add_argument("cmd", choices=["dis", "callers", "refs", "rng"])
     ap.add_argument("addr", type=lambda s: int(s, 16))
     ap.add_argument("hi", nargs="?", type=lambda s: int(s, 16))
     ap.add_argument("--max", type=int, default=2000)
     a = ap.parse_args()
     if a.cmd == "dis":
         dis(a.addr, a.max)
+    elif a.cmd == "rng":
+        i = bisect.bisect_right(STARTS, a.addr)
+        compact(a.addr, a.hi or (STARTS[i] if i < len(STARTS) else CODE_END))
     elif a.cmd == "callers":
         for c in CALLS.get(a.addr, []):
             print(f"bl  {c:08X} in {func_of(c):08X}")
