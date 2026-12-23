@@ -31,3 +31,7 @@ One line each: the reference file it belongs in, then the fact.
 - `SKILL.md` ground rules: an Edit whose old and new strings both end in a tab also loses that tab in the middle of a line, and glues two columns together. End TSV edits inside a column.
 - `references/emulator-qa.md`: don't edit Python modules while a background tour is starting processes that import them.
 - `references/pipeline.md` §Checks: a repo check that starts one pytest process per test file in parallel needs no plugin and halved this pre-commit run.
+- `assets/batches.py`: `has_term` used `re.finditer` with one pattern per glossary term. Over 512 terms the `re` cache overflows and each call compiles again: a lint of 13,300 entries took about ten minutes, 11 s with `str.find`. `merge` of many batches also rewrote the whole script once per batch.
+- `references/graphics.md`: lit and dim buttons on the DS are often one set of tiles under two palettes, and a banner word can be shared by several cells: count the users of each tile first, then draw a cell again after writing it and compare.
+- `references/translation.md` §Review: `review_agent.py` reads files by itself with the claude agent, so the prompt only has to name the brief and the pairs file; 13 reviews of about 130 KB each ran 6 at a time.
+- `references/translation.md` §Review: applying the Minor notes before the story pass saved re-opening its verdicts.

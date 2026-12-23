@@ -3,259 +3,259 @@
   {
    "id": "scn132:0:11",
    "jp": "消え……た。",
-   "en": "",
+   "en": "He is... gone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:13",
    "jp": "倒したん……ですよね。",
-   "en": "",
+   "en": "We beat him... didn't we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:16",
    "jp": "死体も残らないか……。[n]哀れなものね。",
-   "en": "",
+   "en": "Not even a body left... What a pitiful thing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn132:0:18",
    "jp": "これが…神の最後だ。[n]死した神は…ただ消えるのみ。",
-   "en": "",
+   "en": "This is... the end of a god. A god that[n]dies... only vanishes.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn132:0:20",
    "jp": "あのオヤジは……[n]それだけのことをしたんだ。[n]仕方ねぇさ。",
-   "en": "",
+   "en": "That old man... had it comin', after what he[n]did. That's just how it is.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:22",
    "jp": "団長……。[n]…悪い人だったってわかってるっス[n]けど……まだ信じられねぇっスよ。",
-   "en": "",
+   "en": "Commander... I know he was a bad guy,[n]y'know... but I still can't believe it.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn132:0:24",
    "jp": "さて…我はこれで去らせてもらう。",
-   "en": "",
+   "en": "Now... I shall take my leave.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn132:0:26",
    "jp": "もう行ってしまうんですか？",
-   "en": "",
+   "en": "You're leaving already?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:28",
    "jp": "あぁ、既に我が目的は果たした。[n]もうここにいる理由はない。",
-   "en": "",
+   "en": "Yes. My purpose is already fulfilled. I have[n]no more reason to be here.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn132:0:30",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn132:0:34",
    "jp": "行ってしまいましたね。",
-   "en": "",
+   "en": "And so Shiki-san is gone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:37",
    "jp": "さっ、それじゃあ、[n]私達もさっさと逃げましょうか。",
-   "en": "",
+   "en": "Right, then we'd better hurry up and[n]run for it, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn132:0:39",
    "jp": "えっ。[n]どうして？",
-   "en": "",
+   "en": "Huh? Why?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn132:0:41",
    "jp": "それじゃあ、わたし達が[n]今日したこと、客観的に考えて[n]みましょうか。",
-   "en": "",
+   "en": "Well then, let's take an objective look at[n]what we did today, shall we?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn132:0:43",
    "jp": "そうだな。[n]武装した集団が、ゾロゾロと[n]騎士団に入って行くわな。",
-   "en": "",
+   "en": "Let's see. A gang of armed folks goes[n]troopin' into the Knights' headquarters.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:45",
    "jp": "すると、騎士団の中からは[n]戦う物音や、不気味な声がしますね。",
-   "en": "",
+   "en": "Whereupon sounds of fighting and eerie[n]voices are heard from inside the Knights'[n]headquarters.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn132:0:47",
    "jp": "そして、最後は[n]天井を吹き飛ばす大爆発っスね。",
-   "en": "",
+   "en": "And to top it off, a huge explosion blows[n]the roof off, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn132:0:49",
    "jp": "これは、どう考えても、[n]強盗団かテロリストだね。",
-   "en": "",
+   "en": "Any way you look at it, hon, that's a gang[n]of robbers. Or terrorists.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn132:0:51",
    "jp": "……それって…[n]すごくまずいんじゃ……。",
-   "en": "",
+   "en": "...Isn't that... really bad...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:59",
    "jp": "まわりこめ！！",
-   "en": "",
+   "en": "Surround them!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn132:0:62",
    "jp": "賊はまだ中にいるらしいぞ！！",
-   "en": "",
+   "en": "They say the intruders are still inside!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn132:0:68",
    "jp": "あ～あ。遅かったか。[n]それで、どうするの。",
-   "en": "",
+   "en": "Oh, great. Too late. So, what do we do?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn132:0:70",
    "jp": "追うのはいいが、[n]追われるのはまっぴらだ。",
-   "en": "",
+   "en": "I don't mind doin' the chasin', but I'll be[n]damned if I'm gonna be chased.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:72",
    "jp": "犯罪者にゃなりたかねぇ。[n]強行突破だ！！　逃げるぞ！！",
-   "en": "",
+   "en": "I ain't endin' up a criminal. We're bustin'[n]through!! Run for it!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:78",
    "jp": "お～～！！！",
-   "en": "",
+   "en": "Yeaaah!!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn132:0:84",
    "jp": "%sさんは[n]行かないのですか？",
-   "en": "",
+   "en": "Are you not going, %s-san?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:86",
    "jp": "そういうロゼッタさんこそ。",
-   "en": "",
+   "en": "I could ask you the same, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:88",
    "jp": "騎士団は、国に対しクーデターを[n]起こそうとしていました。",
-   "en": "",
+   "en": "The Knights were about to stage a coup[n]against the country.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:90",
    "jp": "首謀者である、フロイと[n]ヴァーラ様はいなくリましたが、",
-   "en": "",
+   "en": "Floy and Vaara-sama, who were behind[n]it, are no more.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:92",
    "jp": "今度のことが公になれば、誰かが[n]その責任を取らなければなりません。",
-   "en": "",
+   "en": "But once this becomes public, someone[n]will have to take responsibility for it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:94",
    "jp": "だから、ロゼッタさんが[n]残って責任を取るっていうの？",
-   "en": "",
+   "en": "So you're going to stay behind and take[n]responsibility, Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:96",
    "jp": "はい。[n]それもまた、貴族としての役目です。",
-   "en": "",
+   "en": "Yes. That, too, is my duty as a noble.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:98",
    "jp": "そっか……だったら僕も[n]残らないといけないね。",
-   "en": "",
+   "en": "I see... Then I have to stay, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:100",
    "jp": "えっ。",
-   "en": "",
+   "en": "What?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:102",
    "jp": "言ったよね。[n]僕は君の盾になるってね。",
-   "en": "",
+   "en": "I told you, didn't I? I'll be your shield.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:103",
    "jp": "盾が勝手に持ち主から離れる[n]わけにはいかないしね。",
-   "en": "",
+   "en": "And a shield can't just wander off[n]from its owner.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:105",
    "jp": "%sさん…。[n]…どうしてそこまで…？",
-   "en": "",
+   "en": "%s-san... ...Why would[n]you go so far...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -269,42 +269,42 @@
   {
    "id": "scn132:0:109",
    "jp": "あ～そうか。駄目だな、僕は。[n]すっかり言った気になっていたよ。",
-   "en": "",
+   "en": "Oh... right. I'm hopeless. I was so sure I'd[n]already told you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:111",
    "jp": "まだ、ロゼッタさんには[n]肝心なことを言っていなかったね。",
-   "en": "",
+   "en": "I still haven't told you the most important[n]thing, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:113",
    "jp": "何をですか？",
-   "en": "",
+   "en": "What is it?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:115",
    "jp": "僕は……君が好きだ。",
-   "en": "",
+   "en": "I... I love you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:117",
    "jp": "どうして…とか聞かないでね。[n]うまく答えられる自信がないから。",
-   "en": "",
+   "en": "Please don't ask me why... I'm not sure I[n]could give you a good answer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:119",
    "jp": "でも、もう一度言うよ。[n]僕は、ロゼッタさんが好きだ。[n]好きだからずっと一緒にいたい。",
-   "en": "",
+   "en": "But I'll say it again. I love you,[n]Rosetta-san. I love you, so I want to be[n]with you, always.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -318,385 +318,385 @@
   {
    "id": "scn132:0:124",
    "jp": "今だけ…一度だけ……[n]わがままを言っていいでしょうか…。",
-   "en": "",
+   "en": "Just for now... just this once... may I say[n]something selfish...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:125",
    "jp": "……貴族としての…義務とか……[n]…騎士としての……勤めとか……[n]全てを捨てて……",
-   "en": "",
+   "en": "...My obligations... as a noble......... my duty...[n]as a knight... I want to throw it all away...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:126",
    "jp": "みなさんと…一緒にいたい…[n]私も……%sさんと……[n]…ずっと…ずっと一緒にいたい。",
-   "en": "",
+   "en": "and be... with everyone... I, too... want[n]to be with %s-san.........[n]always... always.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:127",
    "jp": "よくも知らない、王子となんて……。",
-   "en": "",
+   "en": "Not with some prince I hardly know...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:129",
    "jp": "すみません！[n]忘れてください！！",
-   "en": "",
+   "en": "I am sorry! Please forget I said that!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:131",
    "jp": "気の迷いです……。[n]私は……王子と結婚し……[n]貴族を無くさないと……。",
-   "en": "",
+   "en": "It was a moment of weakness... I[n]must... marry the prince... and do away[n]with the nobility...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:134",
    "jp": "いいよ。[n]王子と結婚なんてしなくても。",
-   "en": "",
+   "en": "It's okay. You don't have to[n]marry any prince.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:136",
    "jp": "ですが……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:138",
    "jp": "今から、僕は[n]すごい自分勝手な事を言うよ。",
-   "en": "",
+   "en": "I'm about to say something really[n]self-centered.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:140",
    "jp": "大好きなロゼッタさんを、[n]王子なんて奴に渡したくない！！",
-   "en": "",
+   "en": "I love you, Rosetta-san, and I don't want[n]to hand you over to some prince!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:142",
    "jp": "%sさん……。",
-   "en": "",
+   "en": "%s-san...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:145",
    "jp": "ロゼッタさんは…[n]…ヴァーラさんと同じ間違いを[n]犯そうとしている。",
-   "en": "",
+   "en": "Rosetta-san... you're about to make the[n]same mistake as Vaara-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:147",
    "jp": "私が……[n]ヴァーラ様と……同じ間違いを？",
-   "en": "",
+   "en": "I am... about to make the same mistake...[n]as Vaara-sama?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:149",
    "jp": "王子の力とか……[n]名門貴族の力とか……[n]そんな強大な力で……。",
-   "en": "",
+   "en": "The power of a prince... the power of a[n]great noble house... With power as[n]huge as that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:150",
    "jp": "周り全てを押さえつけて、[n]無理矢理全てを解決しようとしても、[n]誰も耐えられない。",
-   "en": "",
+   "en": "If you hold everyone down and try to[n]force everything to work out, nobody will[n]be able to bear it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:152",
    "jp": "僕は、フロイさんがどうして[n]ああなったのかは理解できない。",
-   "en": "",
+   "en": "I can't understand why Floy-san turned[n]out the way he did.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:153",
    "jp": "だけど、今、ロゼッタさんは、[n]故意にフロイさんのような人を[n]作ろうとしている。",
-   "en": "",
+   "en": "But right now, Rosetta-san, you're[n]about to create more people like[n]Floy-san, on purpose.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:155",
    "jp": "それは……確かに…[n]そうなのかもしれません。",
-   "en": "",
+   "en": "That... may indeed... be so.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:157",
    "jp": "彼らにとって貴族であること……[n]それこそが、彼らの全て……。",
-   "en": "",
+   "en": "To them, being nobles... that is[n]everything they have...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:159",
    "jp": "僕は、全ての貴族の人が[n]悪い人だなんて思わない。",
-   "en": "",
+   "en": "I don't believe that all nobles[n]are bad people.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:160",
    "jp": "ロゼッタさんの他にも、[n]同じような想いを持っている人が[n]いるはずだよ。",
-   "en": "",
+   "en": "There must be others besides you,[n]Rosetta-san, who feel the same way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:162",
    "jp": "そういう人達の力を集めて……[n]間違いに気付いていない人を[n]間違いに気付かせて……。",
-   "en": "",
+   "en": "If you gather their strength... and help[n]the people who don't see their mistakes[n]to see them...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:163",
    "jp": "ゆっくりじゃ駄目なんですか？[n]少しずつ、変えていくってことじゃ[n]だめなんですか？",
-   "en": "",
+   "en": "Can't it be slow? Isn't it all right to[n]change things little by little?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:165",
    "jp": "ですが！！[n]今もどこかで、苦しんでる人が[n]いるんですよ！！",
-   "en": "",
+   "en": "But!! Even now, somewhere, there are[n]people who are suffering!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:167",
    "jp": "一刻も早く助けないといけない人が！",
-   "en": "",
+   "en": "People who must be helped without a[n]moment's delay!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:170",
    "jp": "今すぐ救いが必要な人は僕が助ける！",
-   "en": "",
+   "en": "The people who need saving right[n]now, I'll help them!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:172",
    "jp": "%sさん？",
-   "en": "",
+   "en": "%s-san?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:174",
    "jp": "依頼してください。[n]僕は冒険者です。",
-   "en": "",
+   "en": "Please, hire me. I'm an adventurer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:176",
    "jp": "弱い人々を、困っている人々を[n]救えと、依頼してください。",
-   "en": "",
+   "en": "Hire me to save people who are weak, and[n]people who are in trouble.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:178",
    "jp": "僕が全力で、[n]今困っている人を助けます。",
-   "en": "",
+   "en": "I'll do everything I can to help the people[n]who are in trouble now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:180",
    "jp": "だからその間にロゼッタさんは、[n]この国を、貴族を変えてください。",
-   "en": "",
+   "en": "So while I do that, Rosetta-san, please[n]change this country. Change the nobles.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:182",
    "jp": "もう一度言うよ。",
-   "en": "",
+   "en": "I'll say it again.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:184",
    "jp": "僕はロゼッタさんが好きだ！[n]僕以外の誰にも渡したくない！！",
-   "en": "",
+   "en": "I love you, Rosetta-san! I don't want to[n]give you up to anyone else!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:187",
    "jp": "本当に自分勝手ですね。[n]%sさんは……。",
-   "en": "",
+   "en": "You truly are self-centered,[n]%s-san...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:189",
    "jp": "ですが……確かに、[n]%sさんの言うとおり[n]かもしれません。",
-   "en": "",
+   "en": "But... it may indeed be as you say,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:190",
    "jp": "何を、急いでいたのでしょうね。[n]私もヴァーラ様と同じ間違いを[n]するところでした。",
-   "en": "",
+   "en": "Why was I in such a hurry, I wonder? I,[n]too, was about to make the same mistake[n]as Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:191",
    "jp": "自分の手が届かないほどの、[n]自分でも理解できない力を求めて…。",
-   "en": "",
+   "en": "Seeking a power beyond my reach, a[n]power that I myself could not[n]understand...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:193",
    "jp": "痛みから、苦しみから目を逸らし、[n]痛みに耐えることを放棄し……[n]安易な手段に頼ろうとした。",
-   "en": "",
+   "en": "I looked away from pain and suffering,[n]gave up on enduring it... and tried to rely[n]on an easy way out.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:195",
    "jp": "本当に変えたいと思うなら、[n]どんな痛みにも、苦しみにも……[n]耐えないといけないのですね。",
-   "en": "",
+   "en": "If I truly wish to change things, then[n]whatever the pain, whatever the[n]suffering... I must endure it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:197",
    "jp": "%sさん。[n]私は1つ依頼します。",
-   "en": "",
+   "en": "%s-san. I have one job[n]to ask of you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:199",
    "jp": "はい。[n]お願いします。",
-   "en": "",
+   "en": "Yes. Please, go ahead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:201",
    "jp": "私は、自分の力でこの国を変えます。[n]貴族の横暴を無くしてみせます。",
-   "en": "",
+   "en": "I will change this country by my own[n]strength. I will put an end to the tyranny[n]of the nobles.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:203",
    "jp": "ですから、%sさん。[n]その間……",
-   "en": "",
+   "en": "And so, %s-san. While I do that...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:206",
    "jp": "私の隣で、私を支えて下さい。",
-   "en": "",
+   "en": "Please stay by my side, and support me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:208",
    "jp": "えっ……。",
-   "en": "",
+   "en": "Huh...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:210",
    "jp": "おい、いつまで油売ってんだ。[n]さっさとずらかるぞ。",
-   "en": "",
+   "en": "Hey, how long are you two gonna loaf[n]around? Let's get the hell outta here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:214",
    "jp": "はい。[n]今行きます。",
-   "en": "",
+   "en": "Yes. We are coming.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:215",
    "jp": "さぁ、[n]%sさんも行きましょう。",
-   "en": "",
+   "en": "Come, %s-san. Let us go, too.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:217",
    "jp": "私は……少しだけ[n]自分に正直に…わがままになります。",
-   "en": "",
+   "en": "I will be... just a little more honest with[n]myself... and a little selfish.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:219",
    "jp": "私は、絶対にこの国を…[n]貴族を……変えてみせます。",
-   "en": "",
+   "en": "I will change this country... and the[n]nobles... without fail.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:221",
    "jp": "ですが、%sさんと、[n]みなさんとの冒険は続けます。",
-   "en": "",
+   "en": "But I will also go on adventuring with you,[n]%s-san, and with everyone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:223",
    "jp": "いいのでしょうか？[n]このようなわがままなことを[n]言ってしまって……。",
-   "en": "",
+   "en": "Is that all right, I wonder? To say[n]something so selfish...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn132:0:225",
    "jp": "いいんじゃないかな。[n]僕も、本当はロゼッタさんと旅を[n]続けたい。ずっと一緒にいたい。",
-   "en": "",
+   "en": "I think it's fine. I really want to keep[n]traveling with you too, Rosetta-san. To[n]be with you, always.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:227",
    "jp": "さぁ、行こうロゼッタさん。",
-   "en": "",
+   "en": "Come on, let's go, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn132:0:229",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

@@ -3,154 +3,154 @@
   {
    "id": "scn218:3:9",
    "jp": "失礼するである。",
-   "en": "",
+   "en": "Pardon the intrusion!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:11",
    "jp": "貴方はフランケン博士！！[n]人の研究所へ無断で立ち入って[n]なんのようだ！！",
-   "en": "",
+   "en": "Doctor Franken!! What do you mean by[n]barging into my laboratory[n]unannounced!?",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:13",
    "jp": "ふっふっふっふっ。[n]白々しいであるな。[n]ネタは上がっているのであるよ。",
-   "en": "",
+   "en": "Fu-fu-fu-fu. You play the innocent well![n]But I have all the proof I need.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:15",
    "jp": "貴様が、我輩の最高傑作。[n]メアリーを盗み出すように指示した[n]ということが！！",
-   "en": "",
+   "en": "Proof that YOU gave the order to steal[n]Mary, my masterpiece!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:17",
    "jp": "な、何故そのことを！！",
-   "en": "",
+   "en": "H-How do you know that!?",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:19",
    "jp": "我輩を誰だと思っておる。[n]偉大にして優雅、世界最高の錬金術師[n]フランケンであるぞ。",
-   "en": "",
+   "en": "Who do you take me for? I am the great,[n]the elegant, the world's supreme[n]alchemist, Franken!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:21",
    "jp": "この程度、我輩が作成した[n]特別制ダウジングロッドの前には、[n]赤子の手を捻るがごとくである。",
-   "en": "",
+   "en": "Before the special dowsing rod of my[n]own making, a trifle such as this is[n]mere child's play!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:23",
    "jp": "なるほどな。[n]さすがは噂に名高いフランケン博士。[n]だが、少し遅かったようだな。",
-   "en": "",
+   "en": "I see. You live up to your reputation,[n]Doctor Franken. But it seems you're a[n]little too late.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:25",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn218:3:27",
    "jp": "こういうことよ！！",
-   "en": "",
+   "en": "THIS is what I mean!!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:36",
    "jp": "これは……メアリーが一杯。",
-   "en": "",
+   "en": "This is... So many Marys...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:38",
    "jp": "分裂機能、素晴らしい機能ですな。[n]フランケン博士。",
-   "en": "",
+   "en": "The power to split. A marvelous function,[n]Doctor Franken.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:40",
    "jp": "この無限に増殖するゴーレムがいれば[n]このヴィクター様が世界を制する日も[n]目前という事だ！！",
-   "en": "",
+   "en": "With a golem that multiplies without end,[n]the day when the great Victor rules the[n]world is near!!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:42",
    "jp": "何という愚かなことを……",
-   "en": "",
+   "en": "What a foolish thing to do...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:44",
    "jp": "貴様、そんなことのために我輩の[n]メアリーを盗み出したのであるか！！",
-   "en": "",
+   "en": "You stole my Mary for the sake of THAT!?",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:46",
    "jp": "貴様も錬金術師の端くれなので[n]あろう。錬金術師の心得を忘れた[n]のであるか！！",
-   "en": "",
+   "en": "You too call yourself an alchemist, do[n]you not? Have you forgotten the[n]Alchemist's Creed!?",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:48",
    "jp": "『錬金術は、神秘への探求を目指す[n]べきである。人の世に干渉すべき[n]ではない』という心得のことか？",
-   "en": "",
+   "en": "You mean, 'Alchemy shall seek out the[n]mysteries. It shall not meddle in the[n]world of men'?",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:50",
    "jp": "笑わせるな！！[n]貴方の研究を発表すれば、俺のような[n]考えをもった奴が次々と現われるぞ！",
-   "en": "",
+   "en": "Don't make me laugh!! Publish your[n]research, and men who think like me will[n]turn up one after another!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:52",
    "jp": "貴方のような錬金術師が[n]人の世に干渉しないふりをして[n]無用な混乱を生み出してきたのだ。",
-   "en": "",
+   "en": "Alchemists like you pretend not to meddle[n]in the world of men, and you've sown[n]needless chaos all along.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:54",
    "jp": "さぁ、自分の作品に[n]殺されるがいい！！[n]やれ、メアリー！！",
-   "en": "",
+   "en": "Now, be killed by your own creation!![n]Get them, Mary!!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:56",
    "jp": "了解しました。",
-   "en": "",
+   "en": "Understood.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn218:3:58",
    "jp": "違う。違うのである。[n]我輩は、そんなことは……",
-   "en": "",
+   "en": "No. No! I never meant...",
    "box": "msg",
    "speaker": "フランケン",
    "closes": 60
@@ -158,42 +158,42 @@
   {
    "id": "scn218:3:60",
    "jp": "うるさい！！[n]貴方のごたくはもうけっこうだ。",
-   "en": "",
+   "en": "Shut up!! I've had enough of your prattle.",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn218:3:64",
    "jp": "くっ、%s。[n]我輩のメアリーを破壊して[n]欲しいのである。",
-   "en": "",
+   "en": "Ngh... %s. I want you to[n]destroy my Mary.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:66",
    "jp": "いいんですか。",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn218:3:68",
    "jp": "悔しいことではあるが、[n]口で言ってもどうにもならない時は[n]力で従わせるしかないのである。",
-   "en": "",
+   "en": "It galls me, but when words are of no use,[n]there is nothing left but to make them[n]obey by force.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:70",
    "jp": "お願いするのである。",
-   "en": "",
+   "en": "I beg of you.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn218:3:72",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   }

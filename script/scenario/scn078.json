@@ -3,371 +3,371 @@
   {
    "id": "scn078:0:8",
    "jp": "着いた。[n]ここがバドレーネだよ。",
-   "en": "",
+   "en": "We made it. This is Badrene.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:0:10",
    "jp": "ここにボクの大事なもの[n]があるんだよね。",
-   "en": "",
+   "en": "So my treasure's somewhere[n]in here, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:0:12",
    "jp": "多分ね。[n]それじゃあ行こう。",
-   "en": "",
+   "en": "Probably. Come on, let's go.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:1:1",
    "jp": "たしか、コロシアムを[n]貸しきっているって話だよね。",
-   "en": "",
+   "en": "I think we heard he's rented out the[n]whole colosseum.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:1:3",
    "jp": "コロシアムか、[n]だったらお姉さんにお任せ。",
-   "en": "",
+   "en": "The colosseum, huh? Then[n]leave it to big sis!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn078:1:5",
    "jp": "お金の掛け方から、借金の踏み倒し方[n]まで、しっかり教えちゃうよ。",
-   "en": "",
+   "en": "From placing your bets to skipping out on[n]your debts, I'll teach you aaall of it!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn078:1:7",
    "jp": "とりあえず……[n]場所だけ教えてもらえますか？",
-   "en": "",
+   "en": "Um... for now, could you just tell[n]us where it is?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:1:15",
    "jp": "[n]ガァウゥゥッ！",
-   "en": "",
+   "en": "Grawwwr!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn078:1:18",
    "jp": "[n]ギシャァーッ！",
-   "en": "",
+   "en": "Gishaaa!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn078:1:20",
    "jp": "やれーそこだー！！",
-   "en": "",
+   "en": "Get him! Right there!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn078:1:22",
    "jp": "負けないでー！！",
-   "en": "",
+   "en": "Don't lose!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn078:1:24",
    "jp": "さぁさぁ、世にも珍しい。[n]魔物と魔物が繰り広げる[n]世紀の大決闘！！",
-   "en": "",
+   "en": "Step right up! A sight like no other![n]Monster against monster, the duel of[n]the century!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:26",
    "jp": "さぁ、賭けるなら、[n]今が最後のチャンス。[n]左の魔物が優勢だ。",
-   "en": "",
+   "en": "Come on, folks, last chance to place[n]your bets! The monster on the left[n]has the edge!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:29",
    "jp": "[n]ガァウゥゥッ！",
-   "en": "",
+   "en": "Grawwwr!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn078:1:32",
    "jp": "[n]ギャギィィィ！",
-   "en": "",
+   "en": "Gyagiiii!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn078:1:34",
    "jp": "これは……確かにすごいわね。",
-   "en": "",
+   "en": "Well... I gotta admit, that's something.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn078:1:36",
    "jp": "酷いよ……アートの力で操って[n]無理やり戦わせてる。",
-   "en": "",
+   "en": "That's so mean... He's controlling them[n]with an Art. He's making them fight.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:38",
    "jp": "ナツ、わかるの！？",
-   "en": "",
+   "en": "Natsu, you can tell!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:1:40",
    "jp": "…うん。",
-   "en": "",
+   "en": "...Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:42",
    "jp": "右の魔物の勝利だ。",
-   "en": "",
+   "en": "And the monster on the right wins it!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:44",
    "jp": "オォォォォ！！！",
-   "en": "",
+   "en": "Ooooooh!!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn078:1:46",
    "jp": "さぁ、さぁ、続いての対戦は……",
-   "en": "",
+   "en": "Step right up, folks! In our next match...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:48",
    "jp": "いけない。[n]このまま力を使ったら…",
-   "en": "",
+   "en": "Oh no. If he keeps using that power...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:50",
    "jp": "あっ、ナツ！！[n]待って！",
-   "en": "",
+   "en": "Ah, Natsu!! Wait!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn078:1:58",
    "jp": "やめて！！",
-   "en": "",
+   "en": "Stop it!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:60",
    "jp": "貴様、アドラー様に何をする気だ。",
-   "en": "",
+   "en": "You there. What do you intend to do[n]to Adler-sama?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn078:1:62",
    "jp": "それ以上そのアートを使っちゃダメ！[n]大変なことになる。",
-   "en": "",
+   "en": "You can't use that Art anymore![n]Something awful's gonna happen!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:64",
    "jp": "あん？[n]なんだそのガキは？",
-   "en": "",
+   "en": "Huh? What's with this brat?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:66",
    "jp": "わかりません。[n]大方、魔物がかわいそうとかその手の[n]話ではないでしょうか？",
-   "en": "",
+   "en": "I don't know, sir. Most likely she[n]feels sorry for the monsters, or[n]something of the kind.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn078:1:68",
    "jp": "あのな、ガキ。[n]これがわかるか？",
-   "en": "",
+   "en": "Listen, brat. You know what this is?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:69",
    "jp": "これはアートって言ってな[n]とっても便利な玩具なんだよ。",
-   "en": "",
+   "en": "This here's called an Art. It's one hell[n]of a handy toy.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:70",
    "jp": "こいつを使えば、魔物どもを[n]好き勝手に呼び出すだけじゃない。[n]自由に操ることができるんだよ。",
-   "en": "",
+   "en": "With this baby, I don't just call up all the[n]monsters I like. I can make 'em do[n]whatever I want.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:71",
    "jp": "勝敗は、俺の望むまま。[n]演出は俺の気分次第。[n]最高じゃねぇか。",
-   "en": "",
+   "en": "Who wins? Whoever I say. The show?[n]Whatever I'm in the mood for. Doesn't get[n]better than that!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:73",
    "jp": "ダメなの！　[n]いますぐ、それを使うのを止めて！[n]それ以上使ったら大変なことになる。",
-   "en": "",
+   "en": "No! You can't! Stop using it, right now! If[n]you use it any more, something awful's[n]gonna happen!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:75",
    "jp": "はぁ？[n]どう大変なことになるってんだ？",
-   "en": "",
+   "en": "Huh? Awful how, exactly?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:77",
    "jp": "それは……うまく言えないけど…[n]とにかく、大変なことになるんだよ。",
-   "en": "",
+   "en": "It's... I can't say it right, but... it'll be[n]awful! It just will!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:79",
    "jp": "あぁ、うるせぇ。[n]せっかくいい気分だったのによ。",
-   "en": "",
+   "en": "Aah, shut it. And here I was in such[n]a good mood.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:81",
    "jp": "おい、イングリッド。[n]このガキを中に放り込め。",
-   "en": "",
+   "en": "Hey, Ingrid. Toss this brat into the ring.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:83",
    "jp": "しかし……アドラー様。[n]そんなことをしたら…",
-   "en": "",
+   "en": "But... Adler-sama, if I did that...",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn078:1:85",
    "jp": "うるせぇ！！",
-   "en": "",
+   "en": "Shut it!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:87",
    "jp": "いい加減、化け物同士ってのも[n]飽きてきたしな。",
-   "en": "",
+   "en": "I was getting sick of freaks fighting[n]freaks anyway.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:88",
    "jp": "化け物に襲われなぶり殺される[n]ガキってのも面白いかもしれねぇな。",
-   "en": "",
+   "en": "A brat getting torn apart by freaks, nice[n]and slow... Now that might be fun to watch.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:90",
    "jp": "ですが……。",
-   "en": "",
+   "en": "But, sir...",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn078:1:92",
    "jp": "なにか言ったか？[n]お前が、俺に意見しようってのか？",
-   "en": "",
+   "en": "You say something? You think you get to[n]have opinions around me?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:94",
    "jp": "誰が、役立たずのお前を[n]拾って使ってやってると思ってんだ？",
-   "en": "",
+   "en": "Who d'you think picked up a useless thing[n]like you and gave you work?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:96",
    "jp": "放して！　放してよ！！",
-   "en": "",
+   "en": "Let go! Let go of me!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:98",
    "jp": "わかり………ました。",
-   "en": "",
+   "en": "As you... wish, sir.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn078:1:99",
    "jp": "ごめんなさい！",
-   "en": "",
+   "en": "I'm so sorry!",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn078:1:101",
    "jp": "きゃっ！",
-   "en": "",
+   "en": "Eek!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn078:1:103",
    "jp": "おぉぉぉぉ！！！",
-   "en": "",
+   "en": "Ooooooh!!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn078:1:105",
    "jp": "お～っとなんてことだ。[n]子どもが中に落ちてしまった。",
-   "en": "",
+   "en": "Ohhh no, folks, how terrible! A child has[n]fallen into the ring!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn078:1:107",
    "jp": "%s君！！[n]ナツちゃんが、あそこに！",
-   "en": "",
+   "en": "%s-kun!![n]Natsu-chan's down there!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn078:1:109",
    "jp": "ナツ！？[n]早く助けなくちゃ！",
-   "en": "",
+   "en": "Natsu!? We have to help her, quick!",
    "box": "msg",
    "speaker": "(hero)"
   }

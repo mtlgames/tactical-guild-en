@@ -3,147 +3,147 @@
   {
    "id": "scn231:1:5",
    "jp": "その程度ですか……。",
-   "en": "",
+   "en": "Is that all you have...?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:1:7",
    "jp": "くそっ、オイラは親父に会って[n]言わなければいけないことが[n]あるんだ。",
-   "en": "",
+   "en": "Damn! I've got to see my old man. There's[n]something I have to tell him.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:2:5",
    "jp": "私としたことが……[n]不覚。",
-   "en": "",
+   "en": "How careless... and most unlike me.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:2:7",
    "jp": "通してもらうぞ。",
-   "en": "",
+   "en": "You're going to let me through.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:2:9",
    "jp": "言ったはずですよ。",
-   "en": "",
+   "en": "I believe I told you.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:2:10",
    "jp": "ここを通りたければ、私を倒して行く[n]ようにと、私はまだ生きていますよ。",
-   "en": "",
+   "en": "If you wish to pass, you must defeat me[n]first. And I am still alive.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:2:12",
    "jp": "あなたは……どうしてそこまで……。",
-   "en": "",
+   "en": "Why...? Why would you go so far...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn231:2:14",
    "jp": "幼き頃に旦那様に拾われてより、私は[n]この屋敷の守りを任されて来ました。",
-   "en": "",
+   "en": "Ever since the master took me in as a[n]small child, I have been entrusted with[n]guarding this mansion.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:2:16",
    "jp": "私にも、それなりの[n]誇りというものがあるのです。",
-   "en": "",
+   "en": "I, too, have a certain pride.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:2:18",
    "jp": "さぁ、もう一度言いますよ。[n]ここを通りたければ。[n]私を倒してゆきなさい。",
-   "en": "",
+   "en": "Now, I will say it once more. If you wish to[n]pass, defeat me first.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:3:5",
    "jp": "そこまででよかろう。[n]ロベルト。",
-   "en": "",
+   "en": "That will do, Roberto.",
    "box": "msg",
    "speaker": "リカルド父"
   },
   {
    "id": "scn231:3:10",
    "jp": "親父。",
-   "en": "",
+   "en": "Old man.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:3:12",
    "jp": "リカルドか。[n]よく来たな。",
-   "en": "",
+   "en": "Ricardo, is it? So you came.",
    "box": "msg",
    "speaker": "リカルド父"
   },
   {
    "id": "scn231:3:14",
    "jp": "親父……オイラは親父に[n]言いたいことがある。",
-   "en": "",
+   "en": "Old man... There's something I want[n]to say to you.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:3:16",
    "jp": "オイラは、この家には戻らない。[n]クラーラ達と暮らす。",
-   "en": "",
+   "en": "I'm not coming back to this house. I'm[n]going to live with Clara and Mom.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:3:18",
    "jp": "好きにしろ。",
-   "en": "",
+   "en": "Do as you like.",
    "box": "msg",
    "speaker": "リカルド父"
   },
   {
    "id": "scn231:3:20",
    "jp": "い、良いのか？[n]親父。",
-   "en": "",
+   "en": "I-Is that really all right, old man?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn231:3:22",
    "jp": "好きにしろと言ったのが[n]聞こえなかったのか？",
-   "en": "",
+   "en": "Did you not hear me say 'do as you like'?",
    "box": "msg",
    "speaker": "リカルド父"
   },
   {
    "id": "scn231:3:24",
    "jp": "行くぞ。ロベルト。",
-   "en": "",
+   "en": "Come, Roberto.",
    "box": "msg",
    "speaker": "リカルド父"
   },
   {
    "id": "scn231:3:26",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn231:3:31",
    "jp": "どうなっているんだ……？",
-   "en": "",
+   "en": "What's going on here...?",
    "box": "msg",
    "speaker": "リカルド"
   }

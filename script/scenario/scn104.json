@@ -3,574 +3,574 @@
   {
    "id": "scn104:0:13",
    "jp": "おぉおぉ。[n]派手に爆発しやがるぜ。",
-   "en": "",
+   "en": "Whoa, whoa. Now that's one hell of a blast.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:15",
    "jp": "た～まや～。",
-   "en": "",
+   "en": "Ooooh! Aaaah!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn104:0:17",
    "jp": "終わりましたね。",
-   "en": "",
+   "en": "So it is over.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn104:0:19",
    "jp": "はぁ～、天井がなくなったっス。[n]これは後片付けが大変そうっスね～。",
-   "en": "",
+   "en": "Phew... The ceiling's gone, y'know. Gonna[n]be a heck of a job cleaning this up.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:21",
    "jp": "そこは、この程度の被害で[n]済んでよかったと思うべきね。",
-   "en": "",
+   "en": "You should be glad we got away with only[n]this much damage.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn104:0:23",
    "jp": "あれ？　目の錯覚かな。[n]今いちゃいけない人がいたような…。",
-   "en": "",
+   "en": "Huh? Are my eyes playing tricks? I[n]kinda thought I saw somebody who[n]can't be here...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn104:0:26",
    "jp": "えっ、どこっスか！？",
-   "en": "",
+   "en": "Huh, where!?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:28",
    "jp": "ダールさん！！！[n]生きていたんですか！？",
-   "en": "",
+   "en": "Dahl-san!!! You were alive!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:30",
    "jp": "いきなり、何言ってるっスか。[n]オレが幽霊にでも見えるっスか？",
-   "en": "",
+   "en": "Whoa, what're you on about all of a[n]sudden? Do I look like some kinda[n]ghost to you?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:32",
    "jp": "えっ、でも……[n]ロゼッタは死んだって言ってたよ？",
-   "en": "",
+   "en": "Huh? But... Rosetta said you died.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:34",
    "jp": "酷いっスね。",
-   "en": "",
+   "en": "Now that's just mean.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:36",
    "jp": "せっかく%sさん達のために[n]いろいろと裏で働いたっスのに。",
-   "en": "",
+   "en": "And after I did all that work behind the[n]scenes for you and the others,[n]%s-san!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:38",
    "jp": "大変だったんスよ。[n]自警団を誤魔化すの。",
-   "en": "",
+   "en": "It was real tough, y'know! Pulling the wool[n]over the town watch's eyes.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:40",
    "jp": "確かに、街中でこんな大騒ぎを[n]起こせば、普通、自警団が押し寄せて[n]来るわね…。",
-   "en": "",
+   "en": "True, cause this much of an uproar in the[n]city and normally the town watch would[n]come swarming in...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn104:0:42",
    "jp": "あぁ、盲点だったな。",
-   "en": "",
+   "en": "Yeah, never even crossed my mind.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:44",
    "jp": "そうっス。[n]オレには感謝して欲しいっスよ。",
-   "en": "",
+   "en": "Yessir! I could do with some[n]thanks, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:45",
    "jp": "さっ、疲れたっスよね。[n]下に食事とか用意しておいたっスよ。",
-   "en": "",
+   "en": "Anyway, you must be beat. Got some food[n]and stuff all ready for you downstairs.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:47",
    "jp": "やったぁ～。[n]気が利くじゃない。ダール君。",
-   "en": "",
+   "en": "Yaaay! Aren't you thoughtful, Dahl-kun!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn104:0:49",
    "jp": "お前、俺達が戦ってる間に[n]そんなことをしていたのか？",
-   "en": "",
+   "en": "You were doing that while we[n]were fighting?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:51",
    "jp": "皆さんのこと信じていたっスからね。[n]他にも、ロゼッタさんとか他の騎士を[n]説得したりとか色々大変だったスよ。",
-   "en": "",
+   "en": "I believed in you all, y'know! Had my hands[n]full winning over Rosetta-san and the[n]other knights, too.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:53",
    "jp": "…やけに手回しがいいわね。[n]いったい誰の入れ知恵よ。",
-   "en": "",
+   "en": "...You're awfully well prepared. Just who[n]put you up to this?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn104:0:55",
    "jp": "それは、リアさんなら[n]わかるんじゃないっスかね。",
-   "en": "",
+   "en": "I figure you'd know that one[n]yourself, Lia-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn104:0:57",
    "jp": "なんでもいいじゃなねぇか。[n]せっかく飯まで用意して[n]くれてるんだ。",
-   "en": "",
+   "en": "Who cares? He even went and got[n]us some grub.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:59",
    "jp": "ありがたく、いただこうぜ。",
-   "en": "",
+   "en": "Let's dig in and be grateful.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:65",
    "jp": "そうですね。[n]行きましょうか。",
-   "en": "",
+   "en": "Quite so. Shall we go?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn104:0:71",
    "jp": "ナツ？[n]どうしたの。",
-   "en": "",
+   "en": "Natsu? What's wrong?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:73",
    "jp": "あっ、うん…%s。[n]これ……崩れちゃった。",
-   "en": "",
+   "en": "Oh, um... %s. This... It crumbled.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:75",
    "jp": "神の怒りが……[n]でも……どうして……。",
-   "en": "",
+   "en": "The Wrath of God... But... why...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:77",
    "jp": "わかんない。",
-   "en": "",
+   "en": "Dunno.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:79",
    "jp": "ねぇ、%s。",
-   "en": "",
+   "en": "Hey, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:81",
    "jp": "ボクのこと、リアに聞いたんだよね？",
-   "en": "",
+   "en": "You heard about me from Lia, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:83",
    "jp": "ごめん……勝手にナツの秘密を……。",
-   "en": "",
+   "en": "I'm sorry... I heard your secret, Natsu,[n]without asking you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:85",
    "jp": "いいよいいよ。[n]ボクも%sには[n]知っていて欲しい。",
-   "en": "",
+   "en": "It's okay, it's okay. I want you to know[n]too, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:86",
    "jp": "驚いたでしょ%s。[n]ボクこう見えても、何千歳って言う[n]おばあさんなんだよ。",
-   "en": "",
+   "en": "Bet you were surprised, %s! I[n]may not look it, but I'm a granny who's[n]thousands of years old.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:87",
    "jp": "しかも、ガーディアンっていう[n]特別な人間でね……。",
-   "en": "",
+   "en": "And I'm a special kind of human called a[n]Guardian, and...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:89",
    "jp": "無理しなくていいよ。[n]無理に笑わなくてもいいよ。",
-   "en": "",
+   "en": "You don't have to push yourself. You[n]don't have to make yourself smile.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:91",
    "jp": "すごいね。%sは、[n]なんでも、ボクのこと……[n]わかっちゃうんだね。",
-   "en": "",
+   "en": "You're amazing, %s. You always...[n]know everything about me.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:94",
    "jp": "うぇ……うあぁぁぁぁん。",
-   "en": "",
+   "en": "Uh... Uwaaaaaah!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:95",
    "jp": "ボク、神の怒りに捨てられちゃった。[n]置いていかれちゃったよ。",
-   "en": "",
+   "en": "The Wrath of God threw me away. It went[n]and left me behind.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:96",
    "jp": "生まれた時から……[n]一緒だったのに………。",
-   "en": "",
+   "en": "We were together... ever[n]since I was born...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:97",
    "jp": "ずっと、ずっと、ずっと一緒に[n]いたのに……ボクが…。",
-   "en": "",
+   "en": "Always, always, always together... and I...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:100",
    "jp": "ねぇナツ。ナツのレティアートって、[n]どうして『神の怒り』って、通称が[n]ついたんだろうね。",
-   "en": "",
+   "en": "Say, Natsu. Why do you think your Letiart[n]came to be called the 'Wrath of God'?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:102",
    "jp": "えっ……わかんない……。",
-   "en": "",
+   "en": "Huh...? I dunno...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:104",
    "jp": "でも、最初から……[n]ハーティスって名前と[n]神の怒りって名前がついてたよ。",
-   "en": "",
+   "en": "But it had both names right from the[n]start... Hartis, and the Wrath of God.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:107",
    "jp": "ナツは怒りって言葉をどう思う？",
-   "en": "",
+   "en": "What do you think of the word[n]\"wrath\", Natsu?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:109",
    "jp": "よくない…言葉だと思うよ。[n]怒るのは…よくないよ。",
-   "en": "",
+   "en": "I think it's... a bad word. Wrath is...[n]it's not good.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:111",
    "jp": "そうかな？",
-   "en": "",
+   "en": "You think so?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:113",
    "jp": "僕はそうは思わない。[n]確かに、怒ることは良い事だとは[n]言わないよ。",
-   "en": "",
+   "en": "I don't. It's true, I wouldn't call wrath[n]a good thing.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:115",
    "jp": "だけど、正しい怒りって言うのは[n]あると思うんだ。",
-   "en": "",
+   "en": "But I think there is such a thing as[n]righteous wrath.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:117",
    "jp": "正しい……怒り？",
-   "en": "",
+   "en": "Righteous... wrath?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:119",
    "jp": "おかしいこと……[n]間違っていることに…[n]許しちゃいけないこと…。",
-   "en": "",
+   "en": "Things that aren't right... things that are[n]wrong... things we must never forgive...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:121",
    "jp": "悔しいけど、[n]この世界にはいっぱいある。",
-   "en": "",
+   "en": "It's frustrating, but this world[n]is full of them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:123",
    "jp": "そうだね……。",
-   "en": "",
+   "en": "Yeah, it is...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:126",
    "jp": "だから、その全てに対して[n]怒らなきゃいけないんだ。",
-   "en": "",
+   "en": "That's why we have to meet every one of[n]them with wrath.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:128",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:130",
    "jp": "初めてかな。[n]あんなに…心の底から怒ったのは。",
-   "en": "",
+   "en": "I think it was my first time. Feeling such[n]wrath... from the bottom of my heart.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:131",
    "jp": "許せないと思った……。",
-   "en": "",
+   "en": "I felt I could never forgive it...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:133",
    "jp": "僕の……ことだよね。",
-   "en": "",
+   "en": "That was... about me, wasn't it?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:135",
    "jp": "怒りって感情はね。[n]凄い力をもっていると思う。",
-   "en": "",
+   "en": "You see, I think the feeling of wrath has[n]an incredible power.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:137",
    "jp": "その力が強すぎて、[n]変な方向に行っちゃうこともあるけど[n]正しく使えば、奇跡だって起こせる。",
-   "en": "",
+   "en": "It's so strong it can go astray, but[n]if you use it rightly, it can even[n]work miracles.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:139",
    "jp": "きっと神の怒りに付けられた[n]『怒り』という言葉はそういう[n]願いだと思う。",
-   "en": "",
+   "en": "I'm sure that's the wish behind the word[n]'Wrath' in the Wrath of God.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:141",
    "jp": "願い？",
-   "en": "",
+   "en": "A wish?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:143",
    "jp": "あの、レティアートの力で[n]正しい怒りを叶えてくれという願い。",
-   "en": "",
+   "en": "A wish for someone to carry out[n]righteous wrath with that[n]Letiart's power.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:146",
    "jp": "だからナツ。[n]僕がその『怒り』を引き継ぐよ。",
-   "en": "",
+   "en": "So, Natsu, I'll take over that 'wrath'.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:148",
    "jp": "引き継ぐ？",
-   "en": "",
+   "en": "Take it over?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:150",
    "jp": "どうしてかは知らないけど、[n]神の怒りは壊れてしまった……。",
-   "en": "",
+   "en": "I don't know why, but the Wrath of God[n]has broken...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:151",
    "jp": "だけど僕とナツは生きてここにいる。[n]だから、残った僕達がその願いを[n]叶えようよ。",
-   "en": "",
+   "en": "But you and I are alive, Natsu, and we're[n]here. So let's make that wish come true,[n]we who are left.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:152",
    "jp": "困っている人、[n]苦しんでる人を助けようよ。[n]僕とナツでね。",
-   "en": "",
+   "en": "Let's help people who are in[n]trouble, people who are suffering.[n]You and I, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:154",
    "jp": "僕じゃ、神の怒りの代わり[n]にはなれないかな？",
-   "en": "",
+   "en": "Couldn't I take the place of the[n]Wrath of God?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:156",
    "jp": "僕は、ずっとナツの側にいる。[n]ナツにも僕の側にいて欲しい。",
-   "en": "",
+   "en": "I'll always be by your side, Natsu. And I[n]want you to be by mine.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:158",
    "jp": "いいの%s？[n]…そんなこと言って……。",
-   "en": "",
+   "en": "Is that okay, %s? ...Saying[n]something like that...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:160",
    "jp": "僕……本気にしちゃうよ。",
-   "en": "",
+   "en": "I'm... gonna take you seriously, you know.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:161",
    "jp": "僕は%sの[n]ガーディアンになっちゃうよ。",
-   "en": "",
+   "en": "I'm gonna end up being your Guardian,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:163",
    "jp": "望む所だよ。[n]それに、約束したじゃないか。[n]僕はずっと君を守るって。",
-   "en": "",
+   "en": "That's just what I want. Besides, I[n]promised, didn't I? That I'll always[n]protect you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:165",
    "jp": "それとも、ナツは、[n]もう僕の側にはいたくない？",
-   "en": "",
+   "en": "Or don't you want to be by my side[n]anymore, Natsu?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:167",
    "jp": "そんなことない！[n]ボクも%sの側にいたい！",
-   "en": "",
+   "en": "That's not true! I wanna be by your side[n]too, %s!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:169",
    "jp": "また……一緒に行っていいの？",
-   "en": "",
+   "en": "Can I... go with you again?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn104:0:171",
    "jp": "うん。一緒に行こう。",
-   "en": "",
+   "en": "Yes. Let's go together.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:173",
    "jp": "おい、坊主。ちっこいの。[n]いつまでイチャついてんだ？",
-   "en": "",
+   "en": "Hey, kid. Short stuff. How long are you[n]two gonna keep flirting?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:175",
    "jp": "早くこねぇと全部食っちまうぞ。",
-   "en": "",
+   "en": "Get over here quick, or we'll eat the lot.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn104:0:179",
    "jp": "だってさ。みんな待ってる。[n]ナツ、一緒に行こう。",
-   "en": "",
+   "en": "You heard him. Everyone's waiting. Let's[n]go together, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn104:0:181",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   }

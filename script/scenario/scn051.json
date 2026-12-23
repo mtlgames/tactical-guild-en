@@ -3,175 +3,175 @@
   {
    "id": "scn051:8:9",
    "jp": "%s……。[n]さっきはごめんなさい。",
-   "en": "",
+   "en": "%s... I'm sorry about before.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:8:11",
    "jp": "さっきって、隊長達とのことだよね？",
-   "en": "",
+   "en": "You mean about the Captain and[n]Finch-san, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:8:13",
    "jp": "いよいよ、目的のアートが手に入る[n]かもしれないって思って、少し[n]緊張してたのかも……。",
-   "en": "",
+   "en": "I might finally get the Art I came for.[n]Maybe that had me a little on edge...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:8:15",
    "jp": "大丈夫だよ。[n]隊長達もわかってるだろうし[n]気にしてないと思うよ。",
-   "en": "",
+   "en": "It's all right. I'm sure they understand. I[n]don't think they mind.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:8:17",
    "jp": "あと少しで、リアがずっと探していた[n]物が見つかるかもしれないんだ。[n]頑張ろうよ。",
-   "en": "",
+   "en": "We might be about to find what you've[n]been searching for all this time, Lia.[n]Let's do our best.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:8:19",
    "jp": "当然よ。",
-   "en": "",
+   "en": "Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:8:21",
    "jp": "後少し、後少しで……。",
-   "en": "",
+   "en": "Just a little more. Just a little more, and...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:9:9",
    "jp": "坊主。しっかりお嬢の相手をしてる[n]みたいじゃねぇか。安心したぜ。",
-   "en": "",
+   "en": "Looks like you've been takin' good care[n]of missy, kid. That's a relief.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:9:11",
    "jp": "そういう心配するくらいなら、[n]最初から出て行かなければ[n]よかったんですよ。",
-   "en": "",
+   "en": "If you were that worried, you shouldn't[n]have left in the first place.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:9:13",
    "jp": "でも、これで、戻って来てくれ[n]るんですよね。",
-   "en": "",
+   "en": "But this means you're coming back to[n]us, doesn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:9:15",
    "jp": "ん、いや……まぁ、一応な。",
-   "en": "",
+   "en": "Hm? Uh... Well, yeah, more or less.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:9:17",
    "jp": "それよりも坊主。　[n]なんか前よりも面子が減ってねぇか？",
-   "en": "",
+   "en": "Never mind that, kid. Ain't there fewer of[n]you than before?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:9:19",
    "jp": "ナツと、ロゼッタさん達は別の用事が[n]あって今は別行動を。",
-   "en": "",
+   "en": "Natsu, Rosetta-san and Dahl-san[n]had other things to do, so we've[n]split up for now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:9:21",
    "jp": "そいつはまぁ、好都合なんだが……[n]まずいな。",
-   "en": "",
+   "en": "Well, that's convenient and all,[n]but... this is bad.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:9:23",
    "jp": "どうかしたんですか？",
-   "en": "",
+   "en": "Is something wrong?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn051:9:25",
    "jp": "ん、まぁ、こっちの話だ。[n]気にするな。",
-   "en": "",
+   "en": "Hm? Nah, just talkin' to myself. Don't[n]worry about it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:10:9",
    "jp": "珍しく坊主に一本取られちまった[n]みたいだな。お嬢。",
-   "en": "",
+   "en": "Looks like the kid got one over on you[n]for once, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:10:11",
    "jp": "何か文句でもあるの？",
-   "en": "",
+   "en": "You have a problem with that?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:10:13",
    "jp": "俺はてっきりお嬢が、坊主を[n]尻に敷きまくってるかと思ったから[n]ちょいと意外だっただけだ。",
-   "en": "",
+   "en": "Nah. I just figured you'd have the kid[n]right under your thumb, so it[n]surprised me a little.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:10:15",
    "jp": "尻にって……別にわたしは[n]%sのこと……。",
-   "en": "",
+   "en": "Under my thumb!? It's not like[n]%s and I are...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:10:17",
    "jp": "お嬢よ。もう少し、素直に坊主のこと[n]頼ってしまっていいんじゃねぇか？",
-   "en": "",
+   "en": "Y'know, missy, it wouldn't hurt to be[n]honest and lean on the kid a little more.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:10:19",
    "jp": "な、何勘違いしてるか知らないけど、[n]大きなお世話よ！",
-   "en": "",
+   "en": "I-I don't know what you think is going on,[n]but mind your own business!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn051:10:21",
    "jp": "やっぱり、ロイはいらないから[n]さっさと帰りなさい。",
-   "en": "",
+   "en": "I knew it. Don't need you, Roy. Hurry up[n]and go home.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn051:10:23",
    "jp": "わかったわかった。[n]もう言わねぇよ。",
-   "en": "",
+   "en": "All right, all right. I'll shut up.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn051:10:25",
    "jp": "こいつは、坊主も苦労しそうだな。",
-   "en": "",
+   "en": "Looks like the kid's got his work[n]cut out for him.",
    "box": "msg",
    "speaker": "ロイ"
   }

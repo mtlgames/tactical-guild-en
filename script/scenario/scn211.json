@@ -3,91 +3,91 @@
   {
    "id": "scn211:1:9",
    "jp": "ほっほっほっ[n]これでわしが本物ということじゃな。",
-   "en": "",
+   "en": "Ho ho ho! So I'm the real one now,[n]sonny, so I am.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:1:13",
    "jp": "待つでごわす。[n]本物はおいどんでごわすよ。",
-   "en": "",
+   "en": "Hold yer horses, pardner. I reckon the[n]real one's me.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:1:17",
    "jp": "ヘイッ。[n]ミーのこともノーリメンバーだぜ。",
-   "en": "",
+   "en": "HEY! No forgetting about Me, baby!",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:1:21",
    "jp": "こうなったら、誰が本物か[n]決着をつける必要があるようだな。",
-   "en": "",
+   "en": "Then there's only one way out. We settle[n]who's the real one, here and now.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:1:25",
    "jp": "ほう。さらに予想外の事態で[n]あるな。では、今のうちに本物を[n]回収するとしよう。",
-   "en": "",
+   "en": "Oho. Another unforeseen[n]development! Then let us retrieve the[n]real one while we can.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn211:2:6",
    "jp": "おいどんの負けでごわす。[n]おんしが、本物で……ごわす。[n]後は頼むでごわすよ。",
-   "en": "",
+   "en": "Reckon I'm licked. You're the real[n]one... pardner. I'm leavin' the rest[n]to you, y'hear?",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:2:11",
    "jp": "頼まれても、僕は絶対に[n]そんな話し方しないからね。",
-   "en": "",
+   "en": "You can leave it to me all you like, but I'm[n]never, ever going to talk like that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn211:3:6",
    "jp": "くそっ、エネルギー切れか…[n]俺の悪運もここまでってことか。[n]あばよ。俺。せいぜい頑張れよ。",
-   "en": "",
+   "en": "Damn, out of juice... Guess this is where[n]my luck runs dry. So long, me. Give 'em hell.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn211:3:8",
    "jp": "嫌だな……。[n]勝ったはずなのに、なんだか妙な[n]敗北感があるよ。",
-   "en": "",
+   "en": "I don't like this... I'm supposed to have[n]won, but somehow it feels like I lost.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn211:4:3",
    "jp": "相変わらず見事であるな。[n]さすがは、本物という事であるな。",
-   "en": "",
+   "en": "Splendid as ever! That is the[n]real one for you!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn211:4:5",
    "jp": "分裂のデータもたっぷりと取れたし[n]大成功である。",
-   "en": "",
+   "en": "I have gathered plenty of data on the[n]splitting as well. A tremendous success!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn211:4:7",
    "jp": "やはり、お主達を選んだ我輩の目に[n]狂いはなかったと言う訳であるな。",
-   "en": "",
+   "en": "In short, my eye did not deceive me when[n]I chose you, just as I thought!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn211:4:9",
    "jp": "さて、ひとまず帰るのである。",
-   "en": "",
+   "en": "Now then, let us go home for[n]the time being.",
    "box": "msg",
    "speaker": "フランケン"
   }

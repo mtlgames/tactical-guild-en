@@ -3,133 +3,133 @@
   {
    "id": "scn006:1:3",
    "jp": "くそっ！！　邪魔が入ったか。[n]撤退だ。引き上げるぞ！！",
-   "en": "",
+   "en": "Damn it!! We've got company.[n]Retreat! Pull back!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn006:1:10",
    "jp": "待て！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:1:12",
    "jp": "そこまでだ。坊主。[n]追う必要はない。",
-   "en": "",
+   "en": "That's far enough, kid. No need[n]to go after 'em.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:1:14",
    "jp": "そんな、どうしてですか。",
-   "en": "",
+   "en": "But why not?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:1:16",
    "jp": "俺たちが依頼されたのは、街を[n]襲ってる奴らを何とかすることだ。",
-   "en": "",
+   "en": "Our job was to do something about the[n]guys attacking the city.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:1:17",
    "jp": "プロってのは、頼まれた仕事はするが[n]それ以上はやるべきじゃねぇ。",
-   "en": "",
+   "en": "A pro does the job he's asked to do. He's[n]got no business doing more than that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:1:19",
    "jp": "でも……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:1:21",
    "jp": "ほら、しけた顔してんじゃねぇ。[n]とりあえず帰るぞ。坊主も来い。",
-   "en": "",
+   "en": "Hey, quit making that gloomy face. We're[n]heading back for now. You come too, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:1:23",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:2:3",
    "jp": "はぁはぁはぁ、[n]しつこいわね。",
-   "en": "",
+   "en": "Hah, hah, hah... They just don't give up.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn006:2:5",
    "jp": "だがまぁ、そろそろ。[n]時間……だな。",
-   "en": "",
+   "en": "Yeah, well, it's just about... time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:2:7",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn006:2:14",
    "jp": "ちっ、自警団の連中が出てきや[n]がったか。",
-   "en": "",
+   "en": "Tch, so the town watch is here!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn006:2:16",
    "jp": "くそっ！！　[n]撤退だ。引き上げるぞ！！",
-   "en": "",
+   "en": "Damn it!! Retreat! Pull back!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn006:2:23",
    "jp": "勝ったん…ですか？",
-   "en": "",
+   "en": "Did we... win?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:2:25",
    "jp": "いや、よくて引き分けって所だな。",
-   "en": "",
+   "en": "Nah, a draw at best.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:2:27",
    "jp": "だが、俺達は誰も死んでない。[n]街の被害も広がってない。[n]結果としちゃ大勝利だろう？",
-   "en": "",
+   "en": "But none of us died, and the city took[n]no more damage. For a result, that's a[n]huge win, yeah?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn006:2:29",
    "jp": "そうですね。",
-   "en": "",
+   "en": "You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn006:2:31",
    "jp": "さてと、一旦引き上げるか。[n]坊主も一緒に来い。",
-   "en": "",
+   "en": "Now then, let's head back for the time[n]being. You come along too, kid.",
    "box": "msg",
    "speaker": "ロイ"
   }

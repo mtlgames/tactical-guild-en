@@ -3,210 +3,210 @@
   {
    "id": "scn024:1:9",
    "jp": "ぐっ、不覚。",
-   "en": "",
+   "en": "Ngh. I was careless.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn024:1:11",
    "jp": "クァァァァァ！！！",
-   "en": "",
+   "en": "SKREEEEE!!!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn024:1:14",
    "jp": "クァァァァァ！！！",
-   "en": "",
+   "en": "SKREEEEE!!!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn024:1:22",
    "jp": "えっ、見逃して……くれた。[n]でも、どうして……",
-   "en": "",
+   "en": "Huh? They... let us go. But why...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:1:24",
    "jp": "さぁ、わからないけど、[n]見逃したというよりも……[n]呼ばれたって感じじゃなかった？",
-   "en": "",
+   "en": "Who knows? But didn't it look less[n]like they let us go... and more like[n]they were called?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn024:1:25",
    "jp": "直前に聞こえた鳴き声、[n]さっきの魔物達とは別の所から[n]聞こえた気がしたけど。",
-   "en": "",
+   "en": "That cry just before. I thought it[n]came from somewhere else, not from[n]those monsters.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn024:1:27",
    "jp": "まぁまぁ、助かったんだから[n]いいじゃない。そんな細かいこと。",
-   "en": "",
+   "en": "Now, now, we're alive, so who cares? Don't[n]sweat the details.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn024:2:5",
    "jp": "雑魚が、身の程をしれい。",
-   "en": "",
+   "en": "Vermin. Know your place!",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn024:2:15",
    "jp": "グゥゥゥゥ",
-   "en": "",
+   "en": "Grrrrrr...",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn024:2:17",
    "jp": "……怯えている。",
-   "en": "",
+   "en": "...They're frightened.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:2:19",
    "jp": "そりゃ、魔物だって怯えるわよ。[n]あの髭の騎士、たぶんロイより[n]強いわよ。",
-   "en": "",
+   "en": "Well, sure they are, monsters or not.[n]That knight with the beard's probably[n]stronger than Roy.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn024:2:21",
    "jp": "まぁ、今回ばっかりは[n]味方だってことに感謝しないと[n]いけないわね。",
-   "en": "",
+   "en": "Well, this once, we should be grateful that[n]he's on our side.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn024:2:23",
    "jp": "クァァァァァ！！！",
-   "en": "",
+   "en": "SKREEEEE!!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn024:2:29",
    "jp": "あっ、逃げて行くみたいよ。",
-   "en": "",
+   "en": "Ooh, looks like they're running away.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn024:3:2",
    "jp": "あの、ありがとうございます。[n]助かりました。",
-   "en": "",
+   "en": "Um, thank you very much. You saved us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:3:5",
    "jp": "先程の冒険者か……。[n]ロゼッタ、ダール、ここは任せるぞ。[n]私は奴らを追う。",
-   "en": "",
+   "en": "The adventurers from before... Rosetta,[n]Dahl, I leave this place to you. I will[n]pursue them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn024:3:7",
    "jp": "了解しました。",
-   "en": "",
+   "en": "Understood, sir.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:9",
    "jp": "了解っス。",
-   "en": "",
+   "en": "Sure thing, sir!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn024:3:13",
    "jp": "すみません。[n]この隊に学士の方はいますか？[n]規則上確認させていただきます。",
-   "en": "",
+   "en": "Excuse me. Is there a Scholar in this[n]party? Regulations require me to check.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:14",
    "jp": "あっ、自己紹介がまだでしたね。[n]私は、ヴァレスロア王国騎士団所属[n]ロゼッタと申します。",
-   "en": "",
+   "en": "Oh, I have not introduced myself.[n]I am Rosetta, of the Royal[n]Knights of Valesroa.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:17",
    "jp": "私がこの隊の学士をやっている[n]リア=マティウスよ。[n]はい。これが資格書。",
-   "en": "",
+   "en": "I'm this party's Scholar, Lia Matius.[n]Here. My license.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn024:3:19",
    "jp": "リアさんですね。[n]確認しました。",
-   "en": "",
+   "en": "Lia-san, then. Everything is in order.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:20",
    "jp": "それにしても、災難でしたね。[n]まさか、この遺跡に魔物がでる[n]なんて。",
-   "en": "",
+   "en": "Still, how unfortunate for you. Who would[n]have thought that monsters would[n]appear in these ruins?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:21",
    "jp": "ですが、もう大丈夫ですよ。[n]私達騎士団が、責任持ってあなた達を[n]街までお送り致します。",
-   "en": "",
+   "en": "But you are safe now. We Knights will[n]take full responsibility for escorting you[n]back to town.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:23",
    "jp": "すいません。",
-   "en": "",
+   "en": "I'm sorry for the trouble.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:3:25",
    "jp": "あなたは？",
-   "en": "",
+   "en": "And you are?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:27",
    "jp": "僕は、%sと言います。[n]ここに来るまでに、隊長達を見ません[n]でしたか？",
-   "en": "",
+   "en": "My name is %s. Did you see[n]our Captain and Vice-Captain on[n]your way here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:3:29",
    "jp": "いえ。ここに来るまで誰にも[n]会いませんでしたが……。",
-   "en": "",
+   "en": "No. We did not meet anyone on[n]the way here...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn024:3:31",
    "jp": "魔物に襲われた時、僕達を逃がす[n]ために、隊長達が囮に…。[n]きっと今も戦っているはずなんです。",
-   "en": "",
+   "en": "When the monsters attacked, they acted[n]as bait so we could escape... They must[n]still be fighting.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn024:3:33",
    "jp": "わかりました。[n]一緒に探しましょう。",
-   "en": "",
+   "en": "I understand. Let us search for[n]them together.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

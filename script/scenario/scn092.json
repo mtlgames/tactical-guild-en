@@ -3,47 +3,47 @@
   {
    "id": "scn092:0:1",
    "jp": "もう、%s。[n]いつまで、寄り道してるの。",
-   "en": "",
+   "en": "Jeez, %s. How long are you[n]gonna dawdle?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn092:0:3",
    "jp": "ほら、早く行こうよ。[n]じゃないと、ボクだって、[n]怒る時は怒るよ。",
-   "en": "",
+   "en": "C'mon, let's go already! Or I'll get mad.[n]Even I get mad sometimes, y'know!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn092:0:5",
    "jp": "当然、もう準備はできているよね。",
-   "en": "",
+   "en": "You're all ready by now, right?[n]'Course you are.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn092:0:6:0",
    "jp": "もう少し準備がしたい。",
-   "en": "",
+   "en": "I'd like to prepare a little more.",
    "box": "choice"
   },
   {
    "id": "scn092:0:6:1",
    "jp": "準備万端。",
-   "en": "",
+   "en": "I'm all set.",
    "box": "choice"
   },
   {
    "id": "scn092:1:1",
    "jp": "うん。それじゃあ早く準備を[n]終わらせてよう。",
-   "en": "",
+   "en": "Okay. Then hurry up and finish[n]getting ready.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn092:2:1",
    "jp": "だったら、もう大丈夫だよね。[n]早速出発だよ。",
-   "en": "",
+   "en": "Then we're good, right? Let's get going!",
    "box": "msg",
    "speaker": "ナツ"
   }

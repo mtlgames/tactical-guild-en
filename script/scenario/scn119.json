@@ -3,714 +3,714 @@
   {
    "id": "scn119:0:7",
    "jp": "なんか最近、[n]みんな元気ないっスね。",
-   "en": "",
+   "en": "Everybody's been kinda down[n]lately, y'know?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:9",
    "jp": "…そうかな？",
-   "en": "",
+   "en": "...You think so?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:11",
    "jp": "そうっス。[n]無理して、普通にしているのが、[n]オレにだってわかるっスよ。",
-   "en": "",
+   "en": "Sure do. You're all forcing yourselves to[n]act normal. Even I can tell.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:13",
    "jp": "ごめん。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:15",
    "jp": "謝らないで欲しいっスよ。[n]%sさんがそんなんじゃ、[n]ダメじゃないっスか。",
-   "en": "",
+   "en": "Aw, don't apologize. It's no good if you're[n]like that too, %s-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:17",
    "jp": "%sさんは、もっと[n]元気だしてロゼッタさんを[n]励まさないとだめなんスから。",
-   "en": "",
+   "en": "You gotta perk up, %s-san, and[n]go cheer up Rosetta-san!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:19",
    "jp": "ダール？[n]何か呼びましたか？",
-   "en": "",
+   "en": "Dahl? Did you call me?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:21",
    "jp": "えっ、嫌。[n]なんでもないっスよ。なんでも。",
-   "en": "",
+   "en": "Huh? No, no. It's nothing, y'know.[n]Nothing at all!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:23",
    "jp": "そうですか…。",
-   "en": "",
+   "en": "I see...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:25",
    "jp": "はぁ～。[n]なんでこうなっちまったんスかね～。",
-   "en": "",
+   "en": "Haaah... How'd it ever come to this?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:30",
    "jp": "%sく～ん。[n]手紙届いてたよ。",
-   "en": "",
+   "en": "%s-kuuun! There's a[n]letter for you.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn119:0:32",
    "jp": "差出人は、なんとナツちゃん。[n]お姉さん驚き。字書けたんだね、[n]あの子。",
-   "en": "",
+   "en": "And it's from... Natsu-chan! Your big sis is[n]amazed. That girl can write, huh?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn119:0:34",
    "jp": "そこは、驚くとこじゃないと思うよ。[n]だけど手紙なんてどうしたんだろう。",
-   "en": "",
+   "en": "I don't think that's the surprising part.[n]But I wonder why she'd send a letter.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:36",
    "jp": "「%s助けて！！[n]　ボク狙われてるみたいなんだよ。",
-   "en": "",
+   "en": "\"%s, help!! I think[n]somebody's after me.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn119:0:37",
    "jp": "「ボクが持ってるアートが[n]　狙われてるんだ。お願い助けて！！",
-   "en": "",
+   "en": "\"They're after the Art I've got. Please,[n]please help me!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn119:0:38",
    "jp": "「ボクは、バドレーネにいるから。[n]　すぐに来て。",
-   "en": "",
+   "en": "\"I'm in Badrene. Come right away.\"",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn119:0:40",
    "jp": "なんて書いてあるんスか？",
-   "en": "",
+   "en": "What's it say?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn119:0:42",
    "jp": "ナツが誰かに狙われてるらしい。[n]助けに行こう。",
-   "en": "",
+   "en": "Someone seems to be after Natsu. Let's[n]go and help her.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:44",
    "jp": "うん。了解、[n]それじゃあ、早速出発だね。",
-   "en": "",
+   "en": "Yep, got it! Then let's get going right now.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn119:0:46",
    "jp": "%sさん。[n]少し話があります。[n]一緒に来ていただけますか？",
-   "en": "",
+   "en": "%s-san. I would like a word with[n]you. Will you come with me?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:54",
    "jp": "2度目だよね。[n]ロゼッタさんが僕を呼び出すの。",
-   "en": "",
+   "en": "This is the second time you've called me[n]out here, isn't it, Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:56",
    "jp": "そうですね。",
-   "en": "",
+   "en": "Yes, it is.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:57",
    "jp": "%sさん。[n]私を部隊から外してください。",
-   "en": "",
+   "en": "%s-san. Please remove me[n]from the party.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:59",
    "jp": "今度もまた……いきなりだね。[n]理由は教えてくれるよね。",
-   "en": "",
+   "en": "That's... sudden. Again. You'll tell me the[n]reason, won't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:61",
    "jp": "私は、騎士団を[n]止めに行かないといけません。",
-   "en": "",
+   "en": "I must go and stop the Knights.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:63",
    "jp": "それは、ロゼッタさんが[n]貴族で騎士だからですか？",
-   "en": "",
+   "en": "Is that because you're a noble and a[n]knight, Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:66",
    "jp": "そうです。貴族であること……[n]それが…私の罪だからです。[n]故に、私は償わなければいけません。",
-   "en": "",
+   "en": "Yes. Being a noble... that is... my crime. And[n]so I must atone for it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:68",
    "jp": "私は、私が貴族だというだけで…[n]多くの人に迷惑をかけてきました。[n]例えば、フロイにしてもそうです。",
-   "en": "",
+   "en": "Merely by being a noble... I have brought[n]trouble to many people. Floy, for example,[n]is one of them.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:70",
    "jp": "罪？　どういうことですか？[n]どうしてそこで、その名前が？",
-   "en": "",
+   "en": "Crime? What do you mean? And why does[n]his name come up here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:72",
    "jp": "フロイ……彼は……[n]……私の叔父になります。",
-   "en": "",
+   "en": "Floy... He is... my uncle.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:74",
    "jp": "本来であれば、彼が私の家、[n]イシュタル家を継ぐはずでした。[n]ですが、私がそれを奪った。",
-   "en": "",
+   "en": "By rights, he was to be the heir of[n]my family, House Ishtar. But I took[n]that from him.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:76",
    "jp": "あの人は、祖父が家の存続のため[n]他の貴族から引き取った養子です。",
-   "en": "",
+   "en": "My grandfather adopted him from[n]another noble family so that our house[n]would live on.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:77",
    "jp": "幼い頃から、騎士団で見習いとして[n]働き、イシュタル家の後継者として[n]育てられてきたと聞きます。",
-   "en": "",
+   "en": "I hear he served the Knights as a squire[n]from childhood and was raised as heir to[n]House Ishtar.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:79",
    "jp": "ですが、直系である。[n]ただ、それだけの理由で、私は[n]彼から全てを奪ってしまった。",
-   "en": "",
+   "en": "But I am of the direct line. For that[n]reason alone, I took everything from him.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:81",
    "jp": "聞いても……いいですか？[n]ロゼッタさんの過去を……。",
-   "en": "",
+   "en": "May I... ask? About your past,[n]Rosetta-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:83",
    "jp": "はい。聞いて下さい。[n]%sさん。",
-   "en": "",
+   "en": "Yes. Please hear me out,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:86",
    "jp": "私は昔、母と2人で小さな村で[n]暮らしていました。",
-   "en": "",
+   "en": "Long ago, I lived in a small village, just my[n]mother and I.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:87",
    "jp": "その時の私は、自分が貴族で[n]あることを知りませんでした。",
-   "en": "",
+   "en": "At that time, I did not know that[n]I was a noble.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:88",
    "jp": "7歳の時です。[n]村中に疫病が流行しました。",
-   "en": "",
+   "en": "It happened when I was seven. A plague[n]spread through the whole village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:90",
    "jp": "多くの村の方達と一緒に、[n]母も亡くなりました。",
-   "en": "",
+   "en": "My mother died, along with a great many[n]of the villagers.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:91",
    "jp": "多くの若い働き手を失った村には、[n]身寄りのない私を養える程の…[n]余裕はありませんでした。",
-   "en": "",
+   "en": "With so many young workers lost, the[n]village had no means... to feed an[n]orphan like me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:93",
    "jp": "途方にくれた村の人は、ある決断を[n]しました……私のような身寄りのない[n]子ども達を街へ売ることを……。",
-   "en": "",
+   "en": "At their wits' end, the villagers[n]made a decision... to sell orphans[n]like me in the city...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:95",
    "jp": "子どもを売るって……[n]そんなことが許されるんですか！！　",
-   "en": "",
+   "en": "Selling children...? How can anyone be[n]allowed to do that!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:97",
    "jp": "ですが、そうしなければ、[n]村の人達は飢えて死んでいました。",
-   "en": "",
+   "en": "But if they had not done so, the villagers[n]would have starved to death.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:99",
    "jp": "私達を買った人にしても、[n]私達は大事な労働力です。[n]飢えて死なすことだけはありません。",
-   "en": "",
+   "en": "And to those who bought us, we were[n]valuable labor. They would at least not[n]let us starve.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:100",
    "jp": "人を物のように売り買いすること。[n]その行為を、国は禁じています。[n]ですが、仕方のないことでした。",
-   "en": "",
+   "en": "To buy and sell people like objects is[n]forbidden by the country. But there was[n]no other way.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:102",
    "jp": "……わかりました。[n]事情を知らない僕が…口をはさめる[n]ことじゃないんですよね。",
-   "en": "",
+   "en": "...I understand. I don't know what it was[n]like... so it's not my place to say[n]anything, is it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:104",
    "jp": "話を続けますね。",
-   "en": "",
+   "en": "I will go on with my story.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:106",
    "jp": "私を買った方は、お世辞にも[n]真っ当な方ではありませんでした。",
-   "en": "",
+   "en": "The one who bought me was, to put it[n]kindly, not a decent man.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:107",
    "jp": "最低限の食事、最低限の休息…[n]今思い出しても……寒気がします。[n]辛い……生活でした。",
-   "en": "",
+   "en": "The barest of meals, the barest of rest...[n]I shudder... even now. It was... a hard life.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:109",
    "jp": "そんな、私を救ってくれたのが、[n]騎士団でした。",
-   "en": "",
+   "en": "It was the Knights who saved me from it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:111",
    "jp": "商人の噂を聞きつけた1人の騎士が、[n]査察に訪れ、私を発見した……。",
-   "en": "",
+   "en": "A knight who had heard rumors about[n]the merchant came to inspect him,[n]and found me...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:112",
    "jp": "その騎士は、私の母を良く知る人[n]だったらしく、その後、私は祖父の[n]元に連れていかれました。",
-   "en": "",
+   "en": "It seems that he had known my mother[n]well. Afterward, I was taken to my[n]grandfather.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:113",
    "jp": "母は、貴族でありながら家の[n]使用人と恋に落ち、反対する祖父に[n]逆らい家を出たのだと聞きました。",
-   "en": "",
+   "en": "I was told that my mother, a noble, loved[n]a servant and left home in defiance of my[n]grandfather.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:115",
    "jp": "祖父は、ずっと母と私を探していたら[n]しく、祖父は行き場のない私を迎え入[n]れてくれました。",
-   "en": "",
+   "en": "He had been searching for us all along, it[n]seems, and he took me in when I had[n]nowhere to go.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:118",
    "jp": "ですが、祖父が私を迎え入れた本当の[n]理由は、別にありました。",
-   "en": "",
+   "en": "But my grandfather's true reason for[n]taking me in was a different one.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:120",
    "jp": "イシュタル家は、王国設立時に[n]多大な貢献をした貴族の名門。",
-   "en": "",
+   "en": "House Ishtar is a great noble family that[n]rendered immense service when the[n]kingdom was founded.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:121",
    "jp": "この国では王家に並ぶとも、[n]言われる程の名門貴族です。",
-   "en": "",
+   "en": "It is so great a house that some call it[n]the equal of the royal family.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:122",
    "jp": "私が家を継ぐことが、決定すると[n]同時にもう1つのことが決定[n]しました。",
-   "en": "",
+   "en": "When it was decided that I would[n]inherit the house, one more thing was[n]decided as well.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:124",
    "jp": "%sさん。知っていますか？[n]実は私、婚約者というのが[n]いるんですよ。",
-   "en": "",
+   "en": "%s-san, did you know? The[n]truth is, I have a fiancé.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:126",
    "jp": "ルナイ=レティ=ヴァレスロア4世。[n]この国の……王子様。まだ、お互いに[n]顔も見たこともありませんが……。",
-   "en": "",
+   "en": "Lunai Leti Valesroa IV. The... prince of[n]this country. We have yet to even see[n]each other's faces...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:127",
    "jp": "いくら、王家と並ぶと言われても、[n]並ぶだけ、王家よりも格が下。",
-   "en": "",
+   "en": "They may call us equal to the royal family,[n]but only in name. We still rank below them.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:128",
    "jp": "一族から、王族を産む。[n]それが、イシュタル家の悲願だと[n]祖父は言いました。",
-   "en": "",
+   "en": "A royal heir born of our own blood. That,[n]my grandfather said, is House Ishtar's[n]dearest wish.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:130",
    "jp": "母のことは残念だが、[n]またチャンスが巡って来た。[n]本当に嬉しそうでした……。",
-   "en": "",
+   "en": "\"A pity about your mother, but we have[n]another chance.\" He looked truly happy...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:132",
    "jp": "本当に……醜く……嬉そうに[n]笑っていました。",
-   "en": "",
+   "en": "It was truly... hideous... how[n]happily he smiled.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:134",
    "jp": "ロゼッタさんは……[n]それでいいんですか？",
-   "en": "",
+   "en": "Rosetta-san... are you all right with that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:136",
    "jp": "仕方がありません……[n]…それに彼らは知らないだけ……。[n]普通の暮らしと言うものを…。",
-   "en": "",
+   "en": "It cannot be changed... And they simply[n]do not know... what an ordinary life is...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:138",
    "jp": "…私が貴族として生きた数年だけで…[n]…どれだけの犠牲が必要だったか[n]わかりますか？",
-   "en": "",
+   "en": "...In my few years as a noble alone... do[n]you know how much had to be sacrificed?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:139",
    "jp": "私の機嫌を取る。[n]そんな、下らない理由で……。",
-   "en": "",
+   "en": "To win my favor. For such a[n]worthless reason...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:140",
    "jp": "普通の人が、一生をかけて稼ぐ[n]程の高価な物が送られてくる。",
-   "en": "",
+   "en": "I am sent gifts so costly that an[n]ordinary person would work a lifetime to[n]pay for them.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:141",
    "jp": "普通の食事の何ヶ月分もの豪勢な[n]食事が、朝、昼、晩、用意される…。",
-   "en": "",
+   "en": "Morning, noon and night, I am served[n]feasts worth months of ordinary meals...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:144",
    "jp": "ですから、私は決めたのです。[n]彼らが私を王妃とするならば、私は[n]その立場を最大限に利用すると。",
-   "en": "",
+   "en": "And so I decided. If they would[n]make me queen, I will use that[n]position to the fullest.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:145",
    "jp": "今の王子は、変わり者な上に[n]行動的な方だと聞いています。",
-   "en": "",
+   "en": "I hear that the present prince is an[n]eccentric, and a man of action besides.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:146",
    "jp": "貴族を廃止したいと言えば、[n]面白がって受け入れてくれるかも[n]しれません。",
-   "en": "",
+   "en": "If I say that I wish to abolish the nobility,[n]he may find it amusing and agree.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:148",
    "jp": "そんなことを……[n]考えていたんですか……。",
-   "en": "",
+   "en": "So that's... what you've been[n]thinking about...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:150",
    "jp": "でも……ならどうして、[n]騎士になったんですか？",
-   "en": "",
+   "en": "But... then why did you become a knight?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:152",
    "jp": "私のわがままです。[n]私は存在するだけで、多くの人に[n]迷惑をかけます。",
-   "en": "",
+   "en": "Because I am selfish. I trouble many[n]people merely by existing.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:153",
    "jp": "だからと言って……[n]何もせずにはいられません……。",
-   "en": "",
+   "en": "And yet... I cannot bear to do nothing...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:155",
    "jp": "ですから騎士になり、[n]少しでも、私が多くの人々から[n]得たものを返そうと決意しました。",
-   "en": "",
+   "en": "So I resolved to become a knight and[n]give back, if only a little, what I had[n]gained from so many.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:157",
    "jp": "普通、女性は騎士にはなれません。[n]ですが、イシュタル家の力があれば、[n]どうということはありませんでした。",
-   "en": "",
+   "en": "Women cannot normally become knights.[n]But with the power of House Ishtar, it[n]was a simple matter.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:158",
    "jp": "ですから、ここからは別行動です。",
-   "en": "",
+   "en": "And so, from here on, we go our[n]separate ways.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:160",
    "jp": "騎士に……貴族に、[n]私を殺すことはできません。[n]彼らは、私の価値を知っています。",
-   "en": "",
+   "en": "No knight... and no noble can kill me. They[n]know my value.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:161",
    "jp": "私を殺せば、その後どうなるのか[n]そのことを、よく知っています。",
-   "en": "",
+   "en": "They know very well what would follow if[n]they were to kill me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:163",
    "jp": "私だけは絶対に安全……[n]その無意識のおごりが……[n]また、間違いを犯すことになる。",
-   "en": "",
+   "en": "I alone am perfectly safe... That[n]unconscious arrogance... will lead me to[n]err once again.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:165",
    "jp": "そして、そのせいで……[n]今度は%sさんを……。[n]殺してしまうかもしれない……。",
-   "en": "",
+   "en": "And because of that... this time,[n]%s-san... it may be[n]you... whom I kill...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:167",
    "jp": "ロゼッタさん……君は…[n]…あの時のことを[n]後悔しているんですね。",
-   "en": "",
+   "en": "Rosetta-san... You... regret what[n]happened back then, don't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:169",
    "jp": "当然じゃないですか！！",
-   "en": "",
+   "en": "Of course I do!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:171",
    "jp": "私のせいで……ノーラさんが……。",
-   "en": "",
+   "en": "Because of me... Nora-san...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:173",
    "jp": "仕方なかったとは言えないよ。",
-   "en": "",
+   "en": "I can't tell you that there was[n]no other way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:175",
    "jp": "…だけど、僕はあの行動が[n]間違いだったなんて思えない。",
-   "en": "",
+   "en": "...But I can't think that what you did[n]was a mistake.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:177",
    "jp": "きっと、僕が同じ立場だったとしても[n]同じことをしていたと思うから。",
-   "en": "",
+   "en": "Because I'm sure I'd have done the same[n]thing in your place.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:180",
    "jp": "……%sさん。[n]前に言っていましたよね？",
-   "en": "",
+   "en": "...%s-san. You once told me[n]something, did you not?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:181",
    "jp": "自分の道は、自分で決めてきた。[n]その基準が、どんな感情であろうと、[n]自分で決めた道なら後悔はしない",
-   "en": "",
+   "en": "\"I've always chosen my own road.[n]Whatever feeling I go by, if I chose it[n]myself, I won't regret it.\"",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:183",
    "jp": "強いですね…%sさんは…。",
-   "en": "",
+   "en": "You are strong... %s-san...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:184",
    "jp": "ですが……私は……[n]迷ってばかり……後悔してばかり……",
-   "en": "",
+   "en": "But I... I do nothing but waver...[n]nothing but regret...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:185",
    "jp": "私は%sさんほど……[n]強くありません。",
-   "en": "",
+   "en": "I am not... as strong as you are,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:187",
    "jp": "これ以上…あなたといると[n]私は……一番最初の思いすら…[n]揺らいで……しまうかもしれない…。",
-   "en": "",
+   "en": "If I stay with you any longer... even my[n]very first resolve... may begin... to waver...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:189",
    "jp": "………わかりました。",
-   "en": "",
+   "en": "...I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:191",
    "jp": "けれどロゼッタさん。[n]今はナツを助けに行こう。",
-   "en": "",
+   "en": "But Rosetta-san, let's go and[n]help Natsu now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:192",
    "jp": "その後どうするかは、それからでも[n]遅くないんじゃないかな？",
-   "en": "",
+   "en": "It won't be too late to decide what to do[n]after that, will it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn119:0:194",
    "jp": "………そうですね。",
-   "en": "",
+   "en": "...You are right.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn119:0:196",
    "jp": "私もナツさんのことは気になります。[n]さぁ、早く彼女の所に行きましょう。",
-   "en": "",
+   "en": "I am worried about Natsu-san as well.[n]Come, let us go to her quickly.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

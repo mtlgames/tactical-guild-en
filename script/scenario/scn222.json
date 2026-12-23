@@ -3,77 +3,77 @@
   {
    "id": "scn222:3:8",
    "jp": "こら、は、放せ！！[n]お、オイラはまだ帰る気はない！！",
-   "en": "",
+   "en": "Hey, l-let go!! I-I'm not going home yet!!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn222:3:14",
    "jp": "あれが、お兄ちゃんです。[n]とりあえず、あの人達を[n]追い返してもらえますか。",
-   "en": "",
+   "en": "That's my brother. Could you please drive[n]those people off first?",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn222:3:16",
    "jp": "うん。わかったよ。",
-   "en": "",
+   "en": "Yeah. All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn222:3:18",
    "jp": "ん、あなた達は？",
-   "en": "",
+   "en": "Hm? And who might you be?",
    "box": "shout",
    "speaker": "ロベルト"
   },
   {
    "id": "scn222:3:21",
    "jp": "恨みはないけど、[n]その子は放してもらうよ。",
-   "en": "",
+   "en": "I've got nothing against you, but you're[n]going to let that boy go.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn222:3:24",
    "jp": "おぉ！！[n]早くオイラを助けてくれ。",
-   "en": "",
+   "en": "Ohh!! Hurry up and rescue me!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn222:3:26",
    "jp": "冒険者ですか。[n]お嬢様の仕業ですね。",
-   "en": "",
+   "en": "Adventurers, I see. This must be the[n]young lady's doing.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn222:3:33",
    "jp": "あなた達は足止めを[n]私はお坊ちゃまを連れて[n]先へ行きます。",
-   "en": "",
+   "en": "You men, hold them here. I will take the[n]Young Master and go on ahead.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn222:5:9",
    "jp": "お嬢様がいくらで雇ったかは[n]知りませんが、倍の報酬を[n]お支払いしますよ。",
-   "en": "",
+   "en": "I do not know what the young lady is[n]paying you, but I will pay you double.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn222:5:11",
    "jp": "どういう事情かは知らないけど、[n]依頼人を裏切る訳にはいかないよ。[n]部隊の評判もあるしね。",
-   "en": "",
+   "en": "I don't know what's going on here, but I[n]can't betray a client. My party has a[n]reputation to keep, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn222:5:13",
    "jp": "いけませんね。正規の冒険者は[n]根拠の無い評判を気にする。[n]では、実力で排除させて頂きます。",
-   "en": "",
+   "en": "That will not do. Proper adventurers do[n]fret over baseless reputations. Then I[n]shall remove you by force.",
    "box": "msg",
    "speaker": "ロベルト"
   }

@@ -3,70 +3,70 @@
   {
    "id": "scn266:3:8",
    "jp": "こんな所に、本当に[n]盗賊がいるのかねぇ。",
-   "en": "",
+   "en": "You sure there's bandits in a[n]place like this?",
    "box": "msg",
    "speaker": "冒険者"
   },
   {
    "id": "scn266:3:10",
    "jp": "大丈夫ですよ。[n]ギルドの情報は確実ですから。",
-   "en": "",
+   "en": "Don't worry. The guild's[n]information is reliable.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:12",
    "jp": "どうだかなぁ。[n]ガキまで部隊にいるみたいだしよ。[n]本当にギルドがあてになるのかねぇ。",
-   "en": "",
+   "en": "I dunno about that. They've even let a[n]brat into the party. Can you really count[n]on the guild?",
    "box": "msg",
    "speaker": "冒険者"
   },
   {
    "id": "scn266:3:14",
    "jp": "僕がまだ、若いということは認めます[n]けど、それとギルドがなんの関係が[n]あるんですか。",
-   "en": "",
+   "en": "I'll admit that I'm still young, but what[n]does that have to do with the guild?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn266:3:16",
    "jp": "おいおい。[n]そうムキになるなよ。兄ちゃん。[n]冗談だよ。冗談。",
-   "en": "",
+   "en": "Whoa, whoa. Don't get so worked up, pal.[n]I'm joking. Just joking.",
    "box": "msg",
    "speaker": "冒険者"
   },
   {
    "id": "scn266:3:18",
    "jp": "冗談だとしても、言っていい冗談と[n]悪い冗談の区別くらいは付いて欲しい[n]ものです。",
-   "en": "",
+   "en": "Even so, one would hope you could[n]tell a joke that is acceptable from[n]one that is not.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:20",
    "jp": "せっかく、%sさんと[n]一緒なのに、どうしてこんな人が[n]ここにいるんですか………。",
-   "en": "",
+   "en": "And here I finally get to go with[n]%s-san. Why does a man like this[n]have to be here...?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:22",
    "jp": "そいつは悪かったな。[n]文句があるなら、俺を選んだ[n]他のギルドの奴に言ってくれ。",
-   "en": "",
+   "en": "Well, 'scuse me. Got a complaint? Take it[n]to the guy at your guild who picked me.",
    "box": "msg",
    "speaker": "冒険者"
   },
   {
    "id": "scn266:3:24",
    "jp": "はい。言われなくても。[n]帰ったら、そうさせてもらいます。",
-   "en": "",
+   "en": "Oh, I will. You needn't tell me. I shall do[n]just that when we get back.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:29",
    "jp": "まぁ、無事に帰れたらの話だけどさ。",
-   "en": "",
+   "en": "IF you get back, that is.",
    "box": "msg",
    "speaker": "冒険者",
    "closes": 60
@@ -74,175 +74,175 @@
   {
    "id": "scn266:3:38",
    "jp": "きゃぁぁ！！！",
-   "en": "",
+   "en": "Eeeek!!!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:40",
    "jp": "本当にギルドの連中は[n]間抜けぞろいだねぇ。",
-   "en": "",
+   "en": "My, my, that guild really is a[n]bunch of halfwits.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:3:42",
    "jp": "出番だよ！！[n]ひとりも逃がすんじゃないよ！",
-   "en": "",
+   "en": "You're on, boys!! Don't let a single[n]one get away!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:3:44",
    "jp": "お前は、あの時の！！",
-   "en": "",
+   "en": "You're the one from back then!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn266:3:46",
    "jp": "奇遇だねぇ。坊ちゃん。[n]あの時は、よくも邪魔してくれた[n]じゃないのさ。",
-   "en": "",
+   "en": "Fancy meeting you here, sonny. You had[n]some nerve, getting in my way back then.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:3:47",
    "jp": "お陰で、あたしの評価は[n]ガタ落ちだよ。",
-   "en": "",
+   "en": "Thanks to you, my reputation's[n]in the gutter.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:3:48",
    "jp": "カムヤルの森での恨み、[n]たっぷりと晴らさせてもらうよ！！",
-   "en": "",
+   "en": "I'll pay you back in full for[n]Kamuyal Forest!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:3:50",
    "jp": "えっ？　えっ？[n]どうなっているんですか？",
-   "en": "",
+   "en": "Huh? Huh? What's going on?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn266:3:52",
    "jp": "僕にもわかりませんけど………。[n]とにかく、ここは危険です。[n]逃げましょう。",
-   "en": "",
+   "en": "I don't know either... Anyway, it's[n]dangerous here. Let's run.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn266:3:54",
    "jp": "そう簡単に、逃がしはしないよ！！",
-   "en": "",
+   "en": "You won't get away that easily!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:7:10",
    "jp": "そこまでだ！！！",
-   "en": "",
+   "en": "That is far enough!!!",
    "box": "shout",
    "speaker": "？？？"
   },
   {
    "id": "scn266:7:26",
    "jp": "天が呼ぶ。人が呼ぶ。[n]悪を討てと余の名を呼ぶ。",
-   "en": "",
+   "en": "The heavens call! The people call! They[n]call on me to smite evil!",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn266:7:28",
    "jp": "誰だい。あんたは！！",
-   "en": "",
+   "en": "Who are you!?",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:7:30",
    "jp": "ほ～う。余を知らぬと言うか。[n]ならば教えてやろう。",
-   "en": "",
+   "en": "Oho! You say you do not know me? Then I[n]shall tell you.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn266:7:31",
    "jp": "余こそは、ギルドのピンチ[n]に現われる正義の味方。[n]『謎の男』である！！",
-   "en": "",
+   "en": "I am the champion of justice who[n]appears when the guild is in peril. The[n]'Mystery Man'!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:33",
    "jp": "だから、誰だって聞いているんだよ！",
-   "en": "",
+   "en": "And I'm asking you WHO that is!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:7:35",
    "jp": "言ったであろう。[n]『謎の男』であると！！",
-   "en": "",
+   "en": "I told you, did I not? The 'Mystery Man'!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:37",
    "jp": "全く、一度で人の名を[n]覚えられぬとは、[n]少し耳が悪いのではないか？",
-   "en": "",
+   "en": "Good grief, unable to catch a[n]name the first time. Are you a little[n]hard of hearing?",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:39",
    "jp": "ちっ、ただの馬鹿かい。[n]こんな時に面倒だねぇ。",
-   "en": "",
+   "en": "Tch, just some idiot, then. What a time for[n]a nuisance like this.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:7:41",
    "jp": "自らの理解が及ばぬ者を[n]愚者と呼ぶか。愚かな。",
-   "en": "",
+   "en": "You call those you cannot understand[n]fools? How foolish.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:43",
    "jp": "あぁ、もう、面倒くさいねぇ。[n]まとめて、一緒にやっちまいな！！",
-   "en": "",
+   "en": "Oh, enough, what a pain. Just get the[n]whole lot of 'em at once!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn266:7:45",
    "jp": "良かろう。[n]余の首が欲しいというのならば[n]相手になってやろう。",
-   "en": "",
+   "en": "Very well! If it is my head you want, I shall[n]be your opponent.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:48",
    "jp": "そなた達、大丈夫か。",
-   "en": "",
+   "en": "Are you all right, my friends?",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:49",
    "jp": "余が現われたからには、[n]もう大丈夫であるぞ。",
-   "en": "",
+   "en": "Now that I am here, you have nothing[n]more to fear.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn266:7:51",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   }

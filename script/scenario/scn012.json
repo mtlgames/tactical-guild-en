@@ -3,378 +3,378 @@
   {
    "id": "scn012:1:1",
    "jp": "さて、それじゃあ止めを刺させて[n]もらうぞ。",
-   "en": "",
+   "en": "Now then, time to finish you off.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:1:3",
    "jp": "いや、そこまでだ。",
-   "en": "",
+   "en": "Nah, that's far enough.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:1:5",
    "jp": "今さら命請いなど無駄だ。",
-   "en": "",
+   "en": "It's no use begging for your life now.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:1:7",
    "jp": "無駄かどうかは、聞いてから[n]判断した方がいいんじゃねぇか？",
-   "en": "",
+   "en": "Shouldn't you hear me out before you[n]decide if it's any use?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:1:8",
    "jp": "ここで俺たちを倒しても、[n]冒険者が次から次へと[n]お前達の討伐に現われるぞ。",
-   "en": "",
+   "en": "Even if you beat us here, adventurers[n]are gonna keep on coming, one after[n]another, to take you down.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:1:10",
    "jp": "どういうことだ？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:2:1",
    "jp": "どうしたの、もう終わり？[n]だったら、止めを刺してあげるわ。",
-   "en": "",
+   "en": "What's wrong, finished already? Then I'll[n]put you out of your misery.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn012:2:3",
    "jp": "いや。[n]お嬢、その必要はない。",
-   "en": "",
+   "en": "Nah. No need for that, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:2",
    "jp": "あなた達はベルベラードを[n]襲ったことがありますか？",
-   "en": "",
+   "en": "Have you ever attacked Belberard?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn012:3:4",
    "jp": "いや……ないが。[n]何が言いたい。",
-   "en": "",
+   "en": "No... we haven't. What are you getting at?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:6",
    "jp": "先日、ベルベラードが襲われたことは[n]知ってるよな？",
-   "en": "",
+   "en": "You know Belberard got attacked the[n]other day, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:7",
    "jp": "その犯人が、[n]お前達になっているぞ。",
-   "en": "",
+   "en": "Well, the word is that you lot did it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:9",
    "jp": "違う。それは俺達の仕事じゃねぇ。[n]俺達は、あそこにはいっさい手を[n]出しちゃいねぇ。",
-   "en": "",
+   "en": "No! That wasn't our work. We've never laid[n]a finger on that place.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:11",
    "jp": "ギルドに垂れ込みがあったんだよ。[n]逃げた盗賊団を追いかけると、[n]この周辺に逃げ込んだってな。",
-   "en": "",
+   "en": "The Guild got a tip, see. Somebody chased[n]the bandits who got away, and they ran[n]and hid around here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:13",
    "jp": "くそっ、そういうことか。[n]どおりで、次から次へと冒険者[n]が現われるわけだ。",
-   "en": "",
+   "en": "Damn it, so that's it. No wonder[n]adventurers keep turning up one[n]after another.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:15",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn012:3:17",
    "jp": "お前達はおかしいと思わなかったか？[n]ベルベラードに現われた盗賊団と[n]こいつらのやり方が違うことによ。",
-   "en": "",
+   "en": "Didn't you two find it weird? This lot[n]don't work anything like the gang that[n]hit Belberard.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:19",
    "jp": "そういえば……。",
-   "en": "",
+   "en": "Now that you mention it...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn012:3:20",
    "jp": "あの時の盗賊団は、消耗品とはいえ[n]確か全員がアートを持っていた。",
-   "en": "",
+   "en": "They may have been the disposable[n]kind, but I'm sure every bandit in that[n]gang had an Art.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn012:3:22",
    "jp": "それもあるが、何より雰囲気だな。[n]あいつらは、全員お遊び感覚の[n]世の中舐めた野郎ばっかだったが。",
-   "en": "",
+   "en": "That too, but mostly it's the feel of 'em.[n]That gang was all punks who took the[n]world for a game.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:23",
    "jp": "こいつらには、理由はしらねぇが[n]何か事情があるんだろうな。[n]決意みたいなもんを感じる。",
-   "en": "",
+   "en": "These guys have got some kinda reason,[n]though I dunno what. I can feel they're[n]determined, like.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:25",
    "jp": "おそらく、盗賊団を追跡しアジトを[n]発見したという垂れ込み自体が[n]嘘の情報だと思います。",
-   "en": "",
+   "en": "I suspect the tip about tracking[n]the gang and finding its hideout[n]was itself false.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn012:3:27",
    "jp": "だろうな。お前ら、他の盗賊団に[n]恨みでも買っていたのか？",
-   "en": "",
+   "en": "Figures. You guys do something to make[n]another bandit gang hate you?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:29",
    "jp": "別の盗賊団なんてただの商売敵だ。[n]潰せるなら潰しておくに越したことは[n]ないと思われたのかもな。",
-   "en": "",
+   "en": "Other gangs are just business rivals.[n]Maybe they figured if they could crush[n]us, so much the better.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:30",
    "jp": "ところでよ。[n]俺達に掛かっている懸賞金って[n]のはいくらになってる？",
-   "en": "",
+   "en": "By the way, how much is the bounty[n]on our heads?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:32",
    "jp": "10万Gだ。",
-   "en": "",
+   "en": "100,000 G.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:34",
    "jp": "笑っちまうな。[n]俺達が今まで集めた金額より多い[n]じゃねぇか。",
-   "en": "",
+   "en": "What a laugh. That's more than all the[n]money we've scraped together so far.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:36",
    "jp": "さて、ここで商談だ。[n]お前ら、俺達に倒されたこと[n]にしねぇか？",
-   "en": "",
+   "en": "Now, let's talk business. What do you say[n]we just tell 'em we took you down?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:38",
    "jp": "代わりに、お前らに掛かってる懸賞金[n]の9割をくれてやるよ。",
-   "en": "",
+   "en": "In return, I'll give you 90 percent of the[n]bounty on your heads.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:40",
    "jp": "話はわかった。",
-   "en": "",
+   "en": "I get the idea.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:41",
    "jp": "だが、それになんの意味がある。[n]わざわざ自分達の取り分を減らして[n]いるだけだぞ。",
-   "en": "",
+   "en": "But what's the point? You'd only be going[n]out of your way to cut your own share.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:43",
    "jp": "気分の問題だな。",
-   "en": "",
+   "en": "Let's just say it sits better[n]with me this way.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:46",
    "jp": "代わりに、お前らに掛かってる懸賞金[n]をそっくりそのままくれてやるよ。",
-   "en": "",
+   "en": "In return, I'll give you the bounty on[n]your heads, every last coin of it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:48",
    "jp": "話はわかった。",
-   "en": "",
+   "en": "I get the idea.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:49",
    "jp": "だが、お前達が[n]約束を守る保証がどこにある。",
-   "en": "",
+   "en": "But where's the guarantee that you'll[n]keep your promise?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:50",
    "jp": "その場しのぎの命乞いじゃないという[n]保証ができるのか。",
-   "en": "",
+   "en": "Can you prove you're not just begging[n]for your lives to get through this?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:52",
    "jp": "そいつは信用取引だな。",
-   "en": "",
+   "en": "That one's a deal on trust.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:55",
    "jp": "10万Gは確かに大金だが、[n]そんな目覚めの悪い思いしてまで[n]欲しかねぇ。",
-   "en": "",
+   "en": "100,000 G is big money, sure, but I don't[n]want it so bad that I'd lose sleep over it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:56",
    "jp": "それに、てめぇら理由は知らねぇが[n]金が必要なんだろ？",
-   "en": "",
+   "en": "Besides, I dunno why, but you guys need[n]the money, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:58",
    "jp": "いいだろう。[n]だが、証拠はどうする？",
-   "en": "",
+   "en": "All right. But what about proof?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:59",
    "jp": "一度捕まれば脱出の機会なんてない。[n]討伐の証を持っていくとしても、[n]さすがに首はやれねぇぞ。",
-   "en": "",
+   "en": "Once we're caught, there's no getting[n]out. You'll need proof of the kill, but I[n]can't give you my head.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:63",
    "jp": "あら、最近は、首なんて、[n]本物じゃなくてもいいんですよ。[n]例えば、こんなものもありますし。",
-   "en": "",
+   "en": "Oh, these days a head need not be a real[n]one, you know. We have something like[n]this, for example.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn012:3:65",
    "jp": "『真似木宿し』か、面白いアートを[n]持っているな。いいだろう、貸せ。",
-   "en": "",
+   "en": "'Mimicwood', huh? That's an interesting[n]Art you've got. All right, hand it over.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:69",
    "jp": "あれは？",
-   "en": "",
+   "en": "What is that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn012:3:71",
    "jp": "討伐とかその手の仕事だとな、[n]倒した証拠が必要なんだよ。",
-   "en": "",
+   "en": "With jobs like hunting somebody down,[n]y'see, you need proof that you beat 'em.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:72",
    "jp": "生きていれば、そのまま連れて行くし[n]殺しちまったら、代わりに首とか[n]そういうのを持っていくことになる。",
-   "en": "",
+   "en": "If they're alive, you just bring 'em in. If[n]you killed 'em, you bring the head or[n]something instead.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:74",
    "jp": "だけどだ……首とかになると[n]生物だから時間が立つと……な。",
-   "en": "",
+   "en": "Thing is... heads and such don't keep. So[n]once some time goes by... y'know.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:76",
    "jp": "で、その代わりとなるのが、あの[n]『真似木宿し』っていうアートだ。[n]顔の形を写し取る効果がある。",
-   "en": "",
+   "en": "So what you use instead is that Art,[n]'Mimicwood'. It copies the shape of a face.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:77",
    "jp": "少しでも抵抗されると、[n]失敗しちまうって欠点があるが、[n]そこが逆に信用されている。",
-   "en": "",
+   "en": "It's got a weak point: resist even a little[n]and it fails. But that's exactly why[n]people trust it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:80",
    "jp": "けどまぁ、あの通り本人が納得さえ[n]しちまえば、わざわざ殺さなくても[n]使えちまうんだよな。",
-   "en": "",
+   "en": "But well, as you can see, if the guy[n]himself agrees to it, you can use it[n]without killing anybody.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:84",
    "jp": "これでいいのか。",
-   "en": "",
+   "en": "Is this good enough?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn012:3:86",
    "jp": "十分だ。",
-   "en": "",
+   "en": "That'll do fine.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:87",
    "jp": "しかし、これからは、もう少し活動を[n]自重した方がいいんじゃねぇか？",
-   "en": "",
+   "en": "Still, shouldn't you guys lie low a bit more[n]from now on?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn012:3:89",
    "jp": "それができれば苦労はしない。[n]だが、まぁしばらくの間は、[n]忠告を聞くことにしてやるよ。",
-   "en": "",
+   "en": "If we could, we'd have no worries. But[n]fine, I'll take your advice for a while.",
    "box": "msg",
    "speaker": "ジャンゴ"
   }

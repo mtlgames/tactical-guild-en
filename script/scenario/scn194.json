@@ -3,70 +3,70 @@
   {
    "id": "scn194:3:15",
    "jp": "おっと、ここは通行禁止だ。[n]どうしても、通りたいって言うなら[n]その荷物を置いていきな。",
-   "en": "",
+   "en": "Whoa there, this road's closed. If[n]you've just gotta get through, leave[n]your cargo here.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:17",
    "jp": "ちっ、出やがったか。[n]あいつらは、最近この辺りを[n]荒らしている盗賊団だ。",
-   "en": "",
+   "en": "Tch, there they are. That's the[n]bandit gang that's been plundering[n]these parts lately.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn194:3:19",
    "jp": "ほう。俺様のことを知っているのか、[n]その通りだ。",
-   "en": "",
+   "en": "Oho. So you've heard of me?[n]Right you are.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:21",
    "jp": "俺様こそ、泣く子も黙る[n]マルティーニ様よ！！",
-   "en": "",
+   "en": "I'm the great Martini! My name alone stops[n]babies crying!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:23",
    "jp": "さぁ、頼んだぜ。[n]1つどかんとやってくれ。",
-   "en": "",
+   "en": "All right, lad, you're on. Give 'em a good[n]wallop for me.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn194:3:25",
    "jp": "任せて下さい。",
-   "en": "",
+   "en": "Leave it to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn194:3:27",
    "jp": "お前、冒険者か……[n]そんなもの雇った所で無駄だって[n]ことを教えてやるぜ。",
-   "en": "",
+   "en": "An adventurer, eh...? I'll show you what a[n]waste it is to hire one of those.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:29",
    "jp": "野郎ども、行くぞ！！",
-   "en": "",
+   "en": "Let's go, boys!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:33",
    "jp": "てめぇは、あの時の冒険者か。[n]面白い。約束通り本気で[n]相手してやるぜ。",
-   "en": "",
+   "en": "You're that adventurer from before![n]Interesting. As promised, I'll fight you for[n]real this time.",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn194:3:35",
    "jp": "今度こそ逃がさないぞ。",
-   "en": "",
+   "en": "This time I won't let you get away.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -10,35 +10,35 @@
   {
    "id": "scn096:0:18",
    "jp": "ここは……？",
-   "en": "",
+   "en": "Where... am I...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:20",
    "jp": "おう。[n]気が付いたようだな。",
-   "en": "",
+   "en": "Hey. Awake at last, huh?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:22",
    "jp": "えっ、た、隊長！？[n]なんで……。",
-   "en": "",
+   "en": "Huh!? C-Captain!? What are you[n]doing here...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:24",
    "jp": "酷い言われようね。[n]わたし達が助けてあげなきゃ、[n]あそこでのたれ死んでたわよ。",
-   "en": "",
+   "en": "Well, that's a fine greeting. If we[n]hadn't saved you, you'd have dropped[n]dead out there.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:27",
    "jp": "…そうか…僕はあの時…[n]ナツを追いかけようとして…。",
-   "en": "",
+   "en": "...Right... I was going after Natsu...",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 80
@@ -46,483 +46,483 @@
   {
    "id": "scn096:0:29",
    "jp": "ナツは！！[n]早く助けないと！！",
-   "en": "",
+   "en": "Natsu!! I have to save her, now!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:33",
    "jp": "うるさい！！",
-   "en": "",
+   "en": "Be quiet!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:35",
    "jp": "まずは落ち着きなさい。[n]ちゃんと説明してあげるから。",
-   "en": "",
+   "en": "First of all, calm down. I'll explain[n]everything properly.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:38",
    "jp": "リア達は、最初から……[n]全部知っていたんだよね？",
-   "en": "",
+   "en": "Lia, you two knew... You knew everything[n]from the start, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:40",
    "jp": "全部の範囲がわからねぇが、[n]あのちっこいのが、ガーディアンだ[n]ということなら聞いていたな。",
-   "en": "",
+   "en": "Dunno what you mean by everything, but[n]that short stuff's a Guardian? Yeah,[n]that much I'd heard.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:42",
    "jp": "それならっ！",
-   "en": "",
+   "en": "Then why—!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:44",
    "jp": "どうして、教えてくれなかった。[n]と言いたいの？",
-   "en": "",
+   "en": "Why didn't we tell you? Is that what you[n]want to say?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:46",
    "jp": "……なら先に言わせてもらうわ。",
-   "en": "",
+   "en": "...Then let me say my piece first.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:49",
    "jp": "なんでわたしの忠告を聞かずに[n]追いかけてくるのよ！！",
-   "en": "",
+   "en": "Why did you ignore my warning and[n]come after us!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:50",
    "jp": "確かにナツはガーディアンよ！[n]だからって、今回のことに関わる[n]必要なんてなかった！！！",
-   "en": "",
+   "en": "Yes, Natsu is a Guardian! That didn't mean[n]you had to get mixed up in this!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:51",
    "jp": "2人で、島を出て！[n]全て忘れて暮らしていれば[n]こんなことにならなかった！！",
-   "en": "",
+   "en": "If you two had left the island, forgotten[n]it all and lived in peace, this wouldn't[n]have happened!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:53",
    "jp": "なんで教えなかった？[n]笑わせないで、教えれば[n]どうなったの？",
-   "en": "",
+   "en": "Why didn't I tell you? Don't make me laugh.[n]What would've happened if I had?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:55",
    "jp": "わたしの言うことを聞いて[n]島を出てくれた？[n]そんなわけない！！",
-   "en": "",
+   "en": "You'd have listened to me and left the[n]island? Of course you wouldn't!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:56",
    "jp": "絶対に引き下がらない。[n]勝手にわたし達の助けになろうと、[n]ついて来た！！",
-   "en": "",
+   "en": "You'd never have backed down.[n]You'd have tagged along to help us,[n]asked or not!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:58",
    "jp": "だからわたしは……突き放して、[n]…追って来るなって言ったのに……。",
-   "en": "",
+   "en": "So I... I pushed you away... I told you not[n]to come after us, and still...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:60",
    "jp": "お嬢、少し落ち着け。[n]興奮しすぎだ。",
-   "en": "",
+   "en": "Missy, ease up a little. You're getting[n]too worked up.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:63",
    "jp": "ごめん。[n]リアの気持ちも考えないで……。",
-   "en": "",
+   "en": "I'm sorry. I didn't think about how[n]you felt, Lia...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:65",
    "jp": "でもね。リア。[n]リアは間違ってるよ。",
-   "en": "",
+   "en": "But you know, Lia... you're wrong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:67",
    "jp": "リアが、僕とナツのことを考えて[n]くれたように、僕達だってリアの[n]ことを考えている。",
-   "en": "",
+   "en": "You were thinking about Natsu and me.[n]Well, we think about you too, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:69",
    "jp": "ナツは言っていたよ。[n]大切な友達だから追いかけたい。[n]忘れたくないって……。",
-   "en": "",
+   "en": "Natsu told me. You're a dear friend, so[n]she wants to go after you. She doesn't[n]want to forget you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:71",
    "jp": "あんなことを言われて、僕達が[n]引き下がれる訳ないじゃないか！！",
-   "en": "",
+   "en": "After hearing that, how could we[n]ever back down!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:73",
    "jp": "わかってたわよ……そんなこと。[n]なら…どうしたらよかったのよ…。[n]こんなはずじゃなかったのに……。",
-   "en": "",
+   "en": "I knew that... of course I did. Then... what[n]should I have done...? It wasn't supposed[n]to be like this...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:75",
    "jp": "坊主。わかってくれ。[n]お嬢なりに坊主達のことを、[n]考えての行動だ。",
-   "en": "",
+   "en": "Try to understand, kid. In her own way,[n]she did it with you two in mind.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:77",
    "jp": "上手いやり方だったとは[n]いえないけどな。",
-   "en": "",
+   "en": "Can't say she went about it[n]too well, though.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:79",
    "jp": "わかってますよ隊長。[n]今さら、そんなことでリアを[n]責めるつもりはありません。",
-   "en": "",
+   "en": "I understand, Captain. I'm not going to[n]blame Lia for that now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:81",
    "jp": "だけど、リア。教えてほしい。[n]リアが知ってるナツのことを。[n]これ以上隠し事はなしにして欲しい。",
-   "en": "",
+   "en": "But please tell me, Lia. Tell me what you[n]know about Natsu. I don't want any[n]more secrets.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:83",
    "jp": "……わかった。[n]教えてあげる。",
-   "en": "",
+   "en": "...All right. I'll tell you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:86",
    "jp": "%s…この国にもね。[n]神話っていう奴があるの。",
-   "en": "",
+   "en": "%s... This country has its myths[n]too, you know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:87",
    "jp": "まずは、何も言わず、[n]この話を聞いて。",
-   "en": "",
+   "en": "First, just listen to this story without[n]saying anything.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:94",
    "jp": "昔、昔。この大陸には[n]神と呼ばれる存在がいた。",
-   "en": "",
+   "en": "Long, long ago, there were beings on this[n]continent who were called gods.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:95",
    "jp": "ある時、神の中でひときわ力の[n]強い、『狂神』と呼ばれた神が、[n]他の神に対して争いを起こした。",
-   "en": "",
+   "en": "One day a god of exceptional power,[n]known as the 'Mad God', started a war[n]against the other gods.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:96",
    "jp": "狂神は、たった一神だけである[n]代わりに、多くの人を従えた。",
-   "en": "",
+   "en": "The Mad God stood alone among[n]the gods, but had a great many[n]humans as followers.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:97",
    "jp": "けれども、人と神では[n]余りにも力の差が大きかった。",
-   "en": "",
+   "en": "The gap in power between humans and[n]gods, however, was far too great.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:98",
    "jp": "そのため、狂神は、[n]人と神の差を覆す武器『アート』を[n]作った。",
-   "en": "",
+   "en": "So the Mad God created weapons that[n]could overturn that gap: the 'Arts'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:99",
    "jp": "戦況は、アートを使う狂神の有利に[n]進んだ。現に狂神の勝利は目前という[n]所までいった。",
-   "en": "",
+   "en": "With the Arts, the war turned in the Mad[n]God's favor. Victory was all but won.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:100",
    "jp": "けれど、最後の最後で、[n]狂神は従えていた人に裏切られ、[n]身体を7つに断たれて封じられた。",
-   "en": "",
+   "en": "But at the very end, the Mad God was[n]betrayed by those human followers, cut[n]into seven and sealed away.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:101",
    "jp": "その時、狂神を封じるのに[n]使われたのが……『レティアート』。",
-   "en": "",
+   "en": "And what was used to seal the Mad God...[n]were the 'Letiarts'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:102",
    "jp": "その後、二度と狂神が復活することの[n]ないように、レティアートは[n]ガーディアンと共に封印された。",
-   "en": "",
+   "en": "Then, so that the Mad God could never[n]rise again, the Letiarts were sealed away[n]with their Guardians.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:103",
    "jp": "神話だからね。[n]異説はいくつかあるわよ。",
-   "en": "",
+   "en": "It's a myth, of course. There are several[n]other versions.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:104",
    "jp": "曰く、[n]狂神が従えたのは、[n]人ではなく魔物だった。",
-   "en": "",
+   "en": "One says the Mad God's followers weren't[n]humans, but monsters.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:105",
    "jp": "曰く、[n]アートは、神側の武器だった。",
-   "en": "",
+   "en": "One says the Arts were the weapons of[n]the other gods.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:106",
    "jp": "曰く、[n]レティアートは、狂神の武器だった。",
-   "en": "",
+   "en": "One says the Letiarts were the Mad[n]God's own weapons.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:107",
    "jp": "けど、共通するキーワードもあるわ。[n]その1つが、7つのレティアートと[n]その対をなすガーディアンの存在。",
-   "en": "",
+   "en": "But some key points are always the same.[n]One is the seven Letiarts and the[n]Guardians paired with them.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:115",
    "jp": "リアは、ナツがその話に出てくる[n]ガーディアンだって言うんだよね。",
-   "en": "",
+   "en": "And you're saying Natsu is one of the[n]Guardians in that story, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:117",
    "jp": "それで、[n]そのガーディアンっていうのは？",
-   "en": "",
+   "en": "So what exactly is a Guardian?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:120",
    "jp": "%s。最終確認。[n]聞けば、後悔するかもしれない。[n]やめるなら、今のうちよ。",
-   "en": "",
+   "en": "%s. Last chance. You may[n]regret hearing this. If you want to[n]stop, do it now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:122",
    "jp": "教えて、リア。",
-   "en": "",
+   "en": "Tell me, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:124",
    "jp": "ここから先は、わたしが[n]神の知識、『プラッツ』から[n]引き出した情報。",
-   "en": "",
+   "en": "What comes next is information I drew out[n]of 'Breis', the Knowledge of God.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:125",
    "jp": "確証はないけど、わたしは、[n]間違いなく本当のことだと思ってる。",
-   "en": "",
+   "en": "I have no proof, but I believe it's the[n]truth, without a doubt.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:126",
    "jp": "まず、ガーディアンと言うのは、[n]アートと同種の力を身体に宿した[n]人のことを言うの。",
-   "en": "",
+   "en": "First, a Guardian is a person whose body[n]holds the same kind of power as an Art.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:127",
    "jp": "けれど、普通は、そんな力を[n]受け入れることはできない。",
-   "en": "",
+   "en": "Normally, though, no one can take in a[n]power like that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:128",
    "jp": "無理に力を得ようとしても、[n]拒絶反応を起こして死ぬことになる。",
-   "en": "",
+   "en": "Try to gain it by force, and your body[n]rejects it. You die.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:129",
    "jp": "国中から人を集めたとして、[n]1人でも適合者がいれば、[n]奇跡というくらいの確率。",
-   "en": "",
+   "en": "Gather everyone in the whole country,[n]and finding even one compatible host[n]would be a miracle.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:130",
    "jp": "けど、神話の時代、[n]ガーディアンは7人必要だったの。",
-   "en": "",
+   "en": "But in the age of myth, they needed[n]seven Guardians.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:131",
    "jp": "運良く1人だけは、確保できた。[n]けれど、どうしてもあと6人……[n]適合者が足りなかった。",
-   "en": "",
+   "en": "By sheer luck, they secured one.[n]But they were still six compatible[n]hosts short.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:132",
    "jp": "その結果おこなわれたのが、[n]最初の適合者の複製だった。",
-   "en": "",
+   "en": "So what they did was make copies of[n]the first host.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:133",
    "jp": "そして作られた複製体の内の1人。[n]それが、ナツよ。",
-   "en": "",
+   "en": "And one of the copies they[n]made... is Natsu.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:134",
    "jp": "さらに、複製体には[n]もしもの時のために、特殊な呪いが[n]かけられている。",
-   "en": "",
+   "en": "What's more, a special curse was placed[n]on the copies, just in case.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:135",
    "jp": "対応するレティアートを持つ者が[n]スペルを唱えることで発動する呪い。[n]%s。どんな呪いかわかる？",
-   "en": "",
+   "en": "It activates when the matching Letiart's[n]holder chants a spell word. %s,[n]can you guess what it does?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:138",
    "jp": "……命令に……[n]逆らえないようにするとか？",
-   "en": "",
+   "en": "...Does it... make them unable to[n]disobey orders?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:140",
    "jp": "……その程度なら、[n]救いようはあったかもね。",
-   "en": "",
+   "en": "...If that were all, there might have been[n]some hope for her.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:142",
    "jp": "呪いの効果は、人格の改変。",
-   "en": "",
+   "en": "The curse rewrites the personality.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:144",
    "jp": "……人格の……改変？[n]記憶を、変えるってこと……？",
-   "en": "",
+   "en": "...Rewrites... the personality? You mean it[n]changes their memories...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:147",
    "jp": "情報とか記憶、思い出は[n]そのまま残るわ。けれど……もっと[n]大事な部分、心が犯されるの。",
-   "en": "",
+   "en": "Knowledge, memories, the past: all of that[n]remains. But... something far more[n]important, the heart, is violated.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:148",
    "jp": "呪いの発動者をマスターと認識し、[n]対象を、命令に従うだけの人形に[n]変えてしまう。",
-   "en": "",
+   "en": "They see whoever triggered the curse[n]as their Master, and become a puppet[n]that only follows orders.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:149",
    "jp": "……最低で最悪の呪いよ。",
-   "en": "",
+   "en": "...It's the lowest, vilest curse there is.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:151",
    "jp": "それじゃあ、ナツは！！",
-   "en": "",
+   "en": "Then Natsu is...!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:154",
    "jp": "……呪いは……[n]あいつが発動させてしまったわ。[n]解除の方法は……ないわ。",
-   "en": "",
+   "en": "...He already... triggered the curse. And[n]there's... no way to undo it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:155",
    "jp": "もう、わたし達の知ってる[n]ナツはいない。消えてしまったのよ。",
-   "en": "",
+   "en": "The Natsu we knew isn't there[n]anymore. She's gone.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -536,245 +536,245 @@
   {
    "id": "scn096:0:162",
    "jp": "さて、じゃあな坊主。[n]俺達はそろそろ行くぜ。",
-   "en": "",
+   "en": "Well, see ya, kid. Time we got going.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:164",
    "jp": "そうね。[n]あまり時間もないだろうしね。",
-   "en": "",
+   "en": "Yes. I doubt we have much time left.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:166",
    "jp": "どこに……行くんですか？",
-   "en": "",
+   "en": "Where... are you going?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:168",
    "jp": "ちょいと、王都アルンヘレムの[n]騎士団の所にな。",
-   "en": "",
+   "en": "Just off to see the Knights, over in the[n]capital, Arnhelem.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:170",
    "jp": "まぁ、ぶっちゃけちまうと、[n]あの馬鹿ども、血迷ったことに[n]クーデターとか企んでやがってな。",
-   "en": "",
+   "en": "Well, to put it bluntly, those idiots have[n]lost their minds. They're plotting a coup.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:172",
    "jp": "まぁ、寝言は寝てから言いやがれ！[n]と、叩き起こしに行かねぇとな。",
-   "en": "",
+   "en": "So we gotta go kick 'em out of bed and[n]tell 'em to save the dreams for when[n]they're asleep!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:174",
    "jp": "騎士団って……[n]ナツを連れ去った奴らの…。",
-   "en": "",
+   "en": "The Knights... The ones who took[n]Natsu away...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:176",
    "jp": "なら、僕も行きます。",
-   "en": "",
+   "en": "Then I'm going too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:179",
    "jp": "ダメだ。",
-   "en": "",
+   "en": "No.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:181",
    "jp": "どうしてですか！！",
-   "en": "",
+   "en": "Why not!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:184",
    "jp": "坊主。お嬢の話は聞いたな。[n]騎士団と戦うってことは、あの、[n]ちっこいのが出てくるってことだ。",
-   "en": "",
+   "en": "You heard the missy, kid. Fight the[n]Knights, and that short stuff's gonna[n]come out to meet us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:186",
    "jp": "その時……[n]お前にちっこいのが斬れるのか？",
-   "en": "",
+   "en": "When she does... can you cut[n]short stuff down?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:188",
    "jp": "…斬れません。",
-   "en": "",
+   "en": "...No. I can't.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:190",
    "jp": "でも！　僕は！！",
-   "en": "",
+   "en": "But! I...!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:192",
    "jp": "馬鹿言わないで！！！",
-   "en": "",
+   "en": "Don't be an idiot!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:194",
    "jp": "言ったでしょう。[n]別人格になるって。[n]前の時とは違うのよ。",
-   "en": "",
+   "en": "I told you, didn't I? She's a different[n]person now. It's not like last time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:196",
    "jp": "それともあなたは！！[n]ナツに自分を殺させたいの！！",
-   "en": "",
+   "en": "Or do you WANT Natsu to kill you!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:198",
    "jp": "私たちと一緒に行くのなら、[n]それは、ナツさんを殺しに行くと[n]いうことですよ。",
-   "en": "",
+   "en": "If you come with us, it means you are[n]going there to kill Natsu-san.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn096:0:200",
    "jp": "……わかっています。",
-   "en": "",
+   "en": "...I know.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:201",
    "jp": "確かに僕は、ナツとは戦えない。[n]ナツを斬ることなんてできない。",
-   "en": "",
+   "en": "It's true, I can't fight Natsu. I could[n]never cut her down.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:203",
    "jp": "けれど、僕はナツと約束しました。[n]ナツに誰も殺させないって……。",
-   "en": "",
+   "en": "But I made Natsu a promise. That I'll[n]never let her kill anyone...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:204",
    "jp": "呪いにより……[n]人格が変わってしまっても……",
-   "en": "",
+   "en": "Even if the curse... has changed her[n]personality...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:207",
    "jp": "ナツがナツであることは変わらない！",
-   "en": "",
+   "en": "Natsu is still Natsu!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:209",
    "jp": "どうしても、どうしても……[n]ナツを倒さないといけないなら……。",
-   "en": "",
+   "en": "And if there's really, truly no other way...[n]if Natsu has to be stopped...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:211",
    "jp": "それは……[n]僕がやらないといけないんです！！",
-   "en": "",
+   "en": "Then I... I have to be the one to do it!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:213",
    "jp": "たくっ…仕方ねぇな。",
-   "en": "",
+   "en": "Sheesh... Fine, have it your way.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:215",
    "jp": "ちょっとロイ！！",
-   "en": "",
+   "en": "Hey, Roy!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:217",
    "jp": "諦めろ。お嬢。",
-   "en": "",
+   "en": "Give it up, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:219",
    "jp": "俺達が断ってもこいつは[n]1人でも突っ込むぞ。",
-   "en": "",
+   "en": "Even if we say no, he'll just charge in[n]all by himself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:220",
    "jp": "だったら、目の届く範囲に[n]置いておいた方がまだ安心だ。",
-   "en": "",
+   "en": "I'd rest easier keeping him where[n]I can see him.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:221",
    "jp": "いざ、騎士団に行って、[n]待ってるのが坊主の死体じゃ、[n]目覚め悪すぎるだろう。",
-   "en": "",
+   "en": "If we got to the Knights and found[n]the kid's corpse waiting, I'd never[n]sleep right again.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn096:0:226",
    "jp": "……なんであんたは…[n]そう馬鹿なのよ……。",
-   "en": "",
+   "en": "...Why are you... such an idiot...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:228",
    "jp": "%s……そんなに…[n]…ナツが好きなの。",
-   "en": "",
+   "en": "%s... Do you... love[n]Natsu that much?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:230",
    "jp": "うん。好きだよ。",
-   "en": "",
+   "en": "Yes. I love her.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn096:0:232",
    "jp": "この気持ちは、僕が僕である限り。[n]絶対に変わらない。",
-   "en": "",
+   "en": "As long as I'm me, this feeling will[n]never change.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -788,21 +788,21 @@
   {
    "id": "scn096:0:236",
    "jp": "わかったわ。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:238",
    "jp": "けど……勝手に死ぬような[n]真似だけはしないって約束して。",
-   "en": "",
+   "en": "But... promise me you won't go and get[n]yourself killed.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn096:0:240",
    "jp": "うん。約束する。[n]リア……ありがとう。",
-   "en": "",
+   "en": "All right. I promise. Lia... thank you.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,56 +3,56 @@
   {
    "id": "scn200:1:5",
    "jp": "すいません。[n]マルティーニさんを助けることが[n]できませんでした……",
-   "en": "",
+   "en": "I'm sorry. I couldn't save Martini-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn200:1:7",
    "jp": "そうですか……[n]ありがとうございました。",
-   "en": "",
+   "en": "I see... Thank you for trying.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:1:9",
    "jp": "気にしないで下さい。",
-   "en": "",
+   "en": "Please don't let it trouble you.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:1:11",
    "jp": "あの人も、盗賊をやっていたなら[n]こうなることくらいは覚悟を[n]していたはずですから……。",
-   "en": "",
+   "en": "He was a bandit, after all. He must have[n]been prepared for something like this...",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:1:13",
    "jp": "無理な頼みを聞いて頂き[n]ありがとうございました。",
-   "en": "",
+   "en": "Thank you for listening to such an[n]unreasonable request.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:5",
    "jp": "ここまで来れば十分か。[n]じゃあな、一応礼は言っておくぜ。[n]ありがとよ。",
-   "en": "",
+   "en": "This is far enough, I'd say. See you, then.[n]Guess I oughta say it, at least: thanks.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:7",
    "jp": "待って下さい。[n]この先に、カルディナさんが。",
-   "en": "",
+   "en": "Please wait. Cardina-san is just up ahead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn200:2:10",
    "jp": "いるんだろ。[n]だからどうした、忘れるなよ。[n]俺は盗賊だ。",
-   "en": "",
+   "en": "She's there, is she? So what? Don't you[n]forget it. I'm a bandit.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
@@ -66,84 +66,84 @@
   {
    "id": "scn200:2:14",
    "jp": "そういえば、あなたを捕まえた時、[n]野望って言っていましたよね。[n]あれは、どう言うことですか？",
-   "en": "",
+   "en": "Now that I think of it, when I caught you,[n]you said something about an ambition.[n]What did you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn200:2:16",
    "jp": "つまらないことを覚えているな。[n]俺様の野望か……。",
-   "en": "",
+   "en": "What a stupid thing to remember. My[n]ambition, huh...?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:18",
    "jp": "……村を作りたかった……。[n]…元奴隷だろうと、[n]差別されない村をな……。",
-   "en": "",
+   "en": "...I wanted to build a village... One where[n]nobody looks down on you, not even if[n]you used to be a slave...",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:19",
    "jp": "だが、人から奪う汚れた金で……[n]そんな物が作れるはずがねぇのにな。[n]ここにいるのはただの盗賊だ。",
-   "en": "",
+   "en": "But no way can you build a thing like[n]that... with dirty money you stole. All[n]that's here is a plain old bandit.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:21",
    "jp": "じゃあな。[n]次に会う時は敵同士だ。",
-   "en": "",
+   "en": "See you. Next time we meet, we're enemies.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn200:2:28",
    "jp": "………そうですか…[n]あの人らしいですね。",
-   "en": "",
+   "en": "......I see... That's just like him.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:30",
    "jp": "すみません。[n]マルティーニさんを連れてくることが[n]できませんでした。",
-   "en": "",
+   "en": "I'm sorry. I couldn't bring[n]Martini-san to you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn200:2:32",
    "jp": "いえ、あの人を助けてくれた[n]だけで十分です。",
-   "en": "",
+   "en": "No, it's more than enough that[n]you saved him.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:34",
    "jp": "ですけど……あの人は盗賊に[n]戻ってしまったのですね……。",
-   "en": "",
+   "en": "But... that means he's gone back to[n]being a bandit...",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:35",
    "jp": "これで…よかったのでしょうか…。",
-   "en": "",
+   "en": "Was this really... for the best...?",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:37",
    "jp": "すみません。私から頼んで[n]おきながら、また勝手なことを[n]言ってしまって…。",
-   "en": "",
+   "en": "I'm sorry. I'm the one who asked you, and[n]here I am being selfish again...",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn200:2:39",
    "jp": "今日は、本当に[n]ありがとうございました。",
-   "en": "",
+   "en": "Thank you so much for everything today.",
    "box": "msg",
    "speaker": "カルディナ"
   }

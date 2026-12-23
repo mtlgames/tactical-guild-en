@@ -3,602 +3,602 @@
   {
    "id": "scn166:3:7",
    "jp": "あなたが、インナさんですか？",
-   "en": "",
+   "en": "Are you Inna-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:3:11",
    "jp": "そうだが……君は？[n]盗賊の一味……とは違うようだが。",
-   "en": "",
+   "en": "I am, but... who might you be? Not one of[n]the bandits... by the look of you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:15",
    "jp": "インナ様。[n]助けに参りました。",
-   "en": "",
+   "en": "Inna-sama. We have come to rescue you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:3:17",
    "jp": "ロゼッタ。",
-   "en": "",
+   "en": "Rosetta.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:21",
    "jp": "お久しぶりっス。[n]オレもいるっスよ。",
-   "en": "",
+   "en": "Long time no see! I'm here too, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:3:23",
    "jp": "ダールも来てくれたのか。[n]すまないね。私が詰まらないミスを[n]してしまったせいで。",
-   "en": "",
+   "en": "So you came as well, Dahl. I do apologize.[n]All this because of a silly mistake of mine.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:25",
    "jp": "気になさらないで下さい。[n]それよりも、何があったのですか？",
-   "en": "",
+   "en": "Please do not let it trouble you. More[n]importantly, what happened?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:3:26",
    "jp": "インナ様がミスをするとは[n]思えませんが。",
-   "en": "",
+   "en": "I cannot imagine you making a[n]mistake, Inna-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:3:28",
    "jp": "買いかぶらないで欲しい。[n]私も、全てを完璧にこなせる[n]というわけではないんだよ。",
-   "en": "",
+   "en": "Now, now, don't overrate me. Even I can't[n]do everything perfectly, I'm afraid.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:30",
    "jp": "詳しい話は後でしましょう。[n]今はとにかく脱出を。",
-   "en": "",
+   "en": "Let's save the details for later. For now,[n]we have to get out of here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:3:32",
    "jp": "そうだね。[n]そうそう、その扉には警報装置が[n]仕掛けられている。",
-   "en": "",
+   "en": "Quite so. Ah, yes, I should mention that[n]this door is fitted with an alarm.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:33",
    "jp": "扉を開けば、すぐに盗賊たちも[n]気付くだろう。",
-   "en": "",
+   "en": "The moment we open it, the[n]bandits will know.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:34",
    "jp": "アートを利用した単純な仕掛けで、[n]単純さ故に、装置を鳴らさずに[n]ここから出る方法がない。",
-   "en": "",
+   "en": "It's a simple device that uses an Art. So[n]simple, in fact, that there is no way out[n]without setting it off.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:36",
    "jp": "つまり、ここを開けたら[n]盗賊達を、強行突破して脱出しないと[n]いけないってことっスよね。",
-   "en": "",
+   "en": "So once we open this, we gotta[n]bust right through the bandits to[n]get out, yeah?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:3:37",
    "jp": "腕がなるってもんスよ。",
-   "en": "",
+   "en": "Now that gets me fired up!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:3:39",
    "jp": "相変わらずだね。ダール。[n]頼もしいものだ。",
-   "en": "",
+   "en": "You haven't changed a bit, Dahl.[n]How reassuring.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:3:41",
    "jp": "それでは、開きます。",
-   "en": "",
+   "en": "All right, I'm opening it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:3:59",
    "jp": "侵入者だ！！[n]牢屋の方だ！！！[n]絶対に逃がすな！！",
-   "en": "",
+   "en": "Intruders!! Over by the cells!!! Don't let[n]'em get away!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn166:5:9",
    "jp": "%sさん。[n]ありがとうございます。",
-   "en": "",
+   "en": "%s-san. Thank you very much.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:5:11",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:5:13",
    "jp": "インナ様は、私が騎士になる時に[n]女の身である私を認め、[n]お世話になった恩のある方なんです。",
-   "en": "",
+   "en": "When I became a knight, Inna-sama[n]accepted me, though I am a woman. I am[n]greatly indebted to him.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:5:15",
    "jp": "その恩をこうして返す日が[n]来るなんて……。",
-   "en": "",
+   "en": "To think that the day would come when I[n]could repay him like this...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:5:17",
    "jp": "なら、ロゼッタさんの恩返しの[n]ためにもインナさんは無事にここから[n]助け出さないといけないね。",
-   "en": "",
+   "en": "Then we have to get Inna-san out of[n]here safely, so that you can repay him,[n]Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:5:19",
    "jp": "%sさん……。",
-   "en": "",
+   "en": "%s-san...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:5:21",
    "jp": "はい。[n]頑張りましょう。",
-   "en": "",
+   "en": "Yes. Let us do our best.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:6:9",
    "jp": "う～ん。",
-   "en": "",
+   "en": "Hmmm...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:11",
    "jp": "どうしたんですか？",
-   "en": "",
+   "en": "What's the matter?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:6:13",
    "jp": "オレ達は騎士団と敵対してるじゃ[n]ないっすか、でも、インナさんは[n]そんなこと知らないし。",
-   "en": "",
+   "en": "Well, we're up against the Knights now,[n]right? But Inna-san doesn't know that.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:14",
    "jp": "オレを騎士として見てくれて[n]いるっス。",
-   "en": "",
+   "en": "He still sees me as a knight.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:16",
    "jp": "もし、インナさんがオレ達のことを[n]知ったら、やっぱり敵になるのかと[n]思うと……。",
-   "en": "",
+   "en": "And when I think Inna-san might turn into[n]our enemy once he finds out about us...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:17",
    "jp": "複雑な気持ちになるっスよ。",
-   "en": "",
+   "en": "Gives me mixed feelings, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:19",
    "jp": "そうですね。",
-   "en": "",
+   "en": "I can see why.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:6:21",
    "jp": "もしかしたら僕達は、[n]自分達の敵になるかもしれない人を[n]助けているんですよね。",
-   "en": "",
+   "en": "We could be rescuing someone who'll end[n]up as our own enemy.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:6:23",
    "jp": "けど、それは、その時に[n]考えるってことじゃダメですか？",
-   "en": "",
+   "en": "But can't we just think about that[n]when it happens?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:6:24",
    "jp": "もしかしたら、僕達の力になって[n]くれるかもしれませんし。",
-   "en": "",
+   "en": "Who knows, he might even lend us[n]his strength.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:6:26",
    "jp": "そうっスね。[n]ややこしいことは、その時に[n]考えれば十分っスね。",
-   "en": "",
+   "en": "Yeah, you're right. Plenty of time to think[n]about the tricky stuff when it comes up.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:28",
    "jp": "そうと決まれば、さっさとこんな所[n]突破してしまうっスよ。[n]%sさん。",
-   "en": "",
+   "en": "That settles it! Let's bust right through[n]this dump, %s-san!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:6:30",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:7:9",
    "jp": "……不思議な感じっスね。",
-   "en": "",
+   "en": "...Feels kinda strange, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:10",
    "jp": "こうやってると、この前のことが[n]実は夢で、今はインナさんを[n]助ける任務に付いてるみたいっス。",
-   "en": "",
+   "en": "Like all that stuff the other day was a[n]dream, and I'm just on a mission to[n]rescue Inna-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:12",
    "jp": "ダール。[n]ですが……それは……。",
-   "en": "",
+   "en": "Dahl. But... that is...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:7:14",
    "jp": "わかってるっスよ。[n]ただのオレの勘違いっス。",
-   "en": "",
+   "en": "I know, I know. Just my mind playing[n]tricks on me.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:16",
    "jp": "けど……時々思ってしまうんスよ。[n]あの時の出来事は……悪い夢だった[n]んじゃないかって……。",
-   "en": "",
+   "en": "But... sometimes I can't help thinking...[n]maybe what happened back then... was[n]just a bad dream...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:17",
    "jp": "思ってしまうんスよ。",
-   "en": "",
+   "en": "Can't help thinking it, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:19",
    "jp": "そうですね。[n]私も時々思います。[n]夢ならよかったのにと……。",
-   "en": "",
+   "en": "Yes. I think so at times as well. If only it[n]had been a dream...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:7:21",
    "jp": "……ですが、[n]あれは夢ではありません。",
-   "en": "",
+   "en": "...But it was no dream.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:7:22",
    "jp": "ですから、私達は……。",
-   "en": "",
+   "en": "And that is why we...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:7:24",
    "jp": "すまないっス。[n]情けないこと言ってしまって。",
-   "en": "",
+   "en": "Sorry. Shouldn't have gone all[n]pathetic on you.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:26",
    "jp": "もう、大丈夫っス。[n]さぁ、こんな所さっさと脱出して[n]しまうっスよ。",
-   "en": "",
+   "en": "I'm all right now. C'mon, let's get[n]outta this dump!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:8:9",
    "jp": "君は……見ない顔だね。[n]新人かい？",
-   "en": "",
+   "en": "I don't believe... I know your face. A new[n]recruit, perhaps?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:11",
    "jp": "いえ、僕は冒険者です。",
-   "en": "",
+   "en": "No, I'm an adventurer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:8:13",
    "jp": "冒険者か。[n]なるほどなるほど。それはいい。",
-   "en": "",
+   "en": "An adventurer. I see, I see. How splendid.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:14",
    "jp": "私も家を継ぐ必要がなければ[n]冒険者になりたかったよ。",
-   "en": "",
+   "en": "I'd have liked to be an adventurer myself,[n]if I didn't have a house to inherit.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:16",
    "jp": "冒険者にですか？[n]でも、あなたも貴族なんですよね。",
-   "en": "",
+   "en": "You, an adventurer? But you're a noble[n]too, aren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:8:18",
    "jp": "一応ね。[n]だけどね。たまに思ってしまうのさ。",
-   "en": "",
+   "en": "For what it's worth. But, you know, every[n]so often the thought does cross my mind.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:20",
    "jp": "果たすべき義務も、家も放り出して[n]自由を手に入れたいと。",
-   "en": "",
+   "en": "To cast it all aside, my duties and my[n]house alike, and be free.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:22",
    "jp": "全く、ロイの奴が羨ましいよ。",
-   "en": "",
+   "en": "Honestly, I do envy that Roy.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:24",
    "jp": "隊長を知っているんですか？！",
-   "en": "",
+   "en": "You know the Captain!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:8:26",
    "jp": "君もロイを知っているのかい。[n]なるほど、君とは楽しい話が[n]できそうだ。",
-   "en": "",
+   "en": "Oh, you know Roy too? Well, well, I can see[n]you and I will have a lot to talk about.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:28",
    "jp": "ここを無事に脱出したら、[n]一杯どうだい。ご馳走するよ。[n]私のお気に入りの店があるんだ。",
-   "en": "",
+   "en": "Once we're safely out of here, how about[n]a drink? My treat. There's a tavern I'm[n]rather fond of.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:8:30",
    "jp": "はい。是非。[n]でも、まずはここを脱出しないと[n]いけませんね。",
-   "en": "",
+   "en": "Yes, I'd love to. But first we have to[n]get out of here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn166:8:32",
    "jp": "そうだね。[n]それでは、少し運動をすることに[n]しようか。",
-   "en": "",
+   "en": "Quite so. Well then, shall we take a[n]little exercise?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:9",
    "jp": "久しぶりだね。ロゼッタ。[n]まさか、君が助けに来てくれる[n]とは思わなかったよ。",
-   "en": "",
+   "en": "It's been a while, Rosetta. I[n]never dreamed that you would[n]come to my rescue.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:11",
    "jp": "お久しぶりです。[n]インナ様。",
-   "en": "",
+   "en": "It has been a long time, Inna-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:9:13",
    "jp": "少し見ない内に、[n]ずいぶんと綺麗になったね。",
-   "en": "",
+   "en": "I take my eyes off you for a moment, and[n]you've grown quite beautiful.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:15",
    "jp": "さては、気になる人でも[n]できたのかい？",
-   "en": "",
+   "en": "Could it be that there's someone[n]on your mind?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:17",
    "jp": "なっ、いきなり。[n]何をいうんですか。",
-   "en": "",
+   "en": "Wha... What are you saying, all[n]of a sudden?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:9:19",
    "jp": "ははっ、その反応を見るところ[n]当たりのようだね。",
-   "en": "",
+   "en": "Haha, judging by that reaction,[n]I've hit the mark.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:21",
    "jp": "さて、となると、[n]その気になる人というのは……。",
-   "en": "",
+   "en": "Now then, that being so, this someone on[n]your mind would be...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:23",
    "jp": "か、からかわないで下さい。[n]今は、この場からの脱出が先決です。",
-   "en": "",
+   "en": "P-Please do not tease me. Escaping from[n]this place comes first.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:9:25",
    "jp": "そうだったね。",
-   "en": "",
+   "en": "Ah, so it does.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:27",
    "jp": "では、ロゼッタの気になる人の[n]詮索は後のお楽しみということに[n]しておこうか。",
-   "en": "",
+   "en": "Then I'll save my inquiry into the someone[n]on Rosetta's mind as a treat for later.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:9:29",
    "jp": "インナ様！！",
-   "en": "",
+   "en": "Inna-sama!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn166:10:9",
    "jp": "お久しぶりっスよ。[n]インナさん。",
-   "en": "",
+   "en": "Long time no see, Inna-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:11",
    "jp": "あぁ、久しぶりだ。ダール。[n]それで、どうだい。",
-   "en": "",
+   "en": "Ah, it has been a while, Dahl. So, how is it[n]coming along?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:12",
    "jp": "私が教えた奥義は[n]使えるようになったのかい？",
-   "en": "",
+   "en": "Have you mastered the secret technique[n]I taught you?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:14",
    "jp": "すみません……。[n]それがまだ、使えるようになって[n]いないっス。",
-   "en": "",
+   "en": "Sorry... I still can't pull it off, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:16",
    "jp": "それは残念だ。[n]それで、私が教えた修行法は？",
-   "en": "",
+   "en": "That's a pity. And the training method[n]I taught you?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:18",
    "jp": "はい。ちゃんとやっているっス。[n]崖の上から岩が転がる仕掛けを[n]作って、落ちてくる岩を打ち砕く。",
-   "en": "",
+   "en": "Yessir! Been doing it right! Rigged up[n]rocks to roll off a cliff, and I smash 'em as[n]they come down.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:20",
    "jp": "ちゃんとやってるんすけど……[n]なかなか……。",
-   "en": "",
+   "en": "Been doing it just like you said, but...[n]it's not really...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:22",
    "jp": "そうか……[n]実はダールに悲しい知らせがある。",
-   "en": "",
+   "en": "I see... Dahl, I'm afraid I have some sad[n]news for you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:24",
    "jp": "実は冗談なんだよ。[n]奥義、きりもみメガトンエッジは[n]存在しないんだ。",
-   "en": "",
+   "en": "It was actually a joke. The secret[n]technique, the Corkscrew Megaton Edge,[n]doesn't exist.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:26",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:28",
    "jp": "いや、つい勢いで修行法まで[n]教えちゃったけど。[n]まさか本気にするとはね。",
-   "en": "",
+   "en": "Well, I got carried away and even taught[n]you a training method. I never thought[n]you'd take it seriously.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn166:10:30",
    "jp": "そんな。酷いっスよ！！[n]インナさん。オレ死にかけたんスよ！",
-   "en": "",
+   "en": "No way! That's just cruel, Inna-san!! I[n]almost died, y'know!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:32",
    "jp": "いいじゃないか。[n]今は無事なんだろう。[n]さて、早くここから脱出しようか。",
-   "en": "",
+   "en": "Now, now, what of it? You're in one[n]piece, aren't you? Come, let's hurry and[n]get out of here.",
    "box": "msg",
    "speaker": "インナ"
   }

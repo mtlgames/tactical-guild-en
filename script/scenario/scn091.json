@@ -3,126 +3,126 @@
   {
    "id": "scn091:0:9",
    "jp": "大変、大変。",
-   "en": "",
+   "en": "Big news, big news!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:11",
    "jp": "アシュナさん？[n]どうしたんですか？",
-   "en": "",
+   "en": "Ashna-san? What's the matter?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:13",
    "jp": "%s君！！[n]いいから！　これを見て！！",
-   "en": "",
+   "en": "%s-kun!! Never mind that![n]Look at this!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:16",
    "jp": "これは………手配書？",
-   "en": "",
+   "en": "Is this... a wanted poster?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:18",
    "jp": "でも、この顔って…[n]リア達だよね？",
-   "en": "",
+   "en": "But these faces... That's Lia and the[n]others, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn091:0:20",
    "jp": "実はね。今日、ギルドに行ったらさ。[n]これが貼ってあったのよ。",
-   "en": "",
+   "en": "See, I went to the guild today, and this[n]was up on the wall.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:22",
    "jp": "チェルシー村襲撃事件の一味だって、[n]さらに、手配の依頼主の欄。",
-   "en": "",
+   "en": "It says they're in the gang that[n]attacked Chelsea Village. And look at[n]who's behind the poster.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:24",
    "jp": "依頼主は……騎士団。",
-   "en": "",
+   "en": "The client is... the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:26",
    "jp": "しかもご丁寧に、討伐隊募集の依頼を[n]ギルドにだしてるのよ。",
-   "en": "",
+   "en": "And they've gone to the trouble of[n]posting a job at the guild, too. They're[n]recruiting a strike force.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:28",
    "jp": "でも、アシュナ。[n]この村ってロゼッタが言ってた[n]村だよね？",
-   "en": "",
+   "en": "But, Ashna, isn't that the village Rosetta[n]was talking about?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn091:0:30",
    "jp": "だったら、リア達のはずないよ。[n]だって、あの時はまだボク達と[n]一緒にいたよ。",
-   "en": "",
+   "en": "Then it can't be Lia and them. 'Cause they[n]were still with us back then.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn091:0:32",
    "jp": "そうなんだよね～[n]お姉さん。この手配書には、[n]何か裏があるような気がするね。",
-   "en": "",
+   "en": "Riiight? Big sis has a feeling there's[n]something fishy behind this poster.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn091:0:35",
    "jp": "うん……[n]…でもこれはチャンスかも知れない。",
-   "en": "",
+   "en": "Yeah... But this might be our chance.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:37",
    "jp": "今まで僕達なりに、リア達のことを[n]探してきたけど、手がかリすら[n]得られなかった…。",
-   "en": "",
+   "en": "We've been looking for Lia and the[n]others in our own way, but we haven't[n]found a single clue...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:39",
    "jp": "けど、これについていけば…[n]…リア達に会えるかもしれない。",
-   "en": "",
+   "en": "But if we go along with this... we might be[n]able to meet Lia and the others.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:41",
    "jp": "すごいすごい！！[n]これで、リア達に会えるんだよね！",
-   "en": "",
+   "en": "Yay, yay!! Now we can see Lia[n]and everybody!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn091:0:43",
    "jp": "たぶんね。　",
-   "en": "",
+   "en": "Probably.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn091:0:45",
    "jp": "でも……何があるかわからない。[n]しっかり準備していこう。",
-   "en": "",
+   "en": "But... we don't know what might happen.[n]Let's get properly ready before we go.",
    "box": "msg",
    "speaker": "(hero)"
   }

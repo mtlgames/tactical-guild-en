@@ -3,266 +3,266 @@
   {
    "id": "scn050:1:9",
    "jp": "じゃあな。お嬢に、坊主。[n]一足先に失礼するぜ。",
-   "en": "",
+   "en": "So long, missy, kid. We'll be headin' out[n]ahead of you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:1:11",
    "jp": "だから、逃がさないって言ってる[n]でしょ。",
-   "en": "",
+   "en": "I told you, you're not getting away.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:1:12",
    "jp": "喰らいなさい！！",
-   "en": "",
+   "en": "Take this!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn050:1:21",
    "jp": "うぉっ、あっぶねぇなおい。",
-   "en": "",
+   "en": "Whoa! Hey, watch it!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:1:23",
    "jp": "なぁ、お嬢よ。[n]いい加減諦めてくれねぇか？",
-   "en": "",
+   "en": "C'mon, missy. How about you give[n]it up already?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:1:25",
    "jp": "まだまだ。[n]絶対に逃がさないんだから！",
-   "en": "",
+   "en": "Not a chance. I'm never letting[n]you get away!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:1:27",
    "jp": "ですが、あまりここで時間を[n]使うわけにもいきませんので。[n]お邪魔させてもらいますよ。",
-   "en": "",
+   "en": "I'm afraid we can't spend much more[n]time here, however. Please pardon[n]the intrusion.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn050:2:9",
    "jp": "さぁ、さっさとそのアートを[n]渡しなさい！！",
-   "en": "",
+   "en": "Now hurry up and hand over that Art!!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:2:11",
    "jp": "やべぇなこれは。[n]適当にあしらうつもりが、けっこう[n]強くなってるじゃねぇか。",
-   "en": "",
+   "en": "Aw, hell. I was gonna brush you off[n]nice and easy, but you've gotten[n]pretty strong.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:2:13",
    "jp": "隊長。[n]もう降参してください。",
-   "en": "",
+   "en": "Captain, please, just surrender.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn050:2:15",
    "jp": "あら、そういう言葉を言うのは[n]少し早いのではないかしら。",
-   "en": "",
+   "en": "Oh, isn't it a little early to be[n]saying that?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn050:3:2",
    "jp": "『フレイムブラスト』",
-   "en": "",
+   "en": "'Flame Blast.'",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn050:3:7",
    "jp": "きゃあぁぁ",
-   "en": "",
+   "en": "Kyaaaah!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:12",
    "jp": "リア！！",
-   "en": "",
+   "en": "Lia!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn050:3:15",
    "jp": "動かない方がいいですよ。[n]身体に風穴を空けたくないですよね。[n]アシュナもね。",
-   "en": "",
+   "en": "You had better not move, unless you[n]would like a hole through you. That goes[n]for you too, Ashna.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn050:3:17",
    "jp": "ちっ、",
-   "en": "",
+   "en": "Tch.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn050:3:23",
    "jp": "久しぶりですね。[n]元気にしてましたか。",
-   "en": "",
+   "en": "It has been a long time. Have[n]you been well?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn050:3:25",
    "jp": "少し見ないうちに、おてんばに[n]なったのじゃないかしら。リア。",
-   "en": "",
+   "en": "You've become quite the tomboy since I[n]last saw you, haven't you, Lia?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn050:3:27",
    "jp": "なっ、ノーラ！！[n]お前なんで、出てきてんだよ！",
-   "en": "",
+   "en": "Wha— Nora!! What the hell are you[n]doin' out here!?",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:3:29",
    "jp": "別にいいじゃないですか。[n]ロイさん。",
-   "en": "",
+   "en": "Oh, where is the harm in it, Roy-san?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:30",
    "jp": "それよりも、頼んでいたものは？",
-   "en": "",
+   "en": "More importantly, do you have[n]what I asked for?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:32",
    "jp": "ん、あぁ、それはまぁ、[n]ちゃんと取ってきたぜ。ほらよ。",
-   "en": "",
+   "en": "Hm? Oh, yeah. We got it, all right. Here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:3:34",
    "jp": "ありがとうございます。[n]あなた達に任せて正解でしたね。",
-   "en": "",
+   "en": "Thank you very much. I was right to leave[n]it to you two.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:36",
    "jp": "なんで…あなたが。",
-   "en": "",
+   "en": "Why... are you...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:38",
    "jp": "あらあら、寂しいわね。[n]たった4年会っていないだけで、[n]もう忘れられちゃったのかしら？",
-   "en": "",
+   "en": "Oh my, how sad. We've only been[n]apart for four years. Have you[n]forgotten me already?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:40",
    "jp": "忘れるわけ……",
-   "en": "",
+   "en": "How could I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:43",
    "jp": "忘れるわけないでしょう！！！[n]ノーラ！！",
-   "en": "",
+   "en": "How could I ever forget you!!! Nora!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:45",
    "jp": "あなたこそ…いきなりいなくなって…[n]わたしが…………",
-   "en": "",
+   "en": "You're the one who... just[n]disappeared... and I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:47",
    "jp": "わたしがどれだけ[n]探したと思ってるのよ！！",
-   "en": "",
+   "en": "Do you have any idea how hard I[n]looked for you!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:49",
    "jp": "そのことですか。[n]そうですね。説明すると[n]長くなってしまいますし……。",
-   "en": "",
+   "en": "Ah, that. Let me see. I'm afraid it would[n]take a while to explain...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:51",
    "jp": "リア…私と来ますか？[n]1人で私達の所に来るなら……。",
-   "en": "",
+   "en": "Lia... will you come with me? If you come to[n]us alone, then...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:54",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:57",
    "jp": "あっ、でもまだダメですね。[n]まだ、準備が足りませんから。",
-   "en": "",
+   "en": "Oh, but it won't do just yet. We[n]aren't quite ready.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:58",
    "jp": "それでは、準備が終わったら、[n]また迎えに来ますね。",
-   "en": "",
+   "en": "I will come back for you, then, once the[n]preparations are done.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:59",
    "jp": "さ、行きましょう。[n]ロイさん。フィンチさん。",
-   "en": "",
+   "en": "Now, shall we be going,[n]Roy-san, Finch-san?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn050:3:61",
    "jp": "ん、あっ、ああ。[n]それじゃお嬢に坊主。[n]またな。",
-   "en": "",
+   "en": "Huh? Oh, right. Well, missy, kid...[n]see you around.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn050:3:71",
    "jp": "待ちなさい！！",
-   "en": "",
+   "en": "Stop right there!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn050:3:77",
    "jp": "あっ、リア！[n]待って！！",
-   "en": "",
+   "en": "Ah, Lia! Wait!!",
    "box": "shout",
    "speaker": "(hero)"
   }

@@ -20,87 +20,87 @@ guessed), map units (two cells each), the 19 Success logo frames (as raw tiles).
 Seen in play so far: title menu, difficulty, L スキップ, name entry with its four button plates, はい/いいえ. The other
 rows have not been matched to screens; phase 2's tours do that.
 
-Sizes are the whole cell in pixels. "dim, lit" = two cells per label, both to redraw. English is a draft: the
-glossary decides in phase 6. No plate may be shortened to an abbreviation (D4); where the full word is too wide, widen
-the cell (the NCER can be edited) or use a narrower letter style.
+Sizes are the whole cell in pixels. "dim, lit" = two cells per label, one set of tiles. The English is drawn at build time by
+`tools/gfx.py` from `gfx/labels.tsv` (`gfx.py check` compares it with this table, `gfx.py preview` shows old beside new).
+Letters: `tbl/font_plate.txt` (plates, keys, turn), Lilita One (title buttons, quest banners), New Rocker (logo). Full words only (D4): the shop plates say Weapons and Skills because "Weapon Shop" is wider than the plate; the shops keep that name in text.
 
-| File | Cells | Size | Japanese | Draft English | Status |
+| File | Cells | Size | Japanese | English | Status |
 |---|---|---|---|---|---|
-| gra/bg/TitleLogo.NCGR | screen | 256x256 | タクティカルギルド (over a small TACTICAL GUILD) | Tactical Guild | todo |
-| gra/common.NCER | 1,2 | 48x24 | A 決定 | A OK | todo |
-| gra/common.NCER | 3,4 | 48x24 | X メニュー | X Menu | todo |
-| gra/common.NCER | 5,6 | 48x24 | B 戻る | B Back | todo |
-| gra/common.NCER | 7,8 | 48x24 | Y 切替 | Y Switch | todo |
-| gra/common.NCER | 9,10 | 48x24 | X 切替 | X Switch | todo |
-| gra/common.NCER | 11,12 | 48x24 | L スキップ | L Skip | todo |
-| gra/common.NCER | 13,14 | 48x24 | A 入力 | A Enter | todo |
-| gra/common.NCER | 15,16 | 48x24 | B 消去 | B Delete | todo |
-| gra/common.NCER | 17,18 | 48x24 | Y 所属 | Y Team | todo |
-| gra/common.NCER | 19,20 | 48x24 | Y カナ | Y abc (shown on the capitals page) | todo |
-| gra/common.NCER | 21,22 | 48x24 | Y ひら | Y ABC (shown on the small letters page) | todo |
-| gra/common.NCER | 23,24 | 64x24 | はい | Yes | todo |
-| gra/common.NCER | 25,26 | 64x24 | いいえ | No | todo |
-| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Case (swaps the case of the last letter), Clear | todo |
-| gra/common.NCER | 184,185,186 | 112x16 | 出撃決定 (184, 185 dim, 186 lit with crossed swords) | Deploy | todo |
-| gra/SubCommon_Title.NCER | 1,2 | 160x32 | スタート | Start | todo |
-| gra/SubCommon_Title.NCER | 3,4 | 160x32 | ロード | Load | todo |
-| gra/SubCommon_Title.NCER | 5,6 | 160x32 | コンティニュー | Continue | todo |
-| gra/SubCommon_Title.NCER | 7,8 | 160x32 | VSモード | VS Mode | todo |
-| gra/SubCommon_Title.NCER | 9,10 | 160x32 | イージー | Easy | todo |
-| gra/SubCommon_Title.NCER | 11,12 | 160x32 | ノーマル | Normal | todo |
-| gra/SubCommon_Title.NCER | 13,14 | 160x32 | ハード | Hard | todo |
-| gra/SubCommon_Title.NCER | 15,16,17 | 192x32, 160x32 | ワイヤレス対戦 | Wireless Battle | todo |
-| gra/SubCommon_Title.NCER | 18,19 | 192x32 | ダウンロードプレイ | Download Play | todo |
-| gra/SubCommon_Title.NCER | 20,21 | 160x32 | フラッグ対戦 | Flag Battle | todo |
-| gra/SubCommon_Title.NCER | 22,23 | 160x32 | 通常対戦 | Normal Battle | todo |
-| gra/SubCommon_Title.NCER | 24,25 | 160x32 | 協力クエスト | Co-op Quest | todo |
-| gra/SubCommon_Battle.NCER | 21,22 | 40x24 | 移動 | Move | todo |
-| gra/SubCommon_Battle.NCER | 23,24 | 40x24 | 攻撃 | Attack | todo |
-| gra/SubCommon_Battle.NCER | 25,26 | 40x24 | 特殊 | Special | todo |
-| gra/SubCommon_Battle.NCER | 27,28 | 40x24 | 道具 | Items | todo |
-| gra/SubCommon_Battle.NCER | 29,30 | 40x24 | 待機 | Wait | todo |
-| gra/SubCommon_Battle.NCER | 31,32 | 40x24 | 能力 | Status | todo |
-| gra/SubCommon_Battle.NCER | 33,34 | 40x24 | 反撃 | Counter | todo |
-| gra/SubCommon_Battle.NCER | 35,36 | 40x24 | 防御 | Defend | todo |
-| gra/SubCommon_Battle.NCER | 37,38 | 40x24 | 回避 | Evade | todo |
-| gra/SubCommon_Battle.NCER | 39,40 | 40x24 | 終了 | End | todo |
-| gra/SubCommon_Battle.NCER | 41,42 | 40x24 | 一覧 | List | todo |
-| gra/SubCommon_Battle.NCER | 43,44 | 40x24 | 設定 | Settings | todo |
-| gra/SubCommon_Battle.NCER | 45,46 | 40x24 | 中断 | Suspend | todo |
-| gra/SubCommon_Battle.NCER | 47,48 | 40x24 | 出撃 | Deploy | todo |
-| gra/SubCommon_Battle.NCER | 49,50 | 40x24 | 装備 | Equip | todo |
-| gra/SubCommon_Battle.NCER | 51,52 | 40x24 | セーブ | Save | todo |
-| gra/SubCommon_Battle.NCER | 53,54 | 40x24 | ロード | Load | todo |
-| gra/SubCommon_World.NCER | 1,2 | 48x24 | セーブ | Save | todo |
-| gra/SubCommon_World.NCER | 3,4 | 48x24 | ロード | Load | todo |
-| gra/SubCommon_World.NCER | 5,6 | 48x24 | 設定 | Settings | todo |
-| gra/SubCommon_World.NCER | 7,8 | 48x24 | タイトル | Title | todo |
-| gra/SubCommon_World.NCER | 9,10 | 48x24 | 拠点 | Base | todo |
-| gra/SubCommon_World.NCER | 11,12 | 48x24 | ギルド | Guild | todo |
-| gra/SubCommon_World.NCER | 13,14 | 48x24 | 武器屋 | Weapon Shop | todo |
-| gra/SubCommon_World.NCER | 15,16 | 48x24 | スキル屋 | Skill Shop | todo |
-| gra/SubCommon_Shop.NCER | 1,2 | 48x24 | 拠点 | Base | todo |
-| gra/SubCommon_Shop.NCER | 3,4 | 48x24 | ギルド | Guild | todo |
-| gra/SubCommon_Shop.NCER | 5,6 | 48x24 | 武器屋 | Weapon Shop | todo |
-| gra/SubCommon_Shop.NCER | 7,8 | 48x24 | スキル屋 | Skill Shop | todo |
-| gra/SubCommon_Shop.NCER | 9,10 | 56x24 | 武器購入 | Buy Weapons | todo |
-| gra/SubCommon_Shop.NCER | 11,12 | 56x24 | 防具購入 | Buy Armor | todo |
-| gra/SubCommon_Shop.NCER | 13,14 | 56x24 | 道具購入 | Buy Items | todo |
-| gra/SubCommon_Shop.NCER | 15,16 | 56x24 | 売却 | Sell | todo |
-| gra/SubCommon_Shop.NCER | 17,18 | 56x24 | 魔法購入 | Buy Magic | todo |
-| gra/SubCommon_Shop.NCER | 19,20 | 56x24 | 技購入 | Buy Skills | todo |
-| gra/SubCommon_Shop.NCER | 21,22 | 56x24 | 依頼 | Quests | todo |
-| gra/SubCommon_Shop.NCER | 23,24 | 56x24 | 雇用 | Hire | todo |
-| gra/SubCommon_Shop.NCER | 25,26 | 56x24 | 情報 | Info | todo |
-| gra/SubCommon_Shop.NCER | 27,28 | 56x24 | 道具 | Items | todo |
-| gra/SubCommon_Shop.NCER | 29,30 | 48x24 | 装備 | Equip | todo |
-| gra/SubCommon_Shop.NCER | 31,32 | 48x24 | 転職 | Change Job | todo |
-| gra/SubCommon_Shop.NCER | 33,34 | 48x24 | 解雇 | Dismiss | todo |
-| gra/BattleSprite.NCER | 59 | 256x64 | クエストスタート | Quest Start | todo |
-| gra/BattleSprite.NCER | 60 | 256x64 | クエストクリア | Quest Clear | todo |
-| gra/BattleSprite.NCER | 61 | 256x64 | クエスト失敗 | Quest Failed | todo |
-| gra/BattleSprite.NCER | 62,63,64 | 144x24 | 相手の行動中 with 3, 2, 1 dots | Opponent's turn with 3, 2, 1 dots | todo |
-| ARM9 0x020BB018 | 1,2 | 48x24 | B 戻る | B Back | todo |
+| gra/bg/TitleLogo.NCGR | screen | 256x256 | タクティカルギルド (over a small TACTICAL GUILD) | Tactical Guild | done |
+| gra/common.NCER | 1,2 | 48x24 | A 決定 | A OK | done |
+| gra/common.NCER | 3,4 | 48x24 | X メニュー | X Menu | done |
+| gra/common.NCER | 5,6 | 48x24 | B 戻る | B Back | done |
+| gra/common.NCER | 7,8 | 48x24 | Y 切替 | Y Switch | done |
+| gra/common.NCER | 9,10 | 48x24 | X 切替 | X Switch | done |
+| gra/common.NCER | 11,12 | 48x24 | L スキップ | L Skip | done |
+| gra/common.NCER | 13,14 | 48x24 | A 入力 | A Enter | done |
+| gra/common.NCER | 15,16 | 48x24 | B 消去 | B Delete | done |
+| gra/common.NCER | 17,18 | 48x24 | Y 所属 | Y Team | done |
+| gra/common.NCER | 19,20 | 48x24 | Y カナ | Y abc (shown on the capitals page) | done |
+| gra/common.NCER | 21,22 | 48x24 | Y ひら | Y ABC (shown on the small letters page) | done |
+| gra/common.NCER | 23,24 | 64x24 | はい | Yes | done |
+| gra/common.NCER | 25,26 | 64x24 | いいえ | No | done |
+| gra/common.NCER | 167 | keyboard window | 小文字, クリア (Space and Default are already English) | Case (swaps the case of the last letter), Clear | done |
+| gra/common.NCER | 184,185,186 | 112x16 | 出撃決定 (184, 185 dim, 186 lit with crossed swords) | Deploy | done |
+| gra/SubCommon_Title.NCER | 1,2 | 160x32 | スタート | Start | done |
+| gra/SubCommon_Title.NCER | 3,4 | 160x32 | ロード | Load | done |
+| gra/SubCommon_Title.NCER | 5,6 | 160x32 | コンティニュー | Continue | done |
+| gra/SubCommon_Title.NCER | 7,8 | 160x32 | VSモード | VS Mode | done |
+| gra/SubCommon_Title.NCER | 9,10 | 160x32 | イージー | Easy | done |
+| gra/SubCommon_Title.NCER | 11,12 | 160x32 | ノーマル | Normal | done |
+| gra/SubCommon_Title.NCER | 13,14 | 160x32 | ハード | Hard | done |
+| gra/SubCommon_Title.NCER | 15,16,17 | 192x32, 160x32 | ワイヤレス対戦 | Wireless Battle | done |
+| gra/SubCommon_Title.NCER | 18,19 | 192x32 | ダウンロードプレイ | Download Play | done |
+| gra/SubCommon_Title.NCER | 20,21 | 160x32 | フラッグ対戦 | Flag Battle | done |
+| gra/SubCommon_Title.NCER | 22,23 | 160x32 | 通常対戦 | Normal Battle | done |
+| gra/SubCommon_Title.NCER | 24,25 | 160x32 | 協力クエスト | Co-op Quest | done |
+| gra/SubCommon_Battle.NCER | 21,22 | 40x24 | 移動 | Move | done |
+| gra/SubCommon_Battle.NCER | 23,24 | 40x24 | 攻撃 | Attack | done |
+| gra/SubCommon_Battle.NCER | 25,26 | 40x24 | 特殊 | Special | done |
+| gra/SubCommon_Battle.NCER | 27,28 | 40x24 | 道具 | Items | done |
+| gra/SubCommon_Battle.NCER | 29,30 | 40x24 | 待機 | Wait | done |
+| gra/SubCommon_Battle.NCER | 31,32 | 40x24 | 能力 | Status | done |
+| gra/SubCommon_Battle.NCER | 33,34 | 40x24 | 反撃 | Counter | done |
+| gra/SubCommon_Battle.NCER | 35,36 | 40x24 | 防御 | Guard | done |
+| gra/SubCommon_Battle.NCER | 37,38 | 40x24 | 回避 | Evade | done |
+| gra/SubCommon_Battle.NCER | 39,40 | 40x24 | 終了 | End | done |
+| gra/SubCommon_Battle.NCER | 41,42 | 40x24 | 一覧 | List | done |
+| gra/SubCommon_Battle.NCER | 43,44 | 40x24 | 設定 | Settings | done |
+| gra/SubCommon_Battle.NCER | 45,46 | 40x24 | 中断 | Suspend | done |
+| gra/SubCommon_Battle.NCER | 47,48 | 40x24 | 出撃 | Deploy | done |
+| gra/SubCommon_Battle.NCER | 49,50 | 40x24 | 装備 | Equip | done |
+| gra/SubCommon_Battle.NCER | 51,52 | 40x24 | セーブ | Save | done |
+| gra/SubCommon_Battle.NCER | 53,54 | 40x24 | ロード | Load | done |
+| gra/SubCommon_World.NCER | 1,2 | 48x24 | セーブ | Save | done |
+| gra/SubCommon_World.NCER | 3,4 | 48x24 | ロード | Load | done |
+| gra/SubCommon_World.NCER | 5,6 | 48x24 | 設定 | Settings | done |
+| gra/SubCommon_World.NCER | 7,8 | 48x24 | タイトル | Title | done |
+| gra/SubCommon_World.NCER | 9,10 | 48x24 | 拠点 | Base | done |
+| gra/SubCommon_World.NCER | 11,12 | 48x24 | ギルド | Guild | done |
+| gra/SubCommon_World.NCER | 13,14 | 48x24 | 武器屋 | Weapons | done |
+| gra/SubCommon_World.NCER | 15,16 | 48x24 | スキル屋 | Skills | done |
+| gra/SubCommon_Shop.NCER | 1,2 | 48x24 | 拠点 | Base | done |
+| gra/SubCommon_Shop.NCER | 3,4 | 48x24 | ギルド | Guild | done |
+| gra/SubCommon_Shop.NCER | 5,6 | 48x24 | 武器屋 | Weapons | done |
+| gra/SubCommon_Shop.NCER | 7,8 | 48x24 | スキル屋 | Skills | done |
+| gra/SubCommon_Shop.NCER | 9,10 | 56x24 | 武器購入 | Buy Weapons | done |
+| gra/SubCommon_Shop.NCER | 11,12 | 56x24 | 防具購入 | Buy Armor | done |
+| gra/SubCommon_Shop.NCER | 13,14 | 56x24 | 道具購入 | Buy Items | done |
+| gra/SubCommon_Shop.NCER | 15,16 | 56x24 | 売却 | Sell | done |
+| gra/SubCommon_Shop.NCER | 17,18 | 56x24 | 魔法購入 | Buy Magic | done |
+| gra/SubCommon_Shop.NCER | 19,20 | 56x24 | 技購入 | Buy Skills | done |
+| gra/SubCommon_Shop.NCER | 21,22 | 56x24 | 依頼 | Quests | done |
+| gra/SubCommon_Shop.NCER | 23,24 | 56x24 | 雇用 | Hire | done |
+| gra/SubCommon_Shop.NCER | 25,26 | 56x24 | 情報 | Info | done |
+| gra/SubCommon_Shop.NCER | 27,28 | 56x24 | 道具 | Items | done |
+| gra/SubCommon_Shop.NCER | 29,30 | 48x24 | 装備 | Equip | done |
+| gra/SubCommon_Shop.NCER | 31,32 | 48x24 | 転職 | New Job | done |
+| gra/SubCommon_Shop.NCER | 33,34 | 48x24 | 解雇 | Dismiss | done |
+| gra/BattleSprite.NCER | 59 | 256x64 | クエストスタート | Quest Start | done |
+| gra/BattleSprite.NCER | 60 | 256x64 | クエストクリア | Quest Clear | done |
+| gra/BattleSprite.NCER | 61 | 256x64 | クエスト失敗 | Quest Failed | done |
+| gra/BattleSprite.NCER | 62,63,64 | 144x24 | 相手の行動中 with 3, 2, 1 dots | Opponent's turn... (3, 2, 1 dots) | done |
+| ARM9 0x020BB018 | 1,2 | 48x24 | B 戻る | B Back | done |
 
 The ARM9 set (NCER 0x020BB018, NANR 0x020BADEC, NCGR 0x020BB410, NCLR 0x020BC940) has its own copy of the B 戻る
 plate, so a redraw in `common` alone misses it. Its other cells are signal bars and windows with a walking sprite;

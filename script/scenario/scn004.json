@@ -115,132 +115,132 @@
   {
    "id": "scn004:2:20",
    "jp": "僕ですか？",
-   "en": "",
+   "en": "Do you mean me?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:2:22",
    "jp": "そうだよ。[n]あんた……名前は？",
-   "en": "",
+   "en": "That's right, dearie. And what might[n]your name be?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:2:24",
    "jp": "僕の名前は……。",
-   "en": "",
+   "en": "My name is...",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn004:3:1",
    "jp": "そうかい。[n]%sって言うのかい。[n]いい名前だね。",
-   "en": "",
+   "en": "I see. So you're called %s, are[n]you? That's a fine name.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:3:2",
    "jp": "特別に、無料で占ってあげるよ。[n]座りな。",
-   "en": "",
+   "en": "I'll make an exception and tell your[n]fortune for free, dearie. Have a seat.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:3:5",
    "jp": "ただし、注意することだよ。[n]占いをすれば、今までの経験が[n]0になってしまうからねぇ。",
-   "en": "",
+   "en": "Mind you, be careful. If I read your[n]fortune, all your experience so far[n]goes back to 0.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:3:7",
    "jp": "え～と……。",
-   "en": "",
+   "en": "Um...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:3:8:0",
    "jp": "お願いします。",
-   "en": "",
+   "en": "Yes, please.",
    "box": "choice"
   },
   {
    "id": "scn004:3:8:1",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry, no.",
    "box": "choice"
   },
   {
    "id": "scn004:3:10",
    "jp": "お願いします。",
-   "en": "",
+   "en": "Yes, please.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:3:12",
    "jp": "それじゃあ、いくつか[n]質問をするよ。[n]深く考えずに答えておくれ。",
-   "en": "",
+   "en": "Well then, I'll ask you a few questions.[n]Don't think too hard, dearie, just answer.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:11",
    "jp": "あんたはこの国で[n]いったい何をするんだい？",
-   "en": "",
+   "en": "What in the world do you mean to do in[n]this country?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:12:0",
    "jp": "異性との恋",
-   "en": "",
+   "en": "Find romance",
    "box": "choice"
   },
   {
    "id": "scn004:4:12:1",
    "jp": "心躍る冒険",
-   "en": "",
+   "en": "Have a thrilling adventure",
    "box": "choice"
   },
   {
    "id": "scn004:4:12:2",
    "jp": "わからない",
-   "en": "",
+   "en": "I don't know",
    "box": "choice"
   },
   {
    "id": "scn004:4:47",
    "jp": "あんたは、この国に来るまで色々と[n]準備をしてきたと思うけど、[n]何に重点を置いて準備をしたんだい？",
-   "en": "",
+   "en": "You must have prepared all sorts of[n]things before coming to this country.[n]What did you put first?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:48:0",
    "jp": "武器や防具",
-   "en": "",
+   "en": "Weapons and armor",
    "box": "choice"
   },
   {
    "id": "scn004:4:48:1",
    "jp": "資金",
-   "en": "",
+   "en": "Money",
    "box": "choice"
   },
   {
    "id": "scn004:4:48:2",
    "jp": "情報",
-   "en": "",
+   "en": "Information",
    "box": "choice"
   },
   {
    "id": "scn004:4:71",
    "jp": "あんたの戦い方について少し[n]質問するよ。[n]あんたの得意な距離は？",
-   "en": "",
+   "en": "Now a little about the way you fight,[n]dearie. What's your best distance?",
    "box": "msg",
    "speaker": "占い師"
   },
@@ -254,181 +254,181 @@
   {
    "id": "scn004:4:73:0",
    "jp": "近距離",
-   "en": "",
+   "en": "Close",
    "box": "choice"
   },
   {
    "id": "scn004:4:73:1",
    "jp": "中距離",
-   "en": "",
+   "en": "Middle",
    "box": "choice"
   },
   {
    "id": "scn004:4:73:2",
    "jp": "遠距離",
-   "en": "",
+   "en": "Long",
    "box": "choice"
   },
   {
    "id": "scn004:4:75",
    "jp": "近距離かい。[n]それで、あんたは剣と拳、[n]どっちを使うんだい？",
-   "en": "",
+   "en": "Close, is it? And which do you use, dearie,[n]a sword or your fists?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:76:0",
    "jp": "剣",
-   "en": "",
+   "en": "A sword",
    "box": "choice"
   },
   {
    "id": "scn004:4:76:1",
    "jp": "拳",
-   "en": "",
+   "en": "My fists",
    "box": "choice"
   },
   {
    "id": "scn004:4:115",
    "jp": "遠距離かい。[n]それで、あんたは弓と魔法、[n]どっちを使うんだい？",
-   "en": "",
+   "en": "Long, is it? And which do you use, dearie,[n]a bow or magic?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:116:0",
    "jp": "弓",
-   "en": "",
+   "en": "A bow",
    "box": "choice"
   },
   {
    "id": "scn004:4:116:1",
    "jp": "魔法",
-   "en": "",
+   "en": "Magic",
    "box": "choice"
   },
   {
    "id": "scn004:4:138",
    "jp": "あんたが戦いで勝つために[n]仲間とするならいったい[n]どんな人を仲間にする？",
-   "en": "",
+   "en": "If you wanted a companion to help you win[n]your battles, what sort of person would[n]you choose?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:139:0",
    "jp": "一騎当千の力を持つ戦士。",
-   "en": "",
+   "en": "A warrior who is a match for a thousand.",
    "box": "choice"
   },
   {
    "id": "scn004:4:139:1",
    "jp": "豊富な知識を持つ賢者。",
-   "en": "",
+   "en": "A sage with a wealth of knowledge.",
    "box": "choice"
   },
   {
    "id": "scn004:4:139:2",
    "jp": "巧みな罠で敵を翻弄する盗賊。",
-   "en": "",
+   "en": "A thief whose clever traps toy with foes.",
    "box": "choice"
   },
   {
    "id": "scn004:4:174",
    "jp": "あんたは勇気って奴が[n]1番試されるのはいつだと思うかい？",
-   "en": "",
+   "en": "When do you think a person's courage is[n]tested the most, dearie?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:175:0",
    "jp": "秘密を打ち明ける時",
-   "en": "",
+   "en": "When revealing a secret",
    "box": "choice"
   },
   {
    "id": "scn004:4:175:1",
    "jp": "強大な敵に挑む時",
-   "en": "",
+   "en": "When facing a mighty enemy",
    "box": "choice"
   },
   {
    "id": "scn004:4:175:2",
    "jp": "他の人を信じる時",
-   "en": "",
+   "en": "When trusting someone else",
    "box": "choice"
   },
   {
    "id": "scn004:4:204",
    "jp": "なるほどね。[n]だいたい見えてきたよ。[n]それじゃあ、結果を言っていいかい？",
-   "en": "",
+   "en": "I see, I see. I've got a fair picture of you[n]now. Well then, shall I tell you the result?",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:4:205:0",
    "jp": "お願いします。",
-   "en": "",
+   "en": "Yes, please.",
    "box": "choice"
   },
   {
    "id": "scn004:4:205:1",
    "jp": "質問をやり直したい。",
-   "en": "",
+   "en": "I'd like to redo the questions.",
    "box": "choice"
   },
   {
    "id": "scn004:6:3",
    "jp": "あんたには、いくつもの決断が[n]迫られるだろうね。",
-   "en": "",
+   "en": "You'll be faced with a good many[n]decisions, dearie.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:6:4",
    "jp": "けど、考えすぎる必要はない。[n]そんなことをしてもろくなことには[n]ならないだろうからね。",
-   "en": "",
+   "en": "But there's no need to think too much. I[n]doubt any good would come of it.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:6:5",
    "jp": "あたしからの助言は一つ。[n]自分に正直に生きること。",
-   "en": "",
+   "en": "I've just one piece of advice for you. Live[n]true to yourself.",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:6:6",
    "jp": "さっ、商売の邪魔だよ。[n]行った行った。",
-   "en": "",
+   "en": "Now then, you're bad for business. Off[n]you go, shoo!",
    "box": "msg",
    "speaker": "占い師"
   },
   {
    "id": "scn004:7:6",
    "jp": "占いか……[n]都会は違うな。僕の村には[n]あんなのはなかったよ。",
-   "en": "",
+   "en": "Fortune-telling, huh... The city sure[n]is different. We had nothing like[n]that in my village.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:7:7",
    "jp": "そうだ。こんなことをしてる[n]場合じゃなかった。",
-   "en": "",
+   "en": "Oh, right. This is no time to be doing[n]things like this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:7:8",
    "jp": "早く、冒険者ギルドを探さないと。",
-   "en": "",
+   "en": "I have to hurry and find the[n]Adventurers' Guild.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:8",
    "jp": "すみませ………",
-   "en": "",
+   "en": "Excuse m...",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 30
@@ -436,7 +436,7 @@
   {
    "id": "scn004:8:14",
    "jp": "だから！",
-   "en": "",
+   "en": "Look!",
    "box": "shout",
    "speaker": "リア",
    "closes": 60
@@ -444,364 +444,364 @@
   {
    "id": "scn004:8:16",
    "jp": "いつまでこんな所で油を[n]売っているつもりなのかって[n]聞いているのよ！！",
-   "en": "",
+   "en": "How long are you going to loaf around in[n]this place? That's what I'm asking you!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn004:8:19",
    "jp": "おぃおぃ。[n]落ち着けってお嬢。[n]別に油を売ってるって訳じゃねぇぜ。",
-   "en": "",
+   "en": "Whoa, whoa. Settle down, missy. It ain't[n]like I'm loafing around.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:21",
    "jp": "昨日も言ったと思うが、遺跡の探索に[n]行こうってのなら、あと1人くらい[n]必要なんだよ。貴重な人材がな。",
-   "en": "",
+   "en": "Pretty sure I told you yesterday. If[n]we're gonna go explore ruins, we need[n]one more body. Real talent.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:23",
    "jp": "確かに聞いたわよ。[n]だから、昨日一日大人しくして[n]いたのに…",
-   "en": "",
+   "en": "Yes, you told me. That's why I kept quiet[n]all day yesterday...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn004:8:25",
    "jp": "昨日やったことと言ったら[n]お酒を飲んでいただけじゃない！",
-   "en": "",
+   "en": "And all you did yesterday was drink!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn004:8:31",
    "jp": "あの～、扉の前で止まっていられると[n]他のお客様に迷惑がかかるのですが？",
-   "en": "",
+   "en": "Um, if you stand in front of the door[n]like that, you'll be in the way of our[n]other guests.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:32",
    "jp": "あっ、すいません。",
-   "en": "",
+   "en": "Oh, I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:34",
    "jp": "普通は、驚きますよね。[n]平気で、大声で口論しているの[n]ですから。",
-   "en": "",
+   "en": "Anyone would be startled. They're[n]having a shouting match as if it were[n]nothing, after all.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:35",
    "jp": "ですけど、ここではよくある[n]光景なんですよ。",
-   "en": "",
+   "en": "But it's a common sight around here.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:36",
    "jp": "それで…あなたは？",
-   "en": "",
+   "en": "So... who might you be?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:38",
    "jp": "僕は、%sって言います。[n]冒険者になりたくて来ました。",
-   "en": "",
+   "en": "My name is %s. I came here[n]because I want to be an adventurer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:39",
    "jp": "冒険者になるにはギルドへの登録が[n]必要だって、師匠から聞かされて[n]いました。",
-   "en": "",
+   "en": "My master told me that you have to[n]register with the Guild to become one.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:40",
    "jp": "これが紹介状になります。",
-   "en": "",
+   "en": "Here is my letter of introduction.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:42",
    "jp": "そうなんですよ。[n]最近はギルドに未登録の自称冒険者が[n]多くて困っているんですよ。",
-   "en": "",
+   "en": "That's quite right. Lately we've had so[n]much trouble with unregistered,[n]self-styled adventurers.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:44",
    "jp": "紹介状、確かに受け取りました。",
-   "en": "",
+   "en": "Your letter of introduction. Yes,[n]that's all in order.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:45",
    "jp": "それでは、今日から一週間。[n]講習、頑張って下さいね。",
-   "en": "",
+   "en": "Well then, good luck with your[n]training course! It lasts one week,[n]starting today.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:47",
    "jp": "ありがとうございます！",
-   "en": "",
+   "en": "Thank you very much!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:48",
    "jp": "え？　……あの、一週間？[n]講習…ですか？",
-   "en": "",
+   "en": "Huh? ...Um, one week? A training... course?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:50",
    "jp": "はい。悲しいですが、[n]冒険者になった方のほとんどが最初の[n]冒険で命を落としてしまいます。",
-   "en": "",
+   "en": "Yes. It's sad, but most people who[n]become adventurers lose their lives on[n]their very first adventure.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:52",
    "jp": "ですから、ギルドでは[n]冒険者の基本や心得を学んで頂こうと[n]講習を行っているんですよ。",
-   "en": "",
+   "en": "That's why the Guild holds a course, to[n]teach the basics and the mindset of[n]an adventurer.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:54",
    "jp": "あっ、大丈夫ですよ。[n]講習の間は責任を持って、[n]ギルドが滞在費を保証しますから。",
-   "en": "",
+   "en": "Oh, don't worry. The Guild takes full[n]responsibility for your living costs[n]during the course.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:56",
    "jp": "でも僕は紹介状を…。",
-   "en": "",
+   "en": "But I have a letter of introduction...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:58",
    "jp": "それはそれ。[n]これはこれという奴ですよ。",
-   "en": "",
+   "en": "That's one thing, and this is[n]another, as they say.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:60",
    "jp": "僕は、すぐにでも冒険に出たい[n]んですけどだめでしょうか？",
-   "en": "",
+   "en": "I'd like to go on an adventure right away.[n]Um, would that be impossible?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:62",
    "jp": "すぐにですか……。",
-   "en": "",
+   "en": "Right away, you say...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:63",
    "jp": "%sさんは初心者ですよね？[n]さすがに……それは……。",
-   "en": "",
+   "en": "You're a beginner, aren't you,[n]%s-san? I really don't[n]think... that's...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:70",
    "jp": "きゃあぁぁ！！",
-   "en": "",
+   "en": "Eeeeek!!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:72",
    "jp": "ば、爆発！？",
-   "en": "",
+   "en": "A-An explosion!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:79",
    "jp": "通りだ！！！[n]すぐそこの通りの方に出たぞ！！",
-   "en": "",
+   "en": "The street!!! They're out on the street,[n]right over there!!",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn004:8:81",
    "jp": "誰か自警団を！[n]それと大至急騎士団に連絡を！",
-   "en": "",
+   "en": "Somebody get the town watch! And send[n]word to the Knights, quickly!",
    "box": "msg",
    "speaker": "女"
   },
   {
    "id": "scn004:8:91",
    "jp": "や、やばいぞ。[n]あいつらアートを使ってやがる！[n]こ、こっちに来るぞ！！",
-   "en": "",
+   "en": "Th-This is bad. They're using Arts![n]Th-They're coming this way!!",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn004:8:96",
    "jp": "ぐあぁぁあ！！！",
-   "en": "",
+   "en": "Gaaaah!!!",
    "box": "shout",
    "speaker": "男"
   },
   {
    "id": "scn004:8:109",
    "jp": "ひやぁぁ！！！！",
-   "en": "",
+   "en": "Eeeeeek!!!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:111",
    "jp": "くそっ、どこの馬鹿だ。",
-   "en": "",
+   "en": "Damn it, what idiot's doing this?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:113",
    "jp": "おぃ。ギルドの嬢ちゃん。[n]緊急依頼を出すつもりはねぇか？",
-   "en": "",
+   "en": "Hey, Guild girl. Feel like putting out an[n]emergency request?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:115",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:117",
    "jp": "すぐそこで、馬鹿が暴れてるん[n]だろう。俺が行って[n]解決してやろうって言ってるんだよ。",
-   "en": "",
+   "en": "Some idiots are running wild right[n]outside, yeah? I'm saying I'll go and[n]settle it for you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:118",
    "jp": "放っておくとこっちに[n]まで来るかもしれねぇぞ。",
-   "en": "",
+   "en": "Leave 'em be, and they might come all[n]the way in here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:120",
    "jp": "え～と、奉仕活動には興味[n]ないですか？",
-   "en": "",
+   "en": "Um, you wouldn't be interested in[n]volunteer work, would you?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:121",
    "jp": "あの、私が勝手にそんなことしたら[n]その……お給料から……",
-   "en": "",
+   "en": "You see, if I did that without permission,[n]well... my salary would...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:133",
    "jp": "いやぁぁぁ！！",
-   "en": "",
+   "en": "Nooooo!!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:135",
    "jp": "まぁ、興味ねぇことは無いんだが、[n]プロとして、ただ働きはどうかと[n]思うんだよなあ。",
-   "en": "",
+   "en": "Well, it ain't like I'm not interested. But[n]I'm a pro, y'see. Working for free just[n]don't sit right.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:136",
    "jp": "もう、すぐそこまで来てるみたいだが[n]そろそろ、直撃するかもしれねぇな。",
-   "en": "",
+   "en": "Sounds like they're right outside[n]now. Might just score a direct hit on[n]us any minute.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:138",
    "jp": "…うぅ、わかりました。[n]だ、出します。依頼をお願いします。[n]だから、なんとかしてください。",
-   "en": "",
+   "en": "...Ooh, all right. I-I'll do it. I'll put out the[n]request. So please, do something!",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn004:8:140",
    "jp": "よし。商談成立だ。[n]行くぞ。お嬢。",
-   "en": "",
+   "en": "Good. You've got a deal. Let's go, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:142",
    "jp": "しょうがないわね。[n]先に出るわよ。",
-   "en": "",
+   "en": "Honestly... I'm going on ahead.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn004:8:146",
    "jp": "で、そこの坊主。[n]お前も来い。",
-   "en": "",
+   "en": "And you there, kid. You're coming too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:148",
    "jp": "聞こえなかったのか？[n]そこのでっかい剣持ってる坊主。[n]お前のことだぞ。",
-   "en": "",
+   "en": "Didn't you hear me? You, the kid with the[n]great big sword. I'm talking to you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:150",
    "jp": "坊主って…僕のことだったんですか？",
-   "en": "",
+   "en": "By \"kid\"... did you mean me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn004:8:152",
    "jp": "冒険者になりたいんだろう？[n]だったら、こういう緊急事態には[n]即座に行動することだ。",
-   "en": "",
+   "en": "You wanna be an adventurer, don't[n]you? Then in an emergency like this,[n]you act on the spot.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:153",
    "jp": "おら、行くぞ。",
-   "en": "",
+   "en": "C'mon, let's go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn004:8:160",
    "jp": "えっ、あ、[n]うわぁ！",
-   "en": "",
+   "en": "Huh? Ah, waaah!",
    "box": "msg",
    "speaker": "(hero)"
   }

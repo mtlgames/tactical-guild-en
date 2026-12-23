@@ -3,49 +3,49 @@
   {
    "id": "scn159:1:4",
    "jp": "これで、終わりだ。[n]何か言い残すことはあるか。",
-   "en": "",
+   "en": "This is the end. Any last words?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:1:6",
    "jp": "あぁ。ある。",
-   "en": "",
+   "en": "Yeah. I have some.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:1:7",
    "jp": "俺を殺したら、それでいいんだろ。[n]そうしたら、イングリッドは[n]開放してくれ。",
-   "en": "",
+   "en": "Once you've killed me, you'll be satisfied,[n]right? Then let Ingrid go.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:1:9",
    "jp": "なにを言っているんだ……。",
-   "en": "",
+   "en": "What are you saying...?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:1:11",
    "jp": "許してくれ…シュタイナー。[n]俺のことはいい。[n]だが、",
-   "en": "",
+   "en": "Forgive me... Steiner. Never mind what[n]happens to me. But you've got",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:1:12",
    "jp": "イングリッドにまで恨みはない[n]だろう。終わった後でいい。[n]イングリッドを開放してくれ。",
-   "en": "",
+   "en": "no grudge against Ingrid, do you? Do it[n]after I'm dead if you like. Just let her go.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:1:15",
    "jp": "…違うだろ。[n]……そこは……未練がましく…[n]情けなく…命乞いする所だろ…。",
-   "en": "",
+   "en": "...That's wrong. ...This is where... you cling[n]to life... like a wretch... and beg for it...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
@@ -59,70 +59,70 @@
   {
    "id": "scn159:2:6",
    "jp": "うん。[n]イングリッドは助けたよ！！",
-   "en": "",
+   "en": "Yep! We saved Ingrid!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn159:2:10",
    "jp": "くそっ、失敗か……。",
-   "en": "",
+   "en": "Damn, I failed...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:2:13",
    "jp": "シュタイナー……[n]さぁ、やってくれ。",
-   "en": "",
+   "en": "Steiner... Go on. Do it.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:2:15",
    "jp": "な、なにを言っている。",
-   "en": "",
+   "en": "Wh-What are you saying?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:2:17",
    "jp": "仕事で…俺の首が必要なんだろ。[n]俺には他に、お前に償う方法がない。",
-   "en": "",
+   "en": "You need my head... for your job,[n]right? I've got no other way to[n]make it up to you.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:2:19",
    "jp": "なにを言ってるんだ……。",
-   "en": "",
+   "en": "What are you saying...?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:2:21",
    "jp": "許してくれ…シュタイナー。",
-   "en": "",
+   "en": "Forgive me... Steiner.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:2:22",
    "jp": "イングリッドは無事に助け出せた。[n]なら、次はお前の番だ。",
-   "en": "",
+   "en": "Ingrid's safe and sound. So now[n]it's your turn.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:2:23",
    "jp": "覚悟はできている。",
-   "en": "",
+   "en": "I'm ready for it.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:2:26",
    "jp": "…違うだろ。[n]……何であんたが……。[n]あんたはもっと情けなく……。",
-   "en": "",
+   "en": "...That's wrong. ...Why would you... You're[n]supposed to be more of a wretch...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
@@ -136,56 +136,56 @@
   {
    "id": "scn159:3:1",
    "jp": "本当に……変わってしまったんだな。[n]あんたは……。",
-   "en": "",
+   "en": "You really have... changed, haven't you...?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:3",
    "jp": "どうして……。[n]どうして、嫌な奴のままで[n]いてくれなかったんだよ……。",
-   "en": "",
+   "en": "Why...? Why couldn't you just have stayed[n]the bastard you were...?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:5",
    "jp": "シュタイナー……。",
-   "en": "",
+   "en": "Steiner...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn159:3:7",
    "jp": "……あんたは、俺の知っている[n]強欲で、人間として最低だった、[n]あのアドラー様じゃ…ない。",
-   "en": "",
+   "en": "...You're not... the Adler-sama I knew, that[n]greedy man, the lowest of the low...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:8",
    "jp": "ただの……どこにでもいる。[n]情報屋だよ。",
-   "en": "",
+   "en": "You're just... an information broker. The[n]kind you find anywhere.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:9",
    "jp": "そんな首に……[n]価値なんかない。",
-   "en": "",
+   "en": "A head like that... isn't worth a thing.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:10",
    "jp": "人違いだったみたいだな……",
-   "en": "",
+   "en": "Looks like I had the wrong man...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn159:3:16",
    "jp": "待ってくれ！！[n]シュタイナー！！！",
-   "en": "",
+   "en": "Wait!! Steiner!!!",
    "box": "shout",
    "speaker": "アドラー"
   }

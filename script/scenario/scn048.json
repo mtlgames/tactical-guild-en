@@ -3,168 +3,168 @@
   {
    "id": "scn048:0:8",
    "jp": "それで、ここに[n]リアが探してるアートが[n]あるんだよね。",
-   "en": "",
+   "en": "So the Art you've been looking for is in[n]here, right, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:0:10",
    "jp": "そうよ。ここにわたしが探していた[n]『神の知識』、ブレイスがある。",
-   "en": "",
+   "en": "Right. The 'Knowledge of God' I've been[n]searching for, Breis, is in here.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:0:12",
    "jp": "う～ん、遺跡だ。[n]腕がなるね。",
-   "en": "",
+   "en": "Mmm, ruins! Big sis is itching[n]to get started.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn048:1:3",
    "jp": "よう。遅かったな。[n]お前ら。",
-   "en": "",
+   "en": "Yo. Took you lot long enough.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn048:1:5",
    "jp": "隊長じゃないですか。[n]どうしたんですか？　こんな所で。",
-   "en": "",
+   "en": "Captain, is that you? What are you doing[n]in a place like this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:1:7",
    "jp": "お前達を手伝ってやろうと思ってな。[n]わざわざここで待っていたんだ。",
-   "en": "",
+   "en": "Figured we'd lend you a hand. Been waitin'[n]here specially for you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn048:1:9",
    "jp": "いらない。[n]帰れ。",
-   "en": "",
+   "en": "Don't need you. Go home.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:11",
    "jp": "おいおい。お嬢よ。[n]この遺跡がどういう場所か[n]知ってるのか？",
-   "en": "",
+   "en": "Whoa, whoa. Missy, you got any idea what[n]kind of place these ruins are?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn048:1:13",
    "jp": "どういう所って……[n]ただの遺跡じゃない。",
-   "en": "",
+   "en": "What kind of place? They're just ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:15",
    "jp": "やっぱり知らねぇみたいだな。",
-   "en": "",
+   "en": "Yeah, thought so. You don't know.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn048:1:17",
    "jp": "この遺跡は、発見されている遺跡の[n]中でも、特に罠や魔物が多いことで[n]有名な遺跡なんですよ。",
-   "en": "",
+   "en": "Of all the ruins discovered so far,[n]these are notorious for their many[n]traps and monsters.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn048:1:19",
    "jp": "そこで、俺達が助っ人として[n]一緒に行ってやろうと[n]待っていたってわけだ。",
-   "en": "",
+   "en": "So we've been waitin' here to go in with[n]you, as backup.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn048:1:21",
    "jp": "言いたいことはそれだけ？[n]もう一度言うわよ。",
-   "en": "",
+   "en": "Is that all you have to say? Then I'll tell[n]you one more time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:23",
    "jp": "いらない。[n]帰れ。",
-   "en": "",
+   "en": "Don't need you. Go home.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:25",
    "jp": "ちょっと、リア。[n]せっかく隊長達が手伝ってくれるって[n]言ってるのに。",
-   "en": "",
+   "en": "Hold on, Lia. The Captain and Finch-san[n]are kindly offering to help us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:1:27",
    "jp": "%s………。[n]敵を疑うなら、まずは味方からって[n]言葉知らないの？",
-   "en": "",
+   "en": "%s... Don't you know the[n]saying? 'To doubt your enemies, first[n]doubt your friends.'",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:29",
    "jp": "僕の知ってる言葉と少し違うような…",
-   "en": "",
+   "en": "Um, that's not quite how I heard it...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:1:31",
    "jp": "おかしいじゃない。[n]なんであの2人がわたし達が[n]ここに来ることを知ってるのよ。",
-   "en": "",
+   "en": "It's fishy! How do those two know we were[n]coming here?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:32",
    "jp": "言っておくけど、わたしはあなた以外[n]誰にもこの遺跡に来ること言ってない[n]からね。",
-   "en": "",
+   "en": "Just so you know, I haven't told[n]anyone but you that we were coming[n]to these ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:34",
    "jp": "でも、もしリアの言う通り何か裏が[n]あるなら、わざわざ僕達に声をかける[n]必要があるのかな？",
-   "en": "",
+   "en": "But Lia, if you're right and there's a[n]catch, would they really need to come[n]and talk to us?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:1:36",
    "jp": "それは………。[n]……そうだけど…。",
-   "en": "",
+   "en": "Well... I... I guess not, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:38",
    "jp": "なら、いいよね。",
-   "en": "",
+   "en": "Then it's all right, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn048:1:40",
    "jp": "わかったわよ。",
-   "en": "",
+   "en": "Fine. Have it your way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn048:1:43",
    "jp": "よし、話もまとまったみたいだし。[n]さっそく中に入るか。",
-   "en": "",
+   "en": "Good, looks like that's settled.[n]Let's head on in.",
    "box": "msg",
    "speaker": "ロイ"
   }

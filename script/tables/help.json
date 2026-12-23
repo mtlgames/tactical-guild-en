@@ -3,336 +3,336 @@
   {
    "id": "help:0",
    "jp": "セーブを行います。",
-   "en": "",
+   "en": "Save the game.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:2",
    "jp": "現在の状態を破棄し[n]セーブデータより[n]ゲームを再開します。",
-   "en": "",
+   "en": "Drop this game and[n]resume from your[n]save data.",
    "box": "help",
    "rows": 3
   },
   {
    "id": "help:6",
    "jp": "設定を変更します。",
-   "en": "",
+   "en": "Change the settings.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:9",
    "jp": "現在の状態を破棄し、[n]タイトルへ戻ります。",
-   "en": "",
+   "en": "Drop this game and[n]return to the title.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:12",
    "jp": "拠点に入ります。",
-   "en": "",
+   "en": "To the base.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:14",
    "jp": "ギルドに入ります。",
-   "en": "",
+   "en": "To the Guild.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:16",
    "jp": "武器屋に入ります。",
-   "en": "",
+   "en": "To the Weapon Shop.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:18",
    "jp": "スキル屋に入ります。",
-   "en": "",
+   "en": "To the Skill Shop.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:20",
    "jp": "情報を確認します。",
-   "en": "",
+   "en": "Check information.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:22",
    "jp": "道具を確認します。",
-   "en": "",
+   "en": "Check your items.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:24",
    "jp": "装備を変更します。",
-   "en": "",
+   "en": "Change equipment.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:26",
    "jp": "転職します。",
-   "en": "",
+   "en": "Change jobs.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:28",
    "jp": "解雇します。",
-   "en": "",
+   "en": "Dismiss a unit.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:30",
    "jp": "依頼を受けます。",
-   "en": "",
+   "en": "Take on a request.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:32",
    "jp": "雇用します。",
-   "en": "",
+   "en": "Hire a unit.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:34",
    "jp": "武器を購入します。",
-   "en": "",
+   "en": "Buy weapons.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:36",
    "jp": "防具を購入します。",
-   "en": "",
+   "en": "Buy armor.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:38",
    "jp": "道具を購入します。",
-   "en": "",
+   "en": "Buy items.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:40",
    "jp": "魔法を購入します。",
-   "en": "",
+   "en": "Buy magic.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:42",
    "jp": "技を購入します。",
-   "en": "",
+   "en": "Buy skills.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:44",
    "jp": "持ち物を売却します。",
-   "en": "",
+   "en": "Sell belongings.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:46",
    "jp": "いらっしゃいませ。[n]本日はどのような御用[n]でしょうか？",
-   "en": "",
+   "en": "Welcome. How may we[n]help you today?",
    "box": "help",
    "rows": 3
   },
   {
    "id": "help:50",
    "jp": "ここは武器屋だ。[n]適当に見ていってくれ。",
-   "en": "",
+   "en": "Weapon Shop here.[n]Have a look around.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:53",
    "jp": "スキル屋です。",
-   "en": "",
+   "en": "This is the Skill Shop.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:55",
    "jp": "対戦を行なうルームを[n]選択して下さい。",
-   "en": "",
+   "en": "Choose a room to battle in.",
    "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:58",
    "jp": "フラッグ対戦[n]ステージ上に設置された[n]フラッグを、どちらが先に[n]破壊することができるか[n]を競います。",
-   "en": "",
+   "en": "Flag Battle[n]Compete to see who can be the first to[n]break the Flag set up on the stage.",
    "box": "help_wide",
    "rows": 5
   },
   {
    "id": "help:65",
    "jp": "通常対戦[n]プレイヤー同士で[n]対戦を行います。",
-   "en": "",
+   "en": "Normal Battle[n]Players battle against each other.",
    "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:72",
    "jp": "協力クエスト[n]2人で同じクエストに挑戦し、[n]協力してクエストの[n]クリアを目指します。",
-   "en": "",
+   "en": "Co-op Quest[n]Two players take on the same quest[n]and work together to clear it.",
    "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:79",
    "jp": "難易度[n]フラッグの耐久力が変化。[n]イージー：耐久力　１[n]ノーマル：耐久力　３[n]ハード　：耐久力　５[n]※フラッグ対戦のみ有効",
-   "en": "",
+   "en": "Difficulty[n]Changes the durability of the Flag.[n]Easy: Durability 1[n]Normal: Durability 3[n]Hard: Durability 5[n]Only used in Flag Battle.",
    "box": "help_wide",
    "rows": 6
   },
   {
    "id": "help:86",
    "jp": "ステージ[n]戦うステージを選択します。",
-   "en": "",
+   "en": "Stage[n]Choose the stage to fight on.",
    "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:93",
    "jp": "出撃ユニット数[n]ステージに出撃可能な[n]ユニットの数を設定します。",
-   "en": "",
+   "en": "Units Deployed[n]Set how many units can be deployed[n]on the stage.",
    "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:100",
    "jp": "先攻、後攻を設定します。[n]先攻側は、先に行動を行う[n]ことができますが、後攻は[n]先攻の配置を確認してから[n]ユニットを配置することが[n]できます。",
-   "en": "",
+   "en": "Set who moves first and who moves[n]second. The first side acts first, but[n]the second side can place its units[n]after seeing where the first side's are.",
    "box": "help_wide",
    "rows": 6
   },
   {
    "id": "help:107",
    "jp": "このルールで決定します",
-   "en": "",
+   "en": "Go with these rules.",
    "box": "help_wide",
    "rows": 1
   },
   {
    "id": "help:109",
    "jp": "再戦[n]同じルールで[n]もう一度戦闘を開始します。",
-   "en": "",
+   "en": "Rematch[n]Start another battle with[n]the same rules.",
    "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:116",
    "jp": "チーム変更[n]対戦ルールを変更せず[n]チームのみを変更します。",
-   "en": "",
+   "en": "Change Team[n]Change only the team and keep the[n]battle rules.",
    "box": "help_wide",
    "rows": 3
   },
   {
    "id": "help:123",
    "jp": "ルール変更[n]対戦ルールを変更します。[n]ルール変更後、再度チームを[n]選択する必要があります。",
-   "en": "",
+   "en": "Change Rules[n]Change the battle rules. You will need[n]to choose your team again afterward.",
    "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:130",
    "jp": "クエスト変更[n]クエストを変更します。[n]クエスト変更後、再度チームを[n]選択する必要があります。",
-   "en": "",
+   "en": "Change Quest[n]Change the quest. You will need to[n]choose your team again afterward.",
    "box": "help_wide",
    "rows": 4
   },
   {
    "id": "help:137",
    "jp": "モード変更[n]対戦モードを変更します。",
-   "en": "",
+   "en": "Change Mode[n]Change the battle mode.",
    "box": "help_wide",
    "rows": 2
   },
   {
    "id": "help:144",
    "jp": "ゲーム終了",
-   "en": "",
+   "en": "Quit the game.",
    "box": "help_wide",
    "rows": 1
   },
   {
    "id": "help:146",
    "jp": "移動を行います。",
-   "en": "",
+   "en": "Move the unit.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:148",
    "jp": "武器を使用して[n]攻撃を行います。",
-   "en": "",
+   "en": "Attack with a weapon.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:151",
    "jp": "スキルを[n]使用します。",
-   "en": "",
+   "en": "Use a skill.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:154",
    "jp": "道具を使用します。",
-   "en": "",
+   "en": "Use an item.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:156",
    "jp": "行動を終了します。",
-   "en": "",
+   "en": "End your action.",
    "box": "help",
    "rows": 1
   },
   {
    "id": "help:158",
    "jp": "ユニットの能力を[n]確認します。",
-   "en": "",
+   "en": "Check the unit's[n]abilities.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:161",
    "jp": "ターンを[n]終了します。",
-   "en": "",
+   "en": "End the turn.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:164",
    "jp": "ユニットの一覧を[n]表示します。",
-   "en": "",
+   "en": "Show the list of units.",
    "box": "help",
    "rows": 2
   },
   {
    "id": "help:167",
    "jp": "中断データを[n]作成します。",
-   "en": "",
+   "en": "Suspend and save[n]the game.",
    "box": "help",
    "rows": 2
   }

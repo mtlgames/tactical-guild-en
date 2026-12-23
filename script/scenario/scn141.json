@@ -3,217 +3,217 @@
   {
    "id": "scn141:0:9",
    "jp": "あなたが、情報屋ですか。[n]僕達が探している情報を[n]売りたいという話でしたけど……",
-   "en": "",
+   "en": "Are you the informant? We were told[n]you wanted to sell us the information[n]we're looking for...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:11",
    "jp": "えぇ、最近人を集めているとかで[n]偶然会うことがありましてね。",
-   "en": "",
+   "en": "Yes, indeed. I hear they are gathering[n]people of late, and I happened to run[n]into them, you see.",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:12",
    "jp": "いやまぁ、別の仕事の都合で[n]一緒にはいけなかったのですが。",
-   "en": "",
+   "en": "Well, I had another job on, so I could not[n]go along with them.",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:13",
    "jp": "しかし、そのお陰で今日あなたがたに[n]彼らがいる場所を教えて差し上げる[n]ことができるのですから、",
-   "en": "",
+   "en": "But thanks to that, I am able to tell you[n]fine people today just where they are.",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:14",
    "jp": "何が幸いするかわかりませんねぇ。",
-   "en": "",
+   "en": "One never knows what will turn out to be[n]a blessing, eh?",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:16",
    "jp": "一応、確認するわ。[n]わたし達が求めている情報って何？",
-   "en": "",
+   "en": "I'll check, just in case. What is the[n]information we're after?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:17",
    "jp": "当然、知っているわよね。",
-   "en": "",
+   "en": "You do know, of course.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:19",
    "jp": "これはこれは、用心深いお嬢さんだ。[n]ですが、ご安心を。[n]あなた方が探しているのは、",
-   "en": "",
+   "en": "My, my, what a cautious young lady. But[n]rest assured. What you are looking for",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:20",
    "jp": "豪腕の異名で知られる、[n]歴戦の冒険者、ロイさんの情報[n]でしょう？",
-   "en": "",
+   "en": "is information on Roy-san, the seasoned[n]adventurer known by the name 'the[n]Strongarm', yes?",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:21",
    "jp": "間違いありませんよね。",
-   "en": "",
+   "en": "I am not mistaken, am I?",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:23",
    "jp": "一応、正しいようね。[n]それで、情報っていうのは何？",
-   "en": "",
+   "en": "That does seem to be correct. So, what[n]is this information?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:25",
    "jp": "えぇ、とびっきりの情報ですよ。[n]ロイさん達が今、潜んでいるアジトの[n]場所の情報ですからね。",
-   "en": "",
+   "en": "Oh, it is first-rate. It is the location of[n]the hideout where Roy-san and his[n]people are lying low.",
    "box": "msg",
    "speaker": "情報屋"
   },
   {
    "id": "scn141:0:34",
    "jp": "それじゃあ、さっそく行くわよ。[n]%s。",
-   "en": "",
+   "en": "Then we're going right now, %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:36",
    "jp": "本当に行くの？",
-   "en": "",
+   "en": "Are we really going?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:38",
    "jp": "僕は、何だか嫌な予感が[n]するんだけど……。",
-   "en": "",
+   "en": "I've got sort of a bad feeling about this...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:41",
    "jp": "僕は、早くヴァイスに行った方が[n]いいかなって思うんだけど……。",
-   "en": "",
+   "en": "I think it might be better to get to[n]Weiss quickly...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:43",
    "jp": "情報屋に会おうって言ったのは[n]あなたの方でしょ。",
-   "en": "",
+   "en": "You're the one who said we should meet[n]the informant.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:45",
    "jp": "高いお金を払って手に入れた情報を[n]使わないって意味ないじゃない。",
-   "en": "",
+   "en": "We paid good money for this information.[n]There's no point if we don't use it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:47",
    "jp": "それはそうなんだけど……。",
-   "en": "",
+   "en": "Well, that's true, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:49",
    "jp": "う～ん。[n]お姉さんも今回はちょっと話が[n]上手すぎる気がするんだよね。",
-   "en": "",
+   "en": "Hmm. Your big sis thinks this one's kinda[n]too good to be true, too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:51",
    "jp": "だって、あたし達が追ってるのは[n]あのロイ達でしょ。",
-   "en": "",
+   "en": "I mean, it's THE Roy and company we're[n]chasing, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:52",
    "jp": "普段のロイならまだしも、仕事中の[n]ロイがこんな簡単に自分の居場所を[n]知られるような真似をするとは",
-   "en": "",
+   "en": "Everyday Roy, maybe. But Roy on[n]the job, letting folks find out where[n]he is this easily?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:53",
    "jp": "ちょっと考えにくいかな。",
-   "en": "",
+   "en": "That's kinda hard to imagine.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:55",
    "jp": "わかったわよ……それなら2人は[n]ここに残っていればいいでしょ。",
-   "en": "",
+   "en": "All right, I get it... Then you two can[n]just stay here.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:57",
    "jp": "もともと、わたしが勝手に[n]探しているだけなんだし、無理に[n]一緒に来る必要なんて無い。",
-   "en": "",
+   "en": "I'm the one who decided to look for them[n]in the first place. Nobody has to force[n]themselves to come.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:58",
    "jp": "わたし一人で行くわ。[n]それじゃあね。",
-   "en": "",
+   "en": "I'll go alone. Goodbye.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn141:0:62",
    "jp": "あっちゃ～。[n]怒らせちゃったか。[n]%s君、何やってるのよ。",
-   "en": "",
+   "en": "Uh-oh. Now she's mad. %s-kun,[n]what are you doing?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:63",
    "jp": "ほら早く。[n]リアちゃん、追いかけなきゃ。",
-   "en": "",
+   "en": "Come on, hurry! You've gotta go[n]after Lia-chan!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:65",
    "jp": "は、はい。[n]アシュナさんは、来ないんですか？",
-   "en": "",
+   "en": "Y-Yes! Aren't you coming, Ashna-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn141:0:67",
    "jp": "お姉さんは少し気になることが[n]あるから、それを調べてから[n]追いつくよ。",
-   "en": "",
+   "en": "There's something bugging your big sis.[n]I'll look into it, then catch up with you.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn141:0:69",
    "jp": "わかりました。[n]それじゃあ、僕は先に行きます。",
-   "en": "",
+   "en": "All right. Then I'll go on ahead.",
    "box": "msg",
    "speaker": "(hero)"
   }

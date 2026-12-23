@@ -3,1141 +3,1141 @@
   {
    "id": "scn127:3:14",
    "jp": "騒がしいねぇ。",
-   "en": "",
+   "en": "What a racket.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:17",
    "jp": "ロゼッタさんは何処だ！！",
-   "en": "",
+   "en": "Where is Rosetta-san!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:3:19",
    "jp": "ロゼッタ？[n]あぁ、そう。お前ら、あの女を[n]追ってきたんだ。",
-   "en": "",
+   "en": "Rosetta? Oh, right. So you lot came[n]chasing after that woman.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:21",
    "jp": "でも、残念だったね。[n]あの女なら地下に閉じ込めて[n]おいたよ。",
-   "en": "",
+   "en": "Too bad for you, though. I've got her[n]locked up in the basement.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:23",
    "jp": "本当に馬鹿だよね。[n]一人でのこのこと来るなんてさ。",
-   "en": "",
+   "en": "She really is stupid, you know? Strolling in[n]here all by herself.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:25",
    "jp": "他の奴はどうだか知らないけどさ。[n]この僕が……あの女の言うことを[n]聞くはずがないだろ。",
-   "en": "",
+   "en": "I can't speak for the others, but why[n]would I ever do what that woman tells me?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:27",
    "jp": "ロゼッタさんは……[n]彼女は返してもらう。",
-   "en": "",
+   "en": "Rosetta-san is... We're taking her back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:3:29",
    "jp": "やれるもんならやってみろよ！[n]でもさ、それはこの僕を倒せたら[n]の話だけどね！！",
-   "en": "",
+   "en": "Go on and try, if you think you can! But[n]you'll have to beat ME first, you know!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:3:32",
    "jp": "平民が図に乗ってんじゃねぇよ！！",
-   "en": "",
+   "en": "Don't get cocky, commoner!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:6:9",
    "jp": "この程度で……[n]僕は倒れるわけにはいかないんだ！！",
-   "en": "",
+   "en": "I can't let myself fall... not from[n]something like this!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:6:11",
    "jp": "まったく。[n]本当にしつこい男だね。",
-   "en": "",
+   "en": "Good grief. You really are a[n]persistent man.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:9:9",
    "jp": "まったく。[n]本当にしつこい奴らだね。",
-   "en": "",
+   "en": "Good grief. You really are a[n]persistent bunch.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:53",
    "jp": "でも、それも終わりだよ。[n]おい、人形。[n]あの女をつれてこい！！",
-   "en": "",
+   "en": "But this is where it ends. Hey, puppet.[n]Bring that woman here!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:60",
    "jp": "%sさん！！[n]どうして来たんですか！！",
-   "en": "",
+   "en": "%s-san!! Why did you come!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:10:62",
    "jp": "ロゼッタさん。[n]よかった…無事だったんだね。",
-   "en": "",
+   "en": "Rosetta-san. Thank goodness...[n]You're all right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:64",
    "jp": "さぁ、感動の再会はそこまでだ。",
-   "en": "",
+   "en": "Okay, that's enough of the[n]touching reunion.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:66",
    "jp": "おぃ。[n]この女の命が惜しかったら[n]武器を捨てろ。",
-   "en": "",
+   "en": "Hey. If you value this woman's life, drop[n]your weapon.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:68",
    "jp": "ダメです！！[n]そんなことをしては！！",
-   "en": "",
+   "en": "No!! You must not do that!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:10:70",
    "jp": "お前には言ってねぇんだよ！！",
-   "en": "",
+   "en": "Nobody's talking to YOU!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:73",
    "jp": "やめろ！！！",
-   "en": "",
+   "en": "Stop it!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:78",
    "jp": "……これでいいんだろう。",
-   "en": "",
+   "en": "...There. Are you satisfied?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:80",
    "jp": "上出来だよ。[n]おっと、お前一人だけじゃない。[n]お前達全員武器を捨てろよ。",
-   "en": "",
+   "en": "Very good. Oh, but not just you. All of[n]you, drop your weapons.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:82",
    "jp": "…みんな、ごめん。",
-   "en": "",
+   "en": "...I'm sorry, everyone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:84",
    "jp": "はいはい。[n]わかってるって。",
-   "en": "",
+   "en": "Yeah, yeah. We know, hon.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn127:10:89",
    "jp": "仕方ねぇっスね。",
-   "en": "",
+   "en": "Guess there's no way around it, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn127:10:94",
    "jp": "いいよ。お前ら、最高だよ。[n]ははは！　あははははは！！",
-   "en": "",
+   "en": "Oh, I love it. You lot are the best. Hahaha![n]Ahahahahaha!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:95",
    "jp": "最高に馬鹿だよ。お前ら！！",
-   "en": "",
+   "en": "The best idiots there are!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:98",
    "jp": "そうか？[n]泣かせる話じゃねぇか。",
-   "en": "",
+   "en": "Yeah? Sounds like a real[n]tearjerker to me.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn127:10:100",
    "jp": "あぁ、そうだねぇ。[n]おかしすぎて涙が出てくるよ！！",
-   "en": "",
+   "en": "Oh, it is, it is. It's so funny I'm crying!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:102",
    "jp": "相変わらずの、小物っぷりに、[n]空いた口がふさがらねぇよ。",
-   "en": "",
+   "en": "Still the same small-timer as ever. My jaw's[n]on the floor here.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn127:10:104",
    "jp": "んっ、お前は！！",
-   "en": "",
+   "en": "Hm? You're...!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:118",
    "jp": "うっ…。",
-   "en": "",
+   "en": "Ugh...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn127:10:123",
    "jp": "よぅ。久しぶりだな。[n]フロイ。会いたかったぜ。",
-   "en": "",
+   "en": "Yo. Been a while, Floy. I've missed ya.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:128",
    "jp": "へぇ、やっぱり虫けらってのはさ、[n]油断ならないねぇ。どこから[n]ともなく沸いてくるんだからさ。",
-   "en": "",
+   "en": "Oh, please. You can never let your guard[n]down with vermin, can you? They just[n]crawl out of nowhere.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:130",
    "jp": "やれ！　お前達！！[n]『ルゥコォラ』。",
-   "en": "",
+   "en": "Get them, you lot!! 'Lukora'!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:143",
    "jp": "させません。",
-   "en": "",
+   "en": "I will not allow it.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn127:10:145",
    "jp": "あんたの思い通りに[n]させてたまるかっての。",
-   "en": "",
+   "en": "Like hell we'd let you have your way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:10:158",
    "jp": "坊主！！[n]騎士の嬢ちゃんは助けたぞ。",
-   "en": "",
+   "en": "Kid!! We've got Miss Knight!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:174",
    "jp": "隊長！！[n]リア！！",
-   "en": "",
+   "en": "Captain!! Lia!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:176",
    "jp": "どうして……[n]勝算がないとってさっき…。",
-   "en": "",
+   "en": "But why...? You said before that without a[n]chance of winning...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:10:178",
    "jp": "あぁ？[n]なに言ってんだ。",
-   "en": "",
+   "en": "Huh? What're you on about?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:181",
    "jp": "勝算ならあるじゃねぇか。[n]よく言うだろ？",
-   "en": "",
+   "en": "We've got a chance, all right. You know[n]what they say, don't ya?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:183",
    "jp": "人の恋路を邪魔する奴は[n]馬に蹴られて死んじまえ。ってな。",
-   "en": "",
+   "en": "Get in the way of true love, and a horse'll[n]kick you dead.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:185",
    "jp": "馬が勝手に敵のボスを[n]蹴り殺すんだぞ。",
-   "en": "",
+   "en": "See? The horse goes and kicks the[n]enemy boss to death for us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:187",
    "jp": "俺たちは、残った雑魚を倒せばいい。[n]ほれ楽勝じゃねぇか。",
-   "en": "",
+   "en": "All we gotta do is mop up the small fry[n]that's left. Piece of cake, ain't it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:189",
    "jp": "かわいそうだな。フロイ。[n]お前さん、馬に蹴られて[n]死んじまうんだってよ。",
-   "en": "",
+   "en": "Poor old Floy. Looks like you're gonna get[n]kicked to death by a horse.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:10:191",
    "jp": "調子にのるなぁ！！！！",
-   "en": "",
+   "en": "Don't get cocky with me!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:10:193",
    "jp": "『ルゥコォラ』！！！",
-   "en": "",
+   "en": "'Lukora'!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:7",
    "jp": "そうか、わかったよ。[n]君、ロゼッタのことが好きなんだろ？",
-   "en": "",
+   "en": "Oh, now I get it. You're in love with[n]Rosetta, aren't you?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:9",
    "jp": "だったら、どうだと言うんですか？",
-   "en": "",
+   "en": "And what if I am?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:12:11",
    "jp": "あはははははははっ[n]本当に愉快な男だねキミは。",
-   "en": "",
+   "en": "Ahahahahahaha! You really are a hilarious[n]man, you know?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:13",
    "jp": "知ってたかい？[n]あの女には、婚約者がいてね。",
-   "en": "",
+   "en": "Did you know? That woman has a fiance.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:15",
    "jp": "この国の王子のことですよね。",
-   "en": "",
+   "en": "You mean the prince of this country.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:12:17",
    "jp": "そうかい。そうかい。[n]知ってるのかい。知っていてもまだ[n]あの女のために。キミは馬鹿かい？",
-   "en": "",
+   "en": "Oh, I see, I see. So you do know. You[n]know, and you still do all this for her.[n]Are you stupid?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:19",
    "jp": "そうかもしれませんね。[n]けれど、たとえ馬鹿だと言われても、",
-   "en": "",
+   "en": "Maybe I am. But call me stupid all you like...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:12:21",
    "jp": "好きな人を守れないなんて、[n]僕は嫌だ！！",
-   "en": "",
+   "en": "I couldn't stand not protecting[n]the one I love!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:12:23",
    "jp": "あははははっ、[n]愉快だよ。本当に愉快だよ。[n]もう、愉快すぎてね。",
-   "en": "",
+   "en": "Ahahahaha! Hilarious. Truly hilarious. So[n]hilarious, in fact...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:12:25",
    "jp": "最高にむかつくんだよ！！！",
-   "en": "",
+   "en": "That it pisses me off like nothing else!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:7",
    "jp": "どいつもこいつも……[n]僕を舐めてくれちゃってさ……。[n]本当にむかつくよ。",
-   "en": "",
+   "en": "Every last one of you... taking me for a[n]fool... It really gets on my nerves.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:8",
    "jp": "中でもね、一番むかつくのがキミさ。",
-   "en": "",
+   "en": "And you know who gets on them[n]the most? You.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:9",
    "jp": "もっと、慌てろよ……。",
-   "en": "",
+   "en": "Panic more, will you...?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:10",
    "jp": "もっと、驚けよ……。",
-   "en": "",
+   "en": "Be more shocked...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:11",
    "jp": "もっと、怖がれよ……。",
-   "en": "",
+   "en": "Be more scared...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:13:13",
    "jp": "調子に乗ってんじゃねぇよ！！！",
-   "en": "",
+   "en": "Don't you get cocky with me!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:14:9",
    "jp": "村のみんなの仇。[n]今日こそ、決着つけるっス。",
-   "en": "",
+   "en": "This is for everybody in my village. Today[n]we're gonna settle this, for sure.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn127:14:11",
    "jp": "全くさあ、そろいもそろって[n]鬱陶しい奴らだよね。キミ達ってさ。",
-   "en": "",
+   "en": "Good grief, you lot are annoying, every[n]single one of you. You know?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:14:13",
    "jp": "今時流行んないよ？",
-   "en": "",
+   "en": "That stuff's out of fashion these days.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:14:15",
    "jp": "流行るとか流行らないとか[n]関係ないっスね。",
-   "en": "",
+   "en": "In fashion, outta fashion, makes no[n]difference to me.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn127:14:17",
    "jp": "オレは、オレでしかないっスからね。",
-   "en": "",
+   "en": "I'm me, and that's all I'm ever[n]gonna be, y'know?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn127:14:19",
    "jp": "だからさ……",
-   "en": "",
+   "en": "Like I said...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:14:21",
    "jp": "そういうのが流行らないって言ってん[n]だよ！！[n]僕の話をきいていないのかい！！",
-   "en": "",
+   "en": "THAT'S what's out of fashion!! Aren't you[n]listening to a word I say!?",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:14:23",
    "jp": "それはこっちの台詞っスよ！！[n]覚悟するっス！！",
-   "en": "",
+   "en": "That's my line!! You better be ready!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn127:15:9",
    "jp": "お姉さんはさ。[n]盗賊だから、悪い奴を一杯見て[n]きたけどね。",
-   "en": "",
+   "en": "Your big sis here is a thief, see, so I've[n]met a whole lot of bad guys.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn127:15:11",
    "jp": "あんたほど、性根の腐った奴を[n]見るのは本当に初めてだね。",
-   "en": "",
+   "en": "But I've never, ever met one as rotten[n]to the core as you.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn127:15:13",
    "jp": "へぇ、盗賊なんだ。[n]その盗賊が、貴族の僕に対して…",
-   "en": "",
+   "en": "Oh, a thief, are you? And this thief says[n]to me, a noble...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:15:15",
    "jp": "舐めたこと言ってんじゃねぇぞ！！[n]平民の中でも最下層の人間がこの僕を[n]見ることさえおこがましいんだよ！",
-   "en": "",
+   "en": "Don't you mouth off to ME!! The lowest[n]scum of all the commoners isn't fit to[n]even look at me!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:15:17",
    "jp": "あんたはキレたら周りがびびると[n]思ってるかもしれないけどね、[n]ただ、呆れているだけなんだよ！！",
-   "en": "",
+   "en": "Maybe you think people get scared[n]when you blow your top, but we're[n]just sick of you!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn127:16:9",
    "jp": "リア。来てくれてありがとう。",
-   "en": "",
+   "en": "Lia. Thank you for coming.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:16:11",
    "jp": "さ、先に言っておくけど、[n]わたし達は騎士団を倒す絶好の[n]チャンスを逃したくなかっただけで、",
-   "en": "",
+   "en": "L-Let me say this up front. We just[n]didn't want to miss a perfect chance to[n]beat the Knights.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:16:13",
    "jp": "あなた達を助けに来た[n]訳じゃないからね。",
-   "en": "",
+   "en": "We did not come here to help you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:16:15",
    "jp": "うん。わかってるよ。[n]でも、ありがとう。",
-   "en": "",
+   "en": "Yeah. I know. But thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:16:17",
    "jp": "あぁもう、お礼なんて[n]言ってる暇があったら、さっさと[n]あいつを倒すわよ！！",
-   "en": "",
+   "en": "Oh, for...!! If you've got time to thank me,[n]then hurry up and help me beat him!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn127:16:19",
    "jp": "行くわよ！[n]%s！",
-   "en": "",
+   "en": "Let's go, %s!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn127:17:9",
    "jp": "ロゼッタさん。[n]助けに来たよ。",
-   "en": "",
+   "en": "Rosetta-san. I came to help you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:17:11",
    "jp": "助けに来たではありません。[n]どうして、来たんですか！！",
-   "en": "",
+   "en": "Do not tell me you came to help me. Why[n]did you come!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:17:13",
    "jp": "リアさん達が助けてくれなかったら…[n]あなたは………。",
-   "en": "",
+   "en": "If Lia-san and the others had not saved[n]us... you would have.........",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:17:15",
    "jp": "それは、[n]ロゼッタさんも同じだよ。",
-   "en": "",
+   "en": "The same goes for you, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:17:17",
    "jp": "僕達は、仲間じゃなかったんですか？[n]どうして、1人で先に行ってしまう[n]んですか！！",
-   "en": "",
+   "en": "Aren't we companions? Why did you go on[n]ahead all alone!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:17:19",
    "jp": "それは………。",
-   "en": "",
+   "en": "That is.........",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:17:21",
    "jp": "ここから先へは、[n]1人でなんて行かせませんよ。",
-   "en": "",
+   "en": "From here on, I'm not letting you go alone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:18:9",
    "jp": "隊長………[n]どうしてここに……。",
-   "en": "",
+   "en": "Captain......... What are you doing here...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:18:11",
    "jp": "よく言うだろ。[n]敵を騙すには、まず味方からってな。",
-   "en": "",
+   "en": "You know what they say. To fool your[n]enemies, start with your friends.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:18:13",
    "jp": "隊長。",
-   "en": "",
+   "en": "Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:18:15",
    "jp": "さぁ、坊主。[n]ここからが正念場だ、",
-   "en": "",
+   "en": "Now then, kid. This is where it counts.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:18:17",
    "jp": "気合入れて行くぞ！",
-   "en": "",
+   "en": "Put your back into it!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:18:19",
    "jp": "はい！！",
-   "en": "",
+   "en": "Yes, sir!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn127:19:9",
    "jp": "リアさん……[n]私は……",
-   "en": "",
+   "en": "Lia-san... I...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:19:11",
    "jp": "ストップ。",
-   "en": "",
+   "en": "Stop.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:19:13",
    "jp": "つまらない話は後にして。",
-   "en": "",
+   "en": "Save the boring talk for later.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:19:15",
    "jp": "何かわたしに言いたいことが[n]あるなら、騎士団のことが[n]片付いてから聞くわ。",
-   "en": "",
+   "en": "If there's something you want to[n]say to me, I'll hear it once we're[n]done with the Knights.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:19:17",
    "jp": "だけど、これ以上勝手なことをして[n]わたし達の足を引っ張るっていうなら[n]背中にだけは気をつけなさいよ。",
-   "en": "",
+   "en": "But if you do anything else on your[n]own and drag us down, you'd better[n]watch your back.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:19:19",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:9",
    "jp": "助けていただいて[n]ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much for saving me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:11",
    "jp": "礼なら、俺じゃなくて、[n]坊主とお嬢に言いな。",
-   "en": "",
+   "en": "If you wanna thank somebody, thank the[n]kid and missy, not me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:13",
    "jp": "俺は助けに来るつもりなんざ[n]少しもなかったからな。",
-   "en": "",
+   "en": "Me, I never had the slightest intention of[n]comin' to help.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:15",
    "jp": "%sさんと……[n]リアさんにですか？",
-   "en": "",
+   "en": "%s-san... and Lia-san?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:17",
    "jp": "あぁ、見えてもお嬢は、[n]騎士の嬢ちゃんのこと、[n]結構気にしてるぜ。",
-   "en": "",
+   "en": "Yeah. She may not look it, but missy[n]worries about you quite a bit, Miss Knight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:19",
    "jp": "坊主に関しては、今さら[n]俺が言うまでもないことだけどな。",
-   "en": "",
+   "en": "As for the kid, well, you don't need me to[n]tell you that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:22",
    "jp": "そんな……私なんかのために…。",
-   "en": "",
+   "en": "But... for someone like me...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:24",
    "jp": "あんまり、自分を責めるな。",
-   "en": "",
+   "en": "Don't be so hard on yourself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:25",
    "jp": "自分で自分が認められないってのなら[n]坊主や、お嬢が認めた自分を認めて[n]やればいいんじゃねぇか。",
-   "en": "",
+   "en": "If you can't accept yourself, then why[n]not accept the you that the kid and[n]missy accept?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:27",
    "jp": "少なくとも、坊主とお嬢は、[n]騎士の嬢ちゃんの何かを認めて[n]いると思うぜ。",
-   "en": "",
+   "en": "If you ask me, the kid and missy both see[n]somethin' in you, Miss Knight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:29",
    "jp": "まぁ、こいつは受け売りだから、[n]俺が言っても説得力ねぇかも[n]しれねぇけどな。",
-   "en": "",
+   "en": "Well, I got that off somebody else, so[n]maybe it don't sound too convincin'[n]comin' from me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:31",
    "jp": "……%sさんやリアさんが[n]認める私ですか……。",
-   "en": "",
+   "en": "...The me that %s-san and[n]Lia-san accept...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:33",
    "jp": "あるのでしょうか？[n]私に……そんな所が……。",
-   "en": "",
+   "en": "Is there such a thing? Something like[n]that... in me...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:35",
    "jp": "大丈夫だよ。[n]まったく、騎士の嬢ちゃんを見てると[n]昔の自分を思い出すぜ。",
-   "en": "",
+   "en": "You'll be fine. Damn, lookin' at you,[n]Miss Knight, takes me right back to[n]my own old days.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:37",
    "jp": "えっ！？",
-   "en": "",
+   "en": "What!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:20:39",
    "jp": "まだ、戦いは続いてる。[n]あのクソガキの次は、団長だ。[n]こんな所で負けられねぇ。",
-   "en": "",
+   "en": "The fight ain't over yet. After that[n]brat comes the Commander. We can't[n]go losin' here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:41",
    "jp": "いつまでも、ぼけっとしてるなって[n]ことだ。",
-   "en": "",
+   "en": "What I'm sayin' is, quit standin'[n]around in a daze.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:43",
    "jp": "そうでしたね。[n]はい、わかりました。",
-   "en": "",
+   "en": "You are right. Yes, I understand.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:9",
    "jp": "フロイ……[n]もう、やめて下さい。",
-   "en": "",
+   "en": "Floy... Please, stop this now.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:11",
    "jp": "やめる？[n]意味がわからないね。",
-   "en": "",
+   "en": "Stop? You're not making any sense.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:13",
    "jp": "何をやめろって言うのさ。",
-   "en": "",
+   "en": "Stop what, exactly?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:15",
    "jp": "お前こそさ。そろそろ思い出せよ。[n]お前は、僕から全てを奪ったんだ。[n]だから、僕に尽くさないといけない。",
-   "en": "",
+   "en": "It's about time YOU remembered. You took[n]everything from me. So you have to[n]devote yourself to me.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:17",
    "jp": "なんでそっちにいるんだよ。[n]お前がいるべき場所は僕の側だろう。",
-   "en": "",
+   "en": "Why are you over there? The place you[n]belong is at my side, isn't it?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:19",
    "jp": "……確かに、私はあなたから[n]家の継承権を奪いました。",
-   "en": "",
+   "en": "...It is true that I took the right to[n]inherit the house from you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:21",
    "jp": "その償いとして、私はあなたに[n]尽くさないといけない。",
-   "en": "",
+   "en": "To atone for that, I must devote[n]myself to you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:22",
    "jp": "そう思っていた時期もありました。",
-   "en": "",
+   "en": "There was a time when I believed so.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:24",
    "jp": "はぁ、何言ってるのさ。[n]当然の話だろ。",
-   "en": "",
+   "en": "Hah, what are you talking about? That[n]goes without saying.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:26",
    "jp": "ですが、今なら[n]はっきりと言えます。",
-   "en": "",
+   "en": "But now I can say this clearly.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:28",
    "jp": "何を甘えたことを言ってるのですか！[n]その程度のことをぐちぐちと、本当に[n]器の小さい男ですね。叔父さんは！！",
-   "en": "",
+   "en": "How long will you wallow in self-pity!?[n]Whining on over so little... What a small man[n]you are, Uncle!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn127:21:30",
    "jp": "あはははははははははははっ！！！！[n]ははははははははははははっ！！！！[n]ははははははははははははっ！！！！",
-   "en": "",
+   "en": "Ahahahahahahahahaha!!![n]Hahahahahahahahahaha!!![n]Hahahahahahahahahaha!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:32",
    "jp": "やっと正体を現したね。[n]この薄汚い奴隷娘が。",
-   "en": "",
+   "en": "So you finally show your true colors, you[n]filthy little slave girl.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:34",
    "jp": "知ってたよ。[n]お前が心の底でそうやって僕を[n]見下していたことくらい。",
-   "en": "",
+   "en": "I knew it, you know. That deep down, you[n]always looked down on me like that.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:36",
    "jp": "これで、僕も、心おきなく[n]お前を殺すことができるよ。",
-   "en": "",
+   "en": "Now I can kill you without a single regret.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:21:38",
    "jp": "僕から全てを奪った罪を[n]死んで償えぇぇ！！！",
-   "en": "",
+   "en": "You took everything from me! Pay for it[n]with your life!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:22:9",
    "jp": "やった会えたわね。[n]ずっと、あなたに会いたかったわ。",
-   "en": "",
+   "en": "So we meet at last. I've been[n]dying to see you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:22:11",
    "jp": "なんだい。僕のおっかけかい。[n]まったく、こんなところまで来る[n]なんて、しょうがないなぁ。",
-   "en": "",
+   "en": "What's this, a groupie of mine? Honestly,[n]following me all the way out here. What am[n]I to do with you?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:22:13",
    "jp": "虫唾が走るから、それ以上[n]くさい息をまき散らさないで。",
-   "en": "",
+   "en": "You make my skin crawl, so stop[n]spreading that foul breath of[n]yours around.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:22:15",
    "jp": "……今、なんて言ったよ。お前。",
-   "en": "",
+   "en": "...What did you just say, you?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:22:17",
    "jp": "あぁ、ごめんなさい。[n]存在自体が腐ってるんだから、[n]臭いのは当たり前だったわね。",
-   "en": "",
+   "en": "Oh, I'm sorry. Your whole existence is[n]rotten, so obviously you stink.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:22:19",
    "jp": "そうか、僕に殺されたいんだね。[n]君は。",
-   "en": "",
+   "en": "I see. So you want me to kill you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:22:21",
    "jp": "えぇ、あなたを、ぶっ殺したくて[n]気が狂いそうよ！！[n]ノーラの仇討たせてもらうわよ！",
-   "en": "",
+   "en": "Yes, and I want to kill YOU so badly I'm[n]going mad!! This is for Nora!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn127:22:23",
    "jp": "ノーラ？[n]あぁ、あの馬鹿な女のことか。",
-   "en": "",
+   "en": "Nora? Oh, that stupid woman.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:22:25",
    "jp": "そうね。[n]馬鹿な人だと思うわ。だけど、",
-   "en": "",
+   "en": "That's right. I think she was[n]stupid, too. But...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn127:22:27",
    "jp": "何も知らないあなたが[n]ノーラを馬鹿にしないで！！",
-   "en": "",
+   "en": "You don't know a thing about Nora, so[n]don't you dare call her stupid!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn127:23:9",
    "jp": "昔は、もうちょっとだけ素直な[n]ところがあったのによ。[n]どうしてこうなっちまったかねぇ。",
-   "en": "",
+   "en": "You used to have a bit of an[n]honest streak, way back. How'd you[n]end up like this?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:23:11",
    "jp": "ロイ先輩こそ。その無礼な所、[n]昔から少しも変わらないね。",
-   "en": "",
+   "en": "Look who's talking, my dear senior[n]Roy. You're every bit as rude as[n]you always were.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:13",
    "jp": "なぁ、フロイよ。[n]貴族なんて、すがりつく程いいもの[n]なのか。",
-   "en": "",
+   "en": "Say, Floy. Is bein' a noble really so great[n]that you gotta cling to it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:23:15",
    "jp": "なら、僕に何があるって言うのさ。",
-   "en": "",
+   "en": "Then what else do I have, huh?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:17",
    "jp": "ロイ先輩はいいよね。[n]なんでも持ってて、持ってるくせに[n]自分で捨てちゃってさ。",
-   "en": "",
+   "en": "You've got it good, my dear senior Roy.[n]You had everything, and you went and[n]threw it all away.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:19",
    "jp": "……僕には、イシュタルの家しか[n]なかったのに……それすら奪われた。",
-   "en": "",
+   "en": "...All I ever had was House Ishtar... and[n]even that was taken from me.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:21",
    "jp": "ロイ先輩には、絶対に僕の[n]気持ちなんてわからないんだよ。",
-   "en": "",
+   "en": "You'll never understand how I feel, my[n]dear senior Roy. Never.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:23",
    "jp": "あぁ、わからねぇな。[n]お気に入りの玩具がなくなったって[n]泣いてるだけのガキの寝言なんざ。",
-   "en": "",
+   "en": "Nope, sure don't. Not the babblin' of a[n]brat who's just cryin' 'cause he lost his[n]favorite toy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:23:24",
    "jp": "てめぇだけが、被害者づらして[n]寝言ほざいてんじゃねぇぞ！！",
-   "en": "",
+   "en": "Quit babblin' like you're the[n]only victim here!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:23:26",
    "jp": "なんだよ。なんなんだよ！！[n]お前らは！！　偉そうに！！[n]僕の何がわかるって言うんだ！！",
-   "en": "",
+   "en": "What is this!? What IS it with you people!?[n]Acting so high and mighty!! What do you[n]know about me!?",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:23:28",
    "jp": "何もわからねぇよ！！[n]その腐りきった性根、叩き治して[n]やるから感謝しろ！！　クソガキ！",
-   "en": "",
+   "en": "Not a damn thing!! But I'm gonna beat[n]that rotten streak outta you, so be[n]grateful, brat!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:24:9",
    "jp": "あなたに、恨みはありませんが[n]死んでもらいますよ。",
-   "en": "",
+   "en": "I bear you no grudge, but I must[n]ask you to die.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn127:24:11",
    "jp": "へぇ、この僕に勝てると[n]思ってるだ。",
-   "en": "",
+   "en": "Oh? You think you can beat ME?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:24:13",
    "jp": "あなたこそ、その根拠のない[n]自信は何処からくるのですか？",
-   "en": "",
+   "en": "I might ask you the same. Where[n]does that baseless confidence of[n]yours come from?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn127:24:15",
    "jp": "根拠？　何言ってんのお前？[n]平民が、貴族であるこの僕に[n]勝てるはずないじゃないか。",
-   "en": "",
+   "en": "Baseless? What are you talking[n]about? There's no way a commoner[n]could beat me, a noble.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn127:24:17",
    "jp": "呆れますね。[n]そんなものが根拠になると[n]信じているなんて。",
-   "en": "",
+   "en": "How appalling. You actually believe that[n]counts as a basis.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn127:24:18",
    "jp": "逃れようのない現実を、[n]思い知りなさい。",
-   "en": "",
+   "en": "Allow me to acquaint you with[n]inescapable reality.",
    "box": "msg",
    "speaker": "フィンチ"
   }

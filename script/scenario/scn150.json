@@ -3,525 +3,525 @@
   {
    "id": "scn150:1:7",
    "jp": "さぁさぁ、ついにやって[n]きました。この時が！！！",
-   "en": "",
+   "en": "Step right up, step right up! The time has[n]come at last!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:9",
    "jp": "食うか食われるか、生きるか死ぬか[n]命をかけた熱い戦い！[n]フードバトル！！！",
-   "en": "",
+   "en": "Eat or be eaten! Live or die! The red-hot[n]fight with lives on the line! FOOD BATTLE!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:11",
    "jp": "そして、幾多の挑戦者を、[n]葬って来た前人未到の高き壁。[n]ゴッドクラッシャーコース。",
-   "en": "",
+   "en": "And here's the towering wall no one has[n]ever scaled, the grave of countless[n]challengers: the God Crusher Course!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:13",
    "jp": "神に挑む新たな挑戦者の登場だ！！",
-   "en": "",
+   "en": "Now enter the new challengers who dare[n]to take on God!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:16",
    "jp": "わぁぁ！！！",
-   "en": "",
+   "en": "Yeaaah!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn150:1:24",
    "jp": "%s。%s。[n]面白そうだね。",
-   "en": "",
+   "en": "%s,[n]%s! This looks fun!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:1:26",
    "jp": "そう……？[n]それはよかったよ……。",
-   "en": "",
+   "en": "Does it...? Well, I'm glad you think so...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:28",
    "jp": "そして、チャンピオン！！[n]キングウルフと、",
-   "en": "",
+   "en": "And here come the champion, King Wolf,",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:30",
    "jp": "本日の料理！！[n]店長の気まぐれスペシャル[n]の登場だぁ！！！",
-   "en": "",
+   "en": "and today's dish! The Chef's Whim Special!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:43",
    "jp": "わぁぁ！！！",
-   "en": "",
+   "en": "Yeaaah!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn150:1:47",
    "jp": "美味しそうだね～。",
-   "en": "",
+   "en": "It looks so yummy!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:1:49",
    "jp": "料理はいいとして…[n]なんで魔物が？",
-   "en": "",
+   "en": "The food I understand... but why is[n]there a monster?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:51",
    "jp": "それではここで、[n]ルールの説明を致します。",
-   "en": "",
+   "en": "And now, allow me to explain the rules.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:53",
    "jp": "今回のルールは極めて単純、[n]フードバトルの公式ルールを[n]採用させていただきます。",
-   "en": "",
+   "en": "Today's rules are as simple as[n]can be. We'll be using the official[n]Food Battle rules.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:55",
    "jp": "公式……ルール？",
-   "en": "",
+   "en": "Official... rules?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:57",
    "jp": "制限時間内に会場に設置された[n]食材を全て破壊すれば挑戦者の勝ち。",
-   "en": "",
+   "en": "Destroy all the food set up in the[n]arena within the time limit, and the[n]challengers win.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:58",
    "jp": "しかし、制限時間内に料理を[n]破壊できなかった場合。",
-   "en": "",
+   "en": "But if they fail to destroy the dishes[n]within the time limit,",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:59",
    "jp": "もしくは、挑戦者がチャンピオンに[n]倒された場合はチャンピオンの勝ち。",
-   "en": "",
+   "en": "or if the champion knocks the[n]challengers out, then the champion wins.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:60",
    "jp": "とっても簡単なルールだ。",
-   "en": "",
+   "en": "Those are some very simple rules, folks!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:62",
    "jp": "簡単は……簡単だけど……[n]破壊とか…倒すって？",
-   "en": "",
+   "en": "They're simple... all right... but \"destroy\"?[n]\"Knock out\"?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:64",
    "jp": "それでは、[n]フードバトル！",
-   "en": "",
+   "en": "And now, Food Battle!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:66",
    "jp": "レディィィ！！！[n]ゴオ！！",
-   "en": "",
+   "en": "Readyyy! GO!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:1:71",
    "jp": "…え～とつまり、[n]あの料理を全て食べれば[n]いいんだよね？",
-   "en": "",
+   "en": "...Um, so basically, we just have to eat all[n]of that food, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:73",
    "jp": "えっ、違うよ。[n]あの料理は、破壊用の料理だから[n]全部壊せばいいんだよ。",
-   "en": "",
+   "en": "Huh? Nope. That food's for destroying,[n]so we just gotta smash it all.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:1:75",
    "jp": "破壊用！？",
-   "en": "",
+   "en": "For destroying!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:1:77",
    "jp": "もう、%s始まっちゃう。[n]話はあとあと、行こう。",
-   "en": "",
+   "en": "Come on, %s, it's starting! Talk[n]later, later! Let's go!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:5:6",
    "jp": "早くも一つ目を破壊！！",
-   "en": "",
+   "en": "The first one's destroyed already!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:5:7",
    "jp": "よ～し、確かに破壊したな。[n]覚悟はいいな！[n]それでは行くぞ！！",
-   "en": "",
+   "en": "All right! It's well and truly destroyed! Are[n]you ready? Then here we go!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:5:9",
    "jp": "えっ？[n]ナツ。何が始まるの？",
-   "en": "",
+   "en": "Huh? Natsu, what's about to start?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:5:11",
    "jp": "何って……店長のきまぐれだよ？",
-   "en": "",
+   "en": "What...? The Chef's Whim, of course.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:5:13",
    "jp": "きまぐれ料理を破壊した後は、[n]きまぐれが発動するに決まってるよ。[n]常識だよ。%s。",
-   "en": "",
+   "en": "When you smash a Whim dish, you set off a[n]Whim. Everybody knows that, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn150:5:15",
    "jp": "常識なんだ。",
-   "en": "",
+   "en": "Everybody knows that, huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn150:5:18",
    "jp": "挑戦者も納得した所で、[n]それじゃあ、いってみよう！！",
-   "en": "",
+   "en": "Now that our challenger is satisfied,[n]let's get to it!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:5:19",
    "jp": "きまぐれ！！[n]スタート！！",
-   "en": "",
+   "en": "Whim... START!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:6:6",
    "jp": "続いて、二つ目を破壊。",
-   "en": "",
+   "en": "And there goes the second[n]one, destroyed!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:6:7",
    "jp": "さぁさぁ、みんなの声援にお応えし[n]今度は何が起きるのか？",
-   "en": "",
+   "en": "Now, now, in answer to all your cheers,[n]what's going to happen this time?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:6:8",
    "jp": "きまぐれ！！[n]スタート！！",
-   "en": "",
+   "en": "Whim... START!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:7:6",
    "jp": "快進撃だ。三つ目も破壊。",
-   "en": "",
+   "en": "They're on a roll! The third one's[n]destroyed too!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:7:7",
    "jp": "そろそろ、癖になってきたんじゃ[n]ないのかな？",
-   "en": "",
+   "en": "Getting hooked on this by now,[n]aren't you, folks?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:7:8",
    "jp": "そんなみんなの熱い声にお応えし[n]やってやります。",
-   "en": "",
+   "en": "You're calling for it, loud and hot, so I'll[n]give it everything I've got!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:7:9",
    "jp": "きまぐれ！！[n]スタート！！",
-   "en": "",
+   "en": "Whim... START!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:8:6",
    "jp": "これはすごい。四つ目も破壊。[n]残す所は後1つ。",
-   "en": "",
+   "en": "This is incredible! The fourth one's[n]destroyed too! Just one left to go!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:8:7",
    "jp": "そして、みなさんお待ちかねの[n]きまぐれも、これが最後となります。",
-   "en": "",
+   "en": "And the Whim you've all been waiting for?[n]This one will be the last.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:8:8",
    "jp": "ですが、泣いてはいけません。[n]さぁ、最後のきまぐれを乗り越えて[n]勝利を勝ち取ることができるのか！",
-   "en": "",
+   "en": "But don't you cry! Now, can they survive[n]the final Whim and seize victory!?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:8:9",
    "jp": "きまぐれ！！[n]スタート！！",
-   "en": "",
+   "en": "Whim... START!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:11:3",
    "jp": "店長のきまぐれ回復料理！！",
-   "en": "",
+   "en": "Chef's Whim: Recovery Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:11:4",
    "jp": "さぁ、ＨＰが回復し、[n]リフレッシュしたところで、",
-   "en": "",
+   "en": "Your HP's restored, and you're[n]all Refreshed!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:11:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:12:3",
    "jp": "店長のきまぐれ、毒料理！！",
-   "en": "",
+   "en": "Chef's Whim: Poison Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:12:4",
    "jp": "ちょっと、お茶目な店長の、[n]必殺毒料理。必殺とか言っても、[n]まだ死んだ人はいない……はず。",
-   "en": "",
+   "en": "A deadly poison dish from our playful[n]chef! Deadly or not, no one's died of[n]it yet... I think.",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:12:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:13:3",
    "jp": "店長のきまぐれ、麻痺料理！！",
-   "en": "",
+   "en": "Chef's Whim: Paralysis Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:13:4",
    "jp": "こいつが噂の[n]痺れるような美味さって奴だ。[n]身体の心まで痺れるぜ。",
-   "en": "",
+   "en": "Here's that stunning flavor they all[n]adore! It'll leave you numb right[n]down to the core!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:13:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:14:3",
    "jp": "店長のきまぐれ、睡眠料理！！",
-   "en": "",
+   "en": "Chef's Whim: Sleep Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:14:4",
    "jp": "近頃、意中のあの人に[n]こっそり毒見だ。プレゼント。",
-   "en": "",
+   "en": "For that someone you've had your eye[n]on of late: a present! Slip them a taste[n]from your plate!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:14:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:15:3",
    "jp": "店長のきまぐれ、封印料理！！",
-   "en": "",
+   "en": "Chef's Whim: Seal Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:15:4",
    "jp": "まさに、何も言えなく…もとい。[n]何もできなくなる程の味って奴だ。[n]美味いか不味いか保証外。",
-   "en": "",
+   "en": "A taste that leaves you[n]speechless... or rather, helpless![n]Good or bad? No guarantees!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:15:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:16:3",
    "jp": "店長のきまぐれ、暗闇料理！！",
-   "en": "",
+   "en": "Chef's Whim: Darkness Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:16:4",
    "jp": "先が見えない世の中だ。[n]こんな料理も悪くない。",
-   "en": "",
+   "en": "These days the future's looking black, so[n]a dish like this is right on track!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:16:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:17:3",
    "jp": "店長のきまぐれ、無気力料理！！",
-   "en": "",
+   "en": "Chef's Whim: Lethargy Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:17:4",
    "jp": "何かもう、だるくてすいません。[n]前向きに、無気力で行こうぜ。",
-   "en": "",
+   "en": "Sorry, folks, I just can't be bothered[n]today. Let's all be lazy in a positive way!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:17:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:18:3",
    "jp": "店長のきまぐれ、爆発料理！！",
-   "en": "",
+   "en": "Chef's Whim: Explosion Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:18:9",
    "jp": "料理は爆発だ！！[n]ておいおい、そいつはまずいだろ。",
-   "en": "",
+   "en": "Cooking is an explosion! ...Whoa, whoa,[n]that can't be good!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:18:10",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:19:3",
    "jp": "店長のきまぐれ、癒し料理！！",
-   "en": "",
+   "en": "Chef's Whim: Healing Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:19:4",
    "jp": "見てるだけなら癒される。[n]まぁ、食ったらどうなるかは、[n]試して見てのお楽しみ。",
-   "en": "",
+   "en": "Just looking at it heals your soul! But[n]what if you eat it? Try it and see!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn150:19:5",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:20:4",
    "jp": "店長のきまぐれ、召喚料理！！",
-   "en": "",
+   "en": "Chef's Whim: Summoning Dish!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:20:5",
    "jp": "特別ゲストの登場だ！！[n]他のみんなにゃ内緒だぜ。",
-   "en": "",
+   "en": "A special guest has come to call! But shh,[n]it's a secret from one and all!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn150:20:6",
    "jp": "それでは、バトル再開だ！",
-   "en": "",
+   "en": "Let the battle begin again!",
    "box": "shout",
    "speaker": "実況"
   }

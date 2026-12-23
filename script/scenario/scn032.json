@@ -3,168 +3,168 @@
   {
    "id": "scn032:1:1",
    "jp": "ぐはぁ、や、やるじゃねぇっスか！？",
-   "en": "",
+   "en": "Gwah! Y-You're pretty good, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:1:3",
    "jp": "もう、辞めて下さい。[n]誤解なんです。",
-   "en": "",
+   "en": "Please, stop this. It's all a mistake.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn032:1:8",
    "jp": "そこまでだ！！",
-   "en": "",
+   "en": "That is enough!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:1:10",
    "jp": "わぁ、またでた。",
-   "en": "",
+   "en": "Wow, there's another one.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn032:1:12",
    "jp": "どうやら、[n]形勢逆転みてぇっスね。",
-   "en": "",
+   "en": "Looks like the tables just turned, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:2:1",
    "jp": "どうしたんスか？[n]年貢の納め時って奴っスよ？",
-   "en": "",
+   "en": "What's the matter? Time to pay the[n]piper, y'know?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:2:3",
    "jp": "やめて下さい。[n]誤解なんです。",
-   "en": "",
+   "en": "Please stop this. It's all a mistake.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn032:2:5",
    "jp": "しらじらしぃっスね。[n]5階だか6階だかしらないっスけど。",
-   "en": "",
+   "en": "Quit playin' innocent. Mistake, shmistake,[n]I dunno nothin' about that!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:2:6",
    "jp": "今更そんなこと言うなんて、[n]往生際が悪いっスよ。",
-   "en": "",
+   "en": "Sayin' that now? Ya just don't know when[n]to give up, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:2:11",
    "jp": "そこまでだ！！",
-   "en": "",
+   "en": "That is enough!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:3:2",
    "jp": "ダール！　馬鹿者が！！[n]一体何をやっている！",
-   "en": "",
+   "en": "Dahl! You fool!! What do you think[n]you are doing!?",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:3:4",
    "jp": "団長！？[n]何って、例の遺跡盗掘団[n]を捕まえようと…",
-   "en": "",
+   "en": "Commander!? I'm just tryin' to catch[n]those ruin looters...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:3:6",
    "jp": "その盗掘団なら、先ほど[n]北の包囲を破ってヴァイス方面へと[n]逃げたとの報告があったが？",
-   "en": "",
+   "en": "I have had a report that those looters[n]just broke through our lines to the[n]north and fled toward Weiss.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:3:8",
    "jp": "えっ………てぇことは…[n]こいつらは…",
-   "en": "",
+   "en": "Huh...? Which means... these guys are...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:3:10",
    "jp": "誤解ということですね。",
-   "en": "",
+   "en": "It was a mistake, then.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn032:3:12",
    "jp": "部下が失礼をした。[n]私はヴァレスロア騎士団の[n]団長ヴァーラ。",
-   "en": "",
+   "en": "My subordinate has been rude to[n]you. I am Vaara, Commander of the[n]Knights of Valesroa.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:3:14",
    "jp": "いえ、いいですよ。[n]誤解とわかっていただければ、",
-   "en": "",
+   "en": "No, it's all right. As long as you[n]understand that it was a mistake...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn032:3:16",
    "jp": "誤解ってぇのなら…さっさと[n]言えばいいっスのに。",
-   "en": "",
+   "en": "If it was a mistake... they coulda just[n]said so, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:3:18",
    "jp": "ダール。[n]貴様から言うことはないのか？",
-   "en": "",
+   "en": "Dahl. Have you nothing to say to them?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn032:3:20",
    "jp": "あぁ～その……[n]……悪かったっス。",
-   "en": "",
+   "en": "Uhhh, well... ...I was wrong, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn032:3:22",
    "jp": "全く…あなたは。",
-   "en": "",
+   "en": "Honestly, Dahl...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn032:3:24",
    "jp": "皆さん、申し訳ありませんでした。[n]ですが、あなた方はどうしてここに？",
-   "en": "",
+   "en": "I am very sorry, everyone. But what[n]brings you here?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn032:3:26",
    "jp": "わたしが彼らに頼んで[n]この遺跡の調査に連れて来て[n]もらいました。",
-   "en": "",
+   "en": "I asked them to bring me here so that I[n]could investigate these ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn032:3:28",
    "jp": "ですが…わたし達が来た[n]時には、既に……。",
-   "en": "",
+   "en": "However... by the time we got here, it[n]was already...",
    "box": "msg",
    "speaker": "リア"
   }

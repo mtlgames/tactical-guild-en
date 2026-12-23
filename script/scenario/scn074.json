@@ -10,154 +10,154 @@
   {
    "id": "scn074:0:17",
    "jp": "…僕は………。",
-   "en": "",
+   "en": "...I'm...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:19",
    "jp": "目覚めたか。",
-   "en": "",
+   "en": "You are awake.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:21",
    "jp": "シン！！[n]ぐっ、体が……",
-   "en": "",
+   "en": "Shin!! Ngh, my body...",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:24",
    "jp": "無理をするな。",
-   "en": "",
+   "en": "Do not strain yourself.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:25",
    "jp": "安心しろ。全員気を失っているが[n]死んではいない。",
-   "en": "",
+   "en": "Rest easy. They have all lost[n]consciousness, but none of[n]them are dead.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:27",
    "jp": "………。[n]ありがとうございます。",
-   "en": "",
+   "en": ".........Thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:29",
    "jp": "何故礼を言う。",
-   "en": "",
+   "en": "Why do you thank me?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:31",
    "jp": "手加減……してくれたんですよね。",
-   "en": "",
+   "en": "You... went easy on us, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:33",
    "jp": "どうであろうな。",
-   "en": "",
+   "en": "Who can say?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:35",
    "jp": "だが、我は元より、無益な[n]殺生は好まぬのでな。",
-   "en": "",
+   "en": "But I have never been fond of[n]needless killing.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:37",
    "jp": "さて、我はもう行くが、その前に[n]素体からの伝言だ。",
-   "en": "",
+   "en": "Now, I must be going. But first, a message[n]from my host.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:41",
    "jp": "%sさん。[n]我が儘な子ですが、リアのことを[n]よろしくお願いします。",
-   "en": "",
+   "en": "%s-san. She is a willful girl, but[n]please take care of Lia.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn074:0:43",
    "jp": "えっ……[n]ノーラさん。",
-   "en": "",
+   "en": "Huh...? Nora-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:46",
    "jp": "言ったであろう。",
-   "en": "",
+   "en": "I told you, did I not?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:48",
    "jp": "我と素体は一心同体であると。",
-   "en": "",
+   "en": "My host and I are one in body and soul.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:50",
    "jp": "そんな……[n]それじゃ………。",
-   "en": "",
+   "en": "No... But then...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:52",
    "jp": "ではな。",
-   "en": "",
+   "en": "Now I take my leave.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn074:0:63",
    "jp": "……待ちなさい。[n]ノーラを……返せ。",
-   "en": "",
+   "en": "...Stop right there. Give Nora... back...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:66",
    "jp": "リア！！[n]っつう。",
-   "en": "",
+   "en": "Lia!! Ow...",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:69",
    "jp": "何やってるのよ。%s。[n]あなた、ボロボロじゃない。",
-   "en": "",
+   "en": "What are you doing, %s? You're[n]a complete wreck.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:71",
    "jp": "そういうリアこそ。",
-   "en": "",
+   "en": "Look who's talking, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:73",
    "jp": "ねぇ。%s。[n]あいつは？",
-   "en": "",
+   "en": "Hey, %s. Where's Shin?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -171,42 +171,42 @@
   {
    "id": "scn074:0:77",
    "jp": "ごめん……。",
-   "en": "",
+   "en": "I'm sorry...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:78",
    "jp": "僕達が気を失っている間に[n]どこかに消えてしまったみたいだよ。",
-   "en": "",
+   "en": "It looks like Shin disappeared somewhere[n]while we were unconscious.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:80",
    "jp": "そっか。",
-   "en": "",
+   "en": "Oh.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:81",
    "jp": "わたし達………負けちゃったのね。",
-   "en": "",
+   "en": "So we... lost.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:83",
    "jp": "わたしは……結局、ノーラに何も[n]できなかった。",
-   "en": "",
+   "en": "In the end... I couldn't do[n]anything for Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:84",
    "jp": "ごめんなさいも………[n]ありがとうも………[n]何も伝えられなかった。",
-   "en": "",
+   "en": "Not \"I'm sorry\"... not \"thank you\"... I[n]couldn't tell her any of it.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -220,21 +220,21 @@
   {
    "id": "scn074:0:89",
    "jp": "追いかけようよ。リア。",
-   "en": "",
+   "en": "Let's go after them, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:90",
    "jp": "シンは、まだこの世界にいる。[n]この世界のどこかにいる。",
-   "en": "",
+   "en": "Shin is still in this world. Somewhere out[n]there in this world.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:92",
    "jp": "このまま諦めるなんて、[n]僕達らしくないよ。",
-   "en": "",
+   "en": "Just giving up like this isn't like us.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -248,133 +248,133 @@
   {
    "id": "scn074:0:96",
    "jp": "確かに、ここで終わるなんて[n]わたしらしくない。",
-   "en": "",
+   "en": "You're right. Ending it here[n]isn't like me at all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:98",
    "jp": "今までだって、何度も、何度も[n]くじけそうになったけど、なんとか[n]してきたんだしね。",
-   "en": "",
+   "en": "I've nearly lost heart so many times,[n]over and over, and I've always[n]managed somehow.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:100",
    "jp": "ねぇ、%s。[n]今度も、一緒に来てくれるわよね。",
-   "en": "",
+   "en": "Hey, %s. You'll come with me this[n]time, too, won't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:102",
    "jp": "何週間……何ヶ月かかるかわからない[n]けど……追いついても勝てるかどうか[n]わからないけど……。",
-   "en": "",
+   "en": "It might take weeks... or months...[n]And even if we catch up, I don't[n]know if we can win...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:104",
    "jp": "リア。僕達はもっと強くなれるよ。[n]だから、頑張ろう。",
-   "en": "",
+   "en": "Lia. We can get even stronger. So[n]let's do our best.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:106",
    "jp": "僕はずっと、リアの側にいる。[n]何年でも、何十年でも、僕は[n]ずっとリアの側にいるよ。",
-   "en": "",
+   "en": "I'll always be by your side, Lia. However[n]many years, however many decades, I'll[n]always be by your side.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn074:0:108",
    "jp": "……ありがとう。%s。",
-   "en": "",
+   "en": "...Thank you, %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:110",
    "jp": "さぁ、みんな。いつまで寝てるの！！[n]早く起きなさい！！",
-   "en": "",
+   "en": "All right, everyone! How long are you[n]going to sleep!? Get up, now!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:112",
    "jp": "う～ん。[n]あれ……もう朝なの。[n]まだ眠いよ～。",
-   "en": "",
+   "en": "Mmmm... Huh? Is it morning already? I'm[n]still sleepyyy...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn074:0:114",
    "jp": "私は……そうか。[n]シンに敗れて……。",
-   "en": "",
+   "en": "I was... I see. We were defeated by Shin...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn074:0:116",
    "jp": "だがまぁ、命があっただけでも[n]拾いもんだな。",
-   "en": "",
+   "en": "Well, hey. We're still breathing. I'd call that[n]lucky enough.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn074:0:118",
    "jp": "そうですね。",
-   "en": "",
+   "en": "Indeed.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn074:0:119",
    "jp": "生きていれば、何度でも[n]チャンスはあります。",
-   "en": "",
+   "en": "As long as we are alive, there will always[n]be another chance.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn074:0:121",
    "jp": "はぁ～、装置も派手に破壊されち[n]まったっスね。",
-   "en": "",
+   "en": "Haaah... The device got smashed up real[n]good, too, huh.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn074:0:123",
    "jp": "これじゃあ、修理は無理そうっスね。",
-   "en": "",
+   "en": "Don't think there's any fixin'[n]this one, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn074:0:125",
    "jp": "あっ、でもこれ壊れてても[n]珍しいから高く売れるかも。",
-   "en": "",
+   "en": "Ooh, but it's rare even if it's broken. Bet[n]it'd sell for a bundle!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn074:0:127",
    "jp": "見逃されたか……だが。[n]我は諦めぬぞ。シン。",
-   "en": "",
+   "en": "So we were spared... But I will not[n]give up, Shin.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn074:0:129",
    "jp": "わたし達はこんな所じゃ終わらない。[n]もっと強くなって、必ずシンを[n]見つけ出すんだから。",
-   "en": "",
+   "en": "We're not going to end in a place like this.[n]We'll get stronger, and we WILL find Shin.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn074:0:131",
    "jp": "うん。行こう。[n]僕たちの新しい冒険に！！",
-   "en": "",
+   "en": "Yeah. Let's go. Off on our new adventure!!",
    "box": "shout",
    "speaker": "(hero)"
   }

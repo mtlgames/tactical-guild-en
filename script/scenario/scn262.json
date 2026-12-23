@@ -3,63 +3,63 @@
   {
    "id": "scn262:3:8",
    "jp": "薬草は、あの木のそばか。[n]よし、行こう。",
-   "en": "",
+   "en": "So the herbs are by that tree.[n]Okay, let's go.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn262:3:13",
    "jp": "また来たか。[n]愚かなる略奪者よ。[n]ここより先には進ませぬぞ。",
-   "en": "",
+   "en": "So you have come again, foolish[n]plunderer. You will go no further.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn262:3:15",
    "jp": "あなたは……。",
-   "en": "",
+   "en": "Who are you...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn262:3:17",
    "jp": "我が名はディエゴ。神木の守人。[n]ここより先には一歩も通さぬ。",
-   "en": "",
+   "en": "My name is Diego, guardian of the sacred[n]tree. None shall pass.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn262:3:19",
    "jp": "来い、我が友よ！！",
-   "en": "",
+   "en": "Come, my friends!!",
    "box": "shout",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn262:3:29",
    "jp": "今ならば、見逃してやる。[n]逃げるというのなら今のうちだぞ。",
-   "en": "",
+   "en": "I will let you go, this once. If you mean to[n]run, do it now.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn262:3:31",
    "jp": "これが……[n]この森に出るっていう魔物……。",
-   "en": "",
+   "en": "So these are... the monsters they say[n]appear in this forest...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn262:3:33",
    "jp": "でも、僕達だって、[n]ここで退くわけにはいかない。",
-   "en": "",
+   "en": "But we can't back down here either.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn262:3:35",
    "jp": "早く、あそこまで行かないと…。",
-   "en": "",
+   "en": "We have to get over there, quickly...",
    "box": "msg",
    "speaker": "(hero)"
   }

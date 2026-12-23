@@ -3,392 +3,392 @@
   {
    "id": "scn031:3:12",
    "jp": "うひゃぁあ、凄い数の魔物。",
-   "en": "",
+   "en": "Whoooa, that's a whole lotta monsters.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:3:14",
    "jp": "あれ、こいつ等って…[n]あの時出たやつらだよね。",
-   "en": "",
+   "en": "Huh? Hey, aren't these... the same ones[n]that came out that time?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:3:16",
    "jp": "死んでいる[n]みたいですけど。",
-   "en": "",
+   "en": "They seem to be dead, though.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:3:18",
    "jp": "なんか、怖い。",
-   "en": "",
+   "en": "This is kinda scary.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn031:3:20",
    "jp": "とりあえず、奥へ進みましょう。",
-   "en": "",
+   "en": "For now, let's go further in.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:5:7",
    "jp": "何もなかったわね。[n]つまり、あらかた取り尽くされた[n]後ってことか。",
-   "en": "",
+   "en": "There was nothing here. So they've[n]already picked the place clean.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:5:9",
    "jp": "逃げられちゃったってこと？",
-   "en": "",
+   "en": "You mean they got away?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn031:5:11",
    "jp": "うん。[n]少し遅かったみたいだね。",
-   "en": "",
+   "en": "Yes. I think we were a little too late.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:5:19",
    "jp": "そこまでです！",
-   "en": "",
+   "en": "Stop right there!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn031:5:21",
    "jp": "ようやく追いついたっスよ。[n]遺跡盗掘団！！",
-   "en": "",
+   "en": "Finally caught up with ya, ruin looters!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:23",
    "jp": "遺跡盗掘団！？",
-   "en": "",
+   "en": "Ruin looters!?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:5:30",
    "jp": "待ってください。[n]一体何の話ですか。[n]僕達の部隊は…",
-   "en": "",
+   "en": "Please wait. What are you talking about?[n]Our party is...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:5:32",
    "jp": "おっと、とぼけようたって[n]そうはいかねぇっスよ。",
-   "en": "",
+   "en": "Whoa there! Playin' dumb ain't gonna work[n]on me, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:33",
    "jp": "この大量の魔物の死体が何より[n]の証拠っス。",
-   "en": "",
+   "en": "This big heap of dead monsters is all the[n]proof I need!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:35",
    "jp": "あなた達は何者ですか。",
-   "en": "",
+   "en": "Who are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:5:37",
    "jp": "私達はヴァレスロア王国騎士団[n]に所属する騎士です。",
-   "en": "",
+   "en": "We are knights, of the Royal[n]Knights of Valesroa.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn031:5:38",
    "jp": "大人しく投降してください。",
-   "en": "",
+   "en": "Please surrender quietly.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn031:5:40",
    "jp": "ロゼッタさん。[n]無駄。無駄っスよ。",
-   "en": "",
+   "en": "Rosetta-san. No use. It's no use, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:41",
    "jp": "大人しく投降するような奴らが[n]こんなことする訳ない[n]じゃないっスか？",
-   "en": "",
+   "en": "Guys who'd surrender quietly wouldn't go[n]and do a thing like this, would they?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:42",
    "jp": "こういうのはまず、[n]力付くで捕まえてから交渉を[n]はじめるんスよ。",
-   "en": "",
+   "en": "With this sort, first ya grab 'em by force,[n]THEN ya start negotiatin'!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:44",
    "jp": "ダール。[n]ですが、それは結論を急ぎすぎです。",
-   "en": "",
+   "en": "Dahl. You are jumping to conclusions.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn031:5:48",
    "jp": "野郎どもいくっスよ～。",
-   "en": "",
+   "en": "Let's get 'em, boys!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:5:50",
    "jp": "聞く耳もたないってことみたいね。[n]それにしても……あれじゃ[n]騎士って言うより…",
-   "en": "",
+   "en": "So they won't listen to a word we[n]say. Still... that one's less of a knight[n]and more of a...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:5:52",
    "jp": "山賊だね～。",
-   "en": "",
+   "en": "Highwayman, yeah.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:10:9",
    "jp": "なんでこうなるのよ。",
-   "en": "",
+   "en": "Why does it have to turn out like this?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:10:11",
    "jp": "目的の物は、奪われているし[n]変な騎士には、絡まれるし。",
-   "en": "",
+   "en": "What we came for is gone, and now some[n]weird knights are picking a fight with us.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:10:13",
    "jp": "だいたい、わたしのどこをどう[n]みれば盗賊に見えるって言うのよ！",
-   "en": "",
+   "en": "And what part of me looks like a bandit,[n]I'd like to know!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:10:15",
    "jp": "うん。[n]なんとか話を聞いてもらわないと。",
-   "en": "",
+   "en": "Yes. We have to get them to listen[n]to us somehow.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:10:17",
    "jp": "違う！！[n]目には目を、刃には刃を！！",
-   "en": "",
+   "en": "Wrong!! An eye for an eye, a[n]blade for a blade!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn031:10:18",
    "jp": "あの騎士には、わたしを盗賊扱いした[n]報いを、死を持って償わせるのよ。",
-   "en": "",
+   "en": "That knight called me a bandit, and he's[n]going to pay for it with his life.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:10:20",
    "jp": "それは……ちょっと[n]やりすぎなんじゃないかな……？",
-   "en": "",
+   "en": "Um... don't you think that's going a[n]little too far...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:10:22",
    "jp": "ぶつぶつ言わない。[n]ほら、行くわよ。",
-   "en": "",
+   "en": "Stop mumbling. Come on, we're going.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:11:9",
    "jp": "あの、何か誤解があるよう[n]ですけど、僕たちは盗賊団[n]とかじゃないんです。",
-   "en": "",
+   "en": "Um, I think there's been some[n]mistake. We're not a bandit gang or[n]anything like that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:11:11",
    "jp": "なるほど、[n]話はよ～くわかったっス。",
-   "en": "",
+   "en": "I see. I hear ya loud and clear!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:11:13",
    "jp": "それじゃあ！",
-   "en": "",
+   "en": "Then you'll...!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:11:15",
    "jp": "本当のことが知りたければ[n]力付くで聞き出せってことっスね！",
-   "en": "",
+   "en": "If I wanna know the truth, I gotta beat it[n]outta you! That's it, right!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn031:11:16",
    "jp": "そいつはオレも望む所っスよ！！",
-   "en": "",
+   "en": "Well, that suits me just fine, y'know!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn031:11:18",
    "jp": "僕の話をちゃんと聞いて下さい！",
-   "en": "",
+   "en": "Please listen to what I'm saying!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn031:12:9",
    "jp": "引いて欲しいっス。[n]オレには女子どもを切る剣は…",
-   "en": "",
+   "en": "Please, back off. Swords for cuttin' down[n]women and kids, I...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:12:11",
    "jp": "ないんだ。[n]それは良かったわ。",
-   "en": "",
+   "en": "Don't have any. Well, that's good to hear.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:12:13",
    "jp": "それじゃ、さっさと簀巻きになって[n]オレが悪かったっスとか泣きながら[n]引きずられなさい。",
-   "en": "",
+   "en": "Then hurry up and get tied up in a mat,[n]and we'll drag you off while you bawl \"I was[n]wrong, y'know!\"",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn031:12:15",
    "jp": "……女子どもを切る剣は……",
-   "en": "",
+   "en": "...Swords for cuttin' down women and kids...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:12:17",
    "jp": "たったいま入荷した所っスよ！！",
-   "en": "",
+   "en": "...just came in stock, y'know!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn031:13:9",
    "jp": "引いて欲しいっス。[n]オレには女子どもを切る剣は…",
-   "en": "",
+   "en": "Please, back off. Swords for cuttin' down[n]women and kids, I...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:13:11",
    "jp": "むっ、ボクは子どもじゃないよ。",
-   "en": "",
+   "en": "Hmph! I'm not a kid!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn031:13:13",
    "jp": "えっ、そうなんスか？[n]じゃあ、今いくつなんスか？",
-   "en": "",
+   "en": "Huh, you're not? So how old are ya?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:13:15",
    "jp": "それは……覚えてないけど……。",
-   "en": "",
+   "en": "Um... I don't remember, but...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn031:13:17",
    "jp": "じゃあ、子どもっスね。",
-   "en": "",
+   "en": "Then you're a kid, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:13:19",
    "jp": "うるさいなぁ。[n]女の人に歳を聞くのは[n]失礼なんだよ！",
-   "en": "",
+   "en": "Shut up! It's rude to ask a lady her age!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn031:14:9",
    "jp": "あたし達の何処をどう見たら[n]盗賊に見えるっていうのよ。",
-   "en": "",
+   "en": "What part of us looks like bandits[n]to you, huh?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:14:11",
    "jp": "ん、知りたいっスか。[n]ならば教えてやるっスよ。",
-   "en": "",
+   "en": "Hm? Ya wanna know? Then I'll tell ya!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:14:13",
    "jp": "見た目盗賊っぽく見えない所っス！",
-   "en": "",
+   "en": "The part where you don't[n]look like bandits!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn031:14:15",
    "jp": "あはははははっ、[n]なるほど。そっかそっか。",
-   "en": "",
+   "en": "Ahahahaha! I see. Gotcha, gotcha.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:14:17",
    "jp": "だったら、君は凄く騎士に見えるよ。",
-   "en": "",
+   "en": "In that case, you look very[n]much like a knight.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn031:14:19",
    "jp": "いや～、それ程でもないっスよ。",
-   "en": "",
+   "en": "Aw, shucks, I'm not all that, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn031:14:21",
    "jp": "て、それはどういう意味っスか！",
-   "en": "",
+   "en": "Hey, what's THAT supposed to mean!?",
    "box": "shout",
    "speaker": "ダール"
   }

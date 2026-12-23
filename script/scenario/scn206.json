@@ -3,196 +3,196 @@
   {
    "id": "scn206:3:7",
    "jp": "それでは、お主には、[n]そこに立っていてもらう。",
-   "en": "",
+   "en": "Now then, I shall have you[n]stand right there.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:9",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:11",
    "jp": "それで、これから何を[n]するんですか？",
-   "en": "",
+   "en": "So, what are we going to do?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:14",
    "jp": "%s君は、真似木宿しと[n]呼ばれるアートをしっておるかね。",
-   "en": "",
+   "en": "Tell me, %s-kun, do you know of[n]the Art called Mimicwood?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:16",
    "jp": "顔の形を写し取るもの[n]でしたよね。",
-   "en": "",
+   "en": "It's the one that copies the shape of a[n]face, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:18",
    "jp": "うむ。あのアートの不可思議な所は、[n]写し取る時はどんな形にも瞬時に[n]変化するが、",
-   "en": "",
+   "en": "Indeed. The marvel of that Art is that[n]when it copies, it changes into any shape[n]in an instant,",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:20",
    "jp": "それ以外の時は普通の木の板に[n]しか過ぎぬことである。",
-   "en": "",
+   "en": "and yet at all other times it is nothing[n]more than a plain wooden board.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:22",
    "jp": "我輩は独自の研究の末、[n]真似木宿しと似たような性質を持つ[n]金属の合成に成功したのだ。",
-   "en": "",
+   "en": "After research all my own, I have[n]succeeded in synthesizing a metal with[n]properties much like Mimicwood's!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:24",
    "jp": "これを利用すれば、形状を自在に[n]変化させることのできる金属が作れる[n]はずなのである。",
-   "en": "",
+   "en": "With this, it should be possible to make a[n]metal that changes its shape at will!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:26",
    "jp": "%s君には、[n]この試作型ゴーレムの[n]形状変化実験に付き合ってもらう。",
-   "en": "",
+   "en": "You, %s-kun, shall take part in[n]a shape-changing experiment with this[n]prototype golem.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:28",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:30",
    "jp": "長くなってしまったが、ようするに[n]そこに立っているだけで良い。",
-   "en": "",
+   "en": "That was a long speech, but in short, you[n]need only stand there.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:33",
    "jp": "それでは、実験スタート！！",
-   "en": "",
+   "en": "And now, let the experiment... START!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:46",
    "jp": "おぉ、成功だ。[n]ついに、我輩の研究が報われる日が…",
-   "en": "",
+   "en": "Ohh, a success! At last, the day has[n]come when my research is rewarded...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:54",
    "jp": "おりょ？[n]我輩は分裂機能などつけたおぼえは[n]ないのだが…。",
-   "en": "",
+   "en": "Oh? I do not recall giving it any[n]splitting function...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:72",
    "jp": "お、お、俺の、な名前は[n]%sだ。",
-   "en": "",
+   "en": "M-M-My n-name is %s.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn206:3:75",
    "jp": "お、お、お前を倒して、[n]俺、俺、俺が本物になる。",
-   "en": "",
+   "en": "I'll b-b-beat you, and I'll, I'll, I'll be[n]the real one.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn206:3:79",
    "jp": "思考機能に、会話機能まで……[n]知らぬ間にそんな機能がつけて[n]あったとは、さすが我輩。",
-   "en": "",
+   "en": "It thinks, and it even talks... To think I[n]built all that in without knowing it![n]Genius that I am!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:81",
    "jp": "………あの……凄く物騒なことを[n]言ってると思うんですけど。",
-   "en": "",
+   "en": "......Um... I think it's saying some really[n]dangerous things.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:83",
    "jp": "まぁ、ジョークはこのくらいにして[n]おいて、%s君。[n]悲しいお知らせである。",
-   "en": "",
+   "en": "Well, enough of my jokes.[n]%s-kun, I bring you sad news.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:85",
    "jp": "どうやら実験は失敗のようだ。[n]よくわからないが、暴走している。[n]後始末は任せたぞ。",
-   "en": "",
+   "en": "It seems the experiment is a failure. I[n]know not why, but it has run amok. I leave[n]the cleanup to you.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:87",
    "jp": "えっ、そんな！！",
-   "en": "",
+   "en": "Huh? You can't mean that!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:3:89",
    "jp": "大丈夫である！！[n]実験用の試作型だから、燃料の魔力は[n]ちょびっとしか入れていない！！",
-   "en": "",
+   "en": "Fear not!! It is only a test[n]prototype, so I put in just a teensy[n]bit of magic for fuel!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:91",
    "jp": "しばらく耐えれば、勝手に魔力が[n]なくなって停止するのである。",
-   "en": "",
+   "en": "Hold out for a while, and it shall run out of[n]magic and stop all by itself.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:3:92",
    "jp": "それでは、がんばるのである。",
-   "en": "",
+   "en": "Well then, do your best!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn206:4:8",
    "jp": "自分と戦うのって、[n]なんか変な感じだな。",
-   "en": "",
+   "en": "It feels kind of strange, fighting myself.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn206:4:10",
    "jp": "お、お、お前を倒して、[n]俺、俺、俺が本物になる。",
-   "en": "",
+   "en": "I'll b-b-beat you, and I'll, I'll, I'll be[n]the real one.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn206:4:12",
    "jp": "でも、僕は僕一人だけで十分だ。[n]悪いけど、負ける訳には行かないよ。",
-   "en": "",
+   "en": "But one of me is plenty. I'm sorry, but I[n]can't afford to lose.",
    "box": "msg",
    "speaker": "(hero)"
   }

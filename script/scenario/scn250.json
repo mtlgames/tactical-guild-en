@@ -3,245 +3,245 @@
   {
    "id": "scn250:3:12",
    "jp": "出て来やがれ！！[n]ゼドギア！！",
-   "en": "",
+   "en": "Get out here, Zedgia!!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn250:3:13",
    "jp": "借りを返しに来てやったぞ！",
-   "en": "",
+   "en": "We've come to pay you back!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn250:3:22",
    "jp": "全く、蛮族というものは始末に[n]終えないな。礼儀というものが[n]なっていない。",
-   "en": "",
+   "en": "Good grief, there is no dealing[n]with heathens. They have no[n]manners whatsoever.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:24",
    "jp": "やはり、この私が神の名のもと、[n]正しき道へと導かねばならないな。",
-   "en": "",
+   "en": "It falls to me, then, to lead them to the[n]true path in God's name.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:26",
    "jp": "貴様が、神木を狙った者の黒幕か。[n]一体何が狙いだ。",
-   "en": "",
+   "en": "So you are behind the attack on the[n]sacred tree. What are you after?",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn250:3:28",
    "jp": "……神木？",
-   "en": "",
+   "en": "...Sacred tree?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:30",
    "jp": "あぁ、そうか貴様が、あの精霊が[n]宿るという木の護衛か。",
-   "en": "",
+   "en": "Ah, I see. You guard that tree, the one[n]where some spirit is said to dwell.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:32",
    "jp": "あの木のお陰で人々は、[n]精霊などという迷信を信じる。",
-   "en": "",
+   "en": "Because of that tree, people believe in[n]superstitions such as spirits.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:34",
    "jp": "故に、迷信の元であるあの木は[n]あってはならないものなのだ。",
-   "en": "",
+   "en": "The tree is the root of that superstition.[n]Therefore, it must not be.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:36",
    "jp": "勝手なことを……。",
-   "en": "",
+   "en": "How dare you...",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn250:3:38",
    "jp": "どうしても、私達の信仰を認めない[n]というのですか？",
-   "en": "",
+   "en": "Will you not accept our faith,[n]whatever we do?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn250:3:40",
    "jp": "私達は、あなた方の信仰を[n]邪魔する気は……。",
-   "en": "",
+   "en": "We have no wish to stand in the[n]way of yours...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn250:3:43",
    "jp": "わかっていないな。[n]貴様らの存在が目障りなのだ。",
-   "en": "",
+   "en": "You do not understand. Your very[n]existence is an eyesore.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:45",
    "jp": "神とは、唯一絶対にして完全なる者。[n]故に、貴様らが崇める神は神に在らず[n]ただの悪魔でしかない。",
-   "en": "",
+   "en": "God is the one, absolute and perfect[n]being. What you worship is no god,[n]but a mere devil.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:46",
    "jp": "悪魔を崇める邪悪な蛮族は[n]駆除せねばならぬ。",
-   "en": "",
+   "en": "Wicked heathens who worship devils must[n]be exterminated.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:48",
    "jp": "どうやって、神罰を解いたかは[n]わからぬが、貴様らの方から[n]出向いてくれるとは手間が省けた。",
-   "en": "",
+   "en": "How you lifted the divine punishment, I do[n]not know, but you spare me the trouble[n]by coming here.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:49",
    "jp": "今この場で、死ぬがいい！！",
-   "en": "",
+   "en": "You shall die where you stand!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:3:51",
    "jp": "来るぞ。[n]用意はいいな。",
-   "en": "",
+   "en": "Here they come. Are you ready?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn250:3:53",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn250:5:9",
    "jp": "まさか、てめぇらの方から[n]のこのこと本拠地に来てくれる[n]なんて、思わなかったぜ。",
-   "en": "",
+   "en": "Well, well. Never thought you lot would[n]come strolling right into our base.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:11",
    "jp": "どうして、お前がここにいるんだ。",
-   "en": "",
+   "en": "What are you doing here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn250:5:13",
    "jp": "知らなかったのか？[n]なら教えてやるよ。",
-   "en": "",
+   "en": "You didn't know? Then let me tell you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:15",
    "jp": "俺達の盗賊団のスポンサーが[n]あの偉大なる僧侶様だ。",
-   "en": "",
+   "en": "That great and holy priest is the[n]sponsor of our gang.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:17",
    "jp": "アートは、神の力がこの世に現れた[n]もので、それを使った犯罪は神罰[n]なんだとよ。",
-   "en": "",
+   "en": "Arts are God's power come into this[n]world, so crimes done with 'em are divine[n]punishment, he says.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:19",
    "jp": "そんな馬鹿なこと、[n]信じているんですか！",
-   "en": "",
+   "en": "You believe that nonsense!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn250:5:21",
    "jp": "まぁ、俺も馬鹿だとは思うが、[n]金払いが良いからな。[n]大事にしないとな。金づるはよ。",
-   "en": "",
+   "en": "Eh, I think it's dumb too, but he pays well.[n]Gotta take good care of a cash cow.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:23",
    "jp": "それに、てめぇらには色々と[n]恨みがあるからな。",
-   "en": "",
+   "en": "Besides, I've got all kinds of grudges[n]against you lot.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:5:25",
    "jp": "いい機会だ。たっぷりと俺の恐ろしさ[n]思い知らせてやるよ！",
-   "en": "",
+   "en": "Perfect chance. I'll teach you just[n]how scary I am!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn250:6:9",
    "jp": "貴様は…冒険者か…。[n]金のためならば蛮族にも味方する[n]主義や主張を持たない危険分子。",
-   "en": "",
+   "en": "You are... an adventurer. A menace with[n]no creed, who will side even with[n]heathens for money.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:6:11",
    "jp": "なるほど、騎士団の言うことも[n]もっともな話だな。",
-   "en": "",
+   "en": "I see. What the Knights say is quite right.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:6:13",
    "jp": "騎士団を知っているんですか。",
-   "en": "",
+   "en": "You know the Knights?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn250:6:15",
    "jp": "当然だ。この私はこの地に信仰を[n]広めるための全ての権利を[n]与えられている。",
-   "en": "",
+   "en": "Naturally. I have been granted[n]every right needed to spread the[n]faith in this land.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:6:17",
    "jp": "どこに資金援助を行うかは、[n]全てこの私の裁量ひとつ。",
-   "en": "",
+   "en": "Where the funds go is decided by me,[n]and by me alone.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:6:19",
    "jp": "この地で、私の思い通りにならぬのは[n]貴様ら冒険者と蛮族のみ。",
-   "en": "",
+   "en": "In this land, only you adventurers and[n]the heathens refuse to do as I wish.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn250:6:21",
    "jp": "さぁ、神の裁きをその身に[n]受けるがいい！！",
-   "en": "",
+   "en": "Now, receive the judgment of God!!",
    "box": "shout",
    "speaker": "ゼドギア"
   }

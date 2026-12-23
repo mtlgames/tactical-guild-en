@@ -3,70 +3,70 @@
   {
    "id": "scn208:1:5",
    "jp": "だらしがないであるな。[n]自分に負けるとはなんたる失態。",
-   "en": "",
+   "en": "How pathetic! To lose to your own self,[n]what a disgrace!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:1:7",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn208:1:9",
    "jp": "しかも、ゴーレム達が好き勝手[n]暴れたせいで研究室が滅茶苦茶[n]になってしまったのである。",
-   "en": "",
+   "en": "What is more, the golems ran wild as[n]they pleased, and my laboratory is an[n]utter shambles!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:1:11",
    "jp": "これでは、[n]研究を続けられないのである。",
-   "en": "",
+   "en": "In this state, I cannot continue[n]my research.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:1:13",
    "jp": "すみません。[n]役にたてなくて。",
-   "en": "",
+   "en": "I'm sorry I wasn't any help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn208:1:15",
    "jp": "まぁ、いいのである。[n]天才は常に先のことしか見ない。[n]昨日などは振り返らないのである。",
-   "en": "",
+   "en": "Ah, never mind. A genius looks only to the[n]future! He does not look back on such[n]things as yesterday.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:1:17",
    "jp": "また、機会があれば、[n]何か頼むのである。",
-   "en": "",
+   "en": "Should the occasion arise, I shall ask[n]something of you again.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:2:5",
    "jp": "我輩は大満足である！[n]これで我輩の研究も、次の段階に[n]進むことができるのである！",
-   "en": "",
+   "en": "I, the great Franken, am most[n]satisfied! Now my research can[n]advance to the next stage!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:2:7",
    "jp": "また、機会があれば、お主達に[n]お願いするのである。",
-   "en": "",
+   "en": "Should the occasion arise, I shall call[n]on you again.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn208:2:9",
    "jp": "はい。その時はお願いします。",
-   "en": "",
+   "en": "Yes. I'll be glad to help.",
    "box": "msg",
    "speaker": "(hero)"
   }

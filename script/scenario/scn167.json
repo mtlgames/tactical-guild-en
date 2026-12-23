@@ -3,133 +3,133 @@
   {
    "id": "scn167:1:11",
    "jp": "これは……まいったね。",
-   "en": "",
+   "en": "Well... this is a bother.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn167:1:13",
    "jp": "そう簡単に逃げられると思ったら[n]大間違いだ！！",
-   "en": "",
+   "en": "If you thought you'd get away that easy,[n]you got another think coming!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn167:1:15",
    "jp": "あと、少しという所で……。",
-   "en": "",
+   "en": "And we were so close...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn167:2:3",
    "jp": "どうにか、なったようだね。",
-   "en": "",
+   "en": "We seem to have managed it somehow.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn167:2:5",
    "jp": "くそっ、逃がすな！！[n]せっかくの人質が無駄になって[n]しまう。",
-   "en": "",
+   "en": "Damn it, don't let 'em get away!! We'll lose[n]our precious hostage!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn167:2:16",
    "jp": "全く、しつこいやつらっスね。",
-   "en": "",
+   "en": "Sheesh, these guys just don't[n]quit, do they?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn167:3:29",
    "jp": "ぎゃぁぁ！！！",
-   "en": "",
+   "en": "Gyaaah!!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn167:3:32",
    "jp": "攻撃！？[n]どこから？",
-   "en": "",
+   "en": "An attack!? Where from?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn167:3:43",
    "jp": "インナ様！！[n]救援に参りました！！",
-   "en": "",
+   "en": "Inna-sama!! We have come to your aid!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn167:3:45",
    "jp": "どうやら、騎士団の本隊が[n]来てくれたようだね。",
-   "en": "",
+   "en": "It appears the main force of the[n]Knights has arrived.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn167:3:47",
    "jp": "私はここだ。[n]良く来てくれた。",
-   "en": "",
+   "en": "I'm over here. Thank you for coming.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn167:3:49",
    "jp": "まずいですね……。",
-   "en": "",
+   "en": "This is bad...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn167:3:51",
    "jp": "けど……この状態で[n]抜け出す方法なんて……。",
-   "en": "",
+   "en": "But... there's no way for us to[n]slip out of this...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn167:3:53",
    "jp": "お前達は！！[n]ダールとロゼッタ！！",
-   "en": "",
+   "en": "You two!! Dahl and Rosetta!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn167:3:54",
    "jp": "そうか。[n]貴様らが、インナ様を！！",
-   "en": "",
+   "en": "I see! So it was you who did this[n]to Inna-sama!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn167:3:55",
    "jp": "ヴァーラ様より話は聞いているぞ。[n]覚悟しろ！！",
-   "en": "",
+   "en": "Vaara-sama has told us all about you.[n]Prepare yourselves!!",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn167:3:57",
    "jp": "待ちなさい。[n]どういうことなんだい。",
-   "en": "",
+   "en": "Wait. What is the meaning of this?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn167:3:59",
    "jp": "そうですね。[n]インナ様はまだ聞いておられない[n]のでしたね。",
-   "en": "",
+   "en": "Ah, of course. You have not been told[n]yet, Inna-sama.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn167:3:61",
    "jp": "実は……。",
-   "en": "",
+   "en": "The truth is...",
    "box": "msg",
    "speaker": "騎士"
   }

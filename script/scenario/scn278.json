@@ -3,98 +3,98 @@
   {
    "id": "scn278:3:1",
    "jp": "さぁさぁ、本日も開かれました[n]コロシアム。",
-   "en": "",
+   "en": "Step right up, step right up! The[n]colosseum is open for another day!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:3:3",
    "jp": "さぁ、新たな挑戦者の入場です。",
-   "en": "",
+   "en": "And here comes our new challenger!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:3:5",
    "jp": "ルールは簡単、2対2の[n]勝ち抜きバトル。",
-   "en": "",
+   "en": "The rules are simple: two-on-two, and the[n]winners stay on!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:3:7",
    "jp": "次々と現われる敵を倒し、[n]5勝すれば優勝だ。",
-   "en": "",
+   "en": "Beat each foe as they come. Five wins,[n]and you're the champion!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:3:9",
    "jp": "それでは、さっそく参りましょう。",
-   "en": "",
+   "en": "And now, let's get right to it!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:3:11",
    "jp": "バトル・スタート！！！",
-   "en": "",
+   "en": "Let the battle begin!!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn278:5:9",
    "jp": "おぉっと、順調に1組目を撃破。[n]この程度は序の口。肩ならし。[n]準備運動は終わりだ。",
-   "en": "",
+   "en": "Ohhh, the first pair goes down with ease![n]But that was just the opener. The[n]warm-up's over, folks!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:5:11",
    "jp": "本番はここから、[n]2回戦開始！！",
-   "en": "",
+   "en": "The real show starts here![n]Round two, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn278:6:9",
    "jp": "今日の挑戦者は一味違うか。[n]勝負はここからが本番だ！！",
-   "en": "",
+   "en": "Is today's challenger something else?[n]This is where the real battle starts!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:6:11",
    "jp": "さぁさぁ、燃えてきた。[n]続いて行くぞ。[n]3回戦スタート！！",
-   "en": "",
+   "en": "Oh yes, now I'm fired up! On we go! Round[n]three, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn278:7:9",
    "jp": "いい感じにノッてきた。[n]誰も二人を止められない。",
-   "en": "",
+   "en": "Now we're on a roll! Nobody can[n]stop these two!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:7:11",
    "jp": "いよいよ、残す所はあと2組。[n]ここまで来たらあと少し。[n]4回戦スタート！！",
-   "en": "",
+   "en": "Only two more pairs to go! Come[n]this far, and you're almost there![n]Round four, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn278:8:9",
    "jp": "なんてこったぁ。[n]二人の友情、はたまた愛を阻むことは[n]不可能なのか！？",
-   "en": "",
+   "en": "Oh, my word! Can nothing stand in the way[n]of their friendship, or is it their love!?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn278:8:11",
    "jp": "さぁ、ついに来た最終決戦。[n]泣いても笑っても、これでラスト。[n]5回戦スタート！！",
-   "en": "",
+   "en": "Here it is, the final showdown! Laugh or[n]cry, this is the last! Round five, begin!!",
    "box": "shout",
    "speaker": "実況"
   }

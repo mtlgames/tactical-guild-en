@@ -3,105 +3,105 @@
   {
    "id": "scn130:1:2",
    "jp": "ぐうぅぅぅがあぁぁぁ…[n]ごぉぉぉうがあぁぁぁ！！！",
-   "en": "",
+   "en": "Guuuuh, gaaaah... Gooooh, ugaaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:1:4",
    "jp": "くっ、間に合わぬか。",
-   "en": "",
+   "en": "Ngh, are we too late?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn130:1:6",
    "jp": "情けない。[n]こんな所で終わるなんて……。",
-   "en": "",
+   "en": "How pathetic. To end in a place like this...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn130:1:8",
    "jp": "ヴァーラ様……。",
-   "en": "",
+   "en": "Vaara-sama...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn130:1:10",
    "jp": "あなたが…あなたが目指そう[n]としたのはなんなのですか！[n]守ろうとしたものはなんですか！",
-   "en": "",
+   "en": "What was it... What was it you were[n]striving for!? What was it you[n]tried to protect!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn130:1:12",
    "jp": "うぐぐぅぅ、がぁ…………[n]…守ろうと……したもの…。",
-   "en": "",
+   "en": "Uguguuuh, gah............... Tried to... protect...?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:1:14",
    "jp": "人を捨ててまで守ろうとしたのは[n]導こうとしたのはこの国では[n]なかったのですか！！",
-   "en": "",
+   "en": "You cast away your humanity to protect[n]it, to guide it! Was that not this country!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn130:1:15",
    "jp": "あなたは、この街を……この国を[n]滅ぼすために人を捨てたのですか！！",
-   "en": "",
+   "en": "Did you cast away your humanity[n]to destroy this city... to destroy[n]this country!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn130:1:16",
    "jp": "あなたの理想郷は！！[n]何もない！　廃墟なのですか！！",
-   "en": "",
+   "en": "Is this your utopia!? An empty ruin, with[n]nothing in it!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn130:1:18",
    "jp": "……違う……違うぞ。[n]私は……私は…この国を…[n]…民を守るために……。",
-   "en": "",
+   "en": "...No... That is not so. I... I meant... to[n]protect... this country... its people...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:1:20",
    "jp": "……民の敵は……成敗する……。[n]例え……それがこの私だろうと！！！[n]許すわけにはいかん！！！",
-   "en": "",
+   "en": "...The enemy of the people... shall be[n]punished... Even if... that enemy is I!!! I[n]cannot allow it!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:2:1",
    "jp": "私は…私は、いったい何を……。[n]こんなはずでは……[n]…消えれぬ…私が…私が…。",
-   "en": "",
+   "en": "I... What have I... It was not meant to be[n]so......... I cannot vanish... I... I must...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:2:3",
    "jp": "私が…消えれば…[n]…誰が…民を守るというのだ…。",
-   "en": "",
+   "en": "If I... vanish... who... will protect[n]the people...?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:2:5",
    "jp": "私が消えれば誰が！！",
-   "en": "",
+   "en": "If I vanish, who will!?",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn130:2:8",
    "jp": "がぁあぁぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "Gaaaaaaaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   }

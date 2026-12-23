@@ -3,77 +3,77 @@
   {
    "id": "scn145:0:7",
    "jp": "へぇ、面白いじゃない。[n]わたしも前回の借りは返さなくちゃ[n]とは思っていたし、丁度いいわ。",
-   "en": "",
+   "en": "Oh? How interesting. I was just[n]thinking I have to pay them back for[n]last time. Perfect.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn145:0:9",
    "jp": "けど、やっぱり危なくないかな。[n]向こうから、僕達を呼び出すなんて。",
-   "en": "",
+   "en": "But isn't it dangerous after all? They're[n]the ones calling us out.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn145:0:11",
    "jp": "そうだね～。[n]よっぽど自身があるってことだよね。",
-   "en": "",
+   "en": "Yeah... They must be really sure[n]of themselves.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn145:0:13",
    "jp": "だから面白いんじゃない。[n]根拠の無い自身ごと打ち砕いて[n]身の程を思い知らせてやるのよ。",
-   "en": "",
+   "en": "That's what makes it interesting. I'll[n]smash that baseless confidence and[n]teach them their place.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn145:0:15",
    "jp": "そうだね。[n]リアちゃんがそう言うなら、受けて[n]みていいんじゃないかな。",
-   "en": "",
+   "en": "Right. If that's how you feel, Lia-chan, I[n]guess we might as well take them up on it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn145:0:17",
    "jp": "だけど……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn145:0:19",
    "jp": "お姉さんが言うのもあれだけど、[n]あの手の連中は一度、本気で[n]叩き潰さないと懲りないわよ。",
-   "en": "",
+   "en": "Maybe I'm not one to talk, but that sort[n]never learns till you flatten 'em for real.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn145:0:20",
    "jp": "それに、これからのことを考えると[n]ちゃんと決着つけておいた方が[n]いいんじゃないかな。",
-   "en": "",
+   "en": "Besides, thinking of what's ahead of us,[n]isn't it better to settle this properly?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn145:0:21",
    "jp": "余計な所で邪魔が入ると[n]うっとうしいしね。",
-   "en": "",
+   "en": "It'd be a pain if they got in our way at[n]some bad moment.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn145:0:23",
    "jp": "……そうですね。[n]そういうことなら先に決着をつけて[n]おいた方がいいですね。",
-   "en": "",
+   "en": "...You're right. In that case, we'd better[n]settle things with them first.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn145:0:25",
    "jp": "そういうこと。[n]ほら、そうと決まったら、[n]さっさと行くわよ。",
-   "en": "",
+   "en": "Exactly. Come on, if that's decided,[n]let's get going.",
    "box": "msg",
    "speaker": "リア"
   }

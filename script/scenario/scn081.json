@@ -3,91 +3,91 @@
   {
    "id": "scn081:1:4",
    "jp": "くっ、みんなを……[n]助けられなかった……。",
-   "en": "",
+   "en": "Ngh... We couldn't... We couldn't save them...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn081:1:6",
    "jp": "%s君。[n]ナツちゃん。[n]何やってるの。行くわよ。",
-   "en": "",
+   "en": "%s-kun. Natsu-chan. What are[n]you doing? We're going.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:8",
    "jp": "行くって……どこに？",
-   "en": "",
+   "en": "Going...? Where?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn081:1:10",
    "jp": "コロシアムでしょ。",
-   "en": "",
+   "en": "To the colosseum, of course.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:12",
    "jp": "ナツちゃん。[n]これはアートが原因なんだよね。",
-   "en": "",
+   "en": "Natsu-chan, an Art's causing[n]all this, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:14",
    "jp": "うん……そうだと思う。",
-   "en": "",
+   "en": "Yeah... I think so.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn081:1:16",
    "jp": "街の人たちのことは[n]残念だけど、",
-   "en": "",
+   "en": "I'm sorry about the people[n]here. I really am.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:18",
    "jp": "あたしたちにはまだ、[n]出来ることがあるでしょ。",
-   "en": "",
+   "en": "But there's still something we can[n]do, isn't there?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:20",
    "jp": "これ以上、犠牲を増やさないためにも[n]コロシアムに行って大本の原因を[n]解決するのよ。",
-   "en": "",
+   "en": "We go to the colosseum and stop this at[n]the source, so nobody else has to die.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn081:1:22",
    "jp": "そうですね……。[n]わかりました。",
-   "en": "",
+   "en": "You're right... I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn081:1:24",
    "jp": "行こう。コロシアムへ。",
-   "en": "",
+   "en": "Let's go. To the colosseum.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn081:2:4",
    "jp": "よし、街の人達はこれで大丈夫。",
-   "en": "",
+   "en": "Good. The townspeople should[n]be all right now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn081:2:6",
    "jp": "早くコロシアムへ向かおう。",
-   "en": "",
+   "en": "Let's hurry to the colosseum.",
    "box": "msg",
    "speaker": "(hero)"
   }

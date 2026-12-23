@@ -3,56 +3,56 @@
   {
    "id": "scn019:3:10",
    "jp": "遺跡って言う割には、[n]しっかりした建物なんだね。",
-   "en": "",
+   "en": "For ruins, this is a pretty solid[n]building, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:3:12",
    "jp": "そうね。建てられたのは[n]数千年前って言われているけど、[n]しっかりと原型を留めている。",
-   "en": "",
+   "en": "It is. They say it was built thousands[n]of years ago, but it has kept its[n]original shape.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:3:13",
    "jp": "でも、ここには侵入者避けの[n]罠とかもあるから気を付けてよね。",
-   "en": "",
+   "en": "There are traps in here to keep[n]intruders out, though. So watch yourself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:3:15",
    "jp": "国が管理しているのに？",
-   "en": "",
+   "en": "Even though the kingdom manages it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:3:17",
    "jp": "国が管理しているっていっても、[n]立ち入り禁止にしている[n]だけだからな。",
-   "en": "",
+   "en": "\"Manages\" just means they put up a sign[n]that says \"keep out\".",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:3:18",
    "jp": "荒らされていないだけに、[n]逆に未発動の罠がそのまま残ってる[n]可能性が高い。",
-   "en": "",
+   "en": "Nobody's ransacked the place, so odds[n]are there's traps in here that ain't[n]been sprung yet.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:3:20",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:3:39",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
@@ -66,189 +66,189 @@
   {
    "id": "scn019:3:43",
    "jp": "…坊主。",
-   "en": "",
+   "en": "...Kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:3:45",
    "jp": "ち、違いますよ！[n]僕じゃないですよ。",
-   "en": "",
+   "en": "N-No! That wasn't me! Really!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:3:47",
    "jp": "そうね……。[n]確かに、音は向こうの方から[n]したような気がします。",
-   "en": "",
+   "en": "True... I do believe the sound came[n]from over there.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn019:3:49",
    "jp": "ちっ、来るみたいだぞ。[n]構えろ。",
-   "en": "",
+   "en": "Tch. Looks like company. Get ready.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:5:10",
    "jp": "あ～もう。[n]うっとぉしいなぁ。",
-   "en": "",
+   "en": "Aw, come ooon. You guys are such a pain.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:5:14",
    "jp": "あっ、いい所に人が。[n]ごめん、ちょっと助けて。",
-   "en": "",
+   "en": "Ooh, people! Perfect timing. Sorry, could[n]you help me out a sec?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:5:16",
    "jp": "あなたは？",
-   "en": "",
+   "en": "And you are?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:5:18",
    "jp": "あたし？　[n]あたしは、アシュナ＝フレイム。",
-   "en": "",
+   "en": "Me? I'm Ashna. Ashna Flame.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:5:20",
    "jp": "いや～ちょっとドジっちゃってさ。[n]悪いんだけど、手伝ってくれない。",
-   "en": "",
+   "en": "See, I kinda goofed up a little. Hate to[n]ask, but could you lend me a hand?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:5:22",
    "jp": "あれ？[n]そこにいるのロイと姉御じゃない。[n]ひさしぶり～",
-   "en": "",
+   "en": "Huh? Hey, is that Roy and Sis over[n]there? Long time no see!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:5:24",
    "jp": "なんであの馬鹿は、[n]いつもやっかいごとばかり[n]持ってくるんだよ。",
-   "en": "",
+   "en": "Why's that idiot always gotta bring me[n]nothin' but trouble?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:5:26",
    "jp": "知り合いなんですか。",
-   "en": "",
+   "en": "Do you know her?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:5:28",
    "jp": "一応な。",
-   "en": "",
+   "en": "Yeah, sorta.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:5:29",
    "jp": "しかし、見なかったことにしても[n]見逃してくれるような雰囲気[n]じゃねぇな……。",
-   "en": "",
+   "en": "I'd pretend I never saw her, but I[n]don't think these things are gonna let[n]us off that easy...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:5:31",
    "jp": "しゃあねぇ。[n]やるぞ！　坊主！！",
-   "en": "",
+   "en": "Can't be helped. Let's do this, kid!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:5:33",
    "jp": "はい！！[n]加勢します。アシュナさん。",
-   "en": "",
+   "en": "Right!! We'll help you, Ashna-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:6:9",
    "jp": "あぁ、もう。[n]どうしてこんな所で、魔物と[n]戦わないといけないのよ。",
-   "en": "",
+   "en": "Oh, for... Why do we have to fight[n]monsters in a place like this?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:10",
    "jp": "それも、これも、全部%s！[n]あなたのせいよ！！",
-   "en": "",
+   "en": "This is all, ALL your fault, %s!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:11",
    "jp": "あなたが、加勢するなんていうから、[n]わたしまで戦うことになったのよ。",
-   "en": "",
+   "en": "You just had to say we'd help, and now I[n]have to fight too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:13",
    "jp": "しかたないじゃないか。[n]こんな所で魔物に襲われてるのに[n]見捨てる訳にはいかないよ。",
-   "en": "",
+   "en": "What else could I do? She's being[n]attacked by monsters. I can't just[n]abandon her here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:6:15",
    "jp": "いいじゃない。自業自得でしょ。[n]自分が引っ掛った罠なんだから[n]自分で対処すればいいのよ。",
-   "en": "",
+   "en": "Why not? She asked for it. She set off[n]the trap, so she can deal with it herself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:16",
    "jp": "そもそも、それができないなら[n]こんな所に来るべきじゃないの。",
-   "en": "",
+   "en": "If she can't even do that, she shouldn't[n]have come here in the first place.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:18",
    "jp": "それは……そうかもしれないけど。",
-   "en": "",
+   "en": "Well... maybe you're right, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:6:20",
    "jp": "うん、なら。[n]これで、この前の貸しは[n]帳消しだからね。",
-   "en": "",
+   "en": "Right, then. This makes us[n]even for last time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:22",
    "jp": "えっ、この前って？",
-   "en": "",
+   "en": "Huh? What last time?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn019:6:24",
    "jp": "だから……この前、[n]盗賊団と戦った時の……。",
-   "en": "",
+   "en": "You know... Last time, when we fought[n]those bandits...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn019:6:26",
    "jp": "え～と、初めての依頼の時だよね。[n]僕、何かリアに貸していたっけ？",
-   "en": "",
+   "en": "Um, you mean our first job, right? Lia, did[n]you owe me something for that?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -262,105 +262,105 @@
   {
    "id": "scn019:6:30",
    "jp": "何も借りてないわよ！！[n]やるからには徹底的にやるわよ！[n]一匹だって逃がさないんだから！",
-   "en": "",
+   "en": "I don't owe you a thing!! If we're doing[n]this, we're doing it right! Not one of[n]them gets away!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn019:7:9",
    "jp": "やっほ～～ロイ。[n]久しぶり～。",
-   "en": "",
+   "en": "Hiyaaa, Roy! Long time no see!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:7:11",
    "jp": "よぉ、アシュナ。久しぶりだな。[n]また、面倒ごと持ってきやがったな。",
-   "en": "",
+   "en": "Hey, Ashna. Been a while. And you brought[n]me trouble again, huh?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:7:13",
    "jp": "わざとじゃないんだけどねぇ。",
-   "en": "",
+   "en": "It's not like I do it on purpose, y'know.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:7:15",
    "jp": "しかし、珍しいな。[n]お前が一人でこんな所にいるなんて、[n]どういう風の吹き回しだ。",
-   "en": "",
+   "en": "Ain't like you, though, bein' in a place like[n]this on your own. What's the occasion?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:7:17",
    "jp": "ん～、別に一人で来た訳じゃ[n]ないんだけどね～。[n]まぁ、成り行きって奴かな。",
-   "en": "",
+   "en": "Mmm, I didn't exactly come here on my[n]own. It just kinda turned out that[n]way, I guess.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:7:19",
    "jp": "まぁいいか。[n]後で詳しく、話聞かせろよ。",
-   "en": "",
+   "en": "Eh, whatever. You're gonna tell me all[n]about it later.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn019:8:9",
    "jp": "姉御。姉御。[n]いや～今日もべっぴんでヤンスね～。",
-   "en": "",
+   "en": "Sis! Sis! Oi, 'tis a right fair beauty ye be[n]again today, m'lady!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:8:11",
    "jp": "どこの地方の言葉ですか…。",
-   "en": "",
+   "en": "What region is that dialect from...?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn019:8:13",
    "jp": "さぁ？[n]あっ、でも時々、普通に[n]使ってる奴見かけるよ。",
-   "en": "",
+   "en": "Who knows? Oh, but every now and[n]then I run into someone who talks like[n]that for real.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:8:15",
    "jp": "それよりも、そろそろ、私のことを[n]姉御と呼ぶのはやめてくれませんか。",
-   "en": "",
+   "en": "More importantly, would you please stop[n]calling me \"Sis\" sometime soon?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn019:8:17",
    "jp": "いいじゃない。[n]減るもんじゃないしね。",
-   "en": "",
+   "en": "Aw, why not? It won't cost you anything.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:8:19",
    "jp": "それに、まんざらでもないんでしょ。[n]姉御ってば。",
-   "en": "",
+   "en": "Besides, you don't really mind it, do[n]you? Oh, Sis, you!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn019:8:21",
    "jp": "撃ちますよ。",
-   "en": "",
+   "en": "I will shoot you.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn019:8:23",
    "jp": "い、以後、なるべく使わないように[n]善処いたします。",
-   "en": "",
+   "en": "H-Henceforth, I shall endeavor to refrain[n]from its use wherever possible.",
    "box": "msg",
    "speaker": "アシュナ"
   }

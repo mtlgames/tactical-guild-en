@@ -3,42 +3,42 @@
   {
    "id": "scn227:1:7",
    "jp": "後は任せましたよ。",
-   "en": "",
+   "en": "I leave the rest to you.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn227:1:14",
    "jp": "あぁ、お兄ちゃんが……。",
-   "en": "",
+   "en": "Oh no, my brother...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn227:1:16",
    "jp": "くそっ、[n]逃げられた…。",
-   "en": "",
+   "en": "Damn, they got away...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn227:2:5",
    "jp": "またしても失敗するとは…。[n]%sさんと言いましたね。",
-   "en": "",
+   "en": "To think that I would fail yet again...[n]%s-san, was it?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn227:2:7",
    "jp": "あなたの顔、覚えましたよ。[n]今度会う時は、このような醜態は[n]さらしません。",
-   "en": "",
+   "en": "I will remember your face. The next[n]time we meet, I will not disgrace[n]myself like this.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn227:2:9",
    "jp": "では、いずれまた会いましょう。",
-   "en": "",
+   "en": "Well then, until we meet again.",
    "box": "msg",
    "speaker": "ロベルト"
   }

@@ -3,42 +3,42 @@
   {
    "id": "scn009:0:1",
    "jp": "%sさん。[n]申し訳ありません。",
-   "en": "",
+   "en": "%s-san, I'm so sorry.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn009:0:2",
    "jp": "%sさんの部隊は既に[n]依頼を受けているので、同時に[n]他の依頼を頼むことはできません。",
-   "en": "",
+   "en": "Your party already has a request,[n]%s-san, so we can't give you[n]another at the same time.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn009:0:4",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn009:0:6",
    "jp": "修行をしたいのでしたら、東の[n]セウス平原へ行ってみてはどうで[n]しょうか？",
-   "en": "",
+   "en": "If you'd like to train, how about going to[n]the Seus Plains, to the east?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn009:0:7",
    "jp": "魔物が出るらしいですけど、[n]それ程強い魔物では[n]ないとの話ですし。",
-   "en": "",
+   "en": "They say monsters appear there, but I[n]hear they're not all that strong.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn009:0:8",
    "jp": "何より、少ないですが、[n]報奨金が支払われますよ。",
-   "en": "",
+   "en": "And best of all, there's a reward for it,[n]even if it's a small one.",
    "box": "msg",
    "speaker": "受け付け"
   }

@@ -3,49 +3,49 @@
   {
    "id": "scn070:3:11",
    "jp": "……来ましたか。",
-   "en": "",
+   "en": "...So you have come.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:13",
    "jp": "リアを、返してもらいます！",
-   "en": "",
+   "en": "We're taking Lia back!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:3:15",
    "jp": "それはできません。[n]既に儀式は始まっています。",
-   "en": "",
+   "en": "That will not be possible. The ritual has[n]already begun.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:17",
    "jp": "どうしても……というなら、[n]無理やり押し通ることですね。",
-   "en": "",
+   "en": "If you absolutely insist... then you will[n]have to force your way through.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:19",
    "jp": "ですが、相手は[n]私ではありませんよ。",
-   "en": "",
+   "en": "Your opponent, however, will not be me.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:23",
    "jp": "お久しぶりっスね。[n]%sさん。[n]それに、ロゼッタさんも。",
-   "en": "",
+   "en": "Been a while, %s-san! And you[n]too, Rosetta-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:3:25",
    "jp": "ダール！？[n]あなた、死んだはずでは…。",
-   "en": "",
+   "en": "Dahl!? But you were[n]supposed to be dead...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -59,7 +59,7 @@
   {
    "id": "scn070:3:29",
    "jp": "ナツ！？[n]どうして君が…。",
-   "en": "",
+   "en": "Natsu!? Why are you here...?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -73,245 +73,245 @@
   {
    "id": "scn070:3:34",
    "jp": "始まりましたか…。",
-   "en": "",
+   "en": "So it has begun...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:36",
    "jp": "それでは、[n]後は、お任せします。",
-   "en": "",
+   "en": "Well, then. I leave the rest to you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn070:3:40",
    "jp": "待て！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:3:44",
    "jp": "おっと、ここは通せないっスよ。[n]通りたいなら、力づくで押し通る[n]ことっスね。",
-   "en": "",
+   "en": "Whoa there, can't let you through[n]here! You wanna pass, you gotta force[n]your way past us!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:3:46",
    "jp": "ダール……まさか…あなた…[n]騎士団を裏切ったのですか？",
-   "en": "",
+   "en": "Dahl... You cannot mean... Have you[n]betrayed the Knights?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn070:3:48",
    "jp": "どっちかって言うと、裏切られたって[n]ところなんスけどね。",
-   "en": "",
+   "en": "More like I'm the one who got[n]betrayed, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:3:50",
    "jp": "……僕はこの先にいるリアを[n]助けに行かなきゃいけない。",
-   "en": "",
+   "en": "...I have to go and save Lia. She's[n]just up ahead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:3:52",
    "jp": "行かせて……くれないかな？",
-   "en": "",
+   "en": "Won't you... let us through?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:3:54",
    "jp": "%s。[n]ボク達にも理由があるんだよ。[n]だから、ここは退けないんだ。",
-   "en": "",
+   "en": "%s. We've got our reasons, too.[n]So we can't move.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:3:56",
    "jp": "だったら…悪いけど[n]力づくで行かせて貰う。",
-   "en": "",
+   "en": "Then... I'm sorry, but I'll have to force my[n]way through.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:3:58",
    "jp": "手加減しないよ。%s。[n]本気で来て！！",
-   "en": "",
+   "en": "I won't go easy on you, %s![n]Fight me for real!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:9",
    "jp": "ナツ……どうして君が…",
-   "en": "",
+   "en": "Natsu... Why are you doing this...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:8:11",
    "jp": "%s。ボクね。[n]%sのことが好きだよ。",
-   "en": "",
+   "en": "%s. You know what? I love you.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:13",
    "jp": "でも、%sは、[n]リアのことが好きなんだよね。",
-   "en": "",
+   "en": "But you love Lia. Right, %s?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:15",
    "jp": "ナツ………。",
-   "en": "",
+   "en": "Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:8:17",
    "jp": "答えて%s。",
-   "en": "",
+   "en": "Answer me, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:19",
    "jp": "うん。[n]僕は、リアが好きだよ。",
-   "en": "",
+   "en": "Yes. I love Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:8:21",
    "jp": "だったら、%sは、リアの[n]ことだけを考えないとダメだよ。",
-   "en": "",
+   "en": "Then you've gotta think about Lia,[n]%s. Just Lia.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:23",
    "jp": "他の女の子のこと考えていたら[n]リアが怒っちゃうよ。",
-   "en": "",
+   "en": "If you think about other girls, Lia's[n]gonna get mad.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn070:8:25",
    "jp": "ナツ……。",
-   "en": "",
+   "en": "Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:8:27",
    "jp": "わかった。[n]もう理由は聞かない。",
-   "en": "",
+   "en": "All right. I won't ask you why anymore.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:8:29",
    "jp": "けど、そこは絶対に通してもらうよ。",
-   "en": "",
+   "en": "But I am going to get past you.[n]No matter what.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:9:9",
    "jp": "ダール……あなた。[n]本気なのですね。",
-   "en": "",
+   "en": "Dahl... You are serious about this, I see.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn070:9:11",
    "jp": "本気も本気、超本気っスよ。",
-   "en": "",
+   "en": "Serious? I'm super-duper serious!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:9:13",
    "jp": "ロゼッタさんこそ、やめるなら、[n]今のうちっスよ。[n]手加減しないっスから。",
-   "en": "",
+   "en": "You wanna quit, Rosetta-san, now's[n]the time. 'Cause I ain't gonna go easy[n]on you, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:9:15",
    "jp": "説得は、無駄……ということですね。",
-   "en": "",
+   "en": "Then there is no use... in trying to[n]persuade you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn070:9:17",
    "jp": "覚悟はいいですか。ダール。",
-   "en": "",
+   "en": "Are you prepared, Dahl?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn070:9:19",
    "jp": "望む所っスよ！！",
-   "en": "",
+   "en": "Bring it on!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn070:10:9",
    "jp": "ダールさん。[n]生きてたんですね。",
-   "en": "",
+   "en": "Dahl-san. You're alive.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:10:11",
    "jp": "ということは、やっぱりオレは[n]死んだことになってるんスね。",
-   "en": "",
+   "en": "So everybody does think I'm dead,[n]huh? Figures.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:10:13",
    "jp": "何があったんですか？",
-   "en": "",
+   "en": "What happened to you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:10:15",
    "jp": "話してもいいっスけど、[n]%sさんは急ぎなんじゃ[n]ないんスか？",
-   "en": "",
+   "en": "Don't mind tellin' you, but ain't you in a[n]hurry, %s-san?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:10:17",
    "jp": "そうだね。ダールさん。[n]通しては……くれないんですよね。",
-   "en": "",
+   "en": "You're right. Dahl-san, you're not going[n]to... let us through, are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn070:10:19",
    "jp": "オレにも義理があるっスから。[n]通りたいなら、押し通ることっスね。",
-   "en": "",
+   "en": "Got a debt to pay, y'know. You wanna[n]pass, you gotta force your way through!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn070:10:21",
    "jp": "行きます！！",
-   "en": "",
+   "en": "Here I come!!",
    "box": "shout",
    "speaker": "(hero)"
   }

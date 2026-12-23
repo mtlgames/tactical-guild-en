@@ -3,252 +3,252 @@
   {
    "id": "scn153:0:7",
    "jp": "お久しぶりです。[n]あの闘技場以来ですね。",
-   "en": "",
+   "en": "It has been a long time. Not since that[n]day at the colosseum, I believe.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:9",
    "jp": "はい。あの時は[n]助かりました。",
-   "en": "",
+   "en": "Yes. Thank you for your help back then.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:11",
    "jp": "いえ、それは私の言葉です。[n]あなた達がいなければ私達は……。",
-   "en": "",
+   "en": "No, it is I who should be saying that. If[n]not for the two of you, we would have...",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:13",
    "jp": "ボク達は当然のことを[n]しただけだよ。",
-   "en": "",
+   "en": "We only did what anybody should do.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:15",
    "jp": "それに、ボクにも目的があってした[n]ことだから、気にしないで。",
-   "en": "",
+   "en": "And I had my own reasons for doing it, so[n]don't worry about it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:17",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:20",
    "jp": "そして、あの時はすみませんでした。[n]私は……あなたを……。",
-   "en": "",
+   "en": "And... I am sorry for what happened that[n]time. I... To you, I...",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:22",
    "jp": "もうすんだことだから。[n]気にしなくていいよ、そんなこと。",
-   "en": "",
+   "en": "That's all over now. You don't have to[n]worry about stuff like that.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:24",
    "jp": "それで、アドラーさんに[n]会わせてくれるという話でしたけど、[n]アドラーさんは何処に？",
-   "en": "",
+   "en": "So, you said you'd let us meet[n]Adler-san. Where is he?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:26",
    "jp": "そうでしたね。[n]ご案内します。",
-   "en": "",
+   "en": "Ah, yes. Allow me to show you the way.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:27",
    "jp": "ですが、その前に1つお願いしたい[n]ことがあるのです。",
-   "en": "",
+   "en": "Before that, however, there is one thing[n]I would like to ask of you.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:29",
    "jp": "こんなことを言える立場では[n]ないのですが……。",
-   "en": "",
+   "en": "I know I am in no position to[n]say this, but...",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:30",
    "jp": "もし、アドラー様に会っても[n]あの人を責めないで欲しいんです。[n]あの人も反省しています。",
-   "en": "",
+   "en": "When you meet Adler-sama, please do not[n]blame him. He, too, regrets what he did.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:32",
    "jp": "うん。いいよ。",
-   "en": "",
+   "en": "Mm-hm. Sure.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:34",
    "jp": "それでいいの？　ナツ。",
-   "en": "",
+   "en": "Are you all right with that, Natsu?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:36",
    "jp": "それは……あの時はボクの言うこと[n]全然聞いてくれなくて[n]悲しかったけど……",
-   "en": "",
+   "en": "Well... He wouldn't listen to me at all back[n]then, and that made me sad...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:38",
    "jp": "でも、もう反省しているんだよね。[n]だったら、ボクから言うことは[n]なにもないよ。",
-   "en": "",
+   "en": "But he's sorry now, right? Then there's[n]nothing I need to say to him.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:40",
    "jp": "ナツがいいって言うなら、[n]僕にもアドラーさんを責める理由が[n]ないね。",
-   "en": "",
+   "en": "If you're fine with it, Natsu, then I've got[n]no reason to blame Adler-san either.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:42",
    "jp": "ありがとうございます。[n]それでは、ご案内します。",
-   "en": "",
+   "en": "Thank you very much. Now then, allow me[n]to show you the way.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:50",
    "jp": "ここは……闘技場。",
-   "en": "",
+   "en": "This is... the colosseum.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:52",
    "jp": "はい。この街の[n]名物施設、闘技場です。",
-   "en": "",
+   "en": "Yes. The colosseum, the most famous[n]sight in this city.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:53",
    "jp": "アドラー様は現在全ての[n]商売の資格を剥奪され、",
-   "en": "",
+   "en": "Adler-sama has been stripped of every[n]one of his trade licenses,",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:54",
    "jp": "この闘技場にて[n]奉仕活動を行っております。",
-   "en": "",
+   "en": "and is now performing community service[n]here at the colosseum.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:56",
    "jp": "それって……。",
-   "en": "",
+   "en": "You mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn153:0:58",
    "jp": "はい。[n]あの一件の責任を問われてのこと[n]になります。",
-   "en": "",
+   "en": "Yes. He was held responsible for[n]that incident.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn153:0:60",
    "jp": "あれ？　ねぇねぇ。[n]%s、アレなに？[n]アレも奉仕活動なの？",
-   "en": "",
+   "en": "Huh? Hey, hey, %s, what's that?[n]Is that community service too?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn153:0:65",
    "jp": "貴様ら、俺が誰だか[n]知らないのか！？",
-   "en": "",
+   "en": "Don't you curs know who I am!?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn153:0:67",
    "jp": "街中を、魔物だらけにしてくれた[n]大商人アドラー様だろ。",
-   "en": "",
+   "en": "Sure. You're the great merchant Adler,[n]who filled the whole town with monsters.",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn153:0:69",
    "jp": "ちゃ～んと知ってるよ。",
-   "en": "",
+   "en": "Oh, we know you, aaall right.",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn153:0:71",
    "jp": "だったら、俺様にこんなことをして[n]ただで済むと……",
-   "en": "",
+   "en": "Then you know you won't get away with[n]doing this to the great Adler...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn153:0:73",
    "jp": "思ってるさ！！",
-   "en": "",
+   "en": "Oh, yes we will!!",
    "box": "shout",
    "speaker": "男"
   },
   {
    "id": "scn153:0:75",
    "jp": "なぜなら、お前は、商人ギルドから[n]責任を追及されて、一切の商売の[n]資格を剥奪されてるんだからな。",
-   "en": "",
+   "en": "'Cause the Merchants' Guild held you to[n]account and took away every last trade[n]license you had.",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn153:0:77",
    "jp": "つまり、今のお前はオレ達と[n]同じ立場なんだよ。",
-   "en": "",
+   "en": "Which means right now, you're no[n]better than us.",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn153:0:79",
    "jp": "偉そうにしてるんじゃねぇよ！！",
-   "en": "",
+   "en": "So quit acting so high and mighty!!",
    "box": "shout",
    "speaker": "男"
   },
   {
    "id": "scn153:0:81",
    "jp": "それは……。",
-   "en": "",
+   "en": "That's...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn153:0:85",
    "jp": "アドラーさんが襲われている！[n]大変だ、助けないと！",
-   "en": "",
+   "en": "Adler-san's being attacked! This is bad,[n]we have to help him!",
    "box": "shout",
    "speaker": "(hero)"
   }

@@ -3,168 +3,168 @@
   {
    "id": "scn224:1:5",
    "jp": "すみません。[n]僕達の力が足りないばかりに。",
-   "en": "",
+   "en": "I'm sorry. We just weren't strong enough.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:1:7",
    "jp": "来ていただいただけでも十分です。[n]ありがとうございます。",
-   "en": "",
+   "en": "It's enough that you came. Thank[n]you very much.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:9",
    "jp": "あの、彼らはいったい。",
-   "en": "",
+   "en": "Um, who were those people?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:1:11",
    "jp": "あの人達は、お父さんの[n]使いの者なんです。",
-   "en": "",
+   "en": "They work for my father.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:13",
    "jp": "お父さんは、すごい商人らしくて、[n]私とお母さんは、お兄ちゃん達と[n]別れて暮らしていました。",
-   "en": "",
+   "en": "My father's an important merchant, it[n]seems. Mom and I lived apart from him[n]and my brother.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:15",
    "jp": "でも、この前、お兄ちゃんが[n]家出して来て……。",
-   "en": "",
+   "en": "But the other day, my brother ran away[n]from home and came to us...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:17",
    "jp": "お兄ちゃんは、もう帰らないって[n]言っていたんですけど、お父さんが[n]連れ戻そうとしていて。",
-   "en": "",
+   "en": "He said he was never going back, but my[n]father's been trying to take him home.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:19",
    "jp": "私もお兄ちゃんと[n]一緒にいたかったから………",
-   "en": "",
+   "en": "And I wanted to be with my[n]brother too, so......",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:1:21",
    "jp": "ごめん。[n]……力になれなくて",
-   "en": "",
+   "en": "I'm sorry... that I couldn't help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:1:23",
    "jp": "いいんです。[n]今日はありがとうございました。",
-   "en": "",
+   "en": "It's all right. Thank you for today.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:2:5",
    "jp": "助かったぞ。[n]オイラを助けたこと、[n]改めて礼を言うぞ。",
-   "en": "",
+   "en": "You saved me. Allow me to thank you[n]properly for coming to my rescue.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:7",
    "jp": "お兄ちゃん……よかった。",
-   "en": "",
+   "en": "Brother... I'm so glad.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:2:9",
    "jp": "それで、いったい何が[n]あったんですか。[n]彼らはいったい。",
-   "en": "",
+   "en": "So, what is going on here? Who were[n]those people?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:2:11",
    "jp": "うむ。あいつらは親父の手下だな。[n]オイラを家に連れ戻そうとしている。",
-   "en": "",
+   "en": "Mm. They're my old man's underlings.[n]They're trying to drag me back home.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:12",
    "jp": "オイラと妹のクラーラは、[n]親父と母さんの家にそれぞれ離れて[n]暮らしている。",
-   "en": "",
+   "en": "My sister Clara and I live apart, me at my[n]old man's house and her at our mother's.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:14",
    "jp": "親父はオイラの目から見ても[n]真っ当な商人じゃない。",
-   "en": "",
+   "en": "Even I can see that my old man's no[n]honest merchant.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:16",
    "jp": "オイラは[n]親父みたいにはなりたくない。[n]だから家を出た。",
-   "en": "",
+   "en": "I don't want to end up like my old man.[n]So I left home.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:18",
    "jp": "今日はありがとうございました。[n]これで、しばらくは大丈夫だと[n]思います。",
-   "en": "",
+   "en": "Thank you very much for today. I think[n]we'll be all right for a while now.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:2:20",
    "jp": "うん。[n]けど、あいつらまた来るって……[n]しばらく一緒にいようか。",
-   "en": "",
+   "en": "Yeah. But they said they'd be back...[n]Should we stay with you for a while?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:2:22",
    "jp": "そこまでしてもらう必要はない。[n]これは、オイラと親父の[n]問題だからな。",
-   "en": "",
+   "en": "You needn't go that far. This is between[n]me and my old man.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:24",
    "jp": "お兄ちゃん……。",
-   "en": "",
+   "en": "Brother...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn224:2:26",
    "jp": "心配するな。[n]オイラは絶対に親父には負けない。",
-   "en": "",
+   "en": "Don't worry. I'll never lose to my old man.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn224:2:28",
    "jp": "わかった。[n]でも、また何かあったら[n]連絡してよね。",
-   "en": "",
+   "en": "All right. But let us know if anything else[n]happens, okay?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn224:2:30",
    "jp": "うむ。何か協力して欲しいことが[n]あったら、その時はまた連絡するぞ。",
-   "en": "",
+   "en": "Mm. Very well. If there's anything I want[n]your help with, I'll contact you again.",
    "box": "msg",
    "speaker": "リカルド"
   }

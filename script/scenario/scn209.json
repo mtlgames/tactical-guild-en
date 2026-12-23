@@ -3,28 +3,28 @@
   {
    "id": "scn209:0:7",
    "jp": "久しぶりであるな。[n]今回も協力してもらうぞ。",
-   "en": "",
+   "en": "It has been a while! I shall have you[n]assist me once again.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn209:0:9",
    "jp": "研究がだいぶ進んだって[n]話ですけど、どうなったんですか？",
-   "en": "",
+   "en": "I hear your research has come a long[n]way. How did it turn out?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn209:0:11",
    "jp": "うむうむ。聞きたいであろうな。[n]だがしかし、詳しい話は研究室に[n]着いてからである。",
-   "en": "",
+   "en": "Yes, yes, you are dying to hear, are you[n]not? However! The details must wait until[n]we reach my laboratory.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn209:0:13",
    "jp": "どこで誰が、聞いておるか[n]わからぬであるからな。",
-   "en": "",
+   "en": "One never knows who may be[n]listening, or where.",
    "box": "msg",
    "speaker": "フランケン"
   }

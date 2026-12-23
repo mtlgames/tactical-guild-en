@@ -3,91 +3,91 @@
   {
    "id": "scn083:1:3",
    "jp": "[n]ガァァァァ！！",
-   "en": "",
+   "en": "Graaaaah!!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn083:1:9",
    "jp": "えぇ～～まだ増えるの！？",
-   "en": "",
+   "en": "Whaaat? There's still more of 'em!?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:1:11",
    "jp": "あいつさえ倒せば[n]なんとかなるのに……",
-   "en": "",
+   "en": "If we could only beat that one, we[n]could end this...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:2:7",
    "jp": "[n]ガァァァァ！！",
-   "en": "",
+   "en": "Graaaaah!!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn083:2:9",
    "jp": "まだ、元気なの。[n]なんて丈夫な奴。",
-   "en": "",
+   "en": "It's still kicking? That is one[n]tough monster.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:2:11",
    "jp": "けど、大分弱ってきてます。[n]もう少しですよ。",
-   "en": "",
+   "en": "But it's getting a lot weaker. We're[n]almost there.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:2",
    "jp": "ナツ！！[n]後ろ！！",
-   "en": "",
+   "en": "Natsu!! Behind you!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:4",
    "jp": "きゃぁぁ！！",
-   "en": "",
+   "en": "Eeeek!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:6",
    "jp": "[n]がぁぁ！！！！",
-   "en": "",
+   "en": "Graaah!!!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn083:3:15",
    "jp": "ナツ！！！",
-   "en": "",
+   "en": "Natsu!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:17",
    "jp": "えっ、%s！！[n]ダメだよ！！　逃げて！！",
-   "en": "",
+   "en": "Huh? %s!! No, you can't!! Run!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:19",
    "jp": "ダメだよ。[n]それだと、ナツが危ないだろ。",
-   "en": "",
+   "en": "No, I can't. If I run, you'll be in[n]danger, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:26",
    "jp": "%s君！！[n]あぁ、もう、邪魔よ。どけ！！",
-   "en": "",
+   "en": "%s-kun!! Argh, you're in[n]my way. MOVE!!",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -101,70 +101,70 @@
   {
    "id": "scn083:3:57",
    "jp": "消えろ。",
-   "en": "",
+   "en": "Begone.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:69",
    "jp": "シキさん！？[n]どうしてあなたが！",
-   "en": "",
+   "en": "Shiki-san!? What are you doing here!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:73",
    "jp": "汝らと同じだ。[n]アートを取り戻しに来た。",
-   "en": "",
+   "en": "The same as you. I came to take[n]back the Art.",
    "box": "shout",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:75",
    "jp": "シキ。アートが暴走しちゃって…[n]それで、あいつに食べられて……",
-   "en": "",
+   "en": "Shiki! The Art went out of control, and...[n]and then that thing ate it, and...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:77",
    "jp": "どおりであの魔物から[n]セテクの気配を感じるわけだ。",
-   "en": "",
+   "en": "So that is why I sense Setek in[n]that monster.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:79",
    "jp": "ナツ。狩るぞ。[n]我とタイミングを合わせよ。",
-   "en": "",
+   "en": "Natsu. We hunt. Match your timing to mine.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:82",
    "jp": "えっ、あ。[n]うん。わかったよ。",
-   "en": "",
+   "en": "Huh? Oh. Yeah. Okay!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:90",
    "jp": "それなら、僕達は。",
-   "en": "",
+   "en": "Then the two of us will...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:94",
    "jp": "他の奴らの足止めは[n]お任せあれ。",
-   "en": "",
+   "en": "Keep the rest of 'em busy?[n]Leave it to me!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:3:97",
    "jp": "がぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "Graaaaaah!!!",
    "box": "msg",
    "speaker": "魔物",
    "closes": 30
@@ -172,28 +172,28 @@
   {
    "id": "scn083:3:104",
    "jp": "お前達の相手は僕だ！！",
-   "en": "",
+   "en": "I'm the one you're fighting!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:106",
    "jp": "お姉さんも、忘れないでよね！！",
-   "en": "",
+   "en": "And don't you forget about big sis!!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:3:108",
    "jp": "ゆくぞ。",
-   "en": "",
+   "en": "We go.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:122",
    "jp": "消えろ！！",
-   "en": "",
+   "en": "Begone!!",
    "box": "shout",
    "speaker": "シキ",
    "closes": 20
@@ -201,119 +201,119 @@
   {
    "id": "scn083:3:133",
    "jp": "ごめんね。[n]悪いけど、アートは返してもらうよ！",
-   "en": "",
+   "en": "Sorry! I feel bad, but we're taking[n]the Art back!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:145",
    "jp": "やったぁ。[n]これで後は、アートを止める[n]だけだね。",
-   "en": "",
+   "en": "Yesss! Now all we gotta do is[n]stop the Art.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:3:147",
    "jp": "ナツ。使えるな。",
-   "en": "",
+   "en": "Natsu. You can use it.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:149",
    "jp": "うん……ボク…わかるよ……。[n]ボク…このアートの使い方知ってる。",
-   "en": "",
+   "en": "Yeah... I... I know how... I know how[n]to use this Art.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:151",
    "jp": "みんな…お疲れ様。[n]もう還っていいんだよ…",
-   "en": "",
+   "en": "Everybody... you did enough. You can[n]go home now...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:153",
    "jp": "『ナトゥプラック』。",
-   "en": "",
+   "en": "'Natuplak'.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:166",
    "jp": "消えていく……。",
-   "en": "",
+   "en": "They're fading away...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:168",
    "jp": "終わったか……[n]では、我は行くとしよう…",
-   "en": "",
+   "en": "It is over... Then I shall take my leave...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:170",
    "jp": "あっ、待って！！[n]どこに行くのシキ！",
-   "en": "",
+   "en": "Ah, wait!! Where are you going, Shiki!?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:172",
    "jp": "この場での我の役目は終わった[n]これ以上いる意味もない。",
-   "en": "",
+   "en": "My task here is done. I have no[n]reason to remain.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:174",
    "jp": "セテクは汝らに預けておく。[n]汝らであれば、悪用もするまい。",
-   "en": "",
+   "en": "I leave Setek in your care. You are not[n]the kind to misuse it.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:176",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn083:3:181",
    "jp": "シキ！！[n]待って！！",
-   "en": "",
+   "en": "Shiki!! Wait!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:183",
    "jp": "行っちゃったね。",
-   "en": "",
+   "en": "And just like that, she's gone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn083:3:185",
    "jp": "まだ……助けてくれて…[n]ありがとうって言ってないのに……。",
-   "en": "",
+   "en": "But... she saved us... and I didn't even get[n]to say thank you...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn083:3:187",
    "jp": "%s君。ナツちゃん。[n]いつまでもこんな所にいても[n]しょうがないし。",
-   "en": "",
+   "en": "%s-kun. Natsu-chan. No sense[n]hanging around a place like this forever.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn083:3:188",
    "jp": "あたし達も行きましょう。",
-   "en": "",
+   "en": "Let's get going too.",
    "box": "msg",
    "speaker": "アシュナ"
   }

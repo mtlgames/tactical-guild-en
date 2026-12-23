@@ -3,133 +3,133 @@
   {
    "id": "scn171:1:3",
    "jp": "どうやら、私の勝ちの[n]ようですね。",
-   "en": "",
+   "en": "It appears that I have won.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:1:5",
    "jp": "くそぉ！！",
-   "en": "",
+   "en": "Damn it all!!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn171:1:7",
    "jp": "先に…後顧の憂いを片付けて[n]しまいましょうか。",
-   "en": "",
+   "en": "First, then... let me make sure that I leave[n]no trouble behind me.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:1:9",
    "jp": "インナ様……。",
-   "en": "",
+   "en": "Inna-sama...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn171:1:13",
    "jp": "せめて……苦しまずに[n]いかせてあげましょう。",
-   "en": "",
+   "en": "At the very least... I will send you[n]off without pain.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:1:23",
    "jp": "ぐあぁ！！",
-   "en": "",
+   "en": "Gwaah!!",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:1:26",
    "jp": "ぐるるるるぅ",
-   "en": "",
+   "en": "Grrrrrr...",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn171:1:28",
    "jp": "ただで、やられる訳には。",
-   "en": "",
+   "en": "I will not fall... without a fight.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:1:38",
    "jp": "私としたことが……油断しました…。",
-   "en": "",
+   "en": "How unlike me... I let down my guard...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:2:3",
    "jp": "あなたの負けです。[n]インナ様。",
-   "en": "",
+   "en": "You have lost, Inna-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn171:2:5",
    "jp": "えぇ、完敗です。[n]強くなりましたね。2人とも。",
-   "en": "",
+   "en": "Yes, a complete defeat. You have grown[n]strong, both of you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:2:7",
    "jp": "インナさん。[n]村を襲わないって約束して[n]欲しいっス。",
-   "en": "",
+   "en": "Inna-san. Want you to promise you won't[n]attack the village.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn171:2:8",
    "jp": "約束してくれたら……。",
-   "en": "",
+   "en": "If you'll promise me that...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn171:2:10",
    "jp": "全く。甘いですね。[n]あなた達は……",
-   "en": "",
+   "en": "Honestly. You are so soft, all of you...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:2:14",
    "jp": "本当に、隙だらけですよ。",
-   "en": "",
+   "en": "And truly, wide open.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:2:34",
    "jp": "森では、常に魔物の接近に[n]気をつけないといけないと[n]言ったでしょう？",
-   "en": "",
+   "en": "Did I not tell you? In a forest, you[n]must always watch for monsters[n]creeping up on you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:2:36",
    "jp": "とはいえ、私も腕が鈍りましたね。[n]まさか、相打ちになって[n]しまうなんて…",
-   "en": "",
+   "en": "That said, my own skills have grown dull.[n]To think it would end with both of us[n]struck down...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn171:3:5",
    "jp": "インナさん！！[n]しっかりして下さい！！",
-   "en": "",
+   "en": "Inna-san!! Please, hang in there!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn171:3:7",
    "jp": "村に、とにかく村に運ぶっスよ！！[n]早く手当てしないと！",
-   "en": "",
+   "en": "The village! We gotta get him to the[n]village!! He needs treatment, quick!",
    "box": "shout",
    "speaker": "ダール"
   }

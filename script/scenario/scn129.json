@@ -3,630 +3,630 @@
   {
    "id": "scn129:3:7",
    "jp": "なんで……誰もいないんだよ。[n]それよりも、僕の神の怒りがなんで[n]なくなっているんだよ。",
-   "en": "",
+   "en": "Why... is nobody here? And more to the[n]point, why is my Wrath of God gone?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:8",
    "jp": "ヴァーラ！！　どこだ！！[n]いるんだろ！！　ヴァーラ！！！",
-   "en": "",
+   "en": "Vaara!! Where are you!? I know you're[n]here!! Vaara!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:9",
    "jp": "早く僕を助けろ！！",
-   "en": "",
+   "en": "Hurry up and save me!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:13",
    "jp": "フロイ。[n]もう逃げ場はありません。[n]あなたの負けです。",
-   "en": "",
+   "en": "Floy. There is nowhere left to run.[n]You have lost.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:15",
    "jp": "逃げ場がない？[n]一人だけで追いかけてきて[n]何を言うのかと思えば……。",
-   "en": "",
+   "en": "Nowhere to run? You chase after me[n]all by yourself, and that's what you[n]have to say...?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:17",
    "jp": "はっ、[n]この僕に勝てると思っているのかい？",
-   "en": "",
+   "en": "Hah, you think you can beat ME?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:20",
    "jp": "フロイ…構えなさい。",
-   "en": "",
+   "en": "Floy... Take up your weapon.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:23",
    "jp": "決着をつけましょう。",
-   "en": "",
+   "en": "Let us settle this.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:24",
    "jp": "あなたが憎いのは、[n]私だけのはずです。",
-   "en": "",
+   "en": "The only one you hate should be me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:26",
    "jp": "あはははははははははははっ！！！！[n]ははははははははははははっ！！！！[n]ははははははははははははっ！！！！",
-   "en": "",
+   "en": "Ahahahahahahahahaha!!![n]Hahahahahahahahahaha!!![n]Hahahahahahahahahaha!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:27",
    "jp": "あぁ、そうさ！[n]憎い。憎い。憎い！！[n]お前が憎いよ！！",
-   "en": "",
+   "en": "Oh, yes! I hate you. I hate you. I hate[n]you!! It's YOU I hate!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:29",
    "jp": "僕から全てを奪った！！[n]期待を、名誉を、家を、誇りを！！",
-   "en": "",
+   "en": "You took everything from me!! Their[n]hopes, my honor, my house, my pride!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:30",
    "jp": "薄汚い奴隷のお前が！　なのに！！[n]今度は僕の命を奪うっていうのか！！",
-   "en": "",
+   "en": "You, a filthy slave! And now!! Now you want[n]to take my life, too!?",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:31",
    "jp": "ちくしょう……お前さえ！！[n]…お前さえいなければ！！！",
-   "en": "",
+   "en": "Damn it... If not for you!! ...If only[n]you didn't exist!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:33",
    "jp": "行きますよ。",
-   "en": "",
+   "en": "Here I come.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:50",
    "jp": "くっ………。",
-   "en": "",
+   "en": "Ngh.........",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:59",
    "jp": "ロゼッタさん！！",
-   "en": "",
+   "en": "Rosetta-san!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:3:61",
    "jp": "あはははははははははははっ！！！！[n]ははははははははははははっ！！！！[n]ははははははははははははっ！！！！",
-   "en": "",
+   "en": "Ahahahahahahahahaha!!![n]Hahahahahahahahahaha!!![n]Hahahahahahahahahaha!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:62",
    "jp": "お前が僕に敵うはずがないじゃないか[n]そうさ敵うはずないんだよ……。",
-   "en": "",
+   "en": "There's no way you could match me that's[n]right there's just no way...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:64",
    "jp": "だから…さ…きっとこれは夢。[n]僕が負けるはずなんてないんだから[n]…夢に決まってる……さ。",
-   "en": "",
+   "en": "So... you know... this must be a dream.[n]There's no way I'd lose... so it has to[n]be... a dream...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:3:72",
    "jp": "フロイ……。",
-   "en": "",
+   "en": "Floy...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:77",
    "jp": "ほう。我が盟主様は[n]死んだのか。",
-   "en": "",
+   "en": "Hoh. So my noble liege is dead.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn129:3:80",
    "jp": "遅かったな。ヴァーラ団長。[n]フロイの奴は死んだぜ。[n]これで、お前達は終わりだ。",
-   "en": "",
+   "en": "You're late, Commander Vaara. Floy's[n]dead. It's over for you people.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:3:82",
    "jp": "いや、手間が省けた。[n]礼を言おう。",
-   "en": "",
+   "en": "No, you have saved me the trouble. You[n]have my thanks.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:83",
    "jp": "彼は、まさしく、この国の腐敗を[n]象徴するかのような、貴族のクズ[n]だったからな。",
-   "en": "",
+   "en": "He was noble scum, the very image of the[n]rot in this country.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:85",
    "jp": "いずれは、[n]この手で始末するつもりだった。",
-   "en": "",
+   "en": "Sooner or later, I meant to dispose of him[n]with my own hands.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:87",
    "jp": "あなたは…[n]何を言っているのですか…。",
-   "en": "",
+   "en": "What are you... saying...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:89",
    "jp": "そうだな。ロゼッタ。[n]貴様が新たな盟主とならぬか？",
-   "en": "",
+   "en": "Yes... Rosetta. Will you not become[n]our new liege?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:90",
    "jp": "貴様であれば、[n]血筋、容姿、実力、全て問題ない。",
-   "en": "",
+   "en": "Bloodline, looks, ability. In you, I find no[n]fault with any of them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:92",
    "jp": "何より騎士の……いや…[n]貴族の誇りを失っておらぬ。[n]まさしく、我が盟主に相応しい。",
-   "en": "",
+   "en": "Above all, you have not lost the pride of[n]a knight... no... of a noble. You are truly[n]worthy to be my liege.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:94",
    "jp": "ヴァーラ様……あなたは…[n]貴族の世の中を作ろうと[n]していたのではないのですか？",
-   "en": "",
+   "en": "Vaara-sama... Were you not... trying to[n]create a world for the nobles?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:96",
    "jp": "馬鹿を言うな。[n]この国の貴族など、国を枯らすだけの[n]寄生虫よ。",
-   "en": "",
+   "en": "Do not be absurd. The nobles of[n]this country are mere parasites[n]that suck it dry.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:98",
    "jp": "そこのフロイのように、王にしてやる[n]と言えば、自分の器も知らずに、[n]飛びついてくる。",
-   "en": "",
+   "en": "Offer to make them king, and they leap[n]at it, blind to their own measure. Just[n]like Floy there.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:100",
    "jp": "度し難い愚か者だ。",
-   "en": "",
+   "en": "Fools beyond all saving.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:102",
    "jp": "では、ヴァーラ様の目的は、[n]貴族の排除だと言うのですか？",
-   "en": "",
+   "en": "Then, Vaara-sama, do you mean to say[n]that your goal is to remove the nobles?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:104",
    "jp": "排除するべきは、貴族だけではない。[n]目先の利益しか考えぬ商人ども、",
-   "en": "",
+   "en": "It is not only the nobles who must be[n]removed. The merchants, who think of[n]nothing but quick profit.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:105",
    "jp": "研究のためならば、その結果や過程に[n]すら責任を持たぬ学士ども、",
-   "en": "",
+   "en": "The Scholars, who for the sake of[n]research take no responsibility for their[n]results, nor even their methods.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:106",
    "jp": "遺跡を荒らす冒険者、そして[n]冒険者をかばいだてする愚かな王。",
-   "en": "",
+   "en": "The adventurers who ransack the ruins,[n]and the foolish king who shields them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:108",
    "jp": "守るに価せぬ愚かな全ての民を[n]粛清し、選ばし者だけが住まう[n]理想郷を実現する。",
-   "en": "",
+   "en": "I will purge all the foolish people not[n]worth protecting, and create a utopia[n]where only the chosen dwell.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:110",
    "jp": "そこでは、愚かな理由による諍いや[n]間違い、争いは発生せず、",
-   "en": "",
+   "en": "There, no quarrel, no error, no conflict[n]will arise from foolish causes.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:111",
    "jp": "真に有能なる統治者の手により、[n]民は悠久の平和と[n]繁栄を手にするのだ。",
-   "en": "",
+   "en": "By the hand of a truly able ruler,[n]the people will gain peace and[n]prosperity without end.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:113",
    "jp": "ヴァーラ様は、そのようなことが[n]できると思っているのですか？",
-   "en": "",
+   "en": "Vaara-sama, do you believe that such a[n]thing is possible?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:115",
    "jp": "簡単なことだ。[n]私自らが、新たな王となり、[n]この国を正しき道に導く。",
-   "en": "",
+   "en": "It is simple. I myself will become the[n]new king, and guide this country[n]onto the right path.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:116",
    "jp": "レティアートの力をこの身に[n]取り込み、最強の神となってな。",
-   "en": "",
+   "en": "As the mightiest of gods, with the power[n]of the Letiarts taken into this body.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:118",
    "jp": "力を取り込むって……",
-   "en": "",
+   "en": "Taken into your body...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:120",
    "jp": "あなた……まさか！！[n]ガーディアンになる気なの！！",
-   "en": "",
+   "en": "You... You can't mean...!! You're going to[n]become a Guardian!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:122",
    "jp": "ほう、知っておるのか？[n]博識だな。さすがは学士。",
-   "en": "",
+   "en": "Hoh, you know of it? You are well informed.[n]A true Scholar.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:124",
    "jp": "ほとんどは、[n]神の知識からの受け売りだけどね。",
-   "en": "",
+   "en": "Most of it is secondhand, from the[n]Knowledge of God.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:125",
    "jp": "あなたこそ、なんでそのことを……。",
-   "en": "",
+   "en": "But you, how do you know about that...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:127",
    "jp": "我が一族は、[n]早くからアートの力に注目してきた。[n]その力の秘密にな。",
-   "en": "",
+   "en": "My family turned its eyes to the[n]power of the Arts early on. To the[n]secret of that power.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:128",
    "jp": "幸い騎士団には、遺跡より発掘した[n]ガーディアンとレティアートの[n]サンプルが揃っていたからな。",
-   "en": "",
+   "en": "Fortunately, the Knights had samples at[n]hand: Guardians and Letiarts unearthed[n]from the ruins.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:130",
    "jp": "研究には順調に進んだという話だ。[n]まさか、神の知識が存在していると[n]は思わなかったのでな。",
-   "en": "",
+   "en": "I am told the research went smoothly.[n]We never imagined that the Knowledge[n]of God existed.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:132",
    "jp": "そんな物があるとわかっていれば、[n]貴重なサンプルや、騎士の命を[n]無駄にせずに済んだものを。",
-   "en": "",
+   "en": "Had we known of such a thing, we need[n]not have wasted precious samples and[n]the lives of knights.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:134",
    "jp": "まさか……[n]……人体……実験……。",
-   "en": "",
+   "en": "You can't mean.........[n]experiments... on people...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:136",
    "jp": "だが、そのお陰で我が一族は[n]ガーディアンやレティアートについて[n]神の知識に負けぬだけの情報を",
-   "en": "",
+   "en": "Yet thanks to that, my family learned as[n]much of Guardians and Letiarts as the[n]Knowledge of God",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:138",
    "jp": "得ることが出来た。[n]尊い犠牲というものだ。",
-   "en": "",
+   "en": "itself could have told us. A noble[n]sacrifice, one might say.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:141",
    "jp": "それでは、見せてやろう。[n]アートのもう1つの使い道と[n]いうものをな。",
-   "en": "",
+   "en": "Now, I will show you. The other[n]use of an Art.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:149",
    "jp": "アートを……飲み込んだ……。",
-   "en": "",
+   "en": "He... swallowed the Art...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:3:152",
    "jp": "うぉぉぉぉぉぉ！！！！！",
-   "en": "",
+   "en": "Uooooooooh!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:154",
    "jp": "まずいわね…",
-   "en": "",
+   "en": "This is bad...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:156",
    "jp": "リアさん。[n]いったい何が起こっているんですか？",
-   "en": "",
+   "en": "Lia-san. What in the world is happening?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:158",
    "jp": "あいつ、正気じゃないわ。[n]全てのアートには、その中に[n]原動力となる力が封じ込めてある。",
-   "en": "",
+   "en": "He's out of his mind. Every Art has a[n]power sealed inside it that drives it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:159",
    "jp": "あいつは、その封じ込められた[n]力を取り込んだのよ。",
-   "en": "",
+   "en": "He just took that sealed[n]power into himself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:161",
    "jp": "そんなことができるの！？",
-   "en": "",
+   "en": "Can you even do that!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:3:163",
    "jp": "できるわ。[n]そして、アートの力を得た人は[n]ガーディアンと呼ばれるの。",
-   "en": "",
+   "en": "You can. And a person who has gained[n]the power of an Art is called a Guardian.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:165",
    "jp": "けど……アートが作られた時代でさえ[n]その力を受け入れられる人間は[n]ほとんどいなかった。",
-   "en": "",
+   "en": "But... even in the age when the Arts were[n]made, there were hardly any humans who[n]could accept that power.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:167",
    "jp": "国中の人間を全て集めたとして、[n]適合者が1人でもいればいいくらいの[n]確率よ。成功するはずがない……。",
-   "en": "",
+   "en": "Gather everyone in the country, and[n]you'd be lucky to find a single match.[n]There's no way it can work...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:174",
    "jp": "……素晴らしいな、[n]この力は…。",
-   "en": "",
+   "en": "...Magnificent, this power...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:176",
    "jp": "どれ……一つ。[n]力を試してみるとしよう。",
-   "en": "",
+   "en": "Now then... let me put it to the test.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:190",
    "jp": "うわっ！！",
-   "en": "",
+   "en": "Whoa!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:3:192",
    "jp": "冗談じゃねぇぞ。[n]あんなのまともに喰らったら……。",
-   "en": "",
+   "en": "You gotta be kiddin' me. If one of those[n]hits us head-on...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:3:194",
    "jp": "これは……[n]まずいわね。",
-   "en": "",
+   "en": "This is... not good.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:3:196",
    "jp": "ふふふふふっ、[n]さてどうする。",
-   "en": "",
+   "en": "Heh heh heh. Well, what will you do?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:198",
    "jp": "協力するというのなら、[n]ロゼッタだけは生かしてやろう。",
-   "en": "",
+   "en": "If you cooperate, I will let[n]Rosetta alone live.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:200",
    "jp": "だが、他の者は……不要だな。",
-   "en": "",
+   "en": "The others, however... are not needed.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:202",
    "jp": "もう、神様きどりかよ。[n]あのオヤジ。",
-   "en": "",
+   "en": "Already playin' god, is he? That old man.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:3:205",
    "jp": "お断りします。[n]ヴァーラ様。",
-   "en": "",
+   "en": "I refuse, Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:207",
    "jp": "この国の、貴族が間違っている…[n]そのことに対しては私も同じ[n]考えです。",
-   "en": "",
+   "en": "The nobles of this country are in the[n]wrong... On that point, I think as you do.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:209",
    "jp": "ですが、ヴァーラ様。[n]あなたが望もうとしている道は[n]多くの人々を不幸にします。",
-   "en": "",
+   "en": "But, Vaara-sama, the path you[n]wish to take will bring misery to a[n]great many people.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:211",
    "jp": "私は……貴族として！[n]騎士として！　人々の剣として[n]あなたを討ちます！",
-   "en": "",
+   "en": "I... as a noble! As a knight! As the sword[n]of the people, I will strike you down!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:3:213",
    "jp": "くくくっ、良い。良いぞ。[n]まさに、私の理想の答えだ。",
-   "en": "",
+   "en": "Heh heh heh. Good. Very good. That is the[n]very answer I dreamed of.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:214",
    "jp": "なに、手足をもぎ取って[n]しばらく可愛がってやれば……[n]考えも変わるであろう。",
-   "en": "",
+   "en": "No matter. Once I tear off your limbs[n]and dote on you for a while... you will[n]change your mind.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:3:216",
    "jp": "させない。[n]ロゼッタが剣として、誰かの[n]ために戦うというのなら、",
-   "en": "",
+   "en": "I won't let you. If Rosetta is going to[n]fight for others as their sword...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:3:218",
    "jp": "僕は、彼女の盾となって[n]彼女を守る！！",
-   "en": "",
+   "en": "Then I'll be her shield, and I'll[n]protect her!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:33",
    "jp": "がぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "Gaaaaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:35",
    "jp": "まだだ……[n]…もっと力を……もっと力を……。",
-   "en": "",
+   "en": "Not yet......... More power... More power...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:37",
    "jp": "何をする気だ。",
-   "en": "",
+   "en": "What's he up to?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:11:39",
    "jp": "まずい！[n]早くあいつを止めて！！",
-   "en": "",
+   "en": "Oh no! Stop him, quick!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn129:11:41",
    "jp": "『神の怒り』と、『神の知識』！！[n]残り2つのレティアートも[n]取り込む気よ！！",
-   "en": "",
+   "en": "The 'Wrath of God' and the 'Knowledge of[n]God'!! He's going to take in the other two[n]Letiarts as well!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn129:11:43",
    "jp": "くらえ！！",
-   "en": "",
+   "en": "Take this!!",
    "box": "shout",
    "speaker": "(hero)",
    "closes": 30
@@ -634,7 +634,7 @@
   {
    "id": "scn129:11:45",
    "jp": "はぁぁ！！！！",
-   "en": "",
+   "en": "Haaaah!!!",
    "box": "shout",
    "speaker": "ロゼッタ",
    "closes": 30
@@ -642,7 +642,7 @@
   {
    "id": "scn129:11:49",
    "jp": "邪魔をするなぁ！！！",
-   "en": "",
+   "en": "Out of my way!!!",
    "box": "shout",
    "speaker": "ヴァーラ",
    "closes": 60
@@ -650,98 +650,98 @@
   {
    "id": "scn129:11:62",
    "jp": "ぐっ！",
-   "en": "",
+   "en": "Guh!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:64",
    "jp": "きゃぁ！！",
-   "en": "",
+   "en": "Kyaah!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:11:66",
    "jp": "今こそ私が真の神となる時！！",
-   "en": "",
+   "en": "Now is the time I become a true god!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:68",
    "jp": "貴様達はそこで己が無力を[n]噛み締めるがいい！！",
-   "en": "",
+   "en": "Stay there, all of you, and savor your[n]own powerlessness!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:74",
    "jp": "ならば汝は、己が野望を[n]抱いたまま朽ち果てよ。",
-   "en": "",
+   "en": "Then rot away, still clutching that[n]ambition of yours.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:87",
    "jp": "がはっ！！",
-   "en": "",
+   "en": "Gahah!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:89",
    "jp": "ハーティスとブレイズは[n]返してもらったぞ。",
-   "en": "",
+   "en": "I have taken back Hartis and Breis.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:91",
    "jp": "シキさん！！[n]どうしてここに。",
-   "en": "",
+   "en": "Shiki-san!! What are you doing here?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:93",
    "jp": "我が悲願が潰えた今、[n]少し私事を行おうと思ってな。",
-   "en": "",
+   "en": "Now that my long-held wish has come[n]to nothing, I thought to see to a[n]private matter.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:95",
    "jp": "我が兄弟の無念、[n]討たせてもらう。",
-   "en": "",
+   "en": "I will avenge my siblings.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:98",
    "jp": "貴様……よくも私の[n]レティアートを……。",
-   "en": "",
+   "en": "You... How dare you take my Letiarts...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:100",
    "jp": "終わりです。[n]ヴァーラ様。",
-   "en": "",
+   "en": "It is over, Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:11:102",
    "jp": "…それはどうであろうな。[n]『ルゥコｫラ』。",
-   "en": "",
+   "en": "...I wonder about that. 'Lukora.'",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:110",
    "jp": "無駄だ。[n]今さら魔物を呼び出した所で…",
-   "en": "",
+   "en": "Useless. Call up all the monsters you like...",
    "box": "msg",
    "speaker": "シキ",
    "closes": 90
@@ -749,7 +749,7 @@
   {
    "id": "scn129:11:114",
    "jp": "シキ！！　後ろ！　[n]避けて！！！",
-   "en": "",
+   "en": "Shiki!! Behind you! Look out!!!",
    "box": "shout",
    "speaker": "ナツ",
    "closes": 90
@@ -757,7 +757,7 @@
   {
    "id": "scn129:11:116",
    "jp": "がぁぁぁ！！！",
-   "en": "",
+   "en": "Gaaaah!!!",
    "box": "shout",
    "speaker": "フロイ",
    "closes": 90
@@ -765,1057 +765,1057 @@
   {
    "id": "scn129:11:126",
    "jp": "つぅ！？",
-   "en": "",
+   "en": "Ngh!?",
    "box": "shout",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:128",
    "jp": "よくやったぞ。フロイ。",
-   "en": "",
+   "en": "Well done, Floy.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:132",
    "jp": "あ…が…ぐ、痛い……[n]こ、殺してくれ…。",
-   "en": "",
+   "en": "Ah... ga... guh, it hurts... K-Kill me...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:11:134",
    "jp": "どうして……。[n]フロイは確かに私の手で。",
-   "en": "",
+   "en": "How...? I am certain that[n]Floy, by my hand...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:11:136",
    "jp": "そうか……[n]神の飢えの力は……支配する力。",
-   "en": "",
+   "en": "I see... The power of the Hunger of God...[n]is the power to dominate.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:11:139",
    "jp": "……うそでしょう？[n]死者さえも支配できるっていうの…？",
-   "en": "",
+   "en": "...This can't be real. It can even[n]dominate the dead...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:11:141",
    "jp": "試してみるものだな。[n]だが、支配し呼び戻すことは出来ても[n]死体には変わらぬようだがな。",
-   "en": "",
+   "en": "It was worth a try. Yet though I can[n]dominate him and call him back, a corpse[n]is still a corpse, it seems.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:143",
    "jp": "あは……なんだよこれ…[n]僕は目覚めたのに…なんでまだ[n]夢の続きなんだよ……。",
-   "en": "",
+   "en": "Aha... What is this...? I woke up... so why is[n]the dream still going...?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:11:144",
    "jp": "体が焼ける…[n]……どうして僕が…。",
-   "en": "",
+   "en": "My body's burning......... Why me...?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:11:146",
    "jp": "なんてひどいことを……。",
-   "en": "",
+   "en": "How could you do something so cruel...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:148",
    "jp": "今こそ私は神となる。",
-   "en": "",
+   "en": "Now I shall become a god.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:151",
    "jp": "さあ、大いなる先人が残した力よ！！",
-   "en": "",
+   "en": "Come, power left behind by the[n]great ones of old!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:168",
    "jp": "私を神の座へと誘え！！",
-   "en": "",
+   "en": "Lead me to the throne of God!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:180",
    "jp": "さあ、ひざまづくがいい！！[n]最強の王の降臨だ！",
-   "en": "",
+   "en": "Now, kneel!! The mightiest of kings[n]has descended!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:182",
    "jp": "さあ、絶大なるこの力の前に[n]朽ち果てるが…が…ががが……",
-   "en": "",
+   "en": "Now, before this boundless power, rot[n]aw... aw... awawaw...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:185",
    "jp": "ががががが、ぐがぐがぁ！！！！",
-   "en": "",
+   "en": "Gagagagaga, gugagugaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:187",
    "jp": "完全に堕ちたか…。",
-   "en": "",
+   "en": "So he has fallen completely...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:189",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:11:191",
    "jp": "ハーティスと、セテクは[n]7つのレティアートの中でも[n]ひときわ、負の意識が強い。",
-   "en": "",
+   "en": "Of the seven Letiarts, Hartis and Setek[n]hold by far the strongest ill will.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:192",
    "jp": "1つでさえ、使い続ければしだいに[n]魂を汚染され正気を失う。",
-   "en": "",
+   "en": "Even one of them, if used too long, slowly[n]taints the soul until the mind is lost.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:193",
    "jp": "その2つを取り込んで、[n]正気を保てるはずもない。",
-   "en": "",
+   "en": "No one could take in both and stay sane.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:11:195",
    "jp": "うん。[n]こうなったら、もう倒すしかないよ。",
-   "en": "",
+   "en": "Yeah. Now that he's like this, all we can[n]do is beat him.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:11:197",
    "jp": "ナツ、もういいの？　大丈夫？",
-   "en": "",
+   "en": "Natsu, is it okay for you to be up? Are[n]you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:199",
    "jp": "心配かけてごめんね。[n]%s。でも、もう大丈夫。[n]ボクも戦うよ。",
-   "en": "",
+   "en": "Sorry I made you worry, %s. But[n]I'm okay now. I'll fight too.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:11:201",
    "jp": "はははっはっかかかいする。[n]すべべべべてをややっ焼き尽くす！",
-   "en": "",
+   "en": "Hahaha-hah-des-des-destroy. Burn it,[n]b-b-burn it a-a-a-all!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:11:203",
    "jp": "いだい…こ、殺してくれぇ！！！",
-   "en": "",
+   "en": "It hurrrts... K-Kill meee!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:11:205",
    "jp": "%sさん。[n]彼らを…楽にしてあげましょう。",
-   "en": "",
+   "en": "%s-san. Let us... put them out[n]of their pain.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:11:207",
    "jp": "そうだね。[n]これで終わりにしよう！",
-   "en": "",
+   "en": "You're right. Let's end this, here and now!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:11:209",
    "jp": "るぅ、『ルコォオラ』ァァァ！！！",
-   "en": "",
+   "en": "Luuu, 'Lukohohra'aaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:16:11",
    "jp": "がぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "Gaaaaaah!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:16:13",
    "jp": "まずいな。",
-   "en": "",
+   "en": "This is bad.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:16:15",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:16:17",
    "jp": "奴め。[n]怒りに身を任せ、自爆する気だ。",
-   "en": "",
+   "en": "The fool. He has given himself up to rage.[n]He means to blow himself up.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:16:19",
    "jp": "奴が爆発すれば……[n]最低でもこの街は跡形もないな。",
-   "en": "",
+   "en": "If he explodes... then at the very least,[n]not a trace of this city will remain.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:16:21",
    "jp": "ヴァーラ様……あなたは…[n]あなたが守りたかった物は…[n]この国の民ではなかったのですか…。",
-   "en": "",
+   "en": "Vaara-sama... What you... What you[n]wanted to protect... was it not the[n]people of this country...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:16:23",
    "jp": "ロゼッタさん……。",
-   "en": "",
+   "en": "Rosetta-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:16:25",
    "jp": "いえ。嘆いている暇などありません。[n]%sさん。一刻も早く[n]ヴァーラ様を楽にしてあげましょう。",
-   "en": "",
+   "en": "No. There is no time to grieve.[n]%s-san. Let us end[n]Vaara-sama's pain, as quickly as we can.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:9",
    "jp": "ヴァーラ様……[n]あなたは…何故……。",
-   "en": "",
+   "en": "Vaara-sama... Why... did you...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:11",
    "jp": "ロゼッタさん。[n]ヴァーラさんを止めよう。",
-   "en": "",
+   "en": "Rosetta-san. Let's stop Vaara-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:17:13",
    "jp": "どんなに素晴らしい理想でも、[n]多くの人々の犠牲が必要だって[n]いうのは間違っている。",
-   "en": "",
+   "en": "However wonderful an ideal is, if it[n]takes the sacrifice of so many people,[n]then it's wrong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:17:15",
    "jp": "はい。私も同じ気持ちです。[n]私とヴァーラ様は、夢見た理想は[n]同じ方向にあるのだと思います。",
-   "en": "",
+   "en": "Yes. I feel the same. I believe that the[n]ideals Vaara-sama and I dreamed of lie in[n]the same direction.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:17",
    "jp": "守るべき人々の、この国に暮らす[n]多くの人々が平和に暮らすこと。",
-   "en": "",
+   "en": "That the people we must protect, the[n]many people who live in this country, may[n]live in peace.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:19",
    "jp": "同じ理想を目指した者として[n]私が……止めてみせます。[n]たとえ、私1人でも。",
-   "en": "",
+   "en": "As one who sought the same ideal, I... will[n]stop him. Even if I must do it alone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:21",
    "jp": "ロゼッタさんは、[n]1人じゃないですよ。",
-   "en": "",
+   "en": "You're not alone, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:17:23",
    "jp": "そうですね……わかりました。",
-   "en": "",
+   "en": "That is true... I understand.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:17:25",
    "jp": "私達で、[n]ヴァーラ様を止めましょう。",
-   "en": "",
+   "en": "Let us stop Vaara-sama, together.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:18:9",
    "jp": "ヴァーラさん。[n]僕達冒険者の何がいけないって[n]いうんですか！！",
-   "en": "",
+   "en": "Vaara-san. What is it that's so wrong with[n]us adventurers!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:18:11",
    "jp": "ここまで来たのだ。[n]冥土の土産に、教えてやろう。",
-   "en": "",
+   "en": "You have come this far. I will tell you, as a[n]gift to take to your grave.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:13",
    "jp": "貴様ら冒険者には、[n]意思というものが存在しない。",
-   "en": "",
+   "en": "You adventurers have no such thing as[n]a will of your own.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:15",
    "jp": "たとえそれが悪であろうと、[n]依頼人を免罪符に平気で法を犯す。",
-   "en": "",
+   "en": "Even when the deed is evil, you break the[n]law without a qualm, and hide behind your[n]client to excuse it.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:17",
    "jp": "貴様ら冒険者が、[n]この国の秩序を崩壊させているのだ。",
-   "en": "",
+   "en": "It is you adventurers who are bringing[n]down the order of this country.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:19",
    "jp": "それは……そうかもしれません。",
-   "en": "",
+   "en": "That... may be true.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:18:21",
    "jp": "けれど、守るべき法のそのものが[n]間違っていることもあるはずです。",
-   "en": "",
+   "en": "But there must be times when the law[n]we're supposed to keep is itself wrong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:18:23",
    "jp": "その通りだ。",
-   "en": "",
+   "en": "Precisely.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:25",
    "jp": "だがしかし、それは冒険者ふぜいが[n]決めていいことではない！！",
-   "en": "",
+   "en": "That, however, is not for the likes of[n]adventurers to decide!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:18:26",
    "jp": "それを決めるのは、[n]我ら貴族であり、騎士なのだ！！",
-   "en": "",
+   "en": "It is for us to decide, we who are nobles[n]and knights!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:9",
    "jp": "ヴァーラ様。[n]おやめください。",
-   "en": "",
+   "en": "Vaara-sama. Please, stop this.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:19:11",
    "jp": "貴様ならば、[n]理解できると思ったのだがな。",
-   "en": "",
+   "en": "You, I thought, would be able[n]to understand.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:13",
    "jp": "だが、こうなっては仕方があるまい。",
-   "en": "",
+   "en": "But now that it has come to this, so be it.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:15",
    "jp": "貴様の子どもに、[n]望みをかけるとしよう。",
-   "en": "",
+   "en": "I shall place my hopes in your child.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:17",
    "jp": "私の子ども……。[n]何を言ってるのですか？",
-   "en": "",
+   "en": "My child...? What are you talking about?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:19:19",
    "jp": "私とて、永劫の時を生きられると[n]考えるほど、思い上がってはおらぬ。",
-   "en": "",
+   "en": "Even I am not so conceited as to think[n]that I can live for all eternity.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:20",
    "jp": "我が意思を継ぐ、[n]真に気高き魂を継ぐ子どもが[n]必要なのだ。",
-   "en": "",
+   "en": "I need a child to carry on my will, one who[n]inherits a truly noble soul.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:21",
    "jp": "私と、お前の子どもがな。",
-   "en": "",
+   "en": "A child of yours and mine.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:23",
    "jp": "な、何を言ってるのですか……。",
-   "en": "",
+   "en": "Wh-What are you saying...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:19:25",
    "jp": "私とお前の血を継ぐものだ。[n]さぞかし、優秀な子となるで[n]あろうな。",
-   "en": "",
+   "en": "One who carries your blood and mine.[n]What a gifted child that will be.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:19:27",
    "jp": "さぁ、私に逆らう邪魔な手足を[n]もぎ取ってやるとしよう！！",
-   "en": "",
+   "en": "Now, let me tear off those bothersome[n]limbs that defy me!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:9",
    "jp": "あなた……どうして…[n]一か八かの博打だったって[n]わけじゃなさそうだけど……",
-   "en": "",
+   "en": "You... How did you...? It doesn't look like it[n]was just an all-or-nothing gamble...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:20:11",
    "jp": "不思議そうだな。[n]学士殿。",
-   "en": "",
+   "en": "You seem puzzled, Scholar-dono.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:12",
    "jp": "言っただろう。[n]我が一族は、ガーディアンについての[n]研究を続けてきたとな。",
-   "en": "",
+   "en": "I told you. My family has long pursued its[n]research into Guardians.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:14",
    "jp": "なに、ほんの村の1つか2つぶんの[n]犠牲で、ガーディアンとなるために[n]必要な要素がわかったらしいぞ。",
-   "en": "",
+   "en": "Why, at the cost of a mere village or two,[n]they learned what it takes to become a[n]Guardian, I hear.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:16",
    "jp": "神々でさえも、困難と言わしめた[n]人工ガーディアンの素体を造る。",
-   "en": "",
+   "en": "To create a host for a man-made[n]Guardian, a thing even the gods[n]called difficult.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:18",
    "jp": "今を生きる学者どもも、[n]中々に業が深いとは思わないか？",
-   "en": "",
+   "en": "The scholars of our own day are steeped[n]in sin as well, do you not think?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:20",
    "jp": "あなたが……[n]その研究成果だっていうの？",
-   "en": "",
+   "en": "And you're... the result of that research?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:20:22",
    "jp": "この身は、レティアートの力さえも[n]受け入れられる用に設計されている。",
-   "en": "",
+   "en": "This body is designed so that it can[n]accept even the power of a Letiart.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:20:24",
    "jp": "さぁ、我が力を、[n]その身で思い知るがいい！！",
-   "en": "",
+   "en": "Now, learn my power with your own flesh!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:21:9",
    "jp": "ヴァーラ団長。[n]昔はもっと、まともだったはずだ。[n]何があんたをそこまで変えた。",
-   "en": "",
+   "en": "Commander Vaara. You used to be a[n]saner man than this. What changed[n]you so much?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:21:11",
    "jp": "ロイか。[n]私は何も変わらんよ。",
-   "en": "",
+   "en": "Roy, is it? I have not[n]changed in the least.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:21:13",
    "jp": "だが、貴様は随分と[n]変わったようだな。",
-   "en": "",
+   "en": "You, however, seem to have changed[n]a great deal.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:21:15",
    "jp": "あぁ、俺は変わったぜ。[n]この12年でな。",
-   "en": "",
+   "en": "Yeah, I've changed. These[n]twelve years did it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:21:17",
    "jp": "あんたが嫌う冒険者って奴の[n]生き方が、出会いが、[n]俺を変えてくれた。",
-   "en": "",
+   "en": "The way those adventurers you hate[n]so much live, the folks I met. That's[n]what changed me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:21:19",
    "jp": "あんたは気付いていないだけだ。[n]絶対にあるはずなんだよ。[n]人間なんてそんなものだ。",
-   "en": "",
+   "en": "You just ain't noticed it. There's gotta be[n]somethin' that changed you, too. That's[n]how people are.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:21:21",
    "jp": "だが、今さらだよな。[n]そんなこと。",
-   "en": "",
+   "en": "But it's a bit late for that now, ain't it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:21:23",
    "jp": "やはり、変わったな。[n]随分とものわかりがよくなった。",
-   "en": "",
+   "en": "You have changed indeed. You have[n]grown most reasonable.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:21:25",
    "jp": "あぁ、もう何もきかねぇ。[n]ヴァーラ団長。あんたは敵だ。[n]だから………倒す。",
-   "en": "",
+   "en": "Yeah, I'm done askin'. Commander[n]Vaara. You're the enemy. So......... I'm[n]takin' you down.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:22:9",
    "jp": "醜いですね。[n]あなたは。",
-   "en": "",
+   "en": "You are an ugly man.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:22:11",
    "jp": "ほう。面白いことを言う。",
-   "en": "",
+   "en": "Hoh. An amusing thing to say.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:22:13",
    "jp": "自分の理想を世界に押し付けるだけ。[n]相手の気持ちを考えようともしない。",
-   "en": "",
+   "en": "You merely force your own ideals on the[n]world. You do not even try to consider[n]how others feel.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:22:15",
    "jp": "隣で、少しずつ変わるのを、[n]振り向いてくれるのを、[n]待つことができないのですか？",
-   "en": "",
+   "en": "Can you not stay at their side and wait?[n]For them to change, little by little? For[n]them to turn and look at you?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:22:17",
    "jp": "私は待った。もう十分にな。[n]だが、世界は変わらなかった。[n]ならば、この手で変えるしかない。",
-   "en": "",
+   "en": "I have waited. Long enough. Yet the world[n]did not change. Then I must change it[n]with my own hands.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:22:18",
    "jp": "貴様は待つと言ったが私には[n]逃げているだけにしか聞こえないな。",
-   "en": "",
+   "en": "You speak of waiting, but to my ears, you[n]are only running away.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:22:20",
    "jp": "そうかもしれません。[n]今を変えてしまうのが…[n]変わってしまうのが私は怖い。",
-   "en": "",
+   "en": "Perhaps I am. To change how things are...[n]for things to change... frightens me.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:22:21",
    "jp": "ですが……[n]思い通りにならないからといって、[n]相手を変えてしまうというのは、",
-   "en": "",
+   "en": "But... to change others merely because[n]they will not do as you wish...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:22:23",
    "jp": "ただのわがままです！！",
-   "en": "",
+   "en": "That is nothing but selfishness!!",
    "box": "shout",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:23:9",
    "jp": "団長……団長は、[n]本当はオレのことをどう[n]思ってたんスか？",
-   "en": "",
+   "en": "Commander... Commander, what'd you[n]really think of me?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn129:23:11",
    "jp": "貴様か、ダール。[n]知りたいのなら、教えてやろう。",
-   "en": "",
+   "en": "You, is it, Dahl? If you wish to[n]know, I will tell you.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:23:13",
    "jp": "貴様は駒だ。[n]ロゼッタの心を揺るがすためのな。",
-   "en": "",
+   "en": "You are a pawn. A pawn to shake[n]Rosetta's heart.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:23:15",
    "jp": "騎士団の中で孤立する者同士、[n]共にいれば少しは心が近づこう。",
-   "en": "",
+   "en": "Two outcasts among the Knights. Put[n]them together, and their hearts would[n]draw a little closer.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:23:17",
    "jp": "そして、悲劇的な結末を迎える。[n]その予定だったのだがな。",
-   "en": "",
+   "en": "And then it would come to a tragic end.[n]Such was the plan, at least.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:23:19",
    "jp": "なら、全て芝居だったんスか！！[n]格闘しかできない不器用なオレに[n]剣を教えてくれたのも！！",
-   "en": "",
+   "en": "So it was all an act!? Teachin' the sword[n]to a clumsy guy like me, who could only[n]use his fists!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn129:23:20",
    "jp": "馬鹿なオレに、字の書き方とか[n]勉強を教えてくれたのも！！",
-   "en": "",
+   "en": "Teachin' a dummy like me to write, and all[n]that studyin'!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn129:23:21",
    "jp": "騎士としての心構えを教えて[n]くれたのも！！　全部！！[n]オレを利用するためだったんスか！",
-   "en": "",
+   "en": "Teachin' me what it means to be a knight!![n]All of it!! It was all just to use me!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn129:23:23",
    "jp": "他に………[n]どのような理由を期待しているのだ。",
-   "en": "",
+   "en": "What other reason......... were[n]you hoping for?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:23:25",
    "jp": "ちくしょぉぉぉぉぉ！！！！！",
-   "en": "",
+   "en": "Damn it aaaaaall!!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn129:24:9",
    "jp": "あの、フロイってのはさ。[n]どうしょうもない外道だったけど…",
-   "en": "",
+   "en": "That Floy guy, see, he was one hopeless[n]piece of scum...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:24:11",
    "jp": "あんたは、[n]どうしょうもない悪党のようだね。",
-   "en": "",
+   "en": "But you, looks like you're one[n]hopeless villain.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:24:13",
    "jp": "盗賊ふぜいに、[n]何を言われようと何も感じぬな。",
-   "en": "",
+   "en": "Whatever the likes of a thief may say to[n]me, I feel nothing.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn129:24:15",
    "jp": "なら、その身体に[n]直接教えてあげるよ！！",
-   "en": "",
+   "en": "Then I'll just have to beat it into that[n]body of yours!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:25:9",
    "jp": "フロイ。",
-   "en": "",
+   "en": "Floy.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:25:11",
    "jp": "おぉ、ろぉ、ロゼッタ……、[n]こ、殺し……い…ぎ…。",
-   "en": "",
+   "en": "Ohh, Rrro, Rosetta... K-Kill... hur... gih...",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:25:13",
    "jp": "いま一度、私の手で、[n]眠らせてあげます。",
-   "en": "",
+   "en": "Once more, by my own hand, I will[n]lay you to rest.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:26:9",
    "jp": "こ……殺して…。",
-   "en": "",
+   "en": "K... Kill me...",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:26:11",
    "jp": "痛そうね。フロイ。[n]だけど、わたしはあなたを見ても、[n]いい気味だとしか思えない。",
-   "en": "",
+   "en": "That looks painful, Floy. But even seeing[n]you like this, all I can think is that it[n]serves you right.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:26:13",
    "jp": "日頃の行いが悪いからそうなるのよ。",
-   "en": "",
+   "en": "This is what you get for the way you've[n]always behaved.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:26:15",
    "jp": "だけど、あなたの声は耳障りなの。",
-   "en": "",
+   "en": "But your voice grates on my ears.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:26:17",
    "jp": "だから、すぐに終わらせてあげる！！",
-   "en": "",
+   "en": "So I'll put an end to it right now!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn129:27:9",
    "jp": "大変だな。フロイ。",
-   "en": "",
+   "en": "You've got it rough, Floy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:27:11",
    "jp": "おぉ、………[n]…ぼ……。",
-   "en": "",
+   "en": "Ohh, ............ I......",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn129:27:13",
    "jp": "死んでまで、[n]苦しまなきゃならねぇなんてな。",
-   "en": "",
+   "en": "Havin' to suffer even after you're dead...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:27:15",
    "jp": "せめてもの慈悲だ。[n]すぐに終わらせてやるよ。",
-   "en": "",
+   "en": "Call it a last bit of mercy. I'll end it quick.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:28:9",
    "jp": "ヴァーラさん。[n]あなたは……どうしてそこまでして[n]この国を変えようとしたんですか？",
-   "en": "",
+   "en": "Vaara-san. Why did you... go so far to try[n]and change this country?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:28:11",
    "jp": "僕は、この国を旅して、[n]素晴らしい所だって思いましたよ。",
-   "en": "",
+   "en": "I've traveled through this country, and I[n]thought it was a wonderful place.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:28:13",
    "jp": "いきます！！",
-   "en": "",
+   "en": "Here I come!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn129:29:9",
    "jp": "ヴァーラ様。",
-   "en": "",
+   "en": "Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:29:11",
    "jp": "今のあなたは、[n]ヴァーラ様ではありません。",
-   "en": "",
+   "en": "What you are now is not Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:29:12",
    "jp": "この国を脅かす。[n]ただの化け物。",
-   "en": "",
+   "en": "You are a mere monster that threatens[n]this country.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:29:13",
    "jp": "この国を守る騎士として[n]あなたを……討ちます。",
-   "en": "",
+   "en": "As a knight who protects this country, I[n]will... strike you down.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn129:30:9",
    "jp": "ご大層なことを言ってたけど、[n]結局、こうなっちゃったんだ。",
-   "en": "",
+   "en": "All those grand speeches, and this is[n]what you ended up as.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn129:30:11",
    "jp": "来なさい！　化け物！[n]成敗してあげる！！",
-   "en": "",
+   "en": "Come on, monster! I'll give you what[n]you deserve!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn129:31:9",
    "jp": "また随分と、[n]格好良くなっちまったもんだな。[n]ヴァーラ団長。",
-   "en": "",
+   "en": "Well, ain't you gotten handsome,[n]Commander Vaara.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:31:11",
    "jp": "けど、そこに[n]あんたの意思はあるのかよ。",
-   "en": "",
+   "en": "But is there any will of yours[n]left in there?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:31:13",
    "jp": "騎士団との因縁も[n]これで仕舞いだな。",
-   "en": "",
+   "en": "Guess this is where me and the Knights[n]are finally quits.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:31:14",
    "jp": "あんたには世話になった。[n]だから、その恩返しによ。",
-   "en": "",
+   "en": "You did a lot for me once. So, to[n]pay you back...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:31:16",
    "jp": "速攻で片付けてやるよ！！",
-   "en": "",
+   "en": "I'll finish this in no time flat!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn129:32:9",
    "jp": "来なさい、化け物。[n]終わらせてあげます。",
-   "en": "",
+   "en": "Come, monster. I will put an end to you.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn129:33:9",
    "jp": "団長……。",
-   "en": "",
+   "en": "Commander...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn129:33:11",
    "jp": "オレ、馬鹿っスから。[n]やっぱり団長のこと、[n]嫌いにはなれないっスよ。",
-   "en": "",
+   "en": "I'm a dummy, y'know. So I just can't bring[n]myself to hate you, Commander.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn129:33:13",
    "jp": "団長。オレは団長みたいに[n]強い人間になるっス。",
-   "en": "",
+   "en": "Commander. I'm gonna be somebody[n]strong, just like you.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn129:33:15",
    "jp": "だからもう、[n]休んでくださいっスよ！！",
-   "en": "",
+   "en": "So please, get some rest now!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn129:34:9",
    "jp": "悪党の末路ってさ。[n]こんなもんなんだよね。",
-   "en": "",
+   "en": "This is how it goes for villains in[n]the end, see?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:34:11",
    "jp": "好き勝手生きたぶん、[n]自分の望むような死に方はできない。",
-   "en": "",
+   "en": "You live just as you please, so you don't[n]get to die the way you'd want.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:34:13",
    "jp": "きっと…あたしもね……。",
-   "en": "",
+   "en": "I bet... it'll be the same for me...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:34:15",
    "jp": "いつまでも、そんな惨めな身体[n]晒していたくもないだろうし、[n]終わらせてあげるよ！",
-   "en": "",
+   "en": "You can't want to go on showing off that[n]sorry body forever, so I'll end it for you!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn129:35:9",
    "jp": "ねぇ、どうしてあのフロイって人に、[n]嘘のスペルを教えたの？",
-   "en": "",
+   "en": "Hey, why'd you teach that Floy guy a[n]fake spell word?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:35:10",
    "jp": "どうして、ボクのマスターに[n]ならなかったの？",
-   "en": "",
+   "en": "Why didn't you become my Master?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:35:12",
    "jp": "シキは、仇だって言うけど……[n]ボクにはよくわかんないよ。",
-   "en": "",
+   "en": "Shiki says you're the enemy we gotta[n]avenge... but I don't really get it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:35:14",
    "jp": "でも、苦しいよね。[n]今、楽にしてあげるよ。",
-   "en": "",
+   "en": "But it hurts, doesn't it? I'll[n]make it stop now.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn129:36:9",
    "jp": "いつになっても…[n]…人というのは愚かなものだな。",
-   "en": "",
+   "en": "However much time may pass... humans[n]remain foolish.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:36:11",
    "jp": "だが、汝がどのような[n]姿になろうとも。",
-   "en": "",
+   "en": "Yet whatever form you may take...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:36:12",
    "jp": "汝が一族を、我が兄弟を[n]弄んだ罪は変わらぬ。",
-   "en": "",
+   "en": "The crime of your family, who toyed with[n]my siblings, does not change.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn129:36:13",
    "jp": "その業の深さを受けよ！",
-   "en": "",
+   "en": "Suffer the full depth of that sin!",
    "box": "shout",
    "speaker": "シキ"
   }

@@ -3,238 +3,238 @@
   {
    "id": "scn188:1:1",
    "jp": "ひゃっほ～！[n]一番乗り～！！",
-   "en": "",
+   "en": "Yahooo! We're the first ones here!!",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:1:3",
    "jp": "あぁ、オレ達アシュナ=フレイム[n]の手にかかれば、[n]この程度、ちょろいぜ。",
-   "en": "",
+   "en": "Yeah! For us, the one and only Ashna[n]Flame, a job like this is a piece of cake.",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:1:6",
    "jp": "よぉっし。いくぜ兄弟！！[n]勝利の！！　筋肉ポーズ！！！",
-   "en": "",
+   "en": "All riiight! Let's do it, brothers!! Victory...[n]MUSCLE POSE!!!",
    "box": "shout",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:1:8",
    "jp": "見苦しいもの見せるな！！",
-   "en": "",
+   "en": "Don't make me look at that!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:2:1",
    "jp": "楽勝～！[n]うん、やっぱりあたしが一番。",
-   "en": "",
+   "en": "Eeeasy win! Yep, I'm still number one.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:2:3",
    "jp": "僕は……死ぬかと思いましたよ。",
-   "en": "",
+   "en": "I thought... I was going to die.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:2:5",
    "jp": "ひゃっほ～！[n]一番乗り～！！",
-   "en": "",
+   "en": "Yahooo! We're the first ones here!!",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:2:7",
    "jp": "あぁ、オレ達アシュナ=フレイム[n]の手にかかれば、[n]この程度、ちょろいぜ。",
-   "en": "",
+   "en": "Yeah! For us, the one and only Ashna[n]Flame, a job like this is a piece of cake.",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:2:10",
    "jp": "おい、ちょっと待て。[n]俺達より、先に来ている奴がいるぞ！",
-   "en": "",
+   "en": "Hey, hold on. Somebody got[n]here before us!",
    "box": "shout",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:3:1",
    "jp": "なっ、お前！！[n]何者だ！",
-   "en": "",
+   "en": "Wha— You! Who the hell are you!?",
    "box": "shout",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:3:3",
    "jp": "偽者に名乗る名前なんてないよ。[n]あたしが本物のアシュナ=フレイム。[n]その人よ！",
-   "en": "",
+   "en": "I've got no name to give a fake. I'm the[n]real Ashna Flame, in the flesh!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:7",
    "jp": "ぶはははははあっ！！[n]笑わせてくれるぜ。",
-   "en": "",
+   "en": "Bwahahahaha!! That's a good one!",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:3:10",
    "jp": "お前が、アシュナ=フレイムの[n]訳がないだろう。",
-   "en": "",
+   "en": "No way are YOU Ashna Flame.",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:3:13",
    "jp": "アシュナ=フレイムってのは、[n]強盗の中の強盗こそが[n]名乗る最強の名前だ。",
-   "en": "",
+   "en": "Ashna Flame is the mightiest name of all,[n]fit only for a robber among robbers.",
    "box": "msg",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:3:15",
    "jp": "あぁ、身の毛もよだつ、[n]恐るべき秘技の数々！",
-   "en": "",
+   "en": "Yeah! And all those terrible secret[n]techniques! They make your hair[n]stand on end!",
    "box": "msg",
    "speaker": "マッスル三号"
   },
   {
    "id": "scn188:3:18",
    "jp": "『鍵ブッ壊し』や、『包囲網突貫』[n]に始まり、18番と呼ばれる[n]『金庫担ぎ上げ』……。",
-   "en": "",
+   "en": "There's the 'Lock Smash', the 'Cordon[n]Charge', and the greatest of 'em all, the[n]'Safe Heave'...",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:3:21",
    "jp": "純金製の、超重量の金庫を[n]担ぎ上げてそのまま逃走[n]したって話だ。",
-   "en": "",
+   "en": "They say Ashna Flame hoisted a[n]super-heavy safe of solid gold and ran[n]off with it, just like that.",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:3:23",
    "jp": "アシュナさん……そんなことまで…[n]していたんですか…。",
-   "en": "",
+   "en": "Ashna-san... You even did...[n]things like that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:3:26",
    "jp": "つまり、アシュナ=フレイムとは[n]力にものを言わせた強盗の中の[n]強盗、筋骨隆々の大男だってことだ。",
-   "en": "",
+   "en": "In other words, Ashna Flame's a robber[n]among robbers who does it all by brute[n]force. A huge, muscly man!",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:3:29",
    "jp": "その、アシュナ=フレイムが[n]女のはずがないだろう！！",
-   "en": "",
+   "en": "No way in hell is Ashna Flame a woman!!",
    "box": "shout",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:3:31",
    "jp": "誰が強盗よ！！[n]あたしは怪盗なの！！",
-   "en": "",
+   "en": "Who are you calling a robber!? I'm a[n]PHANTOM THIEF!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:36",
    "jp": "そこまでだ！！[n]お前達は完全に包囲されているぞ！！",
-   "en": "",
+   "en": "That's far enough!! You're completely[n]surrounded!!",
    "box": "shout",
    "speaker": "トーマス"
   },
   {
    "id": "scn188:3:38",
    "jp": "あっちゃぁ、追いつかれちゃった。[n]仕方ないか。",
-   "en": "",
+   "en": "Uh-oh, they caught up with us. Oh well.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:40",
    "jp": "おっ、お前はアシュナ=フレイム！！[n]どうしてここに！？",
-   "en": "",
+   "en": "Y-You're Ashna Flame!! What are[n]you doing here!?",
    "box": "shout",
    "speaker": "トーマス"
   },
   {
    "id": "scn188:3:42",
    "jp": "いや～、ちょっと偽者が出てるって[n]いうから、本物の力を見せようかな～[n]と思って。",
-   "en": "",
+   "en": "Weeell, I heard there's a fake around, so[n]I kinda thought I'd show off what the[n]real one can do.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:43",
    "jp": "そっちこそ、[n]まだ引退してなかったんだ。",
-   "en": "",
+   "en": "What about you? Haven't[n]you retired yet?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:45",
    "jp": "ふん。自警団に引退という文字は[n]存在せん。生涯、現役自警団よ。",
-   "en": "",
+   "en": "Hmph. There's no such word as 'retire' in[n]the town watch. I'm on duty for life!",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn188:3:46",
    "jp": "ここで会ったが100年目。[n]今日こそ捕まえてくれるわ。",
-   "en": "",
+   "en": "You've run into me for the last time.[n]Today I'll catch you for sure!",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn188:3:50",
    "jp": "おい…なんか、本物っぽいぞ。",
-   "en": "",
+   "en": "Hey... I think that might be the real one.",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:3:52",
    "jp": "嘘だろ……じゃあ…あいつが…[n]あの『アシュナ=フレイム』だって[n]ことか…",
-   "en": "",
+   "en": "You're kidding... Then that's... THE[n]Ashna Flame...?",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:3:54",
    "jp": "何？[n]やっとわかったの？",
-   "en": "",
+   "en": "What? Did you finally get it?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:56",
    "jp": "ということは…あいつ…[n]一見女のように見えるけど…。",
-   "en": "",
+   "en": "Which means... that one there... may look[n]like a woman at first glance, but...",
    "box": "msg",
    "speaker": "マッスル一号"
   },
   {
    "id": "scn188:3:58",
    "jp": "あぁ……間違いない。",
-   "en": "",
+   "en": "Yeah... No doubt about it.",
    "box": "msg",
    "speaker": "マッスル二号"
   },
   {
    "id": "scn188:3:62",
    "jp": "『男』だ！！　",
-   "en": "",
+   "en": "That's a 'MAN'!!",
    "box": "shout",
    "speaker": "マッスル三号"
   },
@@ -248,98 +248,98 @@
   {
    "id": "scn188:3:67",
    "jp": "………[n]お姉さん……ね。",
-   "en": "",
+   "en": "......You know... big sis here...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:69",
    "jp": "男みたい…とか言われたこと[n]あるけどさ………。",
-   "en": "",
+   "en": "People have told me I'm like a man...[n]now and then......",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:71",
    "jp": "面と向かって……男だって[n]断言されたのは……さすがに[n]…初めてかな。",
-   "en": "",
+   "en": "But being declared a man... right to my[n]face... I think that's... a first.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:73",
    "jp": "ア、アシュナさん。[n]お、落ち着いて下さい。",
-   "en": "",
+   "en": "A-Ashna-san. P-Please calm down.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:3:75",
    "jp": "大丈夫。大丈夫。お姉さん。[n]今すっごく落ち着いてるから。",
-   "en": "",
+   "en": "It's fine. It's fine. Big sis is feeling veeery[n]calm right now.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:76",
    "jp": "ただ、やっぱり偽者は[n]始末しとかなきゃいけないって[n]思うんだよね。",
-   "en": "",
+   "en": "It's just, I really do think fakes ought to[n]be disposed of.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:3:78",
    "jp": "こ、これは……や、やばいぞ。[n]総員！！！　退避だ！！！[n]退避！！！",
-   "en": "",
+   "en": "Th-This is... This is b-bad! All units!!! Fall[n]back!! Fall back!!!",
    "box": "shout",
    "speaker": "トーマス"
   },
   {
    "id": "scn188:3:81",
    "jp": "ぶっ殺す！！",
-   "en": "",
+   "en": "You're DEAD!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:23",
    "jp": "あははははっ、",
-   "en": "",
+   "en": "Ahahahaha!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:24",
    "jp": "あたしの偽者も[n]いなくなったようだし、[n]事件も無事解決だね。",
-   "en": "",
+   "en": "Looks like my fakes are all gone, so[n]that's another case closed!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:26",
    "jp": "そうですね。",
-   "en": "",
+   "en": "I suppose so.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:28",
    "jp": "どうしたの？　[n]%s君、元気ないよ？",
-   "en": "",
+   "en": "What's wrong, %s-kun? You[n]don't look too cheerful.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:30",
    "jp": "そう言えば、近くの病院。[n]全室急患で、一杯になったらしい[n]ですよ。",
-   "en": "",
+   "en": "That reminds me. I hear the hospital[n]nearby is full. Every room, all[n]emergency patients.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:33",
    "jp": "あははははっ、[n]え～と、なんでかな～。",
-   "en": "",
+   "en": "Ahahahaha, ummm, I wonder whyyy.",
    "box": "msg",
    "speaker": "アシュナ"
   },
@@ -353,140 +353,140 @@
   {
    "id": "scn188:4:37",
    "jp": "アシュナさんは、いつまで[n]僕たちの部隊にいるんですか？",
-   "en": "",
+   "en": "Ashna-san, how long are you going to[n]stay in our party?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:38",
    "jp": "盗賊に戻りたいとか[n]思わないんですか？",
-   "en": "",
+   "en": "Don't you ever want to go back to[n]being a thief?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:40",
    "jp": "えっ、う～ん。[n]そうだねぇ……。[n]うん、ないよ。",
-   "en": "",
+   "en": "Huh? Hmmm. Let's see... Nope, never.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:42",
    "jp": "盗賊の仕事は好きだし、[n]勝手にあたしの名前を使われる[n]とさすがにムカッてきちゃうけどね。",
-   "en": "",
+   "en": "I like the work, and it kinda ticks me off[n]when somebody uses my name without[n]asking, though.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:44",
    "jp": "どうしてですか？[n]有名な怪盗だったんですよね？",
-   "en": "",
+   "en": "Then why not? You were a famous[n]phantom thief, weren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:46",
    "jp": "あはははっ、まぁね～。[n]でも、悪名が有名だっていうのは[n]自慢にならないよ。",
-   "en": "",
+   "en": "Ahahaha, well, yeah. But being famous for[n]being bad is nothing to brag about.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:48",
    "jp": "それに、お姉さんが怪盗を始めたのは[n]ちょっとした反抗期みたいなもので[n]特に理由があるわけじゃないんだよ。",
-   "en": "",
+   "en": "Besides, big sis only became a phantom[n]thief as a kinda rebellious phase. There's[n]no real reason.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:49",
    "jp": "自警団の連中に追いかけられたり、[n]成功したり失敗したり、色々あって[n]しばらくは楽しかったんだけど。",
-   "en": "",
+   "en": "The town watch chased me, I pulled[n]some jobs, I blew some jobs, and it was[n]fun for a while.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:51",
    "jp": "ある日、急に冷めちゃったんだよね。",
-   "en": "",
+   "en": "Then one day, I just went cold on it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:53",
    "jp": "それで、自分探しをかねて家出したん[n]だけど、結局やってることは変わって[n]なくて、なんだかな～って感じ。",
-   "en": "",
+   "en": "So I left home, partly to find myself, but[n]I ended up doing the same old thing.[n]Kinda silly, huh?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:55",
    "jp": "だから、今の冒険者やりながら、手間[n]の掛かる弟とか妹の面倒を見るって[n]状況は結構気に入ってたりするのよ。",
-   "en": "",
+   "en": "So I'm actually pretty happy being an[n]adventurer and looking after a little[n]brother and sister who're a handful.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:57",
    "jp": "アシュナさん……。",
-   "en": "",
+   "en": "Ashna-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:59",
    "jp": "う～ん、それともこっちの方が[n]いいかな？",
-   "en": "",
+   "en": "Hmmm, or would you like this one better?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:62",
    "jp": "あたしが怪盗を辞めたのは、[n]もっとすごい怪盗が、あたしの前に[n]現われたからだよ。",
-   "en": "",
+   "en": "I quit being a phantom thief because[n]an even greater phantom thief[n]appeared before me.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:64",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:66",
    "jp": "それは君だよ。[n]君は……あたしのハートを[n]華麗に盗んでいった。",
-   "en": "",
+   "en": "And that's you. You... stole my heart,[n]with such style.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:68",
    "jp": "あっ、アシュナさん！？[n]い、いきなり何を！！",
-   "en": "",
+   "en": "A-Ashna-san!? Wh-What are you saying all[n]of a sudden!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn188:4:71",
    "jp": "はははははっ！[n]この程度で動揺するようじゃ[n]修行が足りないよ？",
-   "en": "",
+   "en": "Hahahahaha! If that's all it takes to[n]fluster you, you need more training!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:73",
    "jp": "そんなんじゃ、お姉さんの[n]相手はつとまらないかな。",
-   "en": "",
+   "en": "You're not quite ready to handle[n]big sis, I'd say.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn188:4:75",
    "jp": "それじゃあ、[n]またね～。",
-   "en": "",
+   "en": "Weeell then, see you!",
    "box": "msg",
    "speaker": "アシュナ"
   }

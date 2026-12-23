@@ -3,196 +3,196 @@
   {
    "id": "scn055:0:8",
    "jp": "逃げられた…。",
-   "en": "",
+   "en": "They got away...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:10",
    "jp": "大丈夫だよ。[n]きっと見つけられる。",
-   "en": "",
+   "en": "It'll be all right. I'm sure we'll find them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:11",
    "jp": "アシュナさんも、他のみんなも[n]探してくれてるし……。",
-   "en": "",
+   "en": "Ashna-san and all the others are out[n]looking for them too, so...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:13",
    "jp": "適当なことを言わないで！！！",
-   "en": "",
+   "en": "Don't just say whatever comes to mind!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:15",
    "jp": "あなたはあの3人の本当の実力を[n]知ってるの！？",
-   "en": "",
+   "en": "Do you know what those three[n]can really do!?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:17",
    "jp": "何も知らないじゃない！！[n]わたし達程度で敵うはずないのに！！",
-   "en": "",
+   "en": "You don't know anything!! The likes of us[n]could never be a match for them!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:18",
    "jp": "さっきだって、適当にあしらわれて[n]いただけだったじゃない！！",
-   "en": "",
+   "en": "Even just now, they were only[n]toying with us!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:20",
    "jp": "いつも…そう…わたしが上手く[n]いってるって思うと……なんでよ…[n]なんでいつも邪魔が入るのよ…。",
-   "en": "",
+   "en": "It's always... like this... Just when I think[n]it's going well... Why...? Why does something[n]always get in the way...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:22",
    "jp": "それとも、わたしが悪いの？[n]わたしは幸せを感じちゃいけないって[n]ことなの？",
-   "en": "",
+   "en": "Or is it my fault? Does it mean I'm not[n]allowed to feel happy?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:23",
    "jp": "何か言ってよ。[n]%s。",
-   "en": "",
+   "en": "Say something, %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:25",
    "jp": "ごめん…。",
-   "en": "",
+   "en": "I'm sorry...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:27",
    "jp": "謝らないで！！",
-   "en": "",
+   "en": "Don't apologize!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:29",
    "jp": "そこで謝らないでよ……。[n]……わたしが一人で…[n]…馬鹿みたいじゃない。",
-   "en": "",
+   "en": "Don't apologize now... ...You make me look[n]like... the only idiot here.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:31",
    "jp": "ごめん。[n]僕が……もっと、[n]しっかりしていたら…。",
-   "en": "",
+   "en": "I'm sorry. If I... had been more reliable...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:33",
    "jp": "違う。違う。違う。違う！！[n]悪いのはわたし、わたしが悪いの！",
-   "en": "",
+   "en": "No. No. No. No!! It's my fault. I'm the[n]one to blame!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:35",
    "jp": "だから、わたしは捨てられる。[n]自分じゃなにもできないくせに……[n]みんなに迷惑かけてる……。",
-   "en": "",
+   "en": "That's why I get abandoned. I can't do[n]anything by myself... and I'm just trouble[n]for everyone...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:37",
    "jp": "いつも、みんなを引っ張りまわして…[n]それで、愛想をつかされて……。",
-   "en": "",
+   "en": "I'm always dragging everyone around...[n]and then they get sick of me, and...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:38",
    "jp": "…あの2人にも裏切られて…[n]ノーラにもまた置いていかれて…。",
-   "en": "",
+   "en": "...Even those two betrayed me... and Nora[n]left me behind again...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:39",
    "jp": "わたしはまた1人ぼっちに…。",
-   "en": "",
+   "en": "I'm all alone again...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:42",
    "jp": "大丈夫だよ。[n]リアには僕がいる。",
-   "en": "",
+   "en": "It's all right. You have me, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:44",
    "jp": "僕達がいる。[n]だから、絶対に1人ぼっちに[n]なんてさせない。",
-   "en": "",
+   "en": "You have us. So I'll never let[n]you be all alone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:46",
    "jp": "でも…さっきもわたし……[n]%sは悪くないのに…。",
-   "en": "",
+   "en": "But... just now, I... And it wasn't even your[n]fault, %s...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:48",
    "jp": "みんなも、わたしのために。[n]ノーラ達を探してくれてるのに。",
-   "en": "",
+   "en": "Everyone's out there for my sake, too.[n]They're looking for Nora and the others.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:50",
    "jp": "そんなことわかってるのに…。",
-   "en": "",
+   "en": "I know that, and still I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:52",
    "jp": "リアは、隊長や副隊長とは[n]知り合いだったんだよね。",
-   "en": "",
+   "en": "Lia, you knew the Captain and[n]Vice-Captain from before, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:53",
    "jp": "それに、さっきのノーラって人とも。",
-   "en": "",
+   "en": "And that woman just now, Nora, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:55",
    "jp": "よかったら、話してくれないかな？",
-   "en": "",
+   "en": "If you'd like, could you tell me about it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:57",
    "jp": "僕には聞くだけしかできないけど、[n]話せば楽になれるっていうよ？",
-   "en": "",
+   "en": "All I can do is listen, but they say[n]talking about it makes you feel[n]better, you know?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -206,21 +206,21 @@
   {
    "id": "scn055:0:61",
    "jp": "…ごめん。[n]今は言いたくない。",
-   "en": "",
+   "en": "...Sorry. I don't want to say right now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:63",
    "jp": "うん。[n]わかった。",
-   "en": "",
+   "en": "Okay. I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:65",
    "jp": "でも、これだけは教えて欲しい。[n]アートを探しているのは[n]リアにとって大事なことなんだよね。",
-   "en": "",
+   "en": "But please tell me just this. Searching for[n]the Arts is important to you, isn't it, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -234,91 +234,91 @@
   {
    "id": "scn055:0:69",
    "jp": "これも、言いたくないこと[n]なのかな？",
-   "en": "",
+   "en": "Is that something you don't want[n]to say, either?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:71",
    "jp": "……そうじゃないけど…。",
-   "en": "",
+   "en": "...It's not that, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:73",
    "jp": "…うぅん…やっぱりダメ。[n]%sには話せない。",
-   "en": "",
+   "en": "...No... I can't after all. I can't tell you,[n]%s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:76",
    "jp": "だいたいね。",
-   "en": "",
+   "en": "And another thing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:77",
    "jp": "ただで、乙女の秘密を[n]知ろうなんて図々しいのよ。",
-   "en": "",
+   "en": "You've got some nerve, trying to learn a[n]maiden's secrets for free.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:79",
    "jp": "わたしはそんなに安くないんだから。",
-   "en": "",
+   "en": "I don't come that cheap.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:81",
    "jp": "男だったら、もっと自分を[n]出したらどうなの？[n]いつもいつも、言われてばっかりで…",
-   "en": "",
+   "en": "If you're a boy, how about showing some[n]backbone? You always, always just take[n]what people say...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:83",
    "jp": "わたしに信頼して欲しかったら、[n]もっと、格好よくなりなさいよ。",
-   "en": "",
+   "en": "If you want me to trust you, then hurry[n]up and get a lot cooler.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:84",
    "jp": "自分のことを、僕とか言ってる限り[n]認めてあげないんだから。",
-   "en": "",
+   "en": "Until you can call yourself a man, you get[n]no approval from me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:86",
    "jp": "それは厳しいかな。",
-   "en": "",
+   "en": "That's a tall order.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn055:0:88",
    "jp": "さっ、泣き言をいうのはもうおわり。",
-   "en": "",
+   "en": "All right, that's enough whining.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:90",
    "jp": "%s。[n]あの3人を追うわよ。[n]まずは情報を集めましょう。",
-   "en": "",
+   "en": "%s, we're going after those[n]three. First, let's gather information.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn055:0:92",
    "jp": "ノーラ。[n]絶対に、逃がさないわよ。",
-   "en": "",
+   "en": "Nora. There's no way I'm letting[n]you get away.",
    "box": "msg",
    "speaker": "リア"
   }

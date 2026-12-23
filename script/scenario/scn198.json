@@ -3,49 +3,49 @@
   {
    "id": "scn198:2:7",
    "jp": "くそっ、俺は！！[n]絶対にあの街には戻らねぇぞ！！",
-   "en": "",
+   "en": "Damn it! I'm NEVER going back[n]to that city!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn198:2:9",
    "jp": "うるさい！！[n]奴隷の分際で口答えするな！",
-   "en": "",
+   "en": "Shut up!! You're a slave! Don't you[n]talk back to me!",
    "box": "shout",
    "speaker": "兵士"
   },
   {
    "id": "scn198:2:14",
    "jp": "そこまでだよ。[n]その人は、置いていってもらう。",
-   "en": "",
+   "en": "That's far enough. You're[n]leaving him here.",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn198:2:16",
    "jp": "貴様、何者だ！！",
-   "en": "",
+   "en": "You! Who are you!?",
    "box": "shout",
    "speaker": "兵士"
   },
   {
    "id": "scn198:2:18",
    "jp": "そうか、この盗賊の手下どもか。[n]はっ、盗賊のくせに律儀なものだな。",
-   "en": "",
+   "en": "I see, you're this bandit's henchmen. Hah,[n]how loyal, for a pack of bandits.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn198:2:20",
    "jp": "返り討ちにしてくれる！[n]人形。お前はそいつを連れて、[n]先に行け！！",
-   "en": "",
+   "en": "We'll make you regret this! You, puppet![n]Take him and go on ahead!!",
    "box": "shout",
    "speaker": "兵士"
   },
   {
    "id": "scn198:2:26",
    "jp": "了解シマシタ。",
-   "en": "",
+   "en": "Un-der-stood.",
    "box": "msg",
    "speaker": "運搬ゴーレム"
   }

@@ -3,63 +3,63 @@
   {
    "id": "scn177:1:1",
    "jp": "よく来てくれました。[n]では、早速行きましょう。",
-   "en": "",
+   "en": "Thank you for coming. Then let us[n]be off at once.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn177:1:3",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn177:1:12",
    "jp": "それで、隊長を探すという[n]話ですけど、どうやって[n]探すんですか？",
-   "en": "",
+   "en": "So, you said we're going to look for the[n]Captain, but how do we do that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn177:1:14",
    "jp": "すみません。[n]少し静かにしてもらえますか。",
-   "en": "",
+   "en": "Excuse me. Would you be quiet for a[n]moment, please?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn177:1:16",
    "jp": "今、気配を探っています。[n]……あちらの方ですね。",
-   "en": "",
+   "en": "I am searching for his presence.[n]...That way, I think.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn177:1:18",
    "jp": "隊長がいる場所がわかるんですか。",
-   "en": "",
+   "en": "You can tell where the Captain is?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn177:1:20",
    "jp": "私達の一族は、長年、森や[n]草原を旅してきました。[n]気配を探る術は心得ています。",
-   "en": "",
+   "en": "My clan has traveled the forests and[n]plains for many years. I know how to[n]sense a presence.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn177:1:21",
    "jp": "それに、隊長とはもう10年以上、[n]一緒にいますし、何となくわかる[n]んですよ。",
-   "en": "",
+   "en": "Besides, I have been with the Captain[n]for more than 10 years now. Somehow,[n]I can just tell.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn177:1:22",
    "jp": "さぁ、行きましょう。",
-   "en": "",
+   "en": "Come, let us go.",
    "box": "msg",
    "speaker": "フィンチ"
   }

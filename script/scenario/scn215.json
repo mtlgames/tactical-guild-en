@@ -3,56 +3,56 @@
   {
    "id": "scn215:1:8",
    "jp": "残念だったな。[n]これは頂いていくぞ。",
-   "en": "",
+   "en": "Too bad for you. We'll be taking this.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn215:1:14",
    "jp": "メ、メアリー！！[n]わ、我輩のメアリーがぁぁぁ！！",
-   "en": "",
+   "en": "M-Mary!! M-My Maryyyyy!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn215:2:9",
    "jp": "よし、ゴーレムは取り戻したぞ。",
-   "en": "",
+   "en": "All right, we got the golem back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn215:2:11",
    "jp": "くそっ、失敗したか。[n]退くぞ。",
-   "en": "",
+   "en": "Damn, we blew it. Fall back!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn215:2:16",
    "jp": "あっ、待て！！",
-   "en": "",
+   "en": "Ah, wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn215:2:18",
    "jp": "まぁまぁ、良いのである。[n]こうして、メアリーも無事に戻って[n]きたのであるからな。",
-   "en": "",
+   "en": "Now, now, it is quite all right. Mary[n]has come back to me safe and[n]sound, after all.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn215:2:20",
    "jp": "フランケンさんがそういうなら[n]別にいいですけど。",
-   "en": "",
+   "en": "Well, if you say so, Franken-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn215:2:22",
    "jp": "さて、それでは約束通り[n]お主にメアリーを披露するので[n]ある。",
-   "en": "",
+   "en": "Now then, as promised, I shall[n]unveil Mary to you!",
    "box": "msg",
    "speaker": "フランケン"
   }

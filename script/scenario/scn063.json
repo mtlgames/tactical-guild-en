@@ -3,47 +3,47 @@
   {
    "id": "scn063:0:1",
    "jp": "あなたね……。[n]いつまで油を売っているつもりなの？",
-   "en": "",
+   "en": "Look, you... How long are you going to[n]loaf around?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn063:0:2",
    "jp": "人が甘い顔してるとつけあがって…。[n]ほら、さっさと行くわよ。",
-   "en": "",
+   "en": "I go easy on you, and you let it go to[n]your head... Come on, let's get going.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn063:0:3",
    "jp": "こんな所に来るくらいなんだから、[n]当然、準備はできてるんでしょうね？",
-   "en": "",
+   "en": "If you have time to come here,[n]then obviously you're all[n]prepared, aren't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn063:0:4:0",
    "jp": "もう少し準備がしたい。",
-   "en": "",
+   "en": "I'd like to prepare a little more.",
    "box": "choice"
   },
   {
    "id": "scn063:0:4:1",
    "jp": "準備万端。",
-   "en": "",
+   "en": "I'm all set.",
    "box": "choice"
   },
   {
    "id": "scn063:1:1",
    "jp": "じゃあ、早く準備を終わらせて[n]しまいましょう。",
-   "en": "",
+   "en": "Then hurry up and finish getting ready.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn063:2:1",
    "jp": "そう。なら早速行くわよ。",
-   "en": "",
+   "en": "I see. Then let's go at once.",
    "box": "msg",
    "speaker": "リア"
   }

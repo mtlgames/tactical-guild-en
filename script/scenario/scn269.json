@@ -3,203 +3,203 @@
   {
    "id": "scn269:0:6",
    "jp": "確か……[n]ここでよかったはずなんだけど……。",
-   "en": "",
+   "en": "I'm pretty sure... this was the place...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn269:0:8",
    "jp": "おぉ、よく来てくれた。[n]感謝するぞ。",
-   "en": "",
+   "en": "Oh, you came! You have my thanks.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:10",
    "jp": "あっ、お久しぶりです。[n]この前は、ありがとうございました。",
-   "en": "",
+   "en": "Oh, it's been a while. Thank you for your[n]help the other day.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn269:0:12",
    "jp": "それで、僕に協力して欲しい[n]ことがあるって話でしたけど？",
-   "en": "",
+   "en": "So, you said there's something you want[n]me to help you with?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn269:0:14",
    "jp": "そなたも既に知っていると思うが[n]現在、ギルドには正規のギルド員[n]ではないスパイが混じっておる。",
-   "en": "",
+   "en": "As you surely know, there is a spy in[n]the guild at present, posing as one[n]of its clerks.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:16",
    "jp": "どうしてそれを………。",
-   "en": "",
+   "en": "How do you know about that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn269:0:18",
    "jp": "余を誰だと思っておる。[n]その程度のことも見抜けずに[n]謎の男が勤まるはずがないであろう。",
-   "en": "",
+   "en": "Who do you think I am? No one who missed[n]a thing like that could serve as the[n]Mystery Man.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:20",
    "jp": "そこで、そなたに1つ[n]協力してほしいことがある。",
-   "en": "",
+   "en": "And so, there is one thing I would like you[n]to help me with.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:29",
    "jp": "きゃぁぁ！！！",
-   "en": "",
+   "en": "Eeeek!!!",
    "box": "shout",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:31",
    "jp": "この建物は、余が占拠した！！[n]命が惜しければ大人しくするがよい！",
-   "en": "",
+   "en": "I have seized this building!! If you value[n]your lives, be still!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:33",
    "jp": "どうした、謎の男4号。[n]元気がないぞ。[n]そなたからも何か言ってやれ。",
-   "en": "",
+   "en": "What is wrong, Mystery Man No. 4? Show[n]some spirit! You tell them something too.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:35",
    "jp": "え～と…その、[n]抵抗しなければ危険はありません。[n]どうか大人しくして下さい。",
-   "en": "",
+   "en": "Um... well, you're in no danger if you don't[n]resist. So please stay calm.",
    "box": "msg",
    "speaker": "謎の男4号"
   },
   {
    "id": "scn269:0:37",
    "jp": "さぁ、無駄な抵抗はあきらめて、[n]早く金庫の中の機密情報を[n]渡すのだ。",
-   "en": "",
+   "en": "Now, give up this useless resistance[n]and hand over the secrets in the[n]safe, quickly.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:39",
    "jp": "あの、謎の男さん。[n]どうして、こうなるんですか？",
-   "en": "",
+   "en": "Um, Mystery Man-san? Why are[n]we doing this?",
    "box": "msg",
    "speaker": "謎の男4号"
   },
   {
    "id": "scn269:0:41",
    "jp": "大丈夫。全ては計画どおりである。[n]4号は、気にせず警戒を続けるのだ。",
-   "en": "",
+   "en": "All is well. Everything is going to plan. Pay[n]it no mind and keep watch, No. 4.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:43",
    "jp": "けど、ギルドを襲撃するのと[n]スパイを見つけることが、[n]どう繋がるんですか？",
-   "en": "",
+   "en": "But how does raiding the guild help us[n]find the spy?",
    "box": "msg",
    "speaker": "謎の男4号"
   },
   {
    "id": "scn269:0:45",
    "jp": "余に考えがあると言ったであろう。[n]全て、余に任せるがよい。",
-   "en": "",
+   "en": "I told you I have an idea, did I not?[n]Leave it all to me.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:48",
    "jp": "できません。",
-   "en": "",
+   "en": "I can't do that.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn269:0:50",
    "jp": "……金庫は……ギルド長の[n]許可がない限り勝手に開けては[n]いけないという規則になっています。",
-   "en": "",
+   "en": "...It's against the rules to open the safe...[n]without the guild master's permission.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn269:0:52",
    "jp": "では、開けなければそなたを[n]殺すと余が言ってもか？[n]自分の命よりも大事だというのか？",
-   "en": "",
+   "en": "Even if I say I will kill you unless you[n]open it? Does it matter more than[n]your own life?",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:54",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn269:0:56",
    "jp": "……どうしても、[n]金庫を開きたいと言うなら……[n]私を殺してからにして下さい。",
-   "en": "",
+   "en": "...If you want the safe opened, no matter[n]what... then please kill me first.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn269:0:58",
    "jp": "良い覚悟だ。[n]だが、こちらも引き下がる[n]わけにはいかぬのでな。",
-   "en": "",
+   "en": "You have courage. But I cannot back[n]down either, you see.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:60",
    "jp": "力づくでも聞き出してくれる！！",
-   "en": "",
+   "en": "I shall get it out of you by force!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:63",
    "jp": "待ってください！！",
-   "en": "",
+   "en": "Please wait!!",
    "box": "shout",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:65",
    "jp": "どうか、彼女を許してください。",
-   "en": "",
+   "en": "I beg you, please spare her.",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:67",
    "jp": "あ、あの誰か、[n]鍵を貸してくれませんか？",
-   "en": "",
+   "en": "U-Um, could somebody lend me the key?",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:69",
    "jp": "私が、金庫を開けます。[n]だって、しかたないですよ。[n]人の命には代えられませんし。",
-   "en": "",
+   "en": "I'll open the safe. I mean, we have no[n]choice. Nothing's worth a person's life.",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:70",
    "jp": "あの、誰か鍵を………。",
-   "en": "",
+   "en": "Um, the key, somebody...",
    "box": "msg",
    "speaker": "ギルド員",
    "closes": 60
@@ -207,196 +207,196 @@
   {
    "id": "scn269:0:73",
    "jp": "いや、その必要はない。",
-   "en": "",
+   "en": "No, that will not be necessary.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:75",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:77",
    "jp": "ようやく、正体を現したな。",
-   "en": "",
+   "en": "At last you show your true colors.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:79",
    "jp": "そなたが、[n]余のギルドに紛れたスパイか。",
-   "en": "",
+   "en": "So you are the spy who[n]slipped into my guild.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:81",
    "jp": "な、何を言っているんですか？",
-   "en": "",
+   "en": "W-What are you talking about?",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:83",
    "jp": "私はただ……情報なんて守って、[n]人が死ぬなんて馬鹿らしいって……。",
-   "en": "",
+   "en": "I just... thought it's silly for someone to[n]die to protect some information...",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:85",
    "jp": "見苦しい言い訳はやめるがよい。",
-   "en": "",
+   "en": "Spare me your sorry excuses.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:87",
    "jp": "情報は、時に命よりも重い。[n]それが、ギルドが保有する[n]最重要機密ともなれば、",
-   "en": "",
+   "en": "Information can weigh more than a[n]life. And when it is the guild's most[n]vital secret...",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:88",
    "jp": "たとえ、その命に変えても[n]守り通さねばならぬ義務がある。",
-   "en": "",
+   "en": "It is one's duty to protect it to the end,[n]even at the cost of one's life.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:89",
    "jp": "ギルドでは、[n]そう教えていたはずだが？",
-   "en": "",
+   "en": "That is what the guild teaches, if I am[n]not mistaken?",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:91",
    "jp": "え、えぇ。そうですよ。[n]…ですけど、今は守り通すべき[n]状況じゃないと判断しました。",
-   "en": "",
+   "en": "Y-Yes, that's right. ...But I decided this[n]isn't a time when we have to protect it.",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:92",
    "jp": "やっぱり、人の命には代えられ[n]ませんし……。",
-   "en": "",
+   "en": "After all, nothing's worth a person's life...",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:93",
    "jp": "そ、それに、そんなことどうでも[n]いいじゃないですか、あなたは、[n]金庫の中の機密が狙いなのでしょう。",
-   "en": "",
+   "en": "A-And who cares about that,[n]anyway? You're after the secrets in[n]the safe, aren't you?",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:95",
    "jp": "ふっ、金庫の中身が欲しいのは[n]余ではなく、そなたではないのか？",
-   "en": "",
+   "en": "Ha, is it not you, rather than I, who[n]wants what is in the safe?",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:97",
    "jp": "正確には、そなたの背後にいる[n]雇い主と言うべきかも知れぬが。",
-   "en": "",
+   "en": "Or, to be exact, the employer who stands[n]behind you, perhaps.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:99",
    "jp": "そんな、私はただのギルド員ですよ。[n]雇い主だなんて……。",
-   "en": "",
+   "en": "No, I'm only a guild clerk. I don't have[n]any employer...",
    "box": "msg",
    "speaker": "ギルド員"
   },
   {
    "id": "scn269:0:101",
    "jp": "あくまでもシラを切ると言うならば[n]良いだろう。そなたに教えてやろう。[n]余の正体をな！！",
-   "en": "",
+   "en": "If you insist on playing innocent, very[n]well! I shall tell you who I really am!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:103",
    "jp": "余こそは、この国の次期国王にして、[n]冒険者ギルドの長を務める者。",
-   "en": "",
+   "en": "I am the next king of this land, and the[n]master of the Adventurers' Guild.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn269:0:107",
    "jp": "ルナイ=レティ=ヴァレスロア4世[n]である！！",
-   "en": "",
+   "en": "I am Lunai Leti Valesroa IV!!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn269:0:111",
    "jp": "くくくくっ、なるほどねぇ。[n]まんまとのせられたっていう[n]ことかい。",
-   "en": "",
+   "en": "Heh heh heh, now I see. So I fell for it,[n]hook, line and sinker.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:112",
    "jp": "あの時の馬鹿が、[n]まさか王子様だったなんてねぇ。",
-   "en": "",
+   "en": "My, my. To think that idiot from before[n]was the prince.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:113",
    "jp": "この国の王子は馬鹿だって聞いて[n]いたけど、なるほど、そういう馬鹿[n]だったのかい。",
-   "en": "",
+   "en": "I'd heard this country's prince[n]was an idiot. So that's the kind of[n]idiot they meant.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:114",
    "jp": "こんなことなら、あの時にさっさと[n]始末してればよかったねえ。",
-   "en": "",
+   "en": "If I'd known, I'd have finished you off[n]right then and there.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:116",
    "jp": "ほう、するとそなたは[n]あの時の盗賊ということか…。",
-   "en": "",
+   "en": "Oh? Then you are the bandit[n]from that time...",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn269:0:118",
    "jp": "その通りさ。[n]ばれちまったからにはしょうがない。",
-   "en": "",
+   "en": "That's right. Well, the cat's out of the bag[n]now. No use hiding it.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:119",
    "jp": "ちょいと、予定より早いけど、[n]仕事の時間だね。[n]ほら、こいつはお土産さ。",
-   "en": "",
+   "en": "It's a bit ahead of schedule, but it's time[n]to go to work. Here, have a little present.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn269:0:130",
    "jp": "きゃぁぁぁぁ！！！",
-   "en": "",
+   "en": "Eeeeeek!!!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn269:0:132",
    "jp": "逃さぬ！！",
-   "en": "",
+   "en": "You will not escape!!",
    "box": "shout",
    "speaker": "ルナイ"
   }

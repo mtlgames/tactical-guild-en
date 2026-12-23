@@ -3,154 +3,154 @@
   {
    "id": "scn023:9:16",
    "jp": "ここにも出ているか。[n]ロゼッタ。ダール。[n]蹴散らすぞ。",
-   "en": "",
+   "en": "So they are here as well. Rosetta. Dahl.[n]We will scatter them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:9:18",
    "jp": "はっ。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn023:9:20",
    "jp": "おうっス！[n]ヴァーラ団長。",
-   "en": "",
+   "en": "Yessir! Commander Vaara!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn023:9:22",
    "jp": "行くぞ！！",
-   "en": "",
+   "en": "Forward!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:9:28",
    "jp": "あれ、向こうの方から[n]何か聞こえませんか。",
-   "en": "",
+   "en": "Huh? Can you hear something[n]from over there?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:9:30",
    "jp": "うん。誰か来たみたい。[n]向こうも魔物と戦ってくれてる[n]みたいね。",
-   "en": "",
+   "en": "Yep. Looks like somebody's here. And[n]they're fighting the monsters too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn023:9:32",
    "jp": "合流してみよう。",
-   "en": "",
+   "en": "Let's try to join up with them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:9:34",
    "jp": "そうね。敵の敵が、私たちに[n]とっても敵じゃないことを[n]期待するしかないわね。",
-   "en": "",
+   "en": "Right. We can only hope that our enemy's[n]enemy isn't our enemy too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn023:10:9",
    "jp": "ん、貴様らは。",
-   "en": "",
+   "en": "Hm? And who are you?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:10:11",
    "jp": "僕達は、この遺跡の調査に[n]来た冒険者で……。",
-   "en": "",
+   "en": "We're adventurers. We came to[n]investigate these ruins, and...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:10:13",
    "jp": "この場は騎士団に任せよ。[n]下がっているといい。",
-   "en": "",
+   "en": "Leave this to the Knights. You[n]will stand back.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:10:15",
    "jp": "あなた達だけに任せることは[n]できません。僕達も戦います。",
-   "en": "",
+   "en": "We can't leave it all to you. We'll fight too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:10:17",
    "jp": "ならぬ。[n]戦うのは騎士の役目。",
-   "en": "",
+   "en": "You will not. Fighting is the[n]duty of a knight.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:10:19",
    "jp": "邪魔だ。",
-   "en": "",
+   "en": "You are in the way.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:10:21",
    "jp": "………わかりました。",
-   "en": "",
+   "en": ".........I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:10:23",
    "jp": "けど、相手が襲ってくる以上、[n]身を守るために戦うのは[n]しかたのないことですよね。",
-   "en": "",
+   "en": "But as long as they attack us, we have[n]no choice but to fight to protect[n]ourselves, do we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:10:25",
    "jp": "………[n]勝手にしろ。",
-   "en": "",
+   "en": ".........Do as you please.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn023:11:9",
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn023:11:11",
    "jp": "助かりました。[n]あの、あなた達は？",
-   "en": "",
+   "en": "You saved us. Um, who are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn023:11:13",
    "jp": "私はロゼッタ。[n]ヴァレスロア王国騎士団の者です。",
-   "en": "",
+   "en": "I am Rosetta, of the Royal[n]Knights of Valesroa.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn023:11:15",
    "jp": "遺跡盗掘団を追っていたのですが…[n]…事情はわかりませんが[n]加勢いたします。",
-   "en": "",
+   "en": "We were pursuing a band of ruin[n]looters... I do not know your situation,[n]but we will assist you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn023:11:17",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,49 +3,49 @@
   {
    "id": "scn093:0:8",
    "jp": "それじゃ、予定通り[n]抜け出そう。",
-   "en": "",
+   "en": "All right, let's slip away like we planned.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn093:0:10",
    "jp": "うん。",
-   "en": "",
+   "en": "Okay.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn093:0:12",
    "jp": "でも…いいのかな。",
-   "en": "",
+   "en": "But... is this really okay?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn093:0:14",
    "jp": "仕方ないよ。",
-   "en": "",
+   "en": "We don't have a choice.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn093:0:16",
    "jp": "騎士団と僕達では、[n]目的が違うんだし。",
-   "en": "",
+   "en": "The Knights are after something[n]different from us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn093:0:18",
    "jp": "そうそう。[n]手柄は早いもん勝ちって[n]いうじゃない。",
-   "en": "",
+   "en": "Yeah, yeah. First come, first served,[n]right? That goes for glory too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn093:0:20",
    "jp": "見つからないうちに抜け出そう。",
-   "en": "",
+   "en": "Let's slip away before they notice us.",
    "box": "msg",
    "speaker": "(hero)"
   }

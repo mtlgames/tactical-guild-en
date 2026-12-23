@@ -3,49 +3,49 @@
   {
    "id": "scn041:0:7",
    "jp": "ここがアジトなの。",
-   "en": "",
+   "en": "Is this the hideout?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn041:0:9",
    "jp": "普通の家のようですが…。",
-   "en": "",
+   "en": "It looks like an ordinary house...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn041:0:11",
    "jp": "まぁね。あたしももっと、いかにも[n]盗賊団のアジトって感じの家が[n]あってもいいと思うんだけどね～。",
-   "en": "",
+   "en": "I know, right? I kinda wish they'd gone[n]for a house that just screams \"bandit[n]hideout\", too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn041:0:13",
    "jp": "ほら、無駄口叩いている暇は[n]ないわよ。",
-   "en": "",
+   "en": "Come on, there's no time for idle chatter.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn041:0:14",
    "jp": "だいたい、こんな森の中に家が[n]ぽつんと一つだけある時点で[n]十分怪しいでしょう？",
-   "en": "",
+   "en": "Besides, a single house all alone in the[n]middle of a forest is suspicious[n]enough, isn't it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn041:0:15",
    "jp": "それで、どこから忍び込めばいいの？",
-   "en": "",
+   "en": "So, where do we sneak in?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn041:0:17",
    "jp": "こっちこっち。[n]足音をなるべく立てずに[n]ついてきてね。",
-   "en": "",
+   "en": "This way, this way. Follow me, and keep[n]your footsteps as quiet as you can.",
    "box": "msg",
    "speaker": "アシュナ"
   }

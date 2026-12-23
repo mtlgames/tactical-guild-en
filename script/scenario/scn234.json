@@ -3,35 +3,35 @@
   {
    "id": "scn234:4:6",
    "jp": "来やがったか。",
-   "en": "",
+   "en": "So they're here.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn234:4:8",
    "jp": "これ以上先には、[n]絶対に進ませるんじゃねぇぞ！！",
-   "en": "",
+   "en": "Don't you let 'em get one step past here!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn234:4:10",
    "jp": "ここから先に進ませたら、[n]俺達の負けだと思え！　いいな！！",
-   "en": "",
+   "en": "If they get past this point, we've lost![n]You got that!?",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn234:4:18",
    "jp": "行くぞ！！",
-   "en": "",
+   "en": "Let's go!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn234:6:3",
    "jp": "まだ、来やがるか…。[n]油断するなよ。[n]どこから次の敵が来るかわからねぇ。",
-   "en": "",
+   "en": "Still coming, are they...? Don't let your[n]guard down. No telling where the next[n]ones will come from.",
    "box": "msg",
    "speaker": "ジャンゴ"
   }

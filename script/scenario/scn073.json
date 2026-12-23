@@ -3,98 +3,98 @@
   {
    "id": "scn073:1:17",
    "jp": "邪魔な装置は破壊させてもらった。[n]そろそろ、終わりにさせてもらうぞ。",
-   "en": "",
+   "en": "That tiresome device is destroyed. It is[n]time I put an end to this.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:1:19",
    "jp": "『ラフェルト』。",
-   "en": "",
+   "en": "'Rafelt'.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:1:49",
    "jp": "まだ……まだなんだから。[n]この程度で……わたしは……",
-   "en": "",
+   "en": "Not yet... I'm not done yet. This is[n]nothing... I can still...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn073:1:51",
    "jp": "だって、まだわたし……。",
-   "en": "",
+   "en": "Because I still haven't...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn073:1:53",
    "jp": "さらばだ。[n]もう……会うこともないだろうがな。",
-   "en": "",
+   "en": "Farewell. We shall not... meet again, I think.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:1:55",
    "jp": "『ラフェルト』。",
-   "en": "",
+   "en": "'Rafelt'.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:1:58",
    "jp": "リア！！！！",
-   "en": "",
+   "en": "Lia!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn073:2:1",
    "jp": "……負けた…か。",
-   "en": "",
+   "en": "...So I have... lost.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:2:3",
    "jp": "思いのほか……素体の意思が[n]強かったようだ……。",
-   "en": "",
+   "en": "It seems my host's will... was stronger[n]than I thought...",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:2:5",
    "jp": "さらばだ。シン。[n]永劫の闇へと落ちるがいい。",
-   "en": "",
+   "en": "Farewell, Shin. Fall into[n]everlasting darkness.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn073:2:7",
    "jp": "そうさせてもらおう。[n]悠久の果てにて、[n]我はお前を待つとしよう。",
-   "en": "",
+   "en": "So I shall. At the far end of eternity, I will[n]be waiting for you.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:2:9",
    "jp": "あぁ、我もいずれ行く。",
-   "en": "",
+   "en": "Yes. I too shall come, in time.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn073:2:11",
    "jp": "さらばだ。人間よ。[n]一時ではあるが、楽しめたぞ。",
-   "en": "",
+   "en": "Farewell, humans. It was brief, but I[n]enjoyed myself.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn073:2:18",
    "jp": "ノーラ！！！",
-   "en": "",
+   "en": "Nora!!!",
    "box": "shout",
    "speaker": "リア",
    "closes": 30

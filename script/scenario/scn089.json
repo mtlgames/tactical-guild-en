@@ -3,63 +3,63 @@
   {
    "id": "scn089:1:3",
    "jp": "どうした。その程度か？",
-   "en": "",
+   "en": "What's wrong? That all you've got?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:1:13",
    "jp": "なっ、なんだこいつは。",
-   "en": "",
+   "en": "Wha—? What the hell is this!?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:1:15",
    "jp": "ふっふっふっ、油断大敵よ。[n]あたしの本職はなんだったっけ？",
-   "en": "",
+   "en": "Heh heh heh. Never let your guard down.[n]What was my real job again?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:1:17",
    "jp": "お姉さん秘密道具その6！[n]『特製閃光玉』～♪",
-   "en": "",
+   "en": "Big Sis's Secret Gadget No. 6! The 'Special[n]Flash Bomb'! Ta-daaa!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:1:19",
    "jp": "まともに見ちゃったら、しばらくは[n]目を開けてられないから、よい子は[n]使っちゃいけないよ。",
-   "en": "",
+   "en": "Look right at it and you can't open[n]your eyes for a while, so good kids[n]shouldn't try this!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:1:21",
    "jp": "さっ、ナツちゃん。[n]いくよ。",
-   "en": "",
+   "en": "Okay, Natsu-chan. Off we go!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:1:23",
    "jp": "えっ、うん。[n]どこに。",
-   "en": "",
+   "en": "Huh? Oh, okay. Where?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:1:25",
    "jp": "い・い・ところ。",
-   "en": "",
+   "en": "Some-where ni-ice.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:1:32",
    "jp": "うあぁぁぁぁぁっ！",
-   "en": "",
+   "en": "Waaaaaaah!",
    "box": "shout",
    "speaker": "ナツ",
    "closes": 60
@@ -67,644 +67,644 @@
   {
    "id": "scn089:1:38",
    "jp": "あいたっ！",
-   "en": "",
+   "en": "Owie!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:1:42",
    "jp": "あの、馬鹿力…。",
-   "en": "",
+   "en": "That crazy strength of hers...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:1:44",
    "jp": "ちっこいのを投げ飛ばしただと。[n]相変わらず無茶苦茶だな。",
-   "en": "",
+   "en": "She threw short stuff at us? Woman's as[n]nuts as ever.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:1:46",
    "jp": "ですが、やられましたね。",
-   "en": "",
+   "en": "She did get us, however.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn089:2:4",
    "jp": "くっ、[n]やるようになったじゃねぇか。",
-   "en": "",
+   "en": "Ngh, you've gotten good, I'll[n]give you that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:2",
    "jp": "ナツ。今だ！",
-   "en": "",
+   "en": "Natsu, now!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:4",
    "jp": "フィンチ！！",
-   "en": "",
+   "en": "Finch!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:8",
    "jp": "だめだめ。[n]姉御。あたしがいるってこと[n]忘れちゃいけないよ。",
-   "en": "",
+   "en": "Nuh-uh, Sis. You can't go[n]forgetting I'm here.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:3:10",
    "jp": "くっ、",
-   "en": "",
+   "en": "Ngh...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn089:3:15",
    "jp": "これは返してもらうよ。",
-   "en": "",
+   "en": "I'm taking this back!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:17",
    "jp": "甘いわね。",
-   "en": "",
+   "en": "Not so fast.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:26",
    "jp": "きゃっ！",
-   "en": "",
+   "en": "Eek!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:30",
    "jp": "%s。ナツ。[n]それに、他のみんなも、久しぶりね。",
-   "en": "",
+   "en": "%s. Natsu. And everyone else,[n]too. It's been a while.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:35",
    "jp": "えっ？　えっ？　[n]リア？　どうして？",
-   "en": "",
+   "en": "Huh? Huh? Lia? Why?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:47",
    "jp": "やれやれ、ついに、雇い主様の手を[n]わずらわせちまったぜ。",
-   "en": "",
+   "en": "Well, damn. Now we've gone and made our[n]employer do the work herself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:49",
    "jp": "隊長達の雇い主はリアだって[n]いうんですか！？",
-   "en": "",
+   "en": "You're saying Lia is the one who hired[n]you, Captain!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:51",
    "jp": "まだ良く分かっていないようだから[n]説明した方がよさそうね。",
-   "en": "",
+   "en": "You don't seem to get it yet, so I[n]suppose I'd better explain.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:52",
    "jp": "わたしが2人を雇ってあなた達から、[n]支配のレティアート『セテク』。[n]『神の飢え』を奪えと指示したのよ。",
-   "en": "",
+   "en": "I hired these two and told them to take[n]'Setek' from you. The Letiart of Dominion,[n]the 'Hunger of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:54",
    "jp": "どうして？[n]どうして、リアがそんなことするの！",
-   "en": "",
+   "en": "Why? Why would you do that, Lia!?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:56",
    "jp": "ナツ……あなたにこれを[n]渡すわけにはいかない。",
-   "en": "",
+   "en": "Natsu... I can't let you have this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:57",
    "jp": "あなたがこれを持っていると、[n]バドレーネの惨劇が再び繰り返される[n]ことになる……。",
-   "en": "",
+   "en": "As long as you have it, the tragedy of[n]Badrene will happen all over again...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:59",
    "jp": "どういうこと…？[n]ボクはそんなことしないよ……。",
-   "en": "",
+   "en": "What do you mean...? I wouldn't do that...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:61",
    "jp": "してからじゃ遅いのよ！！",
-   "en": "",
+   "en": "Once you've done it, it's too late!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:63",
    "jp": "……わたしはあなた達には[n]何も知らないままでいてほしい。",
-   "en": "",
+   "en": "...I'd rather you two never knew[n]anything about it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:65",
    "jp": "何を言ってるんだ。リア。[n]ナツはそんなことはしない！！[n]できるはずがない！！",
-   "en": "",
+   "en": "What are you saying, Lia? Natsu wouldn't[n]do that!! She never could!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:67",
    "jp": "%s……。[n]あなたは、何を根拠にそんなことを[n]言っているの？",
-   "en": "",
+   "en": "%s... And what are you[n]basing that on?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:69",
    "jp": "ボクは絶対にそんなことしない！！",
-   "en": "",
+   "en": "I'd never, ever do that!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:71",
    "jp": "なら、あなたは自分の記憶に[n]向き合うことができる？",
-   "en": "",
+   "en": "Then can you face your own memories?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:72",
    "jp": "わたしの根拠は、あなたが忘れた[n]本当のあなたに関係することよ。",
-   "en": "",
+   "en": "What I'm basing it on is the real you. The[n]one you've forgotten.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:74",
    "jp": "本当の……ボク？[n]リアは…ボクの昔を知ってるの？",
-   "en": "",
+   "en": "The real... me? Lia... do you know who[n]I used to be?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:76",
    "jp": "知ってるわ。[n]正確には……知ってしまったって[n]言うべきかもしれないけど…。",
-   "en": "",
+   "en": "I know. Or maybe I should say... I found[n]out, whether I wanted to or not...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:78",
    "jp": "……昔のボク……。",
-   "en": "",
+   "en": "...Who I used to be...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:80",
    "jp": "え…何これ……違う…違う…[n]ボクはそんなことしない！！",
-   "en": "",
+   "en": "Huh...? What is this...? No... No... I[n]wouldn't do that!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:82",
    "jp": "やめてよ……ボクは……[n]そんなこと……したくない。[n]気持ち悪い……。",
-   "en": "",
+   "en": "Stop it... I don't... I don't wanna do[n]that... I feel sick...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:84",
    "jp": "あぁぁぁぁぁぁ！！！",
-   "en": "",
+   "en": "Aaaaaaaah!!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:86",
    "jp": "ナツ！！　どうしたんだナツ！！[n]リア！　ナツに何をした！",
-   "en": "",
+   "en": "Natsu!! What's wrong, Natsu!? Lia! What did[n]you do to her!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:88",
    "jp": "……まずい……[n]情報を与えすぎた……。[n]とにかく止めないと…！",
-   "en": "",
+   "en": "...Not good... I told her too much... I have[n]to stop her, somehow...!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:93",
    "jp": "ナツ。少し痛いかもしれないけど[n]我慢しなさい！！",
-   "en": "",
+   "en": "Natsu. This might hurt a little, but[n]put up with it!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:101",
    "jp": "えっ……避けられた…？",
-   "en": "",
+   "en": "What...? She dodged it...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:111",
    "jp": "きゃぁぁ！！",
-   "en": "",
+   "en": "Aaaah!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:113",
    "jp": "……キミは……誰。[n]ボクの……敵だよね。",
-   "en": "",
+   "en": "...Who... are you? An enemy... Correct?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:115",
    "jp": "敵は……排除しないと……。",
-   "en": "",
+   "en": "Enemies... must be eliminated...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:117",
    "jp": "くっ、言ってくれるじゃない！[n]やれるものならやってみなさいよ！",
-   "en": "",
+   "en": "Ngh, you've got some nerve! Go on and[n]try it, if you can!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:129",
    "jp": "きゃぁ！！",
-   "en": "",
+   "en": "Aaah!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:131",
    "jp": "キミは……敵なのに[n]どうしてセテクを持ってるのかな？",
-   "en": "",
+   "en": "You are... an enemy. Why do you[n]have Setek?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:133",
    "jp": "そうか……盗んだんだね。[n]返して…もらうよ。",
-   "en": "",
+   "en": "Understood... Stolen. It will[n]be... taken back.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:135",
    "jp": "まずい。腕が痺れて…[n]避けられない。",
-   "en": "",
+   "en": "Not good. My arm's gone numb...[n]I can't dodge.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:143",
    "jp": "ふぅ～危ない危ない。",
-   "en": "",
+   "en": "Phew. That was way too close.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:145",
    "jp": "ちっこいの、その物言いは[n]少し物騒なんじゃねぇか？",
-   "en": "",
+   "en": "Kinda nasty talk there, short stuff,[n]don't you think?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:147",
    "jp": "…ボクの邪魔をする奴は…[n]全て…敵……排除する……。",
-   "en": "",
+   "en": "...All who interfere... are[n]enemies... Eliminate...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:149",
    "jp": "やめとけ。[n]関節を極めてんだ。[n]無理に動けば、骨が折れるぞ。",
-   "en": "",
+   "en": "Quit it. Got your joints locked. Force it[n]and you'll break a bone.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:155",
    "jp": "なにっ！？[n]がっ！！",
-   "en": "",
+   "en": "What!? Gah!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:164",
    "jp": "力づくでって……[n]そんな無茶なことしたら体が……。",
-   "en": "",
+   "en": "She just forced her way out... Her body[n]can't take that kind of thing...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:3:167",
    "jp": "損傷確認……問題なし…。[n]障害は完全に排除しないと……。",
-   "en": "",
+   "en": "Damage confirmed... No impairment...[n]Obstacles must be completely eliminated...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:169",
    "jp": "やるからには、徹底的にってか。[n]こいつは……ヤバイな。",
-   "en": "",
+   "en": "If you do it, do it right, huh?[n]This is... real bad.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:172",
    "jp": "隊長！！",
-   "en": "",
+   "en": "Captain!!",
    "box": "shout",
    "speaker": "フィンチ"
   },
   {
    "id": "scn089:3:181",
    "jp": "フィンチ！！",
-   "en": "",
+   "en": "Finch!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:183",
    "jp": "私なら大丈夫です。",
-   "en": "",
+   "en": "I am all right.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn089:3:185",
    "jp": "新たな敵を確認……障害を…",
-   "en": "",
+   "en": "New enemy confirmed... Obstacle must be...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:190",
    "jp": "ナツ！！[n]止めるんだ！！",
-   "en": "",
+   "en": "Natsu!! Stop it!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:192",
    "jp": "障害は排除する。",
-   "en": "",
+   "en": "Obstacle will be eliminated.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:198",
    "jp": "ぐあっ！",
-   "en": "",
+   "en": "Guah!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:200",
    "jp": "…えっ……ボク…[n]今…%sを……？[n]どうして…障害…なんの…？",
-   "en": "",
+   "en": "...Huh...? Did I... just... hurt %s...?[n]Why...? Obstacle... to what...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:203",
    "jp": "ナツ！！",
-   "en": "",
+   "en": "Natsu!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:205",
    "jp": "神の飢えはここよ。[n]狙うなら、わたしを狙いなさい。",
-   "en": "",
+   "en": "The Hunger of God is right here. If you[n]want a target, take me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:207",
    "jp": "『セテク』確認……回収の障害と[n]なるもの…リア…排除…違う…[n]…障害……やめ…て。",
-   "en": "",
+   "en": "'Setek' confirmed... Obstacle to recovery...[n]Lia... Eliminate... No... Obstacle... S-Stop... it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:209",
    "jp": "排除する…。",
-   "en": "",
+   "en": "Eliminate...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:213",
    "jp": "だめだ！！",
-   "en": "",
+   "en": "No!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:224",
    "jp": "だ…ダメだよ。ナツ。",
-   "en": "",
+   "en": "N-No... You can't, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:226",
    "jp": "%s！！[n]だめ！　今のナツは危険なの！[n]さがりなさい！！！",
-   "en": "",
+   "en": "%s!! Don't! Natsu's dangerous[n]right now! Get back!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:228",
    "jp": "…障…違う……障害は…[n]%sは……障害なんかじゃ…[n]ない……。",
-   "en": "",
+   "en": "...Obst... No... Obstacle... %s is... is[n]not... an obstacle...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:237",
    "jp": "やめなさい、ナツ！！[n]あなた、%sを殺す気！？",
-   "en": "",
+   "en": "Stop it, Natsu!! Are you trying to kill[n]%s!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:239",
    "jp": "排除…違う…もう…やめてよ…[n]…排除す…いやだ。[n]助けて……%s……。",
-   "en": "",
+   "en": "Eliminate... No... Stop it... please... Elimin... I[n]don't want to. Help me... %s...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:250",
    "jp": "うっ。",
-   "en": "",
+   "en": "Ugh.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn089:3:255",
    "jp": "ふぅ～。[n]間一髪、ってところだな。",
-   "en": "",
+   "en": "Phew. Cut that one real close.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn089:3:257",
    "jp": "隊長……。",
-   "en": "",
+   "en": "Captain...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:262",
    "jp": "ありがとう。ロイ。[n]助かったわ。",
-   "en": "",
+   "en": "Thank you, Roy. You saved us.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:264",
    "jp": "リア……これはどういうことなんだ？",
-   "en": "",
+   "en": "Lia... what is going on?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:266",
    "jp": "ごめんなさい。[n]上手く説明できない。",
-   "en": "",
+   "en": "I'm sorry. I can't explain it very well.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:268",
    "jp": "わたしも、こうなるなんて[n]思っていなかったし……。",
-   "en": "",
+   "en": "I never thought it would turn out[n]like this, either...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:270",
    "jp": "あれが……本当のナツだって言うの？",
-   "en": "",
+   "en": "Are you saying that was...[n]the real Natsu?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:272",
    "jp": "……違うわ。あれも…よ。[n]今のナツが…偽者な訳じゃない…。",
-   "en": "",
+   "en": "...No. She's that, too. The Natsu you[n]know... isn't some kind of fake...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:274",
    "jp": "さっきのがリアが最初に言っていた[n]アートを渡せない理由？",
-   "en": "",
+   "en": "So that's why you said you couldn't give[n]us the Art, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:276",
    "jp": "%s……[n]忠告するわ。",
-   "en": "",
+   "en": "%s... I'm warning you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:278",
    "jp": "ナツから離れなさい。",
-   "en": "",
+   "en": "Stay away from Natsu.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:280",
    "jp": "それができないなら……",
-   "en": "",
+   "en": "And if you can't do that...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:282",
    "jp": "アートのこと、わたし達のこと、[n]全部忘れて…2人で島を出て……。",
-   "en": "",
+   "en": "Then forget it all, the Arts, us,[n]everything... Leave this island, just[n]the two of you...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:284",
    "jp": "そうすれば……もう二度と[n]さっきのようにはならないから。",
-   "en": "",
+   "en": "If you do... what just happened will never[n]happen again.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:286",
    "jp": "さよなら……%s。",
-   "en": "",
+   "en": "Goodbye... %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn089:3:295",
    "jp": "……リア……。",
-   "en": "",
+   "en": "...Lia...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn089:3:300",
    "jp": "あっ、%s君！！[n]こんなところで寝ちゃダメだって。",
-   "en": "",
+   "en": "Ah, %s-kun!! You can't fall[n]asleep in a place like this!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn089:3:301",
    "jp": "%s君！！！",
-   "en": "",
+   "en": "%s-kun!!!",
    "box": "shout",
    "speaker": "アシュナ"
   }

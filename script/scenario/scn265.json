@@ -3,182 +3,182 @@
   {
    "id": "scn265:0:6",
    "jp": "あっ、%sさん。[n]よく来てくれました。",
-   "en": "",
+   "en": "Oh, %s-san. Thank[n]you for coming.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:8",
    "jp": "この前の事件について詳しい[n]ことがわかったんですよね。",
-   "en": "",
+   "en": "You've found out more about what[n]happened the other day, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:10",
    "jp": "はい。あの後、色々調べて[n]だいたいの事情はわかりました。",
-   "en": "",
+   "en": "Yes. We looked into all sorts of things,[n]and now we know most of the story.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:11",
    "jp": "あの人達の狙いは、カムヤルの[n]神木だったみたいなんです。",
-   "en": "",
+   "en": "It seems those people were after the[n]sacred tree of Kamuyal.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:13",
    "jp": "どうしてそんなものを……。[n]あの木は特別な木なんですか？",
-   "en": "",
+   "en": "Why would they want that...? Is it a[n]special tree?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:15",
    "jp": "特別といえば……特別ですね。[n]でも、アートのように何か力がある[n]というわけではないんですよ。",
-   "en": "",
+   "en": "Special... well, yes, it is. Though it doesn't[n]have some kind of power, like an Art does.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:17",
    "jp": "あの木には、精霊様が宿っていて、[n]精霊様は、いつも私達を見守って[n]下さっている。",
-   "en": "",
+   "en": "The Spirit dwells in that tree, and the[n]Spirit is always watching over us.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:18",
    "jp": "そういう、言い伝えがあるんですよ。",
-   "en": "",
+   "en": "That's the legend that's been[n]handed down.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:20",
    "jp": "精霊ですか……。",
-   "en": "",
+   "en": "A spirit...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:22",
    "jp": "でも、どうしてあの人達は[n]そんな大切な木を？",
-   "en": "",
+   "en": "But why would they go after such a[n]precious tree?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:24",
    "jp": "すみません。[n]それはまだ……。",
-   "en": "",
+   "en": "I'm sorry. We don't know that yet...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:26",
    "jp": "あっ、でも、あの時の盗賊の[n]アジトがある場所はわかったん[n]ですよ。",
-   "en": "",
+   "en": "Oh, but we did find out where those[n]bandits have their hideout!",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:28",
    "jp": "本当ですか。",
-   "en": "",
+   "en": "Really?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:30",
    "jp": "それで、この前のお詫びと[n]いうわけじゃないんですけど…。",
-   "en": "",
+   "en": "So, well, I can't call it an apology for the[n]other day, but...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:32",
    "jp": "%sさん達も、[n]盗賊の討伐に参加しませんか？",
-   "en": "",
+   "en": "Would you and your party like to join in[n]the raid on the bandits,[n]%s-san?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:34",
    "jp": "いいんですか？",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:36",
    "jp": "はい、お願いします。[n]ちゃんと、報酬も用意しますよ。",
-   "en": "",
+   "en": "Yes, please do. We'll have a proper reward[n]ready for you, too.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:38",
    "jp": "そうですね。わかりました。[n]それじゃあ、受けさせてもらいます。",
-   "en": "",
+   "en": "Let me see... All right. We'll take[n]the job, then.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:40",
    "jp": "ありがとうございます。[n]それでは、早速いきましょう。",
-   "en": "",
+   "en": "Thank you so much. Let's get going[n]right away, then.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:42",
    "jp": "えっ、あなたも来るんですか？",
-   "en": "",
+   "en": "Huh? You're coming too?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:44",
    "jp": "はい。ギルドからの直接の依頼では、[n]複数の冒険者を雇って、その場だけの[n]部隊を作ることが多いですから、",
-   "en": "",
+   "en": "Yes. For jobs that come straight from the[n]guild, we often hire several adventurers[n]as a one-time party.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:45",
    "jp": "その事件の担当者が、部隊の隊長[n]として、同行することになって[n]いるんです。",
-   "en": "",
+   "en": "The clerk in charge of the case then[n]goes along as the party's captain.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:47",
    "jp": "それとも、私が一緒だと、[n]足手まといだって言いたいんですか。",
-   "en": "",
+   "en": "Or are you trying to say that I'd only[n]slow you down?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:49",
    "jp": "すみません。[n]そういうつもりで言ったんじゃ……。",
-   "en": "",
+   "en": "I'm sorry. I didn't mean it like that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn265:0:51",
    "jp": "わかっています。[n]冗談ですよ。",
-   "en": "",
+   "en": "I know. I'm only joking.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn265:0:53",
    "jp": "他の人達とも、合流しないと[n]いけませんし、早く行きましょう。[n]%sさん。",
-   "en": "",
+   "en": "We still have to meet up with the others,[n]so let's hurry, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   }

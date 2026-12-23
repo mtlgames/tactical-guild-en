@@ -3,70 +3,70 @@
   {
    "id": "scn212:1:5",
    "jp": "だらしがないであるな。[n]自分に負けるとはなんたる失態。[n]前回のはまぐれであったであるか。",
-   "en": "",
+   "en": "How pathetic! To lose to your own[n]self, what a disgrace! Was the last[n]time a mere fluke?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:1:7",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn212:1:9",
    "jp": "しかも、ゴーレム達が好き勝手[n]暴れたせいで研究室が滅茶苦茶[n]になってしまったのである。",
-   "en": "",
+   "en": "What is more, the golems ran wild as[n]they pleased, and my laboratory is an[n]utter shambles!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:1:11",
    "jp": "これでは、[n]研究を続けられないのである。",
-   "en": "",
+   "en": "In this state, I cannot continue[n]my research.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:1:13",
    "jp": "すみません。[n]役にたてなくて。",
-   "en": "",
+   "en": "I'm sorry I wasn't any help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn212:1:15",
    "jp": "まぁ、いいのである。[n]天才は常に先のことしか見ない。[n]昨日などは振り返らないのである。",
-   "en": "",
+   "en": "Ah, never mind. A genius looks only to the[n]future! He does not look back on such[n]things as yesterday.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:1:17",
    "jp": "また、機会があれば、[n]何か頼むのである。",
-   "en": "",
+   "en": "Should the occasion arise, I shall ask[n]something of you again.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:2:5",
    "jp": "我輩は大満足である！[n]これでいよいよ我輩の研究も、[n]完成は目前である！！",
-   "en": "",
+   "en": "I, the great Franken, am most[n]satisfied! At last, my research is on[n]the verge of completion!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:2:7",
    "jp": "完成すれば、お主達にも[n]成果をみせてやるから[n]楽しみにしているのである。",
-   "en": "",
+   "en": "Once it is complete, I shall show you the[n]results as well, so look forward to it!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn212:2:9",
    "jp": "はい。頑張って下さい。",
-   "en": "",
+   "en": "Yes. Good luck with it.",
    "box": "msg",
    "speaker": "(hero)"
   }

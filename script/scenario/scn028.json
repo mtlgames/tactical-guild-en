@@ -3,56 +3,56 @@
   {
    "id": "scn028:0:7",
    "jp": "ここね。",
-   "en": "",
+   "en": "This is it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn028:0:9",
    "jp": "今度は何もなければいいんだけど。",
-   "en": "",
+   "en": "I hope nothing happens this time.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn028:0:11",
    "jp": "それは無理ね。",
-   "en": "",
+   "en": "Not a chance.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn028:0:12",
    "jp": "もし、何もないとしたら、[n]来るのが遅すぎて、根こそぎ[n]取り尽くされた時だけでしょうし。",
-   "en": "",
+   "en": "If nothing happens, it'll only be because[n]we came far too late and they've picked[n]the place clean.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn028:0:14",
    "jp": "まぁ、考えても仕方ないし、[n]なるようになるって。[n]気楽に行こうよ。",
-   "en": "",
+   "en": "Well, no use worrying. What happens,[n]happens. Let's take it easy!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn028:0:16",
    "jp": "…そうですね。",
-   "en": "",
+   "en": "...You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn028:1:7",
    "jp": "爆発！？",
-   "en": "",
+   "en": "An explosion!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn028:1:9",
    "jp": "わからない…。けど何かが[n]起きてるみたいね。急ぎましょう。",
-   "en": "",
+   "en": "I don't know... But something's going on in[n]there. Let's hurry.",
    "box": "msg",
    "speaker": "リア"
   }

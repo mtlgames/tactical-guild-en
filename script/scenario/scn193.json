@@ -3,56 +3,56 @@
   {
    "id": "scn193:0:8",
    "jp": "俺の護衛をやってくれるんだってな。[n]今日はひとつよろしく頼むぜ。",
-   "en": "",
+   "en": "So you're the one who'll be my escort. I'm[n]counting on you today.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn193:0:10",
    "jp": "はい。任せてください。",
-   "en": "",
+   "en": "Yes, sir. Leave it to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn193:0:12",
    "jp": "期待しているぜ。",
-   "en": "",
+   "en": "I'm expecting good things, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn193:0:16",
    "jp": "いよう。久しぶりだな。[n]今日は俺の護衛になるが、[n]ひとつよろしく頼むぜ。",
-   "en": "",
+   "en": "Hey there, lad! Been a while. You'll be my[n]escort today, so I'm counting on you.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn193:0:18",
    "jp": "まぁ、前回は失敗しちまったみたい[n]だが、今回は頑張って汚名返上[n]してくれよ。",
-   "en": "",
+   "en": "Well, seems it didn't work out last[n]time, but do your best and clear[n]your name today.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn193:0:20",
    "jp": "今回も期待しているぜ。[n]頑張ってくれよな。",
-   "en": "",
+   "en": "I'm expecting good things this time too.[n]Give it all you've got, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn193:0:22",
    "jp": "はい。任せてください。",
-   "en": "",
+   "en": "Yes, sir. Leave it to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn193:0:24",
    "jp": "さて、早速いくか。",
-   "en": "",
+   "en": "Right, let's get going.",
    "box": "msg",
    "speaker": "バルザック"
   }

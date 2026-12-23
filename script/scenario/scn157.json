@@ -3,154 +3,154 @@
   {
    "id": "scn157:1:1",
    "jp": "呼び出してしまって悪いな。",
-   "en": "",
+   "en": "Sorry for calling you out here.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:3",
    "jp": "気にしないで下さい。[n]それより、何があったんですか？",
-   "en": "",
+   "en": "Please don't worry about it. More[n]importantly, what happened?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn157:1:5",
    "jp": "そうだよ。[n]イングリッドがさらわれたって[n]どういうことなの？",
-   "en": "",
+   "en": "Yeah! What do you mean, Ingrid[n]got kidnapped?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn157:1:7",
    "jp": "全て……俺のせいだ。[n]イングリッドの奴は、俺を呼び出す[n]ための餌としてさらわれたんだ。",
-   "en": "",
+   "en": "It's all... my fault. They took Ingrid as bait,[n]to lure me out.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:8",
    "jp": "あいつらの狙いは俺だ。[n]俺に対して復讐をするんだとよ。",
-   "en": "",
+   "en": "I'm the one they're after. They say they[n]want revenge on me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:10",
    "jp": "くそっ、せっかく変わろうとしたのに[n]変われたと思ったのに！！",
-   "en": "",
+   "en": "Damn it! I was finally trying to change! I[n]thought I HAD changed!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:11",
    "jp": "いつまで立っても、[n]過去の罪が俺を放しやがらねぇ！！",
-   "en": "",
+   "en": "No matter how long it's been, my past sins[n]won't let me go!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:13",
    "jp": "誘拐犯達がいる場所は[n]わかっているんですか？",
-   "en": "",
+   "en": "Do you know where the kidnappers are?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn157:1:15",
    "jp": "あぁ、俺を呼び出した遺跡に[n]捕まっているはずだ。",
-   "en": "",
+   "en": "Yeah, she should be held in the ruins[n]they told me to come to.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:17",
    "jp": "うん。それじゃあ、ボク達が[n]イングリッドを助けてくれば[n]いんだよね。",
-   "en": "",
+   "en": "Okay. Then we just gotta go and save[n]Ingrid, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn157:1:19",
    "jp": "任せて。[n]それじゃあ、いこっ、%s。",
-   "en": "",
+   "en": "Leave it to us. Come on, let's go,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn157:1:21",
    "jp": "いや、待ってくれ。[n]それは最後の手段にしたいんだ。",
-   "en": "",
+   "en": "No, wait. I want that to be[n]the last resort.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:23",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn157:1:25",
    "jp": "あいつと……話がしたいんだ。[n]こんな俺でも気付けたんだ。",
-   "en": "",
+   "en": "I want... to talk to him. If even a man like[n]me could open his eyes,",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:26",
    "jp": "あいつもきっとわかってくれる[n]はずなんだ。",
-   "en": "",
+   "en": "then I'm sure he'll understand too.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:28",
    "jp": "その、アドラーを呼び出した人って、[n]アドラーの友達なの？",
-   "en": "",
+   "en": "Um, the one who told you to come, is he[n]your friend, Adler?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn157:1:30",
    "jp": "友達……か。[n]そうだな……あいつにはずいぶんと[n]長い間世話になってきた。",
-   "en": "",
+   "en": "A friend... Yeah, well... He looked after me[n]for a good long while.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:31",
    "jp": "友達ってのとは違うが……[n]大切な仲間って奴だった。",
-   "en": "",
+   "en": "Not a friend, exactly... but he was what[n]you'd call a precious comrade.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn157:1:33",
    "jp": "だったら、大丈夫だよ。[n]その人もちゃんとわかってくれるよ。",
-   "en": "",
+   "en": "Then it'll be okay. He'll understand[n]too, you'll see.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn157:1:35",
    "jp": "アドラーさん。[n]一緒にその呼び出された場所に[n]行くことくらいは構わないですよね。",
-   "en": "",
+   "en": "Adler-san, you don't mind if we at[n]least come with you to the meeting[n]place, do you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn157:1:37",
    "jp": "途中で、魔物に襲われると[n]大変ですし。",
-   "en": "",
+   "en": "It would be bad if monsters attacked[n]you on the way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn157:1:39",
    "jp": "あぁ、よろしく頼む。",
-   "en": "",
+   "en": "Yeah. I'm counting on you.",
    "box": "msg",
    "speaker": "アドラー"
   }

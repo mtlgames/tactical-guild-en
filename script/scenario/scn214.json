@@ -3,140 +3,140 @@
   {
    "id": "scn214:2:7",
    "jp": "そういえば、研究成果って[n]あの金属のことですよね。",
-   "en": "",
+   "en": "Come to think of it, the results of your[n]research are that metal, aren't they?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn214:2:9",
    "jp": "いやいや、あの金属を見せただけ[n]ではインパクトがないであるからな。",
-   "en": "",
+   "en": "No, no. Merely showing the metal would[n]lack impact, you see.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:11",
    "jp": "あの金属を利用し作成した[n]特別製のプリチーなゴーレムを[n]作ったのである。",
-   "en": "",
+   "en": "Out of that metal, I have built a very[n]special golem, a real cutie-pie!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:13",
    "jp": "一応、聞いておきますけど、[n]僕の姿じゃないですよね。",
-   "en": "",
+   "en": "Just to be sure, it isn't[n]shaped like me, is it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn214:2:15",
    "jp": "当たり前である！！",
-   "en": "",
+   "en": "Most certainly not!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:17",
    "jp": "まさかお主は、自分がプリチーだと[n]思っているのであるか？",
-   "en": "",
+   "en": "Surely you do not take yourself[n]for a cutie-pie?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:19",
    "jp": "いえ、そんなことは……",
-   "en": "",
+   "en": "No, I wouldn't say that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn214:2:21",
    "jp": "おりょ。[n]我輩の研究室の前に人が……。",
-   "en": "",
+   "en": "Oh? There are people in front of[n]my laboratory...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:26",
    "jp": "…これは我輩のファンであるな。",
-   "en": "",
+   "en": "...These must be my fans!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:30",
    "jp": "これこれ、そこのお前達。[n]我輩ならここにおるぞ。[n]特別に握手くらいならしてやるぞ。",
-   "en": "",
+   "en": "Now, now, you there! I am right here![n]As a special favor, I might even[n]shake your hands!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:32",
    "jp": "くそっ、もう帰ってきやがったか…",
-   "en": "",
+   "en": "Damn, they're back already...",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn214:2:34",
    "jp": "んんっ、お主達が持っているのは[n]我輩の研究成果にして最高傑作、[n]メアリーではないか。",
-   "en": "",
+   "en": "Hmm? What you are holding there... Is that[n]not the fruit of my research, my[n]masterpiece, Mary?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:36",
    "jp": "早く持っていけ。[n]ここは俺達が食い止める。",
-   "en": "",
+   "en": "Get it out of here, quick! We'll hold 'em off.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn214:2:42",
    "jp": "フランケンさん。下がってください。[n]どうやら、ファンという訳ではない[n]ようですよ。",
-   "en": "",
+   "en": "Franken-san, please stand back. I don't[n]think they're your fans.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn214:2:44",
    "jp": "お前達は何者だ。",
-   "en": "",
+   "en": "Who are you people?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn214:2:46",
    "jp": "ふん、そんな質問に答えるわけが[n]ないだろう。",
-   "en": "",
+   "en": "Hmph, like we'd answer a[n]question like that.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn214:2:48",
    "jp": "だが、1つだけ答えてやろう。[n]この人形は俺達が頂いていくぞ。",
-   "en": "",
+   "en": "But I'll tell you one thing. We're taking this[n]puppet with us!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn214:2:50",
    "jp": "ぬぅお。[n]ど、泥棒であるか！！",
-   "en": "",
+   "en": "Nuooh! Th-Thieves, are you!?",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:52",
    "jp": "た、大変である。[n]お主、我輩のメアリーの危機である。[n]すぐに取り返すのである。",
-   "en": "",
+   "en": "D-Disaster! My Mary is in peril! You must[n]get her back at once!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn214:2:54",
    "jp": "はい。任せて下さい。[n]絶対に取り返してみせます。",
-   "en": "",
+   "en": "Yes, sir. Leave it to me. I'll get her[n]back, I promise.",
    "box": "msg",
    "speaker": "(hero)"
   }

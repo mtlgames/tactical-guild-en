@@ -3,231 +3,231 @@
   {
    "id": "scn149:0:7",
    "jp": "あっ、%s。[n]遅いよ～。",
-   "en": "",
+   "en": "Ah, %s! You're late!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:9",
    "jp": "ごめん、ごめん。[n]それで、料理の美味しいお店に[n]連れてってくれるんだって？",
-   "en": "",
+   "en": "Sorry, sorry. So, you're taking me to a[n]place with tasty food?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:11",
    "jp": "うん。そうなんだ。[n]すっごく美味しいの。",
-   "en": "",
+   "en": "Yep. That's right. It's super yummy.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:13",
    "jp": "それでね。[n]2人用の特別コースがあるんだって。",
-   "en": "",
+   "en": "And guess what? They've got a special[n]course for two.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:15",
    "jp": "だからね。%s。[n]一緒にいこ。",
-   "en": "",
+   "en": "So, %s, let's go together.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:17",
    "jp": "わかった。[n]ナツのお勧めのお店か…[n]楽しみだな。",
-   "en": "",
+   "en": "Okay. A place you recommend, Natsu... I'm[n]looking forward to it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:26",
    "jp": "ここが……そのお店？",
-   "en": "",
+   "en": "Is this... the place?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:28",
    "jp": "そうだよ。[n]ねっ、おいしそうでしょ？",
-   "en": "",
+   "en": "Yep. See? Doesn't it look yummy?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:30",
    "jp": "…そうかなぁ？[n]少し雰囲気がおかしくないかな？",
-   "en": "",
+   "en": "...Does it? Isn't there something a bit[n]strange about the mood in here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:31",
    "jp": "みんな目が血走ってるっていうか…[n]空気がギスギスしているっていうか…",
-   "en": "",
+   "en": "Everyone's eyes are sort of bloodshot...[n]and there's this tension in the air...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:33",
    "jp": "すみませ～ん。[n]フードバトルの[n]ゴッドクラッシャーコースを、",
-   "en": "",
+   "en": "Excuse meee! Food Battle, please! The[n]God Crusher Course!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:34",
    "jp": "ボクと%sの2人で[n]お願いしま～す。",
-   "en": "",
+   "en": "It's for two! Me and %s!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:38",
    "jp": "あっ、ナツ。[n]先に行かないでよ。",
-   "en": "",
+   "en": "Ah, Natsu. Don't go off without me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:40",
    "jp": "なんだと！！[n]あのゴッドクラッシャーコースに[n]挑戦者が現れるだと！！！",
-   "en": "",
+   "en": "What!? A challenger for THE God[n]Crusher Course!?",
    "box": "shout",
    "speaker": "一般客"
   },
   {
    "id": "scn149:0:42",
    "jp": "あのちっこい身体で……[n]…無謀な。",
-   "en": "",
+   "en": "With that tiny body...... That's reckless.",
    "box": "msg",
    "speaker": "通な客"
   },
   {
    "id": "scn149:0:44",
    "jp": "待てよ。そいつは違うぜ。[n]お前は知らねぇかもしれねぇがな。",
-   "en": "",
+   "en": "Hold on. You've got it wrong. Maybe you[n]haven't heard,",
    "box": "msg",
    "speaker": "常連客"
   },
   {
    "id": "scn149:0:45",
    "jp": "あのちっこいのは、[n]一人でオメガドライブコースを[n]破った女だぞ？",
-   "en": "",
+   "en": "but that tiny thing's the woman who beat[n]the Omega Drive Course all on her own.",
    "box": "msg",
    "speaker": "常連客"
   },
   {
    "id": "scn149:0:47",
    "jp": "嘘だろ！！[n]大の男でも苦戦する。[n]あのオメガドライブをか！？",
-   "en": "",
+   "en": "No way! THE Omega Drive!? The one even[n]grown men struggle with!?",
    "box": "shout",
    "speaker": "一般客"
   },
   {
    "id": "scn149:0:49",
    "jp": "あぁ……[n]そして…その女が連れてきた男[n]おもしろいじゃねぇか……。",
-   "en": "",
+   "en": "Yeah... And now... that woman's brought a[n]man along. Interesting...",
    "box": "msg",
    "speaker": "常連客"
   },
   {
    "id": "scn149:0:51",
    "jp": "なるほど…こいつは…新たな伝説を[n]拝めるかもしれねぇな。",
-   "en": "",
+   "en": "I get it... We just might be about to[n]witness the birth of a new legend.",
    "box": "msg",
    "speaker": "通な客"
   },
   {
    "id": "scn149:0:54",
    "jp": "………？[n]周りの様子がすごく変じゃないかな？",
-   "en": "",
+   "en": "......? Isn't everyone around us acting[n]really strange?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:56",
    "jp": "えっ？　そうかな？[n]ボクは普通だと思うけど？",
-   "en": "",
+   "en": "Huh? Are they? Looks normal to me.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:58",
    "jp": "いや、おかしいよ。[n]フードバトルって料理聞いた[n]ことないし……。",
-   "en": "",
+   "en": "No, it's definitely strange. I've never[n]heard of a dish called Food Battle...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:60",
    "jp": "それに、ゴッドクラッシャーって、[n]コースの名前にしては物騒すぎるし…",
-   "en": "",
+   "en": "And God Crusher is way too menacing a[n]name for a course...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:62",
    "jp": "そんなことないよ。[n]%sは心配しすぎだよ。",
-   "en": "",
+   "en": "No, it's not. You worry too much,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:64",
    "jp": "お客さん！！",
-   "en": "",
+   "en": "Dear customers!",
    "box": "shout",
    "speaker": "マスター"
   },
   {
    "id": "scn149:0:66",
    "jp": "うわ！！",
-   "en": "",
+   "en": "Waah!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:68",
    "jp": "本当に、参加するんで？[n]命の保証は…で…できやせんぜ？",
-   "en": "",
+   "en": "You're really enterin', are ya? I can't...[n]guarantee ya'll come out alive, y'hear?",
    "box": "msg",
    "speaker": "マスター"
   },
   {
    "id": "scn149:0:70",
    "jp": "うん。やるよ。[n]どんとこいだ。[n]ねっ、%s！",
-   "en": "",
+   "en": "Yep! We'll do it. Bring it on! Right,[n]%s?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn149:0:72",
    "jp": "…………[n]うん……。",
-   "en": "",
+   "en": "............Right...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn149:0:74",
    "jp": "そうですか……わかりやした。[n]招待しやしょう。",
-   "en": "",
+   "en": "That so...? Gotcha. Then lemme show ya in.",
    "box": "msg",
    "speaker": "マスター"
   },
   {
    "id": "scn149:0:76",
    "jp": "糞野郎ども、道をあけやがれ！！[n]伝説に挑戦する勇者様のお通りだ！！",
-   "en": "",
+   "en": "Clear the way, ya filthy mutts![n]Heroes comin' through, here to[n]challenge the legend!",
    "box": "shout",
    "speaker": "マスター"
   },
   {
    "id": "scn149:0:78",
    "jp": "………大丈夫なのかな…本当に…。",
-   "en": "",
+   "en": "......Are we going to be okay...? Really...?",
    "box": "msg",
    "speaker": "(hero)"
   }

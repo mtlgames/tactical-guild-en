@@ -3,35 +3,35 @@
   {
    "id": "scn036:3:13",
    "jp": "あっちゃ～。[n]またいたよ。この魔物たち。",
-   "en": "",
+   "en": "Oh, maaan. It's these monsters again.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn036:3:15",
    "jp": "でも、様子がおかしくないですか？[n]動きが鈍いというか…。",
-   "en": "",
+   "en": "But aren't they acting strange? They're[n]sort of sluggish...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:3:17",
    "jp": "どうやら、さっきの爆発はここで[n]起きたみたいね。[n]誰かが戦っていたのかもしれないわ。",
-   "en": "",
+   "en": "It looks as if that explosion[n]happened right here. Someone may[n]have been fighting.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:3:19",
    "jp": "皆さん！！[n]あそこ！",
-   "en": "",
+   "en": "Everyone!! Over there!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:3:26",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
@@ -45,147 +45,147 @@
   {
    "id": "scn036:3:32",
    "jp": "なんでこんな所に…",
-   "en": "",
+   "en": "What is she doing in a place like this...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:3:34",
    "jp": "ですが……[n]見過ごすわけにもいきません。[n]助けましょう。",
-   "en": "",
+   "en": "Still... we cannot simply look the other way.[n]Let us help her.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:3:36",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:3:38",
    "jp": "あれ？[n]あの子って…もしかして[n]遺跡にいた子？",
-   "en": "",
+   "en": "Huh? Is that... the girl who was in[n]those ruins?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn036:3:40",
    "jp": "知ってるんですか？",
-   "en": "",
+   "en": "Do you know her?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:3:42",
    "jp": "う～ん。知っていると言えば、[n]知ってるような～知らないような。",
-   "en": "",
+   "en": "Mmm, I kinda know her, and I kinda don't.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn036:3:44",
    "jp": "詳しい話はあとあと、今は[n]早く助けましょう。",
-   "en": "",
+   "en": "Details later, okay? Right now, let's hurry[n]up and save her.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn036:8:9",
    "jp": "ねぇ%s。",
-   "en": "",
+   "en": "Say, %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:8:11",
    "jp": "さっきの爆発とあの子、[n]関係あると思う？",
-   "en": "",
+   "en": "Do you think that girl has something to[n]do with the explosion?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:8:13",
    "jp": "えっ、そうか、もしかして[n]さっきの爆発に巻き込まれて。",
-   "en": "",
+   "en": "Huh? Oh, you mean she might have been[n]caught up in it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:8:15",
    "jp": "でも、爆発に巻き込まれた[n]にしては怪我が少なくない？",
-   "en": "",
+   "en": "But for someone caught in an explosion,[n]isn't she hardly hurt at all?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:8:17",
    "jp": "それはそうかも知れないけど……[n]じゃあ、リアはどう思うの？",
-   "en": "",
+   "en": "Well, maybe so, but... what do you[n]think, then, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:8:19",
    "jp": "えっ、それは……[n]…わたしも、わからないけど。",
-   "en": "",
+   "en": "Huh? Well... I don't know either, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn036:8:21",
    "jp": "そうだよね。[n]考えてもわからないし、とにかく[n]あの子を助けよう。",
-   "en": "",
+   "en": "Right. Thinking won't tell us, so let's just[n]help that girl.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:9:9",
    "jp": "ロゼッタさん。[n]さっきの爆発って、例の盗掘団[n]の仕業でしょうか？",
-   "en": "",
+   "en": "Rosetta-san. Was that explosion the[n]work of those looters, do you think?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:9:11",
    "jp": "そうですね……[n]あの爆発は…自然な爆発では[n]ありませんでした。",
-   "en": "",
+   "en": "Let me see... That explosion... was not[n]a natural one.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:9:13",
    "jp": "強力な魔法か……[n]もしくは……。",
-   "en": "",
+   "en": "It was powerful magic... or else...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:9:15",
    "jp": "アート……ですか。",
-   "en": "",
+   "en": "An Art... you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn036:9:17",
    "jp": "恐らく……。",
-   "en": "",
+   "en": "Most likely...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:9:18",
    "jp": "ですがもうこの辺にはいないようで[n]すし、考えても仕方がありません。[n]今は、あの子を助けましょう。",
-   "en": "",
+   "en": "But they no longer seem to be nearby, so[n]it is no use wondering. For now, let us[n]help that girl.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn036:9:20",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   }

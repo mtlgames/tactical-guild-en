@@ -3,350 +3,350 @@
   {
    "id": "scn014:0:7",
    "jp": "よし。それじゃ、そろそろ。[n]坊主も隊に慣れてきただろうし、[n]本来の目的地へ出発するとするか。",
-   "en": "",
+   "en": "Right. The kid's settled into the party by[n]now, so it's about time we headed for our[n]real destination.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:9",
    "jp": "目的地？[n]何か目的があったんですか？",
-   "en": "",
+   "en": "Destination? Were you heading[n]somewhere in particular?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:11",
    "jp": "まぁ、俺達のっていうより、[n]正確にはお嬢の目的だな。",
-   "en": "",
+   "en": "Well, it ain't so much our goal. Strictly[n]speaking, it's missy's.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:13",
    "jp": "そういえば、[n]あなたには話していなかったわね。",
-   "en": "",
+   "en": "Come to think of it, I never told[n]you about it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:14",
    "jp": "その前に%s。[n]あなたはアートのことをどこまで[n]知ってるの？",
-   "en": "",
+   "en": "Before that, %s. How much do[n]you know about Arts?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:16",
    "jp": "どこまでって言われても……[n]ごめん、まだアートのことは[n]よくわかっていないんだ。",
-   "en": "",
+   "en": "How much? Well... Sorry, I still don't really[n]understand Arts.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:18",
    "jp": "いいのよ。[n]知らないのを確認するために[n]聞いただけだから。",
-   "en": "",
+   "en": "That's fine. I only asked to make sure[n]that you don't know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:20",
    "jp": "けど………不思議に思わない？[n]誰が、いつ、あんなものを[n]作ったのか。",
-   "en": "",
+   "en": "But... don't you find it strange? Who made[n]such things, and when?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:21",
    "jp": "今まで色んな学者とか魔道師が[n]アートについて研究してきたわ。",
-   "en": "",
+   "en": "All sorts of scholars and mages have[n]done research on Arts.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:22",
    "jp": "その結果、いくつかのアートに関して[n]は仕組みを解析し、複製も可能よ。[n]マイト鉱石とかがその例ね。",
-   "en": "",
+   "en": "As a result, we've worked out how some[n]Arts function and can even copy them.[n]Mite Ore is one example.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:23",
    "jp": "けど、その中でも解析不能。[n]材質不明。再現不可能という[n]結果が出ているものがあるのよ。",
-   "en": "",
+   "en": "But for others, the results were:[n]analysis impossible, material unknown,[n]reproduction impossible.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:25",
    "jp": "解析不能？",
-   "en": "",
+   "en": "Analysis impossible?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:27",
    "jp": "謎の力が、未知の材質を通して[n]不可思議な変換が行われた結果[n]魔法のような現象を発揮する。",
-   "en": "",
+   "en": "A mysterious force is strangely[n]converted by way of an unknown[n]material, and acts like magic.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:28",
    "jp": "冗談みたいな話だけど、これが、[n]公式な分析結果として残ってるのよ。",
-   "en": "",
+   "en": "It sounds like a joke, but that's what the[n]official analysis on record says.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:29",
    "jp": "わかってるのは、[n]使った結果、何が起きるのか。",
-   "en": "",
+   "en": "All we know is what happens when[n]you use them.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:30",
    "jp": "そして、これら解析不能だったアート[n]の中に『レティアート』って呼ばれる[n]特別なアートがあるの。",
-   "en": "",
+   "en": "And among these Arts that defied[n]analysis, there are special ones[n]called 'Letiarts'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:31",
    "jp": "無限の爆発と、炎を操作する。[n]煉獄のレティアート『ハーティス』。[n]通称『神の怒り』。",
-   "en": "",
+   "en": "One controls endless explosions and[n]flame. The Letiart of Purgatory, 'Hartis',[n]or the 'Wrath of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:32",
    "jp": "死者を呼び戻し、不死を授ける。[n]悠久のレティアート『プラッツ』。[n]通称『神の癒し』。",
-   "en": "",
+   "en": "One calls back the dead and grants[n]immortality. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:33",
    "jp": "実際にはまだ1つしか発見されて[n]いないけど、レティアート自体は[n]全部で7つあるらしいわ。",
-   "en": "",
+   "en": "Only one has actually been found so[n]far, but there are said to be seven[n]Letiarts in all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:35",
    "jp": "まだ1つしか発見されていないのに、[n]数が出てる？",
-   "en": "",
+   "en": "Only one has been found, but people[n]know how many there are?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:37",
    "jp": "この国にも色々と昔話があってね。[n]その話の1つに、レティアートは[n]全部で7つある、ってあるのよ。",
-   "en": "",
+   "en": "This country has its share of old tales,[n]too. One of them says that there are[n]seven Letiarts in all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:38",
    "jp": "7つのレティアートを全て集めると、[n]どんな願いでも1つだけ叶えることが[n]できるって話もあったわね。",
-   "en": "",
+   "en": "There was also a tale that if you gather[n]all seven Letiarts, any one wish you make[n]will be granted.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:40",
    "jp": "でも、リアはそのレティアート[n]を探しているんだよね？",
-   "en": "",
+   "en": "But you're looking for those Letiarts,[n]aren't you, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:42",
    "jp": "さすがに、わたしだって、昔話を[n]そのまま信じるてるわけじゃないわ。",
-   "en": "",
+   "en": "Of course, I'm not about to take old tales[n]at face value either, you know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:43",
    "jp": "けれど、そういう話がある以上、[n]その話の元になったアートが[n]絶対にあるはずだって考えているわ。",
-   "en": "",
+   "en": "But since such tales exist, I think the[n]Arts they were based on must exist too,[n]without a doubt.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:44",
    "jp": "流石に、願いを叶えてくれるとかは[n]嘘だと思うけどね。",
-   "en": "",
+   "en": "Though I do think the part about[n]granting wishes is a lie.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:45",
    "jp": "わたしが探しているのは、[n]全知のレティアート『ブレイス』。[n]通称『神の知識』。",
-   "en": "",
+   "en": "The one I'm looking for is the Letiart of[n]Omniscience, 'Breis', also called the[n]'Knowledge of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:46",
    "jp": "全てを知り、全てを見通す。[n]過去、未来、世界中のあらゆる[n]知識が得られるって話。",
-   "en": "",
+   "en": "It knows all and sees all. They say it[n]gives you all the knowledge in the world,[n]past and future.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:48",
    "jp": "さっき、目的地って言ってたけど[n]もしかして、レティアートがある[n]場所がわかっているの？",
-   "en": "",
+   "en": "You said \"destination\" before. Does that[n]mean you know where there's a Letiart?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:50",
    "jp": "色々文献を調べているとね。[n]不思議とレティアートと符合する[n]情報が見つかってくるのよ。",
-   "en": "",
+   "en": "When you go through all kinds of texts,[n]oddly enough, you start finding details[n]that match the Letiarts.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:51",
    "jp": "それで、その情報を整理した結果[n]怪しい遺跡が1つ見つかったのよ。[n]後は、実際に行って調べてみるだけ。",
-   "en": "",
+   "en": "I put those details together, and one[n]suspicious ruin turned up. Now we just[n]have to go and look.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:54",
    "jp": "まぁ、そういう訳だ。[n]どうだ、面白そうだろ。",
-   "en": "",
+   "en": "Well, that's the story. What d'you say,[n]sounds fun, don't it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:56",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:58",
    "jp": "えっ、でも遺跡って確か、[n]入ってはいけないことに[n]なってるんじゃ？",
-   "en": "",
+   "en": "Huh? But aren't people forbidden to[n]enter ruins?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn014:0:60",
    "jp": "ん、よく知ってたな。[n]だけどまぁ、それは大丈夫だ。[n]学士のお嬢がついてるからな。",
-   "en": "",
+   "en": "Hm, so you knew that. Well, that's no[n]problem. We've got missy with us, and[n]she's a Scholar.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:61",
    "jp": "学士ってのは、遺跡に入ることを[n]許可されている人間でな。[n]すげぇ資格なんだぞ。",
-   "en": "",
+   "en": "A Scholar's somebody who's allowed to go[n]into ruins, see. It's one heck of a license.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:63",
    "jp": "まぁ、要約すれば、その通りだけど、[n]少し違うわね。",
-   "en": "",
+   "en": "Well, that's right if you sum it up, but it's[n]not quite accurate.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:65",
    "jp": "%sも少しは知ってる[n]みたいだけど、一応説明するわよ。",
-   "en": "",
+   "en": "You seem to know a little about it too,[n]%s, but I'll explain it anyway.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:66",
    "jp": "この国では、アートが見つかる[n]建築物のことを『遺跡』と[n]呼んでいるの。",
-   "en": "",
+   "en": "In this country, the structures where[n]Arts are found are called 'ruins'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:67",
    "jp": "遺跡への立ち入りが禁止されてる[n]理由はというと、これは簡単な話。",
-   "en": "",
+   "en": "As for why it's forbidden to enter them,[n]that's simple.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:68",
    "jp": "遺跡からはアートが見つかるの。[n]新しいアートが見つかればより有益な[n]情報が手に入るかもしれない。",
-   "en": "",
+   "en": "Arts are found in ruins. If a new[n]Art is found, we may gain more[n]valuable information.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:69",
    "jp": "そうすれば、より便利な道具や[n]武器が作れる。国を発展させる[n]ことができる。",
-   "en": "",
+   "en": "Then we can make handier tools[n]and weapons. We can help the[n]country develop.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:70",
    "jp": "だけど、冒険者に探索を任せれば[n]見つかったアートを持ち逃げされる[n]かもしれない。",
-   "en": "",
+   "en": "But if you leave the exploring to[n]adventurers, they might run off with the[n]Arts they find.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:71",
    "jp": "そこで考えれたのが、資格を持った人[n]が同行している冒険者にだけ遺跡への[n]立ち入りを許可するっていう制度。",
-   "en": "",
+   "en": "So a system was devised: only[n]adventurers accompanied by a licensed[n]person may enter ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:72",
    "jp": "それで、その資格を取った人を[n]『学士』と呼んでいいるのよ。",
-   "en": "",
+   "en": "And a person who has earned that[n]license is called a 'Scholar'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:73",
    "jp": "実際には、他にも、[n]ギルドへの学士と部隊の登録だとか、[n]遺跡の調査許可の申請だとか、",
-   "en": "",
+   "en": "In practice, you also have to register[n]the Scholar and party with the Guild,[n]apply to survey the ruins,",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:74",
    "jp": "面倒な手続きがあるんだけど、[n]そっちはもう私が済ませているから[n]気にする必要はないわ。",
-   "en": "",
+   "en": "and so on. It's a lot of tedious[n]paperwork, but I've already done it all, so[n]you needn't worry.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:76",
    "jp": "さて、少し長くなっちまったが、[n]さっそく行くとするか。",
-   "en": "",
+   "en": "Well, that ran a little long, but let's get[n]right to it and go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn014:0:78",
    "jp": "そうね。",
-   "en": "",
+   "en": "Yes, let's.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn014:0:79",
    "jp": "目的の遺跡は、北の森の東にある[n]『カルネア遺跡』よ。",
-   "en": "",
+   "en": "The ruins we're after are the 'Carnea[n]Ruins', east of the northern forest.",
    "box": "msg",
    "speaker": "リア"
   }

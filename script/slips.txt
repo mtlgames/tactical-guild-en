@@ -1,0 +1,3 @@
+# Lines where the Japanese itself names the wrong thing: id, the glossary's Japanese form, reason (tabs between).
+scn096:0:124	プラッツ	slip of the source: the Knowledge of God is Breis, and the scene is about Breis
+scn072:23:12	シキ	slip of the source: Shiki speaks of reviving Shin; the English says Shin

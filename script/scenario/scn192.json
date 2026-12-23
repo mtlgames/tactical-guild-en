@@ -3,70 +3,70 @@
   {
    "id": "scn192:1:5",
    "jp": "そう…か。[n]失敗しちまったか。",
-   "en": "",
+   "en": "I... see. So you didn't pull it off.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:1:7",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn192:1:9",
    "jp": "いや。気にするこたぁねぇ。[n]命があっただけでもよかったじゃ[n]ねぇか、兄ちゃんよ。",
-   "en": "",
+   "en": "Nah, don't you fret. You got out with your[n]life, and that's good enough, eh, lad?",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:1:11",
    "jp": "だがこれだと、悪いが報酬を[n]払うことはできえねえな。",
-   "en": "",
+   "en": "But I'm sorry to say I can't pay you the[n]reward for this.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:1:13",
    "jp": "まぁ、また何かあったら懲りずに[n]頼みを聞いてくれよ。[n]じゃあな。",
-   "en": "",
+   "en": "Well, don't let it put you off. Lend[n]me a hand again if something[n]comes up. See you.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:2:5",
    "jp": "おぉ！よくやってくれたな！！",
-   "en": "",
+   "en": "Ohh! You did it, lad!!",
    "box": "shout",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:2:7",
    "jp": "すげぇじゃねぇか！！[n]あの、すばしっこいマルティーニの[n]奴を捕まえちまうなんてよ。",
-   "en": "",
+   "en": "That's amazing!! You went and caught[n]Martini, slippery as he is!",
    "box": "shout",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:2:8",
    "jp": "これで安心して商売に励めるぜ。",
-   "en": "",
+   "en": "Now I can get on with my trade[n]without a worry.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:2:10",
    "jp": "報酬の方はちゃんと[n]支払っておいたぜ。",
-   "en": "",
+   "en": "Your reward's all paid up, fair and square.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn192:2:12",
    "jp": "それじゃあな。[n]また何かあったらよろしく頼むぜ。",
-   "en": "",
+   "en": "See you, then. I'll be counting on you[n]again if something comes up.",
    "box": "msg",
    "speaker": "バルザック"
   }

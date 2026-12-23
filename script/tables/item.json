@@ -15,7 +15,7 @@
   {
    "id": "item:1:desc",
    "jp": "石に宿った光の[n]力で体力を小量[n]回復します",
-   "en": "",
+   "en": "The light in the stone[n]restores a little HP.",
    "box": "item_desc"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "item:2:desc",
    "jp": "光があたりを照らし[n]体力を小量[n]回復します",
-   "en": "",
+   "en": "Light shines all[n]around, restoring a[n]little HP.",
    "box": "item_desc"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "item:3:desc",
    "jp": "石に宿った光の[n]力で体力を[n]回復します",
-   "en": "",
+   "en": "The light in the stone[n]restores HP.",
    "box": "item_desc"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "item:4:desc",
    "jp": "光があたりを照らし[n]体力を[n]回復します",
-   "en": "",
+   "en": "Light shines all[n]around, restoring HP.",
    "box": "item_desc"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "item:5:desc",
    "jp": "石に宿った光の[n]力で体力を完全[n]回復します",
-   "en": "",
+   "en": "The light in the stone[n]restores all HP.",
    "box": "item_desc"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "item:8:desc",
    "jp": "あたりに魔力を[n]漂わせ精神力を小量[n]回復します",
-   "en": "",
+   "en": "Magic drifts all[n]around, restoring a[n]little MP.",
    "box": "item_desc"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "item:9:desc",
    "jp": "圧縮された魔力が[n]放たれ精神力を小量[n]回復します",
-   "en": "",
+   "en": "Compressed magic is[n]released, restoring a[n]little MP.",
    "box": "item_desc"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "item:10:desc",
    "jp": "あたりに魔力を[n]漂わせ精神力を[n]回復します",
-   "en": "",
+   "en": "Magic drifts all[n]around, restoring MP.",
    "box": "item_desc"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "item:11:desc",
    "jp": "圧縮された魔力が[n]放たれ精神力を[n]回復します",
-   "en": "",
+   "en": "Compressed magic[n]is released,[n]restoring MP.",
    "box": "item_desc"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "item:12:desc",
    "jp": "あたりに魔力を[n]漂わせ精神力を完全[n]回復します",
-   "en": "",
+   "en": "Magic drifts all[n]around,[n]restoring all MP.",
    "box": "item_desc"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "item:15:desc",
    "jp": "体内にある毒を[n]取り除きます",
-   "en": "",
+   "en": "Removes poison from[n]the body.",
    "box": "item_desc"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "item:16:desc",
    "jp": "麻痺した体を[n]治します",
-   "en": "",
+   "en": "Cures a[n]paralyzed body.",
    "box": "item_desc"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "item:17:desc",
    "jp": "眠たい目を[n]覚まします",
-   "en": "",
+   "en": "Wakes up sleepy eyes.",
    "box": "item_desc"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "item:18:desc",
    "jp": "目に光を[n]取り戻します",
-   "en": "",
+   "en": "Brings light back to[n]the eyes.",
    "box": "item_desc"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "item:19:desc",
    "jp": "呪われた体を[n]浄化します",
-   "en": "",
+   "en": "Purifies a[n]cursed body.",
    "box": "item_desc"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "item:20:desc",
    "jp": "封じられた力を[n]取り戻します",
-   "en": "",
+   "en": "Brings back[n]sealed power.",
    "box": "item_desc"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "item:21:desc",
    "jp": "体内の状態異常を[n]回復します",
-   "en": "",
+   "en": "Cures all ailments in[n]the body.",
    "box": "item_desc"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "item:23:desc",
    "jp": "衝撃を受けると[n]爆発する危険な鉱石",
-   "en": "",
+   "en": "A dangerous ore that[n]explodes on impact.",
    "box": "item_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "item:24:desc",
    "jp": "対象の体力を奪う[n]毒の状態にする",
-   "en": "",
+   "en": "Inflicts poison,[n]stealing the target's[n]health.",
    "box": "item_desc"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "item:25:desc",
    "jp": "対象の思考を奪う[n]麻痺の状態にする",
-   "en": "",
+   "en": "Inflicts paralysis,[n]stealing the target's[n]thoughts.",
    "box": "item_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "item:26:desc",
    "jp": "対象の自由を奪う[n]眠りの状態にする",
-   "en": "",
+   "en": "Inflicts sleep, stealing[n]the target's freedom.",
    "box": "item_desc"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "item:27:desc",
    "jp": "対象の視界を奪う[n]盲目の状態にする",
-   "en": "",
+   "en": "Inflicts blindness,[n]stealing the[n]target's sight.",
    "box": "item_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "item:28:desc",
    "jp": "対象の力を奪う[n]封印の状態にする",
-   "en": "",
+   "en": "Inflicts a seal,[n]stealing the[n]target's power.",
    "box": "item_desc"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "item:29:desc",
    "jp": "対象に呪いをかけ[n]回復が行えなくする",
-   "en": "",
+   "en": "Curses the target,[n]making recovery[n]impossible.",
    "box": "item_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "item:30:desc",
    "jp": "対象の生命を[n]奪い取る",
-   "en": "",
+   "en": "Steals the[n]target's life.",
    "box": "item_desc"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "item:31:desc",
    "jp": "対象が持つ[n]全ての情報を奪う",
-   "en": "",
+   "en": "Steals all information[n]the target holds.",
    "box": "item_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "item:32:desc",
    "jp": "対象を遠く離れた[n]場所へ弾き飛ばす",
-   "en": "",
+   "en": "Flings the target to a[n]place far away.",
    "box": "item_desc"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "item:33:desc",
    "jp": "対象が持つ体力を[n]吸収する",
-   "en": "",
+   "en": "Absorbs the[n]target's HP.",
    "box": "item_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "item:34:desc",
    "jp": "特別な力を持たない[n]アート　ナティス[n]を設置する",
-   "en": "",
+   "en": "Sets up Natis, an Art[n]with no special power.",
    "box": "item_desc"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "item:35:desc",
    "jp": "癒しの力を持つ[n]アート　プラーナル[n]を設置する",
-   "en": "",
+   "en": "Sets up Pranal, an Art[n]with the power of[n]healing.",
    "box": "item_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "item:36:desc",
    "jp": "束縛の力を持つ[n]アート　オグストル[n]を設置する",
-   "en": "",
+   "en": "Sets up Ogstor, an[n]Art with the power of[n]binding.",
    "box": "item_desc"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "item:37:desc",
    "jp": "保護の力を持つ[n]アート　イクストラ[n]を設置する",
-   "en": "",
+   "en": "Sets up Ixtra, an Art[n]with the power of[n]protection.",
    "box": "item_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "item:38:desc",
    "jp": "浄化の力を持つ[n]アート　クレイナル[n]を設置する",
-   "en": "",
+   "en": "Sets up Kreinal, an[n]Art with the power of[n]cleansing.",
    "box": "item_desc"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "item:39:desc",
    "jp": "活性の力を持つ[n]アート　ブラーサル[n]を設置する",
-   "en": "",
+   "en": "Sets up Brasal, an Art[n]with the power of[n]vitality.",
    "box": "item_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "item:40:desc",
    "jp": "迎撃の力を持つ[n]アート　ハーティナ[n]を設置する",
-   "en": "",
+   "en": "Sets up Hartina, an[n]Art with the power of[n]interception.",
    "box": "item_desc"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "item:41:desc",
    "jp": "木箱を組み立てる[n]ことができる",
-   "en": "",
+   "en": "Lets you put[n]together a crate.",
    "box": "item_desc"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "item:42:desc",
    "jp": "爆弾を組み立てる[n]ことができる",
-   "en": "",
+   "en": "Lets you put[n]together a bomb.",
    "box": "item_desc"
   }
  ]

@@ -3,252 +3,252 @@
   {
    "id": "scn085:0:7",
    "jp": "アドラーさんの他に、[n]同じようなアートを買ったという[n]人に心当たりがありませんか？",
-   "en": "",
+   "en": "Besides Adler-san, can you think of[n]anyone else who said they'd bought an[n]Art like that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:9",
    "jp": "う～ん。悪いね。",
-   "en": "",
+   "en": "Hmmm. Sorry, friend.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn085:0:10",
    "jp": "街の恩人である、あんた達には[n]何でもしてやりたいんだけど、[n]心当たりがねぇんだ。",
-   "en": "",
+   "en": "You're the heroes of this town, and[n]I'd do anything for you, but nobody[n]comes to mind.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn085:0:12",
    "jp": "そうですか、ありがとうございます。",
-   "en": "",
+   "en": "I see. Thank you anyway.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:14",
    "jp": "ここも同じだったね。",
-   "en": "",
+   "en": "Same as everywhere else, huh?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:16",
    "jp": "そうだね。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:18",
    "jp": "でも、他に手がかりもないし、[n]地道に探すしか方法はないよ。",
-   "en": "",
+   "en": "But we don't have any other clues. All we[n]can do is keep on looking.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:20",
    "jp": "うん。頑張ろう。[n]%s。",
-   "en": "",
+   "en": "Yeah. Let's do our best, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:22",
    "jp": "元気そうだな。坊主。",
-   "en": "",
+   "en": "Looking good, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:24",
    "jp": "えっ、隊長！？",
-   "en": "",
+   "en": "Huh? Captain!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:26",
    "jp": "お久しぶりです。[n]帰ってきてくれたんですか？",
-   "en": "",
+   "en": "It's been a long time. Have you[n]come back to us?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:28",
    "jp": "いや、もうちょっとだけ、[n]自由にやらせてくれよ。",
-   "en": "",
+   "en": "Nah. Let me run loose a little[n]longer, will ya?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:30",
    "jp": "でも、お前らの噂は聞いてるぜ。[n]ずいぶん活躍してるそうじゃねぇか。",
-   "en": "",
+   "en": "I've been hearing about you lot, though.[n]Sounds like you're making quite a name[n]for yourselves.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:32",
    "jp": "そんな。まだまだ、隊長達の[n]足元にも及ばないですよ。",
-   "en": "",
+   "en": "Oh, no. We still don't even come close to[n]you and the others, Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:34",
    "jp": "ねぇねぇ。[n]%s。この人だれ？",
-   "en": "",
+   "en": "Hey, hey, %s. Who's this?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:36",
    "jp": "あっ、そうか。[n]ナツは直接会ったことなかったね。",
-   "en": "",
+   "en": "Oh, that's right. You've never actually[n]met him, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:38",
    "jp": "この人は、ロイ。[n]僕達の部隊の隊長なんだよ。",
-   "en": "",
+   "en": "This is Roy. He's the Captain of our party.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:40",
    "jp": "隊長って、%sじゃないの？",
-   "en": "",
+   "en": "Captain? Isn't that you, %s?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:42",
    "jp": "僕は、隊長代理。[n]本当の隊長は、このロイさんなんだ。",
-   "en": "",
+   "en": "I'm just the acting captain. Roy-san here[n]is the real Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:44",
    "jp": "え～～～～！[n]ボクは%sの方がいい。",
-   "en": "",
+   "en": "Whaaaaat!? I like %s better!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:46",
    "jp": "まったくだ。隊長なんて、俺よりも[n]坊主の方がよっぽどむいてるぜ。",
-   "en": "",
+   "en": "Damn right. The kid's way better cut out[n]for Captain than I am.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:48",
    "jp": "と、こんな話をしに来たんじゃ[n]なかったな。",
-   "en": "",
+   "en": "Anyway, that ain't what I came[n]to talk about.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:49",
    "jp": "お前ら、最近大金を出してアートを[n]買った奴を探しているんだってな。",
-   "en": "",
+   "en": "Hear you've been looking for[n]somebody who paid big money for an[n]Art not long ago.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:51",
    "jp": "知っているんですか？",
-   "en": "",
+   "en": "Do you know who it is?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:53",
    "jp": "少し、心当たりがあってな。",
-   "en": "",
+   "en": "Got a bit of an idea, yeah.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:55",
    "jp": "ホント！！[n]ねぇ、何処にいるの！？",
-   "en": "",
+   "en": "Really!? Where!? Where are they!?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:57",
    "jp": "その前に、お前らが回収した[n]アートを少し見せてくれねぇか。",
-   "en": "",
+   "en": "Before that, how about you show me that[n]Art you recovered? Just a quick look.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:58",
    "jp": "伝説のレティアート[n]なんだってな？",
-   "en": "",
+   "en": "Heard it's one of the legendary Letiarts.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:60",
    "jp": "いいですよ。",
-   "en": "",
+   "en": "Sure, here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:62",
    "jp": "ほ～う。こいつがねぇ～[n]こんなのに、そんな凄い力が[n]あるのかねぇ～っと、",
-   "en": "",
+   "en": "Hooo. So this is it, huh? Hard to believe a[n]little thing like this has that kinda[n]power, aaand...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:65",
    "jp": "え！？",
-   "en": "",
+   "en": "Huh!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn085:0:67",
    "jp": "わりぃな。坊主。[n]こいつ少し借りてくぜ～！！",
-   "en": "",
+   "en": "Sorry, kid. Gonna borrow this for a bit!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:70",
    "jp": "ど、どろぼ～～！！[n]待て～！！",
-   "en": "",
+   "en": "Th-Thieeef!! Get back heeere!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn085:0:72",
    "jp": "俺に追いつこうなんざ。[n]百年早いぜ。",
-   "en": "",
+   "en": "You'll need another hundred[n]years to catch me!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:73",
    "jp": "こいつを返して欲しけりゃ、[n]バドレーネの北にある。[n]屋敷まで来な。",
-   "en": "",
+   "en": "If you want it back, come to the mansion[n]north of Badrene.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn085:0:76",
    "jp": "そんな……[n]…隊長…どうして…？",
-   "en": "",
+   "en": "No... Captain... Why...?",
    "box": "msg",
    "speaker": "(hero)"
   }

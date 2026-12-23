@@ -3,35 +3,35 @@
   {
    "id": "scn235:1:22",
    "jp": "くそっ………[n]仕方ねぇ。合図を送れ！！",
-   "en": "",
+   "en": "Damn it...... No choice. Give the signal!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn235:1:33",
    "jp": "逃げるぞ！！[n]絶対に捕まるんじゃねぇぞ！！",
-   "en": "",
+   "en": "We're running for it!! Don't you[n]dare get caught!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn235:1:38",
    "jp": "ほら、てめぇも来るんだよ。[n]もしものことがあれば、村を捨てて[n]逃げることにしてたんだよ！！",
-   "en": "",
+   "en": "Hey, you're coming too! The plan[n]was to ditch the village and run if[n]things went bad!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn235:2:4",
    "jp": "よし、俺達の勝利だ！！",
-   "en": "",
+   "en": "All right, victory is ours!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn235:2:6",
    "jp": "くそっ、盗賊が調子にのりおって…。[n]今日の所はこのくらいにしてやるが[n]わしは絶対に諦めんぞ！！",
-   "en": "",
+   "en": "Curses! Impudent bandits... I shall let you[n]off for today, but I will NEVER give up!!",
    "box": "shout",
    "speaker": "ヘルマン"
   }

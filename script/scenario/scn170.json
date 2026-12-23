@@ -3,203 +3,203 @@
   {
    "id": "scn170:3:9",
    "jp": "懐かしいっスね。[n]ここは、全然変わっていないっス。",
-   "en": "",
+   "en": "Man, this takes me back. This place[n]hasn't changed one bit.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:3:11",
    "jp": "ダールさんは、この森にはよく[n]来ていたんですか？",
-   "en": "",
+   "en": "Did you come to this forest[n]often, Dahl-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:3:13",
    "jp": "良くなんてもんじゃないっスね。[n]ほとんど毎日っスね。",
-   "en": "",
+   "en": "Often doesn't cover it. More like[n]every day, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:3:15",
    "jp": "毎日、毎日、騎士になるんだって[n]この辺を走り回っていたっス。",
-   "en": "",
+   "en": "Day in, day out, I ran around here,[n]saying I was gonna be a knight.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:3:17",
    "jp": "それは、実に君らしいですね。[n]ダール。",
-   "en": "",
+   "en": "That is so very like you, Dahl.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:25",
    "jp": "インナ様！！",
-   "en": "",
+   "en": "Inna-sama!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:27",
    "jp": "実に奇遇ですね。",
-   "en": "",
+   "en": "What a remarkable coincidence.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:28",
    "jp": "実はこれから、チェルシー村に[n]行く所だったのですが、[n]案内していただけますか？",
-   "en": "",
+   "en": "As it happens, I was just on my way to[n]Chelsea Village. Would you be so good as[n]to show me the way?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:30",
    "jp": "村に、いったい何の用っスか！！",
-   "en": "",
+   "en": "What do you want with the village!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn170:3:32",
    "jp": "復興を中止して頂きたいのですよ。[n]騎士団に襲われた村に[n]簡単に復興されると、",
-   "en": "",
+   "en": "I would like its rebuilding to stop. If a[n]village attacked by the Knights is[n]rebuilt so easily,",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:33",
    "jp": "抑止力としての騎士団の異名に[n]傷が付きますからね。",
-   "en": "",
+   "en": "it tarnishes our name, and the Knights[n]lose their worth as a deterrent.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:35",
    "jp": "そんな理由で………。[n]絶対に、そんなことは[n]させないっスよ！！",
-   "en": "",
+   "en": "Just for that...? No way I'm[n]letting you do it!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn170:3:37",
    "jp": "やはり、そうなってしまいますか…[n]仕方がありません。[n]手加減はしませんよ。",
-   "en": "",
+   "en": "So it does come to that... Very well. I will[n]not go easy on you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:38",
    "jp": "噂と言うのは実に厄介なものです。[n]一度広まると、中々収まりません。",
-   "en": "",
+   "en": "Rumors are such troublesome things.[n]Once they have spread, they do not[n]die down easily.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:39",
    "jp": "全ては、第2、第3のチェルシー村を[n]作らないための、[n]大事な予防作業なのですけどね。",
-   "en": "",
+   "en": "All this is an important precaution, so[n]that there will be no second or third[n]Chelsea Village.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:42",
    "jp": "インナ様。[n]1つお聞きしたいことがあります。",
-   "en": "",
+   "en": "Inna-sama. There is one thing I[n]wish to ask you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:44",
    "jp": "なんですか？[n]ロゼッタ。",
-   "en": "",
+   "en": "What is it, Rosetta?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:46",
    "jp": "騎士団の見せしめは……[n]常に正しいことなのですか。",
-   "en": "",
+   "en": "When the Knights make an example of[n]someone... is it always just?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:48",
    "jp": "その対象は、本当に反乱を企てた、[n]国に仇をなす村だけなのですか。",
-   "en": "",
+   "en": "Are the targets truly only villages[n]that plotted rebellion and mean harm[n]to the kingdom?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:50",
    "jp": "何が言いたいのですか？",
-   "en": "",
+   "en": "What are you trying to say?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:52",
    "jp": "12年前の、ヴァラネット村。[n]騎士団によって滅びた村の1つです。",
-   "en": "",
+   "en": "Varanet Village, 12 years ago. It is one of[n]the villages the Knights destroyed.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:53",
    "jp": "表向きは、領主と競合して反乱を[n]企てようとしたということになって[n]いますが、",
-   "en": "",
+   "en": "Officially, it conspired with its lord to[n]start a rebellion,",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:54",
    "jp": "ある噂が流れていることを[n]知っていますか？",
-   "en": "",
+   "en": "but do you know that there is a certain[n]rumor about it?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:56",
    "jp": "とある有力貴族の孫娘を、[n]預かっていながら、こっそりと[n]奴隷として売ってしまった。",
-   "en": "",
+   "en": "That the village had a powerful noble's[n]granddaughter in its care, and secretly[n]sold her as a slave.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:57",
    "jp": "それを知ったその貴族が私怨により、[n]騎士団に村への襲撃を命じた。[n]というものでしたね。",
-   "en": "",
+   "en": "And that the noble learned of it and, out[n]of a personal grudge, ordered the[n]Knights to attack. Was that it?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:58",
    "jp": "酷い噂ですね。",
-   "en": "",
+   "en": "What a dreadful rumor.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:60",
    "jp": "本当に……[n]ただの噂だと言うのですか。",
-   "en": "",
+   "en": "Do you truly mean to say... that it is[n]only a rumor?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:62",
    "jp": "…………言っていることの意味が[n]わかりませんね。",
-   "en": "",
+   "en": "......I do not understand what you mean.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:64",
    "jp": "……村が襲われたのは……。[n]私が祖父に引き取られた[n]すぐ後だったと聞いています。",
-   "en": "",
+   "en": "...I have heard that the village was[n]attacked... right after my[n]grandfather took me in.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -213,35 +213,35 @@
   {
    "id": "scn170:3:68",
    "jp": "無駄話もここまでです。[n]チェルシー村への道。[n]通してもらいますよ。",
-   "en": "",
+   "en": "That is enough idle talk. The road to[n]Chelsea Village. You will let me through.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:3:70",
    "jp": "インナ様！！[n]騎士団も間違うことはあるはずです。",
-   "en": "",
+   "en": "Inna-sama!! Even the Knights must[n]make mistakes!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:3:72",
    "jp": "たとえ…何かの間違いだとしても、[n]騎士団がそれを認める訳には[n]いかないのですよ。",
-   "en": "",
+   "en": "Even if... there was some mistake, the[n]Knights can never be allowed to admit it.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:5:9",
    "jp": "ロゼッタさん。[n]さっきの話は……。",
-   "en": "",
+   "en": "Rosetta-san. What you said just now...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:5:11",
    "jp": "ただの……噂です。[n]ただの噂話なんです。[n]本当に……ただの。",
-   "en": "",
+   "en": "It is only... a rumor. It is nothing but a[n]rumor. Truly... only that.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -255,259 +255,259 @@
   {
    "id": "scn170:5:15",
    "jp": "…そっか……そうだね。",
-   "en": "",
+   "en": "...Okay... Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:5:16",
    "jp": "ロゼッタがそう言うなら、[n]さっきの話はただの噂話だね。",
-   "en": "",
+   "en": "If you say so, Rosetta, then what you[n]said just now is only a rumor.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:5:18",
    "jp": "………はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "......Yes. Thank you very much.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:6:9",
    "jp": "今度こそ。[n]村は、オレが絶対に守ってやるっス。",
-   "en": "",
+   "en": "This time for sure. I'm gonna protect the[n]village, no matter what.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:6:10",
    "jp": "例え、それが騎士団にとって[n]よくないことだとしても…[n]オレは……。",
-   "en": "",
+   "en": "Even if it's no good for the Knights... I'm...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:6:12",
    "jp": "ダールさん。",
-   "en": "",
+   "en": "Dahl-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:6:14",
    "jp": "何変な顔してるんスか。[n]%sさん。",
-   "en": "",
+   "en": "What's with the funny face,[n]%s-san?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:6:15",
    "jp": "オレなら大丈夫っスよ。[n]さっ、今はとにかく。[n]村を守るっスよ。",
-   "en": "",
+   "en": "I'm fine, no sweat. C'mon, right now we just[n]gotta protect the village!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:6:17",
    "jp": "はい。頑張りましょう。[n]けど……無理はしないで下さいね。",
-   "en": "",
+   "en": "Right. Let's do our best. But... please[n]don't push yourself too hard.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:6:19",
    "jp": "了解っスよ。",
-   "en": "",
+   "en": "Yessir!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:9",
    "jp": "そう言えば、ロゼッタさんは[n]どうして騎士団に入ったんスか？",
-   "en": "",
+   "en": "Come to think of it, Rosetta-san, why'd[n]you join the Knights?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:10",
    "jp": "オレは、ずっと憬れていたし、[n]騎士団は正義だってずっと[n]信じていたからっスけど。",
-   "en": "",
+   "en": "Me, I always looked up to 'em, and[n]always believed the Knights stood for[n]justice, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:12",
    "jp": "そう……ですね。[n]私は、そこにいるだけで周りに[n]対しての影響力がありますし、",
-   "en": "",
+   "en": "Let me... see. Merely by being[n]somewhere, I have an influence on[n]everyone around me,",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:14",
    "jp": "多くの人に迷惑をかけています。[n]だから、少しでもそれを返せたら[n]と思っていたのですが……。",
-   "en": "",
+   "en": "and I trouble a great many people. So I[n]had hoped to give something back,[n]however little, but...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:15",
    "jp": "私は、今……何をやっているので[n]しょうね。",
-   "en": "",
+   "en": "What am I... doing now, I wonder?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:16",
    "jp": "騎士になったと言うのに、[n]誰の役にも立てず、迷惑ばかり[n]かけ続けて……。",
-   "en": "",
+   "en": "I became a knight, and yet I am of no use[n]to anyone. I only go on causing trouble...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:18",
    "jp": "本当に私は……[n]これでは、まるで、ダメな貴族の[n]代表のようなものですね。",
-   "en": "",
+   "en": "Truly, I am... At this rate, I could stand as[n]the very model of a bad noble.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:20",
    "jp": "そんなことないっスよ。[n]ロゼッタさんは、ダメな貴族じゃ[n]ないっスよ。",
-   "en": "",
+   "en": "That's not true. You're no bad noble,[n]Rosetta-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:21",
    "jp": "ダメ貴族の代表ってのは、フロイ[n]見たいな奴のことを言うんスよ。",
-   "en": "",
+   "en": "The very model of a bad noble, that'd be[n]a guy like Floy.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:23",
    "jp": "そうっスね。ロゼッタさんじゃ。[n]ダメ貴族選手権の予選すら[n]突破できないっスよ。",
-   "en": "",
+   "en": "Yeah, no way. You wouldn't even make it[n]past the qualifiers of the Bad Noble[n]Championship, Rosetta-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:25",
    "jp": "すみません。[n]気を使わせてしまって。",
-   "en": "",
+   "en": "I am sorry. I have made you[n]worry about me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:7:27",
    "jp": "さっ、変な話してないで、[n]さっさと村を守るっスよ。",
-   "en": "",
+   "en": "C'mon, enough silly talk. Let's go[n]protect that village!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn170:7:29",
    "jp": "そうですね。[n]参りましょう。",
-   "en": "",
+   "en": "You are right. Let us go.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:8:9",
    "jp": "君か……。[n]退いてはくれないかい？",
-   "en": "",
+   "en": "Ah, you... Won't you stand aside for me?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:8:11",
    "jp": "もう止めてください。",
-   "en": "",
+   "en": "Please, stop this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:8:12",
    "jp": "本当は、インナさんも気付いて[n]いるんじゃないんですか？[n]何かがおかしいって。",
-   "en": "",
+   "en": "Haven't you really noticed it too,[n]Inna-san? That something's wrong here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:8:14",
    "jp": "私はね。あの時、決めたのさ。",
-   "en": "",
+   "en": "You see, I made up my mind, back then.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:8:15",
    "jp": "罪亡き人の犠牲に報いるには、[n]より多くの悲しみを[n]事前に無くすことだとね。",
-   "en": "",
+   "en": "That the way to repay the sacrifice of[n]the innocent is to prevent even more[n]sorrow before it happens.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:8:17",
    "jp": "それって……。",
-   "en": "",
+   "en": "Do you mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn170:8:19",
    "jp": "もう、君と話すことはない。",
-   "en": "",
+   "en": "I have nothing more to say to you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:8:20",
    "jp": "私は、私の正義を示すだけだよ。[n]それが、例えどんな方法でも、[n]誰に恨まれようともね。",
-   "en": "",
+   "en": "I shall simply show you my justice.[n]Whatever the means, and whoever may[n]hate me for it.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:9:9",
    "jp": "どうしてなんですか。[n]私が、私がいたからあの村は、[n]滅ぼされたのですか？",
-   "en": "",
+   "en": "Why? Was that village destroyed because[n]of me, because I was there?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn170:9:11",
    "jp": "……君は悪くはないよ。[n]ただ、少し皆の運が悪かった。",
-   "en": "",
+   "en": "...You are not to blame. Everyone was just[n]a little unlucky.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:9:12",
    "jp": "疫病が流行ったのも、[n]領主が村に重税を課したのも、",
-   "en": "",
+   "en": "That a plague broke out, that the lord[n]laid heavy taxes on the village,",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:9:13",
    "jp": "口減らしを行った村の子供の中に[n]貴族の孫娘がいたことも、",
-   "en": "",
+   "en": "that a noble's granddaughter was among[n]the children sold off so there would be[n]fewer mouths to feed...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:9:14",
    "jp": "不幸が、一度に重なっただけだ。",
-   "en": "",
+   "en": "It was only misfortune, piled[n]up all at once.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:9:16",
    "jp": "そこまで……そこまで、[n]わかっていながら！！　どうして！！",
-   "en": "",
+   "en": "You knew... You knew all of that,[n]and still!! Why!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
@@ -521,28 +521,28 @@
   {
    "id": "scn170:10:9",
    "jp": "インナさん！！[n]ここから先は絶対に[n]通さないっスよ！！",
-   "en": "",
+   "en": "Inna-san!! You're not getting one[n]step past here!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn170:10:11",
    "jp": "そうだね。[n]君はそうやって足掻きなさい。",
-   "en": "",
+   "en": "Quite right. You go on and struggle,[n]just like that.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:10:12",
    "jp": "精一杯、足掻きつづけない。[n]そして……。",
-   "en": "",
+   "en": "Keep struggling, with everything you[n]have. And then...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn170:10:14",
    "jp": "言われなくても足掻くっスよ！！[n]覚悟してください！！",
-   "en": "",
+   "en": "Don't gotta tell me to[n]struggle!! Get ready!!",
    "box": "shout",
    "speaker": "ダール"
   }

@@ -3,91 +3,91 @@
   {
    "id": "scn207:1:9",
    "jp": "勝った……[n]これで俺が……本物だ。",
-   "en": "",
+   "en": "I won... Now I'm... the real one.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:1:13",
    "jp": "待て……本物は…[n]…俺だ。",
-   "en": "",
+   "en": "Wait... The real one's... me.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:1:18",
    "jp": "……おい。[n]俺を……忘れるな。",
-   "en": "",
+   "en": "...Hey. Don't you... forget me.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:1:23",
    "jp": "どうやら……誰が[n]本物か………決める…もう一度[n]戦う…必要があるようだ。",
-   "en": "",
+   "en": "Looks like... we've gotta decide...... who's[n]real... So we've gotta... fight again.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:1:27",
    "jp": "ほう。さらに予想外の事態で[n]あるな。では、今のうちに本物を[n]回収するとしよう。",
-   "en": "",
+   "en": "Oho. Another unforeseen[n]development! Then let us retrieve the[n]real one while we can.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn207:2:6",
    "jp": "…負けた……[n]……お前が…本物。",
-   "en": "",
+   "en": "...I lost...... So you're... the real one.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:2:11",
    "jp": "僕は、僕一人で十分だからね。",
-   "en": "",
+   "en": "One of me is plenty, after all.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn207:3:6",
    "jp": "うぅ……エネルギーが…[n]足りない……。",
-   "en": "",
+   "en": "Urgh... Not enough... energy......",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn207:3:8",
    "jp": "ふぅ、やっと止まったか。",
-   "en": "",
+   "en": "Whew, it finally stopped.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn207:4:3",
    "jp": "見事である。[n]さすがは、本物という事であるな。",
-   "en": "",
+   "en": "Splendid! That is the real one for you!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn207:4:5",
    "jp": "ゴーレム達の動きのデータも[n]取れたし、予想外に大成功である。",
-   "en": "",
+   "en": "I even gathered data on how the[n]golems move. An unforeseen and[n]tremendous success!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn207:4:7",
    "jp": "お主達を選んだ我輩の目に[n]狂いはなかったと言う訳であるな。",
-   "en": "",
+   "en": "In short, my eye did not deceive me[n]when I chose you!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn207:4:9",
    "jp": "さて、ひとまず帰るのである。",
-   "en": "",
+   "en": "Now then, let us go home for[n]the time being.",
    "box": "msg",
    "speaker": "フランケン"
   }

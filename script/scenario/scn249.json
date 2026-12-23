@@ -3,154 +3,154 @@
   {
    "id": "scn249:0:7",
    "jp": "いよっ。[n]お前が、%sだろ。",
-   "en": "",
+   "en": "Yo! You're %s, right?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:9",
    "jp": "少しだけ覚えてるぜ。[n]強かっただろう。俺はよ。",
-   "en": "",
+   "en": "I remember a little of it. Strong, wasn't I?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:11",
    "jp": "確か、アトラさんでしたよね。[n]もう大丈夫なんですか。",
-   "en": "",
+   "en": "You're Atra-san, right? Are you[n]all right now?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn249:0:13",
    "jp": "おう、バッチリだ。[n]鬱陶しい呪いから開放されて[n]ようやく本調子になったところだ。",
-   "en": "",
+   "en": "Yeah, never better. I'm rid of that damn[n]curse and finally back in top form.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:15",
    "jp": "まぁ、不死じゃなくなったのは[n]ちょいともったいないって気も[n]するけどな。",
-   "en": "",
+   "en": "Though it's kind of a waste, not being[n]undying anymore.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:17",
    "jp": "何を言っているんですか！",
-   "en": "",
+   "en": "What are you saying!?",
    "box": "shout",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:19",
    "jp": "アトラ……あなた、まさかまた不死に[n]手を出そうなんて……。",
-   "en": "",
+   "en": "Atra... Do not tell me you mean to meddle[n]with undeath again...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:21",
    "jp": "わかってるよ。クシュナ。[n]もう、あんな馬鹿な真似はしない。",
-   "en": "",
+   "en": "I know, Kushna. I ain't doing anything[n]that dumb again.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:23",
    "jp": "わかってません。[n]わかってないから、もったいない[n]なんて言葉が出てくるんです。",
-   "en": "",
+   "en": "You do not understand! If you did, you[n]would never call it a waste.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:25",
    "jp": "里長や他の人達は、アトラが[n]自滅するまで放っておけって言うし…[n]私が……どれだけ心配したか…。",
-   "en": "",
+   "en": "The village chief and the rest said to let[n]you destroy yourself, Atra... Do you[n]know... how I worried...?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:27",
    "jp": "わかってるって、俺はもう絶対に[n]お前の側から離れねぇよ。[n]だから、安心しろ。クシュナ。",
-   "en": "",
+   "en": "I know, I know. I ain't ever leaving your[n]side again. So don't you worry, Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:29",
    "jp": "アトラ……。",
-   "en": "",
+   "en": "Atra...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:31",
    "jp": "元気そうですね。[n]クシュナさん。",
-   "en": "",
+   "en": "You look well, Kushna-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn249:0:33",
    "jp": "%s様。[n]い、いつからそこに。",
-   "en": "",
+   "en": "%s-sama! H-How long have[n]you been there?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn249:0:35",
    "jp": "いや、最初からいただろそこに。",
-   "en": "",
+   "en": "Uh, he's been standing there[n]from the start.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:40",
    "jp": "全員揃っているようだな。[n]%s殿もすまない。[n]また手を借りることになる。",
-   "en": "",
+   "en": "All are here, I see. My apologies,[n]%s-dono. We need your[n]help once more.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn249:0:42",
    "jp": "セルビオの旦那。[n]久しぶりだな。[n]ん、後ろにいるのは？",
-   "en": "",
+   "en": "Servio, pal! Long time no see. Hm, who's[n]that behind you?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn249:0:44",
    "jp": "あぁ、彼はディエゴ。[n]カムヤルの神木の守人だ。[n]今回は彼にも手を借してもらう。",
-   "en": "",
+   "en": "This is Diego, guardian of the sacred[n]tree of Kamuyal. He too will lend us his aid.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn249:0:46",
    "jp": "ディエゴさん！！",
-   "en": "",
+   "en": "Diego-san!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn249:0:49",
    "jp": "おぉ、お前はあの時の冒険者か。[n]あの時はすまなかったな。",
-   "en": "",
+   "en": "Oh, you are the adventurer from that[n]time. I wronged you then. I am sorry.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn249:0:52",
    "jp": "%s殿とは既に知り合いか、[n]ならば紹介する手間が省けるな。",
-   "en": "",
+   "en": "So you know %s-dono already.[n]That spares me the introductions.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn249:0:54",
    "jp": "さて、では参るとしようか。[n]我らの敵の所へ。",
-   "en": "",
+   "en": "Now then, let us be off. To our enemy.",
    "box": "msg",
    "speaker": "セルビオ"
   }

@@ -27,3 +27,8 @@ The rows below were decided by the agent under D6, not asked. The owner can over
 | D12 | 2026-12-24 | Player's name | 6 letters as in the original, more | 10 letters: that fits the 12 bytes in the save and the name plate. |
 | D13 | 2026-12-24 | Typing speed of messages | one letter per frame as in the original, two | Two: an English line has about twice as many letters, so a message takes as long as before. |
 | D14 | 2026-12-24 | `^` and `` ` `` | keep, give up | Given up for `—` and `é`, which the script needs more. |
+| D15 | 2026-12-24 | Names (agent decision) | an official source, own romanisation | No official English names were found, so they are romanised in `glossary.md`. ヴァーラ is Vaara, because he is a bearded man; all three spellings of ブレイス/ブレイズ/神の知恵 are Breis. |
+| D16 | 2026-12-24 | Line breaks (agent decision) | by the translators, by a tool | `tools/wrap.py` breaks lines by pixel width; translators write whole sentences, `\n` only where a break must stay. |
+| D17 | 2026-12-24 | Boasts with 様 (agent decision) | Martini-sama, the great Martini | "the great Martini" when he says it himself, "-sama" from others. |
+| D18 | 2026-12-24 | Words on the drawn buttons (agent decision) | abbreviate, choose shorter words | Full words that fit: the shop buttons say Weapons and Skills (the places stay Weapon Shop and Skill Shop in text), 転職 is New Job, 防御 is Guard. |
+| D19 | 2026-12-24 | Fonts of the drawn labels (agent decision) | system fonts, OFL fonts | Lilita One and New Rocker (both OFL, in `fonts/`), and own pixel letters for the plates. The Japanese lettering of the logo is replaced; its wings are restored by mirroring. |

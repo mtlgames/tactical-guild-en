@@ -3,91 +3,91 @@
   {
    "id": "scn102:1:6",
    "jp": "にぐぅぅ！！！！",
-   "en": "",
+   "en": "Meeeat!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:1:8",
    "jp": "くそっ、放せ！！",
-   "en": "",
+   "en": "Damn it, let go!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:2:6",
    "jp": "にぐぅぅ！！！！",
-   "en": "",
+   "en": "Meeeat!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:2:8",
    "jp": "ナツ！！！",
-   "en": "",
+   "en": "Natsu!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:2:17",
    "jp": "えっ！？[n]%s！！",
-   "en": "",
+   "en": "Huh!? %s!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:2:19",
    "jp": "よかった。ナツに怪我がなくて。",
-   "en": "",
+   "en": "Thank goodness. You're not hurt, Natsu.",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:2:21",
    "jp": "ボクは大丈夫だけど、[n]%sが！！",
-   "en": "",
+   "en": "I'm okay, but you're not, %s!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:2",
    "jp": "うぅぉあぅぉぉぁ！！",
-   "en": "",
+   "en": "Uuuooaaauoooh!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:3:7",
    "jp": "ぐあぁぁ！",
-   "en": "",
+   "en": "Gaaaagh!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:11",
    "jp": "%s！！[n]このぉ！！　%sを放せ！！",
-   "en": "",
+   "en": "%s!! Why, you!! Let go of[n]%s!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:15",
    "jp": "ナツ、だめ！！[n]何をする気！！",
-   "en": "",
+   "en": "Natsu, no!! What are you going to do!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:17",
    "jp": "止めないで！！　リア！！[n]%sが危ないんだよ！！",
-   "en": "",
+   "en": "Don't stop me!! Lia!![n]%s's in danger!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:20",
    "jp": "あなた……[n]ガーディアンの力を使う気ね。",
-   "en": "",
+   "en": "You... You mean to use your power[n]as a Guardian.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -101,56 +101,56 @@
   {
    "id": "scn102:3:24",
    "jp": "駄目だナツ！！[n]それを使えば、確かナツの記憶が！！",
-   "en": "",
+   "en": "No, Natsu!! If you use that, your[n]memories will be...!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:26",
    "jp": "僕は、大丈夫だか…[n]がぁぁ！！",
-   "en": "",
+   "en": "I'm all ri... Gaaagh!!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:31",
    "jp": "リアにも見えるでしょ。[n]%sが、危ないんだよ。",
-   "en": "",
+   "en": "You can see it too, Lia.[n]%s's in danger.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:33",
    "jp": "なんでよ……自分の命と、[n]引き換えにしてでも、守ろうとした[n]大事な記憶でしょう？",
-   "en": "",
+   "en": "But why...? Those are the precious[n]memories you tried to protect, even at[n]the cost of your life!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:36",
    "jp": "でも、%sと[n]引き換えにはできないよ。",
-   "en": "",
+   "en": "But I can't trade %s for them.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:38",
    "jp": "ナツ！！！！",
-   "en": "",
+   "en": "Natsu!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:40",
    "jp": "ごめんね。%s。[n]今まで、ありがとう。",
-   "en": "",
+   "en": "I'm sorry, %s. Thank you[n]for everything.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:3:42",
    "jp": "『ウィ・サレット』。",
-   "en": "",
+   "en": "'Wi Saret'.",
    "box": "msg",
    "speaker": "ナツ",
    "closes": 60
@@ -158,14 +158,14 @@
   {
    "id": "scn102:3:56",
    "jp": "ぐがぁぁぁぁぁぁ",
-   "en": "",
+   "en": "Graaaaaaaaagh!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:3:60",
    "jp": "ナツ！！！",
-   "en": "",
+   "en": "Natsu!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
@@ -179,175 +179,175 @@
   {
    "id": "scn102:3:74",
    "jp": "くっ……。",
-   "en": "",
+   "en": "Ngh...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:76",
    "jp": "リア！！[n]ナツはどうなってしまうんだ！！",
-   "en": "",
+   "en": "Lia!! What's going to happen to Natsu!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:78",
    "jp": "ナツと最初に会った時のこと、[n]覚えてるわよね？",
-   "en": "",
+   "en": "You remember when we first met[n]Natsu, don't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:80",
    "jp": "ナツが…次目覚めた時、[n]わたし達との記憶は……[n]全て消えているわ。",
-   "en": "",
+   "en": "When Natsu... wakes up next, her[n]memories of us... will all be gone.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:82",
    "jp": "そんな……。",
-   "en": "",
+   "en": "No...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:84",
    "jp": "でも……消えてしまっても…[n]思い出させることは……。",
-   "en": "",
+   "en": "But... even if they're gone... can't we help[n]her remember...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:86",
    "jp": "無理よ。",
-   "en": "",
+   "en": "It's impossible.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:88",
    "jp": "ナツが、思い出せるのは、[n]知識だけなの。",
-   "en": "",
+   "en": "The only thing Natsu can recall[n]is knowledge.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:89",
    "jp": "アートのこととか、ガーディアンの[n]こととかなら、きっと思い出せる。",
-   "en": "",
+   "en": "About Arts, or about Guardians. That[n]much, I'm sure she'll remember.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:91",
    "jp": "だけど……わたし達との……[n]%sとナツの旅の間の[n]…思い出は…無理なの……。",
-   "en": "",
+   "en": "But... Natsu's memories with us... of the[n]journey you two shared, %s...[n]are lost for good...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:92",
    "jp": "全て……さっきの爆発の力に[n]変換されてしまったから……。",
-   "en": "",
+   "en": "All of them... were turned into the force of[n]that explosion...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:93",
    "jp": "もう、使われてしまったのよ……。[n]消えてしまったのよ……。",
-   "en": "",
+   "en": "They've already been used up...[n]They're gone...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:94",
    "jp": "自分の意思や思いを…[n]力に変える能力…。[n]それが、ガーディアンの本来の力。",
-   "en": "",
+   "en": "The ability to turn their own will and[n]feelings... into power... That is a[n]Guardian's true power.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:96",
    "jp": "…そんな…ことって……。",
-   "en": "",
+   "en": "...No... That can't be...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:98",
    "jp": "ぐあぁうぅぁぁぁああ",
-   "en": "",
+   "en": "Gaaauuuaaaaah!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:3:100",
    "jp": "何、あいつまだ、動けるの。[n]早く止めを刺さないと。[n]再生されてしまう。",
-   "en": "",
+   "en": "What, he can still move? We have to finish[n]him off quickly, or he'll regenerate.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:104",
    "jp": "…これが…[n]…『神の怒り』だよね。",
-   "en": "",
+   "en": "...This is... the 'Wrath of God', isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:106",
    "jp": "……リア……これって…[n]どう使えばいいのかな？[n]教えてくれるかな？",
-   "en": "",
+   "en": "...Lia... how do I... use this? Will you tell me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:108",
    "jp": "僕が……終わらせる。",
-   "en": "",
+   "en": "I'll... end this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:110",
    "jp": "わかった。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:112",
    "jp": "『ラフェルト』……[n]それが、力を発動させるための言葉。",
-   "en": "",
+   "en": "'Rafelt'... That's the word that[n]releases its power.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn102:3:114",
    "jp": "ありがとう。リア。",
-   "en": "",
+   "en": "Thank you, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:116",
    "jp": "ぐあぁうぅぁぁぁああ[n]あぁぁ！！！！",
-   "en": "",
+   "en": "Gaaauuuaaaaaaaagh!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:3:118",
    "jp": "これで、終わり。",
-   "en": "",
+   "en": "This is the end.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:3:120",
    "jp": "『ラフェルト』ォォォ！！！",
-   "en": "",
+   "en": "'Rafelt'!!!",
    "box": "shout",
    "speaker": "(hero)",
    "closes": 60
@@ -355,28 +355,28 @@
   {
    "id": "scn102:4:3",
    "jp": "ナツ。[n]今だ！",
-   "en": "",
+   "en": "Natsu. Now!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn102:4:5",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:4:8",
    "jp": "るぉぉぉぉぉぉぉ[n]『るぅこぉらぁ』！！",
-   "en": "",
+   "en": "Luuoooooooh! 'Luuukooraaah'!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn102:4:17",
    "jp": "そいつはちょいと。",
-   "en": "",
+   "en": "Now that's just...",
    "box": "msg",
    "speaker": "ロイ",
    "closes": 60
@@ -384,7 +384,7 @@
   {
    "id": "scn102:4:19",
    "jp": "往生際が悪いわね。",
-   "en": "",
+   "en": "...being a sore loser.",
    "box": "msg",
    "speaker": "リア",
    "closes": 60
@@ -392,7 +392,7 @@
   {
    "id": "scn102:4:40",
    "jp": "にぐぅぅ！！！！",
-   "en": "",
+   "en": "Meeeat!!!",
    "box": "shout",
    "speaker": "フロイ",
    "closes": 60
@@ -400,7 +400,7 @@
   {
    "id": "scn102:4:42",
    "jp": "させない！",
-   "en": "",
+   "en": "I won't let you!",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 60
@@ -408,14 +408,14 @@
   {
    "id": "scn102:4:55",
    "jp": "あった、ボクの大事なもの！！[n]お願い。力を貸して！！",
-   "en": "",
+   "en": "There it is, my treasure!! Please. Lend[n]me your power!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn102:4:57",
    "jp": "『ラフェルト』！！！",
-   "en": "",
+   "en": "'Rafelt'!!!",
    "box": "shout",
    "speaker": "ナツ",
    "closes": 60
@@ -423,7 +423,7 @@
   {
    "id": "scn102:4:67",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "Uoooooooooh!",
    "box": "shout",
    "speaker": "フロイ",
    "closes": 60

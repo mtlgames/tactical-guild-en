@@ -3,189 +3,189 @@
   {
    "id": "scn144:0:7",
    "jp": "はぁ～、疲れた。[n]懲りない男ってのは始末に悪いわね。",
-   "en": "",
+   "en": "Phew, I'm beat. A man who never learns is[n]such a pain to deal with.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:9",
    "jp": "そうですね。",
-   "en": "",
+   "en": "He really is.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:11",
    "jp": "……ごめんなさい。",
-   "en": "",
+   "en": "...I'm sorry.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:12",
    "jp": "わたしがもっと……[n]注意してればこんなことには……",
-   "en": "",
+   "en": "If I'd just been... more careful, this[n]wouldn't have...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:14",
    "jp": "別にリアのせいなんかじゃないよ。[n]悪いのはあいつらの方なんだし。",
-   "en": "",
+   "en": "It's not your fault, Lia. They're the[n]ones to blame.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:16",
    "jp": "それは……そうだけど。[n]けど、わたしがあんな罠に[n]ひっかからなかったら……",
-   "en": "",
+   "en": "Well... that's true. But if I hadn't walked[n]into a trap like that...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:19",
    "jp": "だめだめ。リアちゃん。[n]助けられた時はそうじゃなくて、",
-   "en": "",
+   "en": "No, no, no, Lia-chan. When[n]somebody saves you, that's not[n]how it goes. You say,",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:20",
    "jp": "「%s、助かったわ。[n]ありがとう。」",
-   "en": "",
+   "en": "\"You saved me, %s. Thank you.\"",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:21",
    "jp": "て言って、お礼のキスの1つでも[n]してあげなくちゃ。",
-   "en": "",
+   "en": "And then you've gotta give him at least[n]one little thank-you kiss.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:23",
    "jp": "し、しないわよ！！[n]そんなこと！！",
-   "en": "",
+   "en": "I-I will not! Not that!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:25",
    "jp": "……そんなはずかしいこと……[n]…人前でなんて……",
-   "en": "",
+   "en": "...Something that embarrassing...... in[n]front of people...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:27",
    "jp": "ふむふむ、つまり2人きりだったら[n]良いってことだね。",
-   "en": "",
+   "en": "I see, I see. So if it's just the two of[n]you, it's okay.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:29",
    "jp": "しない！！　絶対にしない！[n]ありえないから！　どんな状況で[n]あってもそれだけはありえないから！",
-   "en": "",
+   "en": "No! Never! Not a chance! Whatever the[n]situation, that is NOT going to happen!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:31",
    "jp": "一応、お礼は言うけどね。[n]そもそも、時間が掛かりすぎなのよ。[n]あんなの助けた内になんて入らない。",
-   "en": "",
+   "en": "I will say thank you, for what it's worth.[n]But you took far too long. That hardly[n]counts as saving me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:33",
    "jp": "次こそは、絶対にノーラの[n]情報を捕まえてやるんだから[n]それじゃあね。",
-   "en": "",
+   "en": "Next time I'm going to get hold of news[n]about Nora, no matter what. Goodbye.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:35",
    "jp": "もう余計な寄り道しないで[n]さっさとヴァイスに行きましょう。[n]それじゃあね。",
-   "en": "",
+   "en": "No more pointless detours. Let's hurry[n]up and get to Weiss. Goodbye.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn144:0:39",
    "jp": "あはははっ、[n]それじゃあ、お姉さん、もう行くね。[n]またね。%s君。",
-   "en": "",
+   "en": "Ahahaha! Well, big sis is off too. See ya,[n]%s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:41",
    "jp": "はい、アシュナさん。[n]ありがとうございました。",
-   "en": "",
+   "en": "Okay. Thank you very much, Ashna-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:44",
    "jp": "あっといけない。[n]忘れる所だった。[n]はい%s君。",
-   "en": "",
+   "en": "Oh, whoops. I almost forgot. Here you go,[n]%s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:46",
    "jp": "[n]【爆弾セット】を手に入れた。",
-   "en": "",
+   "en": "Obtained the Bomb Kit!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:49",
    "jp": "なんですか？　これは。",
-   "en": "",
+   "en": "What is this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:51",
    "jp": "ん、あいつらの新しいアジトに[n]あったお宝。近くだったから[n]ついでに少しだけね。",
-   "en": "",
+   "en": "Hm? Treasure from their new hideout. It[n]was close by, so I helped myself to a[n]little on the way.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:52",
    "jp": "だってほら、やられてばっかりって[n]いうのは、お姉さんいけないと[n]思うのよね。",
-   "en": "",
+   "en": "I mean, y'know, your big sis doesn't[n]think it's right to just take a beating[n]and do nothing.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:54",
    "jp": "こんなことばっかりしているから[n]恨みをかうんじゃないんですか？",
-   "en": "",
+   "en": "Isn't it because you keep doing things[n]like this that people hold grudges[n]against you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:56",
    "jp": "大丈夫だって、[n]ほら、もう恨みを買ってるんだから[n]1に1足しても2になるだけだしね。",
-   "en": "",
+   "en": "It's fine! See, they've already got one[n]grudge, and one plus one is only two.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn144:0:58",
    "jp": "その論理のどこから大丈夫って[n]答えが返ってくるのかわからない[n]ですよ…。",
-   "en": "",
+   "en": "I don't see how you get \"it's fine\" out[n]of that logic...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn144:0:60",
    "jp": "気にしない。気にしない。[n]それじゃあ、今度こそ、[n]またね。%s君。",
-   "en": "",
+   "en": "Nope! Don't worry about it. Well then, see[n]ya for real this time, %s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   }

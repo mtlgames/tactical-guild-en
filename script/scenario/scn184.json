@@ -3,182 +3,182 @@
   {
    "id": "scn184:1:1",
    "jp": "確か……こっちの方へ[n]行ったはずだけど。",
-   "en": "",
+   "en": "I'm pretty sure... it went this way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:3",
    "jp": "あっ、%sさん。[n]あそこ！！",
-   "en": "",
+   "en": "Ah, %s-san! Over there!!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:5",
    "jp": "くぁぁぁぁぁ",
-   "en": "",
+   "en": "Kraaaaaw!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn184:1:7",
    "jp": "あれは……。",
-   "en": "",
+   "en": "Is that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:9",
    "jp": "魔物と……子供っスね。[n]そういうことっスか。オレ宛の[n]荷物って村からだったんスね。",
-   "en": "",
+   "en": "A monster... and its young. So that's[n]how it is. Guess that parcel was from[n]my village, huh.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:12",
    "jp": "%sさん。[n]戻りましょう。",
-   "en": "",
+   "en": "%s-san. Let's head back.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:14",
    "jp": "えっ、でも、ダールさんの荷物が……",
-   "en": "",
+   "en": "Huh? But what about your[n]parcel, Dahl-san...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:16",
    "jp": "いいっスよ。[n]村からってことは、野菜か何かだと[n]思うっス。",
-   "en": "",
+   "en": "No sweat! If it's from the village, it's gotta[n]be vegetables or something.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:17",
    "jp": "それに、いくら魔物だと言っても[n]殺さずに済むならその方がいいって[n]思うっス。",
-   "en": "",
+   "en": "And even if it's a monster, if we can get[n]by without killing it, I figure that's[n]better, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:18",
    "jp": "騎士団じゃ、魔物は見つけ次第、[n]殺すように言われてるっスけどね。",
-   "en": "",
+   "en": "In the Knights, they tell us to kill any[n]monster on sight, though.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:20",
    "jp": "……優しいんですね。",
-   "en": "",
+   "en": "...You're a kind person.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:22",
    "jp": "人が、必要以上に森に入らなければ[n]魔物だって襲ってこないっスよ。",
-   "en": "",
+   "en": "Long as people don't go too deep in the[n]forest, monsters won't attack 'em[n]either, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:24",
    "jp": "まぁ、人や村を襲う魔物は[n]退治しないといけないっスけどね。",
-   "en": "",
+   "en": "Well, the ones that attack people and[n]villages, those we gotta take down.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:26",
    "jp": "そういえば、村からって[n]ダールさんは騎士ですよね。[n]貴族じゃないんですか。",
-   "en": "",
+   "en": "Your village, you said... But you're a[n]knight, Dahl-san. Aren't you a noble?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:28",
    "jp": "えっ、違うっスよ。[n]オレはチェルシーっていう普通の村に[n]生まれた普通の平民っスよ。",
-   "en": "",
+   "en": "Huh? No way! I'm just a regular commoner,[n]born in a regular village called Chelsea.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:30",
    "jp": "本当は、オレなんか騎士になれる[n]はずはなかったんスけど……。",
-   "en": "",
+   "en": "Truth is, a guy like me was never[n]supposed to be able to become[n]a knight, but...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:32",
    "jp": "前に、王都で闘技大会が開かれた[n]ことがあったんスよ。",
-   "en": "",
+   "en": "They held a tournament in the capital a[n]while back, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:33",
    "jp": "その時に色々あって、[n]オレは憬れの騎士になることが[n]できたんスよ。",
-   "en": "",
+   "en": "All sorts of stuff happened there, and[n]I got to be a knight, just like I'd[n]always dreamed!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:35",
    "jp": "……すみません。[n]そこまでして騎士になったのに、[n]僕達に付き合わせてしまって…。",
-   "en": "",
+   "en": "...I'm sorry. You went that far to become[n]a knight, and now we've dragged you[n]along with us...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn184:1:37",
    "jp": "気にすることないっスよ。",
-   "en": "",
+   "en": "Don't you worry about it!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:38",
    "jp": "今のオレがやってることは、[n]オレが憬れた騎士の姿から[n]離れていないっスから。",
-   "en": "",
+   "en": "What I'm doing now isn't any different from[n]the kind of knight I looked up to, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:39",
    "jp": "昔、オレは団長に命を助けれた[n]ことがあるんスよ。",
-   "en": "",
+   "en": "The Commander saved my life[n]once, way back.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:41",
    "jp": "その時に、オレは誓ったんスよ。[n]誰かを守れる男になるって……。",
-   "en": "",
+   "en": "That's when I swore it, y'know. That I'd be[n]a man who can protect somebody...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:43",
    "jp": "まぁ、その時は、まさか騎士になれる[n]とは思っていなかったっスけどね。",
-   "en": "",
+   "en": "Well, back then I never figured I'd really[n]get to be a knight, though!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:45",
    "jp": "さぁ、%sさん。[n]帰りましょう！[n]今日はもう遅いっスよ。",
-   "en": "",
+   "en": "C'mon, %s-san, let's head home![n]It's gotten late, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:47",
    "jp": "そうですね。[n]帰りましょう。",
-   "en": "",
+   "en": "You're right. Let's go home.",
    "box": "msg",
    "speaker": "(hero)"
   }

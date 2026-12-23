@@ -3,175 +3,175 @@
   {
    "id": "scn013:0:7",
    "jp": "お疲れさん。[n]どうだった、お嬢と坊主。[n]初めてのクエストの感想は。",
-   "en": "",
+   "en": "Nice work. So, missy, kid, how'd you like[n]your first quest together?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:9",
    "jp": "…そうね。[n]悪くなかったかな。[n]でも……。",
-   "en": "",
+   "en": "...Well, it wasn't bad, I suppose. But...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn013:0:11",
    "jp": "うん。[n]あれで…よかったんですか？",
-   "en": "",
+   "en": "Yeah. Was it really all right... to do that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn013:0:13",
    "jp": "あ～、まぁ。[n]今回は珍しく後味の悪い[n]依頼だったな。",
-   "en": "",
+   "en": "Uhh, yeah. This job left a bad taste in the[n]mouth, for once.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:14",
    "jp": "だけどな、だからと言って俺達が[n]したことに意味がなかったと思うか？",
-   "en": "",
+   "en": "But does that make you think what we did[n]had no meaning?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:16",
    "jp": "彼らにとって、良い形で[n]事件が解決したんじゃないかしら？",
-   "en": "",
+   "en": "I would say the case was settled in a[n]good way for them, wouldn't you?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn013:0:18",
    "jp": "それはまぁ、あいつらも盗賊だけど[n]街を襲った奴らとは、関係ない[n]みたいだったし……。",
-   "en": "",
+   "en": "Well, yes. They're bandits too, but they[n]didn't seem to have anything to do with[n]the city attack...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn013:0:20",
    "jp": "そうですね。",
-   "en": "",
+   "en": "That's true.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn013:0:21",
    "jp": "確かに、あの人たちの立場に立てば[n]冒険者に襲撃されるという事件は[n]無事解決って言えますね。",
-   "en": "",
+   "en": "From where they stand, you could say[n]the problem of adventurers raiding them[n]has been safely solved.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn013:0:23",
    "jp": "まぁ、確かに依頼の目的である[n]街を襲った盗賊の討伐に関しては[n]大失敗だ。",
-   "en": "",
+   "en": "Well, sure, as far as the job of taking[n]down the bandits who hit the city goes,[n]we flopped big time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:24",
    "jp": "だけど、その依頼自体が今回は、[n]嘘だった。なら、こういう結果も[n]ありなんじゃねぇか？",
-   "en": "",
+   "en": "But this time the job itself was a lie. So[n]ain't it okay for it to end like this?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:26",
    "jp": "そういえば、その事をギルドに報告[n]しなくていいんですか？",
-   "en": "",
+   "en": "Come to think of it, shouldn't we report[n]that to the Guild?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn013:0:28",
    "jp": "してもいいが、そうすると、[n]報酬がもらえなくなっちまうだろ。",
-   "en": "",
+   "en": "We could, but then we wouldn't get our[n]reward, now would we?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:29",
    "jp": "それに、あいつらに報酬金を[n]渡すって言っちまった以上、約束を[n]破るわけにはいかねぇしな。",
-   "en": "",
+   "en": "Besides, I told those guys I'd hand[n]'em the money, so I can't go[n]breaking my promise.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:31",
    "jp": "けど、それじゃあ。[n]街を襲った盗賊団のことが、",
-   "en": "",
+   "en": "But then, what about the bandits who[n]attacked the city...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn013:0:33",
    "jp": "坊主。納得できねぇとは思うが、[n]今回のことは、その盗賊団が[n]一枚上手だったってことだ。",
-   "en": "",
+   "en": "Kid. I know it don't sit right with you,[n]but this time that gang was one[n]step ahead of us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:34",
    "jp": "まぁ、そのうちまた、ばったりとあの[n]盗賊団と遭遇するかもしれねぇし。[n]借りはその時返せばいい。",
-   "en": "",
+   "en": "Hey, we might just bump into that gang[n]again someday. We can pay 'em back then.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:35",
    "jp": "さて、今日は疲れたしもう休むか。",
-   "en": "",
+   "en": "Well, it's been a tiring day. Let's turn in.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:37",
    "jp": "そうね。[n]わたしも疲れたし、[n]これで休ませてもらうわ。",
-   "en": "",
+   "en": "Yes. I'm tired too, so I'm going[n]to go and rest.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn013:0:39",
    "jp": "そういやお嬢。[n]勝負の結果はいいのか？",
-   "en": "",
+   "en": "Say, missy. What about the result[n]of your bet?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:41",
    "jp": "あぁ、それ。別にもういいわよ。[n]わたしの負けで、思ったよりは[n]使えるみたいだし。",
-   "en": "",
+   "en": "Oh, that. It doesn't matter anymore.[n]I lose. He seems to be more useful[n]than I thought.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn013:0:42",
    "jp": "%sを追い出して、代わりに[n]雇った誰かが、もっと使えない奴[n]ということも考えられるしね。",
-   "en": "",
+   "en": "If I drove %s out, whoever we[n]hired instead might turn out to be even[n]more useless, after all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn013:0:46",
    "jp": "だとよ。[n]良かったな坊主。",
-   "en": "",
+   "en": "You heard her. Good for you, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:48",
    "jp": "それじゃあ、明日からもよろしくな。",
-   "en": "",
+   "en": "Well then, we'll be counting on you from[n]tomorrow on, too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn013:0:50",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   }

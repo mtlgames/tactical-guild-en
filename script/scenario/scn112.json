@@ -3,378 +3,378 @@
   {
    "id": "scn112:0:8",
    "jp": "……ダール。[n]騎士団に何があったんですか？[n]教えて…もらえますよね？",
-   "en": "",
+   "en": "...Dahl. What happened with the Knights?[n]You will... tell me, will you not?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:10",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yeah.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:11",
    "jp": "騎士団から手紙が届いたんスよ。[n]それは、村が盗賊団の襲撃を受け[n]ているって内容だったっス。",
-   "en": "",
+   "en": "Got a letter from the Knights. Said[n]my village was being raided by[n]bandits, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:13",
    "jp": "オレは急いで、村に駆けつけたっス。[n]でも…それが罠だったっス。",
-   "en": "",
+   "en": "I went tearing off to the village. But...[n]it was a trap.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:15",
    "jp": "村に着くと、ヴァーラ団長が[n]オレを待っていたっス。",
-   "en": "",
+   "en": "When I got there, Commander Vaara was[n]waiting for me.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:17",
    "jp": "不意を突かれたオレは、[n]気がついたらどこかの部屋に[n]閉じ込められていたっスよ。",
-   "en": "",
+   "en": "Caught me off guard. Next thing I knew, I[n]was locked up in some room.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:20",
    "jp": "すみません。ダールさん。[n]同じ村にいたのにそんなことに[n]なっていたなんて気付かなくて。",
-   "en": "",
+   "en": "I'm sorry, Dahl-san. We were in the same[n]village, and we never noticed what had[n]happened to you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:23",
    "jp": "すみません。ダールさん。[n]僕達が、村につくのが遅れたせいで。",
-   "en": "",
+   "en": "I'm sorry, Dahl-san. If only we'd reached[n]the village sooner...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:25",
    "jp": "仕方ないっスよ。[n]一人で突っ走ったオレが[n]馬鹿だっただけっスから。",
-   "en": "",
+   "en": "Ain't your fault, y'know. I was just a fool[n]for charging off on my own.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:27",
    "jp": "でも、まさに危機一髪だったっスね。[n]村に火を点けられた時、シキさんが[n]オレを助けてくれたんスけど、",
-   "en": "",
+   "en": "Talk about a close shave, though![n]When they torched the village,[n]Shiki-san got me out.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:28",
    "jp": "少しでも遅れていたら、[n]部屋ごと焼かれていたっス。[n]シキさんは命の恩人っスよ。",
-   "en": "",
+   "en": "Any later and I'd have burned up, room[n]and all. I owe Shiki-san my life, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:30",
    "jp": "気にするな。[n]ただの気まぐれだ。",
-   "en": "",
+   "en": "Think nothing of it. It was a mere whim.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:32",
    "jp": "シキ。[n]あなたはどうしてここに？",
-   "en": "",
+   "en": "Shiki. What brought you here?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:34",
    "jp": "騎士団の者がレティアートを[n]買ったという情報を入手したのでな。[n]持ち主を探っていた。",
-   "en": "",
+   "en": "I learned that one of the Knights had[n]bought a Letiart. I was tracing its owner.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:36",
    "jp": "こちらからも聞かせてもらう。[n]あのフロイというのは何者だ。",
-   "en": "",
+   "en": "Now I have a question of my own. That[n]Floy. Who is he?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:38",
    "jp": "あの場にいたヴァーラという騎士は、[n]騎士団のトップのはずだ。",
-   "en": "",
+   "en": "The knight called Vaara, who was there,[n]should be the head of the Knights.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:39",
    "jp": "騎士団では、地位よりも[n]家の格を優先するのか？",
-   "en": "",
+   "en": "Do the Knights place family standing[n]above rank?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:41",
    "jp": "わかりません。",
-   "en": "",
+   "en": "I do not know.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:43",
    "jp": "フロイは、確かに名門貴族の出身では[n]ありますが、騎士団の中では団長[n]である、ヴァーラ様の方が格上です。",
-   "en": "",
+   "en": "Floy does come from a great noble house,[n]but in the Knights, Vaara-sama outranks[n]him as Commander.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:45",
    "jp": "それに、団長も決して家の格が低い[n]わけじゃないっスよ。",
-   "en": "",
+   "en": "And it's not like the Commander's family is[n]lowly or anything, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:47",
    "jp": "確か、王国が出来た時から国王に[n]仕える騎士の一族で、この国でも[n]有数の貴族のはずっスよ。",
-   "en": "",
+   "en": "They've been knights to the king since[n]the kingdom began. One of the top noble[n]houses, I'm pretty sure.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:49",
    "jp": "怪しいな……やはり、[n]少し探ってみるべきか……。",
-   "en": "",
+   "en": "Suspicious... Perhaps I should look[n]into it after all...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:51",
    "jp": "さて、我はこれで失礼させてもらう。[n]これでもやることが多いのでな。",
-   "en": "",
+   "en": "Now, I shall take my leave. I have much to[n]do, little as it may show.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:53",
    "jp": "シキ、もう1つだけ聞かせて下さい。[n]この近辺で活動している[n]盗賊というのはいますか？",
-   "en": "",
+   "en": "Shiki, please tell me one more thing. Are[n]there any bandits active in this area?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:55",
    "jp": "さてな。[n]世の中、盗賊など星の数ほどもいる。",
-   "en": "",
+   "en": "Who can say? The world has as many[n]bandits as there are stars.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:56",
    "jp": "だが、この近辺で活動している[n]盗賊の話は噂話にも聞かぬな。",
-   "en": "",
+   "en": "But of bandits active in this area, I have[n]not heard so much as a rumor.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:58",
    "jp": "そう……ですか。[n]ありがとうございます。シキ。",
-   "en": "",
+   "en": "I... see. Thank you, Shiki.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:60",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn112:0:64",
    "jp": "…これから、[n]……どうするっスか？",
-   "en": "",
+   "en": "...So... what do we do now?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:66",
    "jp": "まだ、信じられねぇっスよ。[n]騎士団が…あんなことするなんて…。",
-   "en": "",
+   "en": "I still can't believe it. That the Knights...[n]would do a thing like that...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:68",
    "jp": "私もです。",
-   "en": "",
+   "en": "Nor can I.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:71",
    "jp": "…ですが、このまま[n]見過ごすわけには参りません。",
-   "en": "",
+   "en": "...But I cannot simply let this pass.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:73",
    "jp": "騎士団が……ヴァーラ様達が、[n]何故あのようなことをしたのかは[n]わかりません……。",
-   "en": "",
+   "en": "I do not know why the Knights... why[n]Vaara-sama and the others did[n]such a thing...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:75",
    "jp": "ですが、たとえいかなる理由が[n]あろうとも、罪のない村を犠牲にする[n]など間違っています。",
-   "en": "",
+   "en": "But whatever the reason, it is wrong to[n]sacrifice an innocent village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:77",
    "jp": "私は貴族です。[n]力なき人のため戦わねばなりません。[n]そのために、騎士になりました。",
-   "en": "",
+   "en": "I am a noble. I must fight for those[n]who have no power. That is why I[n]became a knight.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:78",
    "jp": "たとえ……そのために騎士団を[n]離れることになろうとも……。[n]戦うべき相手が同じ騎士だとしても。",
-   "en": "",
+   "en": "Even if... I must leave the Knights to do[n]it... Even if those I must fight are[n]knights like me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:80",
    "jp": "だったら、2人とも、[n]僕達の部隊に来ない？",
-   "en": "",
+   "en": "Then why don't you both join our party?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:81",
    "jp": "僕もロゼッタさんと同じ気持ちです。[n]彼らが正しいとは思えない。[n]僕も協力します。",
-   "en": "",
+   "en": "I feel the same way you do,[n]Rosetta-san. I can't believe they're in[n]the right. I'll help you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:83",
    "jp": "いけません！！",
-   "en": "",
+   "en": "You must not!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:84",
    "jp": "%sさん。[n]今、自分が何を言ったのか[n]わかっているのですか！？",
-   "en": "",
+   "en": "%s-san! Do you understand[n]what you have just said!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:85",
    "jp": "騎士団を相手にするということの[n]恐ろしさがわかっているのですか！？",
-   "en": "",
+   "en": "Do you understand how terrible it is to[n]have the Knights as your enemy!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:88",
    "jp": "わからないかな。[n]まだ、やったことないし、[n]想像もつかないよ。",
-   "en": "",
+   "en": "I guess I don't. I've never done it, and I[n]can't even imagine it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:90",
    "jp": "けど僕も、目的のため無関係の村を[n]犠牲にするなんてやり方は許せない。[n]許されるべきじゃないと思う。",
-   "en": "",
+   "en": "But I can't forgive sacrificing an[n]innocent village for some goal. I don't[n]think anyone should.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:91",
    "jp": "もし、ロゼッタさん達が僕達の部隊に[n]来ないというならそれでもいい。",
-   "en": "",
+   "en": "Rosetta-san, if you two don't want to join[n]our party, that's all right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:93",
    "jp": "けど、その時は、僕達だけでも[n]騎士団を止めるために戦う。[n]いいよね。みんな。",
-   "en": "",
+   "en": "But then we'll fight to stop the[n]Knights by ourselves. That's okay,[n]isn't it, everyone?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:95",
    "jp": "もっちろん。[n]%s君がそう言うなら、[n]あたし達は従うだけだしね。",
-   "en": "",
+   "en": "Suuure! If that's what you say,[n]%s-kun, then we'll[n]just follow along.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn112:0:96",
    "jp": "でも、勘違いしないでね。[n]あたし達もそう思ってるから、[n]賛成しているんだからね。",
-   "en": "",
+   "en": "Don't get us wrong, though. We're only[n]saying yes 'cause we think so too, okay?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn112:0:98",
    "jp": "そうですか……。",
-   "en": "",
+   "en": "I see...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:100",
    "jp": "わかりました。[n]私達を部隊に入れてください。",
-   "en": "",
+   "en": "Very well. Please let us join your party.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:101",
    "jp": "ですが、条件があります。",
-   "en": "",
+   "en": "However, I have one condition.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:102",
    "jp": "私達だけで、[n]騎士団と戦うのは無謀すぎます。",
-   "en": "",
+   "en": "It would be far too reckless to fight the[n]Knights by ourselves.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:104",
    "jp": "前に騎士団に対抗している組織が[n]あると、聞いたことがあります。[n]そこに協力をお願いしましょう。",
-   "en": "",
+   "en": "I once heard of an organization that[n]opposes the Knights. Let us ask them[n]for their help.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn112:0:106",
    "jp": "そうだね。僕もこれだけの人数で[n]騎士団と戦うのは無謀だと思う。",
-   "en": "",
+   "en": "You're right. I think it's reckless to fight[n]the Knights with this few people, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn112:0:107",
    "jp": "それじゃあ、まずはその組織の[n]情報を集めよう。",
-   "en": "",
+   "en": "All right, then let's start by gathering[n]information on that organization.",
    "box": "msg",
    "speaker": "(hero)"
   }

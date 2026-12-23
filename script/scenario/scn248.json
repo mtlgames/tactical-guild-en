@@ -3,168 +3,168 @@
   {
    "id": "scn248:1:4",
    "jp": "すみません……[n]僕がついていながら……。",
-   "en": "",
+   "en": "I'm sorry... I was right there with[n]her, and still...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:1:6",
    "jp": "そうか……いや、お主が[n]気にする必要はない。",
-   "en": "",
+   "en": "I see... No, you need not blame yourself.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:7",
    "jp": "あの方も、こうなることは[n]覚悟しておられた。",
-   "en": "",
+   "en": "She too was prepared for this to happen.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:9",
    "jp": "セルビオさん。[n]あの、アトラという人はいったい…。",
-   "en": "",
+   "en": "Servio-san. This Atra, who is he...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:1:11",
    "jp": "あの者は、クシュナ様の守人だ。",
-   "en": "",
+   "en": "He is Kushna-sama's guardian.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:13",
    "jp": "そして……クシュナ様の想い人[n]でもあったのだ。",
-   "en": "",
+   "en": "And... he was also the man[n]Kushna-sama loved.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:15",
    "jp": "そんな……[n]それが、どうしてこんなことに……。",
-   "en": "",
+   "en": "No... Then how did it come to this...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:1:17",
    "jp": "クシュナ様を狙う者に……[n]利用されたのだ。",
-   "en": "",
+   "en": "He was used... by the one who is after[n]Kushna-sama.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:18",
    "jp": "今は……それしか言えぬ。",
-   "en": "",
+   "en": "For now... that is all I can say.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:1:20",
    "jp": "私はこれより、2人を追う。[n]それでは、失礼する。",
-   "en": "",
+   "en": "I am going after the two of them. Now, if[n]you will excuse me.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:4",
    "jp": "どうやら、無事に[n]儀式は成功したようだな。",
-   "en": "",
+   "en": "It seems the rite was a success.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:6",
    "jp": "全て%s様のお陰です。[n]ありがとうございました。",
-   "en": "",
+   "en": "It is all thanks to you, %s-sama.[n]Thank you so much.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn248:2:8",
    "jp": "僕よりも、クシュナさんが[n]頑張ったおかげですよ。",
-   "en": "",
+   "en": "It's thanks to your hard work,[n]Kushna-san, not mine.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:2:10",
    "jp": "そんなことありません。[n]私がアトラを助けられたのは[n]%s様のおかげです。",
-   "en": "",
+   "en": "That is not so. It is thanks to you that I[n]could save Atra, %s-sama.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn248:2:12",
    "jp": "%s殿、[n]私からも礼を言う。[n]2人を救ってくれてありがとう。",
-   "en": "",
+   "en": "You have my thanks as well,[n]%s-dono. Thank you for[n]saving them both.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:14",
    "jp": "けど……[n]どうしてこんなことに？",
-   "en": "",
+   "en": "But... how did it come to this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:2:16",
    "jp": "アトラはクシュナ様を狙う者に[n]利用されたのだ。",
-   "en": "",
+   "en": "Atra was used by the one who is after[n]Kushna-sama.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:18",
    "jp": "%s殿。[n]今日のところは、申し訳ないが[n]これで失礼させてもらう。",
-   "en": "",
+   "en": "%s-dono. I am sorry, but for[n]today I must take my leave.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:19",
    "jp": "アトラが目覚めるには、[n]まだ少し時間がかかるだろう。",
-   "en": "",
+   "en": "It will be a little while yet[n]before Atra wakes.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:20",
    "jp": "詳しい話は、いずれその時に。[n]それでは。",
-   "en": "",
+   "en": "I will tell you the rest when that time[n]comes. Farewell.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn248:2:24",
    "jp": "あっ、セルビオ様！！",
-   "en": "",
+   "en": "Ah, Servio-sama!!",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn248:2:25",
    "jp": "…行ってしまいました。",
-   "en": "",
+   "en": "...He is gone.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn248:2:27",
    "jp": "それでは、僕もこれで失礼させて[n]もらいます。",
-   "en": "",
+   "en": "Then I'll be going too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn248:2:29",
    "jp": "わかりました。[n]%s様。[n]ありがとうございました。",
-   "en": "",
+   "en": "Very well. Thank you for everything,[n]%s-sama.",
    "box": "msg",
    "speaker": "クシュナ"
   }

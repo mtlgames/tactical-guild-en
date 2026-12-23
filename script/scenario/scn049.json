@@ -3,392 +3,392 @@
   {
    "id": "scn049:3:4",
    "jp": "たぁ、疲れたぜ。[n]たく、罠だらけの魔物だらけ[n]じゃねぇかよ。",
-   "en": "",
+   "en": "Hah, I'm beat. Damn place is nothin' but[n]traps and monsters.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn049:3:6",
    "jp": "もうすぐ出口ですね。",
-   "en": "",
+   "en": "We are almost at the exit.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn049:3:8",
    "jp": "あれ？[n]この声って…。",
-   "en": "",
+   "en": "Huh? Those voices...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:3:14",
    "jp": "ん？　おぉ～[n]坊主とお嬢じゃねぇか。[n]奇遇だな。",
-   "en": "",
+   "en": "Hm? Ohh, if it ain't the kid and[n]missy. Small world.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:16",
    "jp": "ちょっと、どういうことよ。[n]なんであなた達がここにいるのよ。",
-   "en": "",
+   "en": "Hey, what's going on? Why are[n]you two here?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:18",
    "jp": "なんでと聞かれても冒険者が、[n]遺跡に来る理由なんて[n]そうないと思うけど？",
-   "en": "",
+   "en": "Why? I can't think of many reasons for an[n]adventurer to visit ruins, can you?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn049:3:20",
    "jp": "盗掘！！",
-   "en": "",
+   "en": "Looting!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn049:3:22",
    "jp": "まぁ、そんなところだな。[n]今の雇い主の頼みで、[n]こいつを取りにな。",
-   "en": "",
+   "en": "Heh, somethin' like that. Our current[n]employer asked us to fetch this thing.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:24",
    "jp": "それは、アート。[n]もしかして……ブレイスなの…？",
-   "en": "",
+   "en": "That's an Art. It couldn't be... Is[n]that Breis...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:26",
    "jp": "そいつはちょっいとわからねぇな。[n]この遺跡の奥にあるアートを[n]取ってくるように頼まれたが、",
-   "en": "",
+   "en": "Couldn't tell you. We got asked to[n]bring back the Art from the depths[n]of these ruins,",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:27",
    "jp": "それが何かってのは聞いてねぇし、[n]俺には見分けがつかん。",
-   "en": "",
+   "en": "but nobody told us what it is, and I sure[n]can't tell one from another.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:28",
    "jp": "それじゃあな。[n]何しに来たのかは知らねぇが[n]お前らも頑張れよ。",
-   "en": "",
+   "en": "Well, see ya. Dunno what you came here[n]for, but good luck with it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:30",
    "jp": "待って！！　ロイ！！",
-   "en": "",
+   "en": "Wait!! Roy!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:32",
    "jp": "そのアートを何も言わずに[n]わたしに譲って。",
-   "en": "",
+   "en": "Give me that Art. Please, don't ask why.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:34",
    "jp": "おいおい。お嬢。[n]こいつは、雇い主から[n]頼まれたものでだな……。",
-   "en": "",
+   "en": "Whoa, whoa. Missy, our employer asked us[n]for this thing, y'see...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:36",
    "jp": "お願い！！",
-   "en": "",
+   "en": "Please!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:38",
    "jp": "あぁ～……まぁ、お嬢が[n]そこまで頼むなら…。",
-   "en": "",
+   "en": "Ahh... Well, if it means that much[n]to you, missy...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:40",
    "jp": "ダメですよ。隊長。",
-   "en": "",
+   "en": "You may not, Captain.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn049:3:42",
    "jp": "しかしよ。フィンチ。[n]お嬢がここまで頼むのに[n]断るってのもだな……。",
-   "en": "",
+   "en": "C'mon, Finch. Missy's beggin' me here. How[n]am I supposed to say no to...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:44",
    "jp": "ダ、メ、で、す、よ。[n]隊長。",
-   "en": "",
+   "en": "You. May. Not. Captain.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn049:3:46",
    "jp": "ちっ、悪いな。お嬢。[n]やっぱ無理だ。",
-   "en": "",
+   "en": "Tch. Sorry, missy. Turns out I can't.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:49",
    "jp": "………そう。",
-   "en": "",
+   "en": "...I see.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:51",
    "jp": "人がせっかく穏便に済ませて[n]あげようと思ったのに、[n]そういう態度に出るんだ。",
-   "en": "",
+   "en": "Here I was, trying to settle this nicely,[n]and that's the attitude I get.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:53",
    "jp": "リ…リア？",
-   "en": "",
+   "en": "L-Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:3:55",
    "jp": "学士の同行もなしに、[n]無断で遺跡からアートを回収した。",
-   "en": "",
+   "en": "You removed an Art from ruins[n]without permission, and without a[n]Scholar present.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:56",
    "jp": "盗掘の現行犯として、[n]あなた達を討伐する！！",
-   "en": "",
+   "en": "I caught you looting red-handed, so I'm[n]taking you down!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:58",
    "jp": "ほ～う。[n]それで、俺らを討伐した後、こいつは[n]どうするんだ？",
-   "en": "",
+   "en": "Ho-ho. And once you've taken us down,[n]what happens to this thing?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:60",
    "jp": "当然。わたしが責任を持って[n]管理するわよ。",
-   "en": "",
+   "en": "Obviously, I'll take responsibility[n]and look after it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:62",
    "jp": "面白いじゃねぇか。お嬢。[n]やれるもんなら、やってみろ。",
-   "en": "",
+   "en": "Now this is gettin' fun. Go on, missy.[n]Try it if you can.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:3:64",
    "jp": "無茶苦茶だよ。リア。",
-   "en": "",
+   "en": "That makes no sense at all, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:3:66",
    "jp": "うるさい！！",
-   "en": "",
+   "en": "Shut up!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:68",
    "jp": "無茶苦茶なのはわたしだって[n]十分わかってるわよ。",
-   "en": "",
+   "en": "I know perfectly well it makes no sense.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:70",
    "jp": "でも…わたしにはどうしても[n]あれが必要なのよ。",
-   "en": "",
+   "en": "But... I need it. No matter what.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:72",
    "jp": "%s。お願いだから、[n]何も言わずに協力して。",
-   "en": "",
+   "en": "%s. Please, just help me, and[n]don't ask why.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:3:74",
    "jp": "…わかった。それじゃあ、[n]今は何も言わないことにするよ。",
-   "en": "",
+   "en": "...All right. I won't ask anything for now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:3:76",
    "jp": "みんな、行こう！",
-   "en": "",
+   "en": "Everyone, let's go!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:8:9",
    "jp": "%s。[n]早くロイを追い詰めないと[n]逃げられる。急ぐわよ。",
-   "en": "",
+   "en": "%s, if we don't corner Roy soon,[n]he'll get away. Hurry up.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:8:11",
    "jp": "えっ、でも隊長はさっき。",
-   "en": "",
+   "en": "Huh? But the Captain just said...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:8:13",
    "jp": "あのね。ロイの言うことを真に受けて[n]どうするのよ。アレでも仕事中の[n]あいつは真面目なんだから、",
-   "en": "",
+   "en": "Honestly, don't take what Roy says at[n]face value. Believe it or not, he's[n]serious on the job.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:8:15",
    "jp": "アートを取られないように、[n]逃げるのを優先するに[n]決まってるでしょ。",
-   "en": "",
+   "en": "Obviously, he'll put getting away first, so[n]we can't take the Art from him.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:8:17",
    "jp": "そうか。なら、急がないと。",
-   "en": "",
+   "en": "Oh, I see. Then we'd better hurry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:8:19",
    "jp": "絶対に、あのアートだけは[n]わたしが手に入れてみせるんだから。",
-   "en": "",
+   "en": "That Art is the one thing I'm going to get[n]my hands on, whatever it takes.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:9:9",
    "jp": "ロイ。[n]早くそれをわたしに渡して。",
-   "en": "",
+   "en": "Roy. Hurry up and hand it over.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:9:11",
    "jp": "お嬢よ。多少くらいの無茶なら[n]可愛げってことで良いんだけどな。",
-   "en": "",
+   "en": "Y'know, missy, a little recklessness I can[n]write off as part of your charm.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:9:13",
    "jp": "こいつは少し、やりすぎ[n]なんじゃねぇか。",
-   "en": "",
+   "en": "But ain't this takin' it a bit too far?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:9:15",
    "jp": "なんでよ。ロイだって……。[n]知ってるくせに……。",
-   "en": "",
+   "en": "Why? Roy, you of all people...[n]You know why I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:9:16",
    "jp": "なんであなたが邪魔するのよ…。",
-   "en": "",
+   "en": "So why are you getting in my way...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn049:9:18",
    "jp": "…………それが、仕事だからだ。",
-   "en": "",
+   "en": "......'Cause that's the job.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:9:20",
    "jp": "く、この馬鹿！！",
-   "en": "",
+   "en": "Ngh... You idiot!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn049:10:9",
    "jp": "坊主。元気そうだな。[n]しかし、相変わらずお嬢の尻に[n]敷かれてるようだな。",
-   "en": "",
+   "en": "Lookin' well, kid. Still right under missy's[n]thumb, though, I see.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:10:11",
    "jp": "そういう隊長こそ。[n]フィンチさんに頭が上がらない[n]ようでしたけど？",
-   "en": "",
+   "en": "Look who's talking, Captain. You didn't[n]seem able to say no to Finch-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:10:13",
    "jp": "い、言ってくれるじゃねぇか。[n]よ～し、今ので坊主が俺を[n]どう見ていたのか、よ～くわかった。",
-   "en": "",
+   "en": "Y-You've got some mouth on you! All right,[n]now I know exactly how you've been[n]seein' me, kid!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:10:15",
    "jp": "一応言っておくが、別に俺は[n]お前と違ってフィンチの奴が怖いから[n]言うこと聞いてる訳じゃねぇからな。",
-   "en": "",
+   "en": "Just so we're clear, I ain't like you. I[n]don't do what Finch says 'cause I'm[n]scared of her.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:10:17",
    "jp": "べ、別に僕だって、リアが怖いから[n]言うこと聞いてる訳じゃないですよ。",
-   "en": "",
+   "en": "W-Well, I don't do what Lia says because[n]I'm scared of her, either.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn049:10:19",
    "jp": "………やるか。",
-   "en": "",
+   "en": "......Wanna go?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn049:10:21",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   }

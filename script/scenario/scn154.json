@@ -3,308 +3,308 @@
   {
    "id": "scn154:3:8",
    "jp": "お前達、何をやっているんだ。",
-   "en": "",
+   "en": "Hey! What do you think you're doing?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:3:10",
    "jp": "くそっ、人が来たか。[n]どうする？",
-   "en": "",
+   "en": "Damn, someone's coming. What do we do?",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn154:3:12",
    "jp": "逃げるに決まってるだろ！",
-   "en": "",
+   "en": "We run for it, what else!",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn154:3:25",
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:3:27",
    "jp": "ん、あっあぁ、悪いな。[n]助かった。",
-   "en": "",
+   "en": "Hm? Y-Yeah. Sorry about that.[n]You saved me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:29",
    "jp": "まったく、酷いことする人達だよね。",
-   "en": "",
+   "en": "Honestly, what horrible people!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:3:31",
    "jp": "おっ、お前は！！[n]あの時の、娘…。[n]どうしてお前がここにいるんだ。",
-   "en": "",
+   "en": "Y-You're... the girl from back then! What[n]are you doing here?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:33",
    "jp": "実は僕達、あなたに聞きたい[n]ことがあって来ました。",
-   "en": "",
+   "en": "Actually, we came because there's[n]something we want to ask you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:3:36",
    "jp": "おい！　お前ら！！[n]悠長におしゃべりとは余裕だよな。[n]だったらこいつと遊んでもらおうか！",
-   "en": "",
+   "en": "Oi! You lot! Got time to stand around and[n]chat, do you? Then try playing with this!",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn154:3:38",
    "jp": "アドラーお前も魔物の餌になるなら[n]本望だろ。恨むなら、自分の行いを[n]恨むことだな。",
-   "en": "",
+   "en": "Adler, you'll be happy to end up as[n]monster food too, eh? If you want to[n]blame something, blame what you did.",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn154:3:40",
    "jp": "あれは……",
-   "en": "",
+   "en": "Is that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:3:53",
    "jp": "くそっ、あいつら何てことを[n]闘技場の中でも最も危険な種目に[n]使うアートを起動させやがった。",
-   "en": "",
+   "en": "Damn it, what have they done!? They set[n]off the Art for the deadliest event in the[n]whole colosseum!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:54",
    "jp": "一度発動したら、数分間、[n]近くの魔物を、無差別に呼び寄せる。",
-   "en": "",
+   "en": "Once it's triggered, it calls in every[n]monster nearby, no matter what kind, for[n]several minutes.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:55",
    "jp": "お前ら、早く逃げろ。[n]ここはもうすぐ、あのアートから[n]出てくる魔物で一杯になるぞ。",
-   "en": "",
+   "en": "You two, run, quick. Any moment now, this[n]place'll be packed with the monsters that[n]Art brings out.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:62",
    "jp": "遅かったか……けど、お前らなら[n]なんとかここから抜けれるだろう。[n]俺のことはいい。さっさと行け。",
-   "en": "",
+   "en": "Too late... But you two should be able[n]to get out of here somehow. Never[n]mind me. Just go.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:64",
    "jp": "何言ってるの。ダメだよ。[n]逃げるなら、アドラーも[n]一緒に行かないと。",
-   "en": "",
+   "en": "What are you saying? No way! If we run,[n]you've gotta come too, Adler.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:3:66",
    "jp": "なっ、ば、馬鹿かお前は。[n]俺が前に、お前に対してどんなことを[n]したのか忘れたのか！！",
-   "en": "",
+   "en": "Wha... A-Are you an idiot!? Did you forget[n]what I did to you!?",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:67",
    "jp": "俺にはこうされるだけの十分な[n]理由があるんだよ。",
-   "en": "",
+   "en": "I've given people more than enough[n]reason to do this to me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:69",
    "jp": "おぃ。そっちの兄ちゃん。[n]さっさと、このガキを連れてけよ。",
-   "en": "",
+   "en": "Hey. You there, boy. Hurry up and get[n]this brat out of here.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:71",
    "jp": "それは、できないかな。[n]僕もナツと同じ意見。ここから[n]逃げるならみんな一緒じゃないと。",
-   "en": "",
+   "en": "I don't think I can. I agree with Natsu. If[n]we get out of here, we all go together.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:3:73",
    "jp": "ああぁ、そうか俺に聞きたいことが[n]あるとか言ってたな。[n]なんでも聞け、今すぐ答えてやるよ。",
-   "en": "",
+   "en": "Aah, right, you said you had[n]something to ask me. Ask anything. I'll[n]answer right now.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:75",
    "jp": "だから、聞きたいことを聞いたら[n]とっとと逃げろ！！",
-   "en": "",
+   "en": "So once you've asked it, get the[n]hell out of here!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:77",
    "jp": "うるさいなぁ。[n]ボクと%sが絶対守って[n]あげるから、ちょっと黙ってて！！",
-   "en": "",
+   "en": "You're so noisy! %s and me[n]are gonna protect you, no matter[n]what, so hush!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:3:79",
    "jp": "お前ら……何考えている。[n]今の俺には……金はないんだぞ。[n]守る価値なんて……",
-   "en": "",
+   "en": "What are you two thinking...? I've got... no[n]money now. There's no profit in[n]protecting me...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:3:81",
    "jp": "%s。[n]来るよ。気を付けて。",
-   "en": "",
+   "en": "%s, here they come. Be careful.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:3:83",
    "jp": "そういう、ナツこそ。[n]無茶しないでね。",
-   "en": "",
+   "en": "You too, Natsu. Don't do[n]anything reckless.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:9",
    "jp": "なぁ、なんであの娘も、お前も[n]俺を守ろうとするんだ。[n]俺はあの時………。",
-   "en": "",
+   "en": "Hey, why are you and that girl trying to[n]protect me? Back then, I...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:5:11",
    "jp": "反省………[n]しているんですよね。",
-   "en": "",
+   "en": "You're sorry for it... aren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:13",
    "jp": "えっ、あっ。あぁ。[n]一応な。",
-   "en": "",
+   "en": "Huh? Ah... Yeah. I suppose I am.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:5:15",
    "jp": "だったら、いいですよ。[n]あの時のことは。",
-   "en": "",
+   "en": "Then it's fine. What happened back[n]then, I mean.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:17",
    "jp": "それだけで、許してくれるのか……。",
-   "en": "",
+   "en": "That's all it takes for you to forgive me...?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:5:19",
    "jp": "許すとか……許さないってことじゃ[n]ないんですよ。",
-   "en": "",
+   "en": "It isn't really about forgiving... or[n]not forgiving.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:21",
    "jp": "僕達はあの時、[n]もっと頑張ろうって約束しました。",
-   "en": "",
+   "en": "Back then, the two of us made a promise[n]to try even harder.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:22",
    "jp": "けど、頑張り続けるためには手の届く[n]範囲に助けられる人がいるなら絶対に[n]諦めたらいけないんです。",
-   "en": "",
+   "en": "But to keep trying, we can never give up[n]on someone we can help, not when[n]they're within our reach.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:24",
    "jp": "一度でも諦めたら、[n]もう頑張れなくなる気がするから。",
-   "en": "",
+   "en": "I feel like if we gave up even once, we[n]wouldn't be able to try anymore.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn154:5:26",
    "jp": "お、俺は……",
-   "en": "",
+   "en": "I... I'm...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:6:9",
    "jp": "お前……あの時の娘だろ。[n]なんで俺を守ろうとするんだ。",
-   "en": "",
+   "en": "You're... the girl from back then, right?[n]Why are you trying to protect me?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:6:11",
    "jp": "もう、しつこいな。[n]ボクが守りたいから守るの。[n]なにか文句ある！！",
-   "en": "",
+   "en": "Oh, you just don't quit! I'm[n]protecting you 'cause I want to! Got[n]a problem with that!?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:6:13",
    "jp": "ボクはもう、目の前で傷ついてる[n]人を見るのは嫌なの。",
-   "en": "",
+   "en": "I don't wanna see people get hurt right in[n]front of me anymore.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:6:15",
    "jp": "何言ってる。[n]それで、自分が怪我したら[n]どうするんだ。",
-   "en": "",
+   "en": "What are you talking about? What if you[n]get hurt yourself?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:6:17",
    "jp": "我慢するよ。[n]だって、痛いだけじゃない。[n]そんなのいくらだって我慢できるよ。",
-   "en": "",
+   "en": "I'll put up with it. I mean, it only[n]hurts. I can put up with that as[n]much as I have to.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:6:19",
    "jp": "でもね、他の人が傷つく所を[n]見るのは我慢なんてできないよ。[n]きゅうって心が変になる。",
-   "en": "",
+   "en": "But seeing other people get hurt, I[n]can't put up with that. My heart goes all[n]tight and funny.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn154:6:21",
    "jp": "俺は……。",
-   "en": "",
+   "en": "I...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn154:6:23",
    "jp": "ほら、アドラーは後ろに隠れるの。[n]ボクと%sが守って[n]あげるから。",
-   "en": "",
+   "en": "Come on, Adler, you hide behind us.[n]%s and me will protect you.",
    "box": "msg",
    "speaker": "ナツ"
   }

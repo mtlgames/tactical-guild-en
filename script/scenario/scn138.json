@@ -3,245 +3,245 @@
   {
    "id": "scn138:2:8",
    "jp": "本当にこれでいいのかな？",
-   "en": "",
+   "en": "Are you sure about this one?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:10",
    "jp": "いいのよ。",
-   "en": "",
+   "en": "I'm sure.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:11",
    "jp": "ロイがハッキリしないのが[n]悪いんだから、これくらい[n]わかりやすいプレゼントじゃないと。",
-   "en": "",
+   "en": "It's Roy's fault for not making himself[n]clear. A present has to be at least[n]this obvious.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:13",
    "jp": "でも、大きすぎないかな？[n]この花。",
-   "en": "",
+   "en": "But isn't it too big? This flower.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:15",
    "jp": "こういうのは大きい程[n]強い気持ちを表すものなのよ。",
-   "en": "",
+   "en": "With these things, the bigger they are,[n]the stronger the feelings they show.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:17",
    "jp": "そうなのかな。",
-   "en": "",
+   "en": "Is that how it works?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:35",
    "jp": "おわっ！",
-   "en": "",
+   "en": "Whoa!",
    "box": "msg",
    "speaker": "ボブ"
   },
   {
    "id": "scn138:2:37",
    "jp": "ボブ！？",
-   "en": "",
+   "en": "Bob!?",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:40",
    "jp": "てめぇ！[n]何しやがる！！",
-   "en": "",
+   "en": "Oi, you! What's the big idea!?",
    "box": "msg",
    "speaker": "ビル"
   },
   {
    "id": "scn138:2:42",
    "jp": "すみません…。[n]あの、大丈夫ですか。",
-   "en": "",
+   "en": "I'm so sorry... Um, are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:45",
    "jp": "アニキ…やべぇ…[n]やべぇよ…俺の壷が、[n]…完全に割れちまってる。",
-   "en": "",
+   "en": "Boss... This is bad... Real bad... My vase...[n]it's smashed to bits.",
    "box": "msg",
    "speaker": "ボブ"
   },
   {
    "id": "scn138:2:48",
    "jp": "ちっ、洒落にならねぇな。",
-   "en": "",
+   "en": "Tch. This ain't no joke.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:52",
    "jp": "お前らよぉ[n]この壷の価値が分かってんだろうな？[n]100万だぞ！！",
-   "en": "",
+   "en": "Oi, you two got any idea what this vase is[n]worth? A million, that's what!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:54",
    "jp": "すみません…。",
-   "en": "",
+   "en": "I'm so sorry...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:56",
    "jp": "しかし、まぁ、[n]割れちまったもんは仕方ねぇ。[n]形あるものはいつか壊れる運命だ。",
-   "en": "",
+   "en": "But hey, what's broke is broke.[n]Everything with a shape's gotta[n]break someday.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:58",
    "jp": "それで、当然。[n]弁償してくれるんだよな？",
-   "en": "",
+   "en": "So naturally, you're gonna[n]pay for it, right?",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:60",
    "jp": "えぇええええ！！！[n]無理ですよ。そんな大金。",
-   "en": "",
+   "en": "Whaaaat!? I can't! Not that much money!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:62",
    "jp": "大丈夫、大丈夫。[n]人間、死ぬ気になれば、[n]なんだって出来るって。",
-   "en": "",
+   "en": "Sure you can, sure you can. A man can do[n]anything if he's ready to die for it.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:64",
    "jp": "それとも…[n]てめぇが壊したもんの責任すら[n]取れねぇってのか？",
-   "en": "",
+   "en": "Or what... You tellin' me you can't even own[n]up to what you broke?",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:66",
    "jp": "取れないわね。",
-   "en": "",
+   "en": "No, he can't.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:67",
    "jp": "なに？　いまどき当たり屋？　[n]古臭い手使ってるのね。",
-   "en": "",
+   "en": "What is this? The old broken-vase[n]scam, in this day and age? How stale[n]can you get?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:69",
    "jp": "言いがかりをつけようってのか[n]いい度胸じゃねぇか。",
-   "en": "",
+   "en": "You accusin' us of somethin'? You[n]got some nerve.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:71",
    "jp": "そこの壷、値札貼ったままよ。[n]100G？　安い壷ね。",
-   "en": "",
+   "en": "That vase still has its price tag on.[n]100G? What a cheap vase.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:74",
    "jp": "えっ！？[n]そんなはずねぇよ。だって、俺[n]ちゃんと、はずしたよ。",
-   "en": "",
+   "en": "Huh!? No way! But I took it[n]off! I know I did!",
    "box": "msg",
    "speaker": "ボブ"
   },
   {
    "id": "scn138:2:77",
    "jp": "あっ、この馬鹿！！！",
-   "en": "",
+   "en": "Agh, you idiot!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:79",
    "jp": "…で、なにか他に言うことは？",
-   "en": "",
+   "en": "...So, do you have anything else to say?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:81",
    "jp": "このガキ…[n]調子に乗りやがって…",
-   "en": "",
+   "en": "You little brat... Gettin' all cocky...",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:82",
    "jp": "だぁっもう面倒くせぇ！！[n]やっちまえ！！",
-   "en": "",
+   "en": "Gah, I've had it with this! Get 'em!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn138:2:84",
    "jp": "どうするんだよ。[n]怒らせちゃったじゃないか。",
-   "en": "",
+   "en": "Now what do we do? You went and[n]made them mad.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn138:2:86",
    "jp": "うるさい馬鹿！！[n]元はと言えば、あなたがこんなのに[n]絡まれるのが悪いんでしょう！！",
-   "en": "",
+   "en": "Shut up, dummy! It's your fault for[n]letting people like this pick on you in[n]the first place!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:87",
    "jp": "それに、勝手に向こうがキレただけで[n]わたしのせいじゃないでしょ！",
-   "en": "",
+   "en": "And they lost their temper all by[n]themselves! It is NOT my fault!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:90",
    "jp": "それより%s。[n]この花そこに置いておくから[n]ちゃんと守りなさいよ。",
-   "en": "",
+   "en": "More importantly, %s, I'm putting[n]this flower down over there. Make sure[n]you guard it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:91",
    "jp": "後で傷とかついてたら[n]許さないからね？",
-   "en": "",
+   "en": "If I find one scratch on it later, I won't[n]forgive you. Got it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:92",
    "jp": "さ、行くわよ！",
-   "en": "",
+   "en": "Now, let's go!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn138:2:94",
    "jp": "そんな～",
-   "en": "",
+   "en": "Oh, come on...",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,196 +3,196 @@
   {
    "id": "scn137:0:7",
    "jp": "おぉ～坊主。悪いな。[n]俺の代わりに買い物行ってくれるん[n]だってな。",
-   "en": "",
+   "en": "Ohh, kid. Sorry about this. Hear you're[n]gonna do my shopping for me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:9",
    "jp": "あっ、隊長。[n]別にそれはいいんですけど…。",
-   "en": "",
+   "en": "Ah, Captain. I don't really mind, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:10",
    "jp": "なにを買ってくればいいんですか？",
-   "en": "",
+   "en": "What am I supposed to buy?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:12",
    "jp": "ん？　[n]依頼書に書いておいただろう。",
-   "en": "",
+   "en": "Hm? I wrote it on the request, didn't I?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:13",
    "jp": "誕生日プレゼントなんだから[n]それっぽいのを頼む。",
-   "en": "",
+   "en": "It's a birthday present, so get me[n]something that looks the part.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:15",
    "jp": "それっぽいのですか……[n]誰にプレゼントするんですか？",
-   "en": "",
+   "en": "Looks the part... Who is the present for?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:17",
    "jp": "ん、ん～……[n]そいつはだな……。",
-   "en": "",
+   "en": "Hm? Uhh... Well, that's...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:18",
    "jp": "秘密だ。",
-   "en": "",
+   "en": "A secret.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:20",
    "jp": "秘密って……[n]それじゃあ、なにを買えばいいのか[n]わからないじゃないですか。",
-   "en": "",
+   "en": "A secret? But then how am I supposed to[n]know what to buy?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:22",
    "jp": "うるせぇ！！",
-   "en": "",
+   "en": "Shut up!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:23",
    "jp": "そこを何とかするのが[n]優秀な冒険者だろうが。",
-   "en": "",
+   "en": "A good adventurer figures that stuff[n]out somehow.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:24",
    "jp": "ほら、さっさと行きやがれ！！",
-   "en": "",
+   "en": "Now quit stalling and get going!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn137:0:33",
    "jp": "それで、[n]わたしの所に相談にきたの？",
-   "en": "",
+   "en": "So you came to me for advice?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:35",
    "jp": "ごめん。",
-   "en": "",
+   "en": "Sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:37",
    "jp": "まったく……[n]怪我なんて言い訳に[n]決まってるじゃない。",
-   "en": "",
+   "en": "Honestly... That injury of his is obviously[n]just an excuse.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:38",
    "jp": "それだから、あなたは[n]ロイに良いようにこき使われるのよ。",
-   "en": "",
+   "en": "This is exactly why Roy gets to work[n]you like a mule.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:39",
    "jp": "まぁいいわ。[n]それじゃあ、早速。[n]買いに行きましょう。",
-   "en": "",
+   "en": "Oh, fine. Come on, let's go and[n]buy it right now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:41",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thanks.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:42",
    "jp": "けど、一体誰に渡すつもり[n]なんだろう。",
-   "en": "",
+   "en": "But who on earth is he going[n]to give it to?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:44",
    "jp": "そんなこと、考えるまでも[n]ないじゃない。",
-   "en": "",
+   "en": "You don't even need to think about that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:45",
    "jp": "あいつが、わざわざ誕生日に[n]プレゼントを渡そうと思う人なんて[n]限られているでしょ。",
-   "en": "",
+   "en": "There aren't many people that man[n]would bother getting a birthday[n]present for, are there?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:47",
    "jp": "………[n]副隊長かな？",
-   "en": "",
+   "en": "......The Vice-Captain, maybe?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:49",
    "jp": "たぶんね。",
-   "en": "",
+   "en": "Probably.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:51",
    "jp": "そういえば、あの2人って[n]付き合ってるのかな？",
-   "en": "",
+   "en": "Come to think of it, are those[n]two going out?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn137:0:53",
    "jp": "えっ……そうね。[n]わたしが初めてあった時から[n]いつも一緒にいたけど……。",
-   "en": "",
+   "en": "Huh...? Well... They've always[n]been together, ever since I[n]first met them, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:54",
    "jp": "恋人とか……夫婦って[n]いう感じでもないし……。",
-   "en": "",
+   "en": "They don't really seem like lovers... or a[n]married couple, either...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:56",
    "jp": "そうだ。いいこと考えた。[n]誕生日プレゼントって話しだし[n]ちょうどいい。",
-   "en": "",
+   "en": "That's it. I've got a good idea. And a[n]birthday present is the perfect excuse.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn137:0:57",
    "jp": "ほら、%s。[n]早速行くわよ！",
-   "en": "",
+   "en": "Come on, %s. We're[n]going, right now!",
    "box": "msg",
    "speaker": "リア"
   }

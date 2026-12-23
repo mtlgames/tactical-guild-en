@@ -3,574 +3,574 @@
   {
    "id": "scn107:0:8",
    "jp": "この先がその村なんだよね。",
-   "en": "",
+   "en": "So the village is just up ahead, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn107:0:10",
    "jp": "街道からは離れますが、[n]とても良い村です。",
-   "en": "",
+   "en": "It lies away from the highway, but it is a[n]very good village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:0:11",
    "jp": "ここまでくれば後少しです。[n]急ぎましょう。",
-   "en": "",
+   "en": "We have only a little farther to go.[n]Let us hurry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:7",
    "jp": "よく来たな。ロゼッタ。",
-   "en": "",
+   "en": "You have come, Rosetta. Good.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:9",
    "jp": "ヴァーラ様。[n]いったい何があったのですか？",
-   "en": "",
+   "en": "Vaara-sama. What in the world has[n]happened here?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:11",
    "jp": "村の様子には……[n]変わりはないようですが？",
-   "en": "",
+   "en": "The village looks... no different from usual.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:13",
    "jp": "すまぬな。[n]どうも誤報らしい。",
-   "en": "",
+   "en": "My apologies. It appears to have been a[n]false report.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:15",
    "jp": "そうですか…。",
-   "en": "",
+   "en": "I see...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:17",
    "jp": "ですが、何事もないのならば…[n]……何よりです。",
-   "en": "",
+   "en": "But if nothing has happened... then I[n]could not ask for more.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:19",
    "jp": "間違いであることを伝える[n]使いを走らせたのだが…[n]一足遅かったようだな。",
-   "en": "",
+   "en": "I sent a messenger to tell you of the[n]mistake... He was a step too late, it seems.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:21",
    "jp": "ヴァーラ様。[n]ダールが先に来ていると[n]思うのですが、彼は何処に？",
-   "en": "",
+   "en": "Vaara-sama. Dahl should have arrived[n]before us. Where is he?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:23",
    "jp": "いや、そのような報告は[n]聞いておらぬな。",
-   "en": "",
+   "en": "No. I have heard no such report.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:25",
    "jp": "さて、私は他にやることが[n]あるのでな。[n]失礼させてもらう。",
-   "en": "",
+   "en": "Now, I have other matters to attend to.[n]You will excuse me.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:27",
    "jp": "……ダールさんに何か[n]あったのでしょうか？",
-   "en": "",
+   "en": "...Do you think something's happened[n]to Dahl-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn107:1:29",
    "jp": "…わかりません。[n]どこかで追い越してしまったの[n]かもしれませんし……。",
-   "en": "",
+   "en": "...I do not know. Perhaps we passed him[n]somewhere on the road...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:30",
    "jp": "しばらく、この村で彼を[n]待ってみましょう。",
-   "en": "",
+   "en": "Let us wait for him here in the[n]village for a while.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:38",
    "jp": "うぅ……腹が減ったっス。",
-   "en": "",
+   "en": "Urgh... I'm starving, y'know...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:40",
    "jp": "へぇ。まだ生きてたんだ。[n]しぶといもんだね～。",
-   "en": "",
+   "en": "Oh? Still alive, are you? You just don't[n]know when to quit.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:42",
    "jp": "繊細なこの僕には、こんなところ[n]1日だって我慢できそうもないよ。",
-   "en": "",
+   "en": "A delicate soul like me couldn't stand one[n]day in a place like this.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:44",
    "jp": "……なんの用っスか。[n]オレをこんな所に閉じ込めて[n]何考えてんですか。",
-   "en": "",
+   "en": "...Whaddya want? What're you playing at,[n]locking me up in here?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:46",
    "jp": "さぁ？",
-   "en": "",
+   "en": "Who knows?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:48",
    "jp": "僕はさっさと、始末したらって[n]言ったんだけどね。",
-   "en": "",
+   "en": "I did say we should just get rid of[n]you, you know.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:50",
    "jp": "ほら、君ってウザイじゃない？",
-   "en": "",
+   "en": "I mean, you ARE kind of a[n]pest, aren't you?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:52",
    "jp": "そうそう、今日は君に[n]伝えることがあるんだった。",
-   "en": "",
+   "en": "Oh, that's right. I had something to[n]tell you today.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:54",
    "jp": "ロゼッタ達が着いたよ。[n]もうすぐ、君の役目も終わるね。",
-   "en": "",
+   "en": "Rosetta and her friends are here. Your[n]part's nearly over.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:56",
    "jp": "……ロゼッタさんは、お前達の[n]思い通りになんて動かないっスよ。",
-   "en": "",
+   "en": "...Rosetta-san's never gonna dance to[n]your tune, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:58",
    "jp": "それは、どうだろうね。",
-   "en": "",
+   "en": "Oh, I wouldn't be so sure.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:60",
    "jp": "でも…君も馬鹿だよね～。[n]僕達の想像どおり一人で来てさ。",
-   "en": "",
+   "en": "But you really are a fool, aren't you?[n]Coming here all alone, just like we figured.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:62",
    "jp": "馬鹿じゃないの？",
-   "en": "",
+   "en": "What are you, stupid?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:64",
    "jp": "教えてやるよ。あの伝令は、[n]君を誘い出すための嘘さ。",
-   "en": "",
+   "en": "Let me fill you in. That messenger was a lie[n]to lure you out.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:66",
    "jp": "…そんなことを言うために[n]わざわざ、オレの所に来たんスか？",
-   "en": "",
+   "en": "...You came all the way down here just[n]to tell me that?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:68",
    "jp": "そうそう。[n]僕は有言実行タイプだからね。",
-   "en": "",
+   "en": "Right, right. See, I'm the type who's as[n]good as his word.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:70",
    "jp": "僕が襲われると言った以上、[n]この村には本当に[n]襲われてもらうからさ。",
-   "en": "",
+   "en": "I said this village was under attack. So[n]now it really has to be attacked.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:73",
    "jp": "何を考えているっスか！！[n]オレの村に何をする気っスか！！",
-   "en": "",
+   "en": "What're you planning!? What're you gonna[n]do to my village!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:75",
    "jp": "じゃあね。",
-   "en": "",
+   "en": "Bye, then.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:77",
    "jp": "もう会うことはないと思うけど、[n]せいぜい、あの世って所で[n]親孝行してよね。",
-   "en": "",
+   "en": "I doubt we'll meet again, but do be a[n]good son to your parents. In the next[n]world, I mean.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:79",
    "jp": "待つっスよ！[n]オレの村に何かしたら、[n]絶対に許さないっスよ！！！",
-   "en": "",
+   "en": "Hold it! You do anything to my village and[n]I'll never forgive you, y'hear!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn107:1:81",
    "jp": "はははははっ。",
-   "en": "",
+   "en": "Ahahahaha!",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:83",
    "jp": "勝手に言ってろよ。平民。",
-   "en": "",
+   "en": "Yap all you want, commoner.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn107:1:91",
    "jp": "少し……遅すぎませんか？[n]僕達より先に出たはずですよ。",
-   "en": "",
+   "en": "Isn't he... a bit too late? He should have[n]set out before us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn107:1:93",
    "jp": "……そうですね。",
-   "en": "",
+   "en": "...Yes, he should have.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:94",
    "jp": "さすがにこれは、遅すぎます。",
-   "en": "",
+   "en": "No matter how I look at it, this[n]is far too late.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:96",
    "jp": "探しに行くべきなのかも[n]しれませんね。",
-   "en": "",
+   "en": "Perhaps we ought to go and look for him.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:102",
    "jp": "ロゼッタ様。ヴァーラ様より[n]すぐに来るように、とのことです。",
-   "en": "",
+   "en": "Rosetta-sama. Vaara-sama asks that you[n]come to him at once.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn107:1:104",
    "jp": "わかりました。[n]%sさん。[n]少し行ってきます。",
-   "en": "",
+   "en": "Understood. %s-san, I will be[n]back shortly.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:111",
    "jp": "すまぬな。[n]呼び出したりなどして。",
-   "en": "",
+   "en": "Forgive me for summoning you like this.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:113",
    "jp": "いえ、それでどのような[n]御用でしょうか？",
-   "en": "",
+   "en": "Not at all. What is it that you[n]require of me?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:115",
    "jp": "うむ。[n]…ロゼッタよ。",
-   "en": "",
+   "en": "Hm. ...Rosetta.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:117",
    "jp": "貴様は、この国をどう思う。",
-   "en": "",
+   "en": "What do you think of this country?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:119",
    "jp": "国ですか？",
-   "en": "",
+   "en": "Of the country?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:121",
    "jp": "そうだ。[n]今の国のあり方についてどう思う。",
-   "en": "",
+   "en": "Yes. What do you think of the state[n]it is in today?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:122",
    "jp": "国は民を守り、民は国を支える。[n]そして、その国の代行者たるものが[n]貴族であり、我ら騎士なのだ。",
-   "en": "",
+   "en": "A country guards its people; the[n]people uphold it. Nobles, and we[n]knights, act in its name.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:124",
    "jp": "だが、それがどうだ。",
-   "en": "",
+   "en": "And yet, look at it now.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:126",
    "jp": "国を支えるべき民が、[n]研究のため、利益のためなどと[n]下らぬ理由で国の命に逆らい、",
-   "en": "",
+   "en": "The people who should uphold it defy[n]its orders for petty reasons:[n]research, profit.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:127",
    "jp": "あまつさえ、冒険者などと自称する[n]チンピラを雇い、好き勝手している[n]奴らまでもがいる。",
-   "en": "",
+   "en": "Some even hire thugs who style[n]themselves adventurers, and do entirely[n]as they please.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:129",
    "jp": "そもそも、国がギルド等を作り[n]冒険者を擁護しているなど、[n]馬鹿げた話だ。",
-   "en": "",
+   "en": "That the country itself founds guilds and[n]shelters these adventurers is absurd.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:130",
    "jp": "この国は、一度変わらねばならん。[n]正しき道へと導かねばならん。",
-   "en": "",
+   "en": "This country must change. It must be led[n]onto the right path.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:132",
    "jp": "待って下さい。",
-   "en": "",
+   "en": "Please wait.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:134",
    "jp": "それは、少々話が飛躍しすぎなので[n]はないでしょうか？",
-   "en": "",
+   "en": "Is that not rather too great a leap?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:136",
    "jp": "確かに冒険者の中には、[n]ギルドにも所属せず、法を[n]守らないものもいますが…。",
-   "en": "",
+   "en": "It is true that some adventurers belong[n]to no guild and do not obey the law...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:138",
    "jp": "ギルドそのものは、多くの[n]民のため必要なものです。",
-   "en": "",
+   "en": "But the guilds themselves are needed,[n]for the sake of many people.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:139",
    "jp": "それに、彼らは決してチンピラ[n]などではありません。",
-   "en": "",
+   "en": "And adventurers are most[n]certainly not thugs.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:140",
    "jp": "共に、国を思い、民のことを思う[n]私達の仲間ではないでしょうか？",
-   "en": "",
+   "en": "They care for the country and[n]its people, as we do. Are they not[n]our comrades?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:142",
    "jp": "嘆かわしい。",
-   "en": "",
+   "en": "Deplorable.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:144",
    "jp": "まさか……貴様までが[n]そのような考えに毒されるとは。",
-   "en": "",
+   "en": "To think... that even you would be[n]poisoned by such ideas.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:146",
    "jp": "ですか…ヴァーラ様。[n]彼等に同行するよう[n]命じたのは貴方ではありませんか。",
-   "en": "",
+   "en": "But... Vaara-sama, was it not you who[n]ordered me to travel with them?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:148",
    "jp": "その通りだ。",
-   "en": "",
+   "en": "It was.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:150",
    "jp": "冒険者と共に行動し、その実態を[n]見せてやろうと思ったが……[n]逆効果であったか……。",
-   "en": "",
+   "en": "I meant you to travel with adventurers[n]and see what they truly are... It had the[n]opposite effect.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:152",
    "jp": "だが…まぁ、既に本来の目的は[n]果たせた…この程度は許容範囲[n]と言うべきか…。",
-   "en": "",
+   "en": "But... no matter. The true aim is already[n]achieved... This much I can tolerate...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:154",
    "jp": "何を言っているのですか？",
-   "en": "",
+   "en": "What are you saying?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:156",
    "jp": "余興は終わりだ。[n]騎士団に戻れ。",
-   "en": "",
+   "en": "The diversion is over. Return[n]to the Knights.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:158",
    "jp": "そんな！！　[n]勝手すぎます！",
-   "en": "",
+   "en": "What!? You cannot simply decide[n]that on your own!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:160",
    "jp": "いきなり戻れなど言われても…[n]彼らになんと言ったら。",
-   "en": "",
+   "en": "To be told to return so suddenly... What[n]am I to say to them?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:162",
    "jp": "……貴様はなんだ！[n]騎士であろう！！",
-   "en": "",
+   "en": "...What are you!? You are a knight,[n]are you not!?",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:164",
    "jp": "ならば、つまらぬことに拘らず。",
-   "en": "",
+   "en": "Then do not cling to trifles.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:166",
    "jp": "常に民を守ることを考えるべき[n]ではないのか？",
-   "en": "",
+   "en": "Should your thoughts not be, at all times,[n]on protecting the people?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:167",
    "jp": "たとえそのために、友に非難され[n]ようと、その非難を甘んじて[n]受けるべきではないのか？",
-   "en": "",
+   "en": "Even if your friends condemn you for it,[n]should you not accept that willingly?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:168",
    "jp": "それとも……貴様は[n]自らの誓いを、捨てるというのか…？",
-   "en": "",
+   "en": "Or... do you mean to cast aside[n]your own oath...?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:170",
    "jp": "………私は時がくれば……[n]…自らの使命を果たします。[n]その覚悟はできています。",
-   "en": "",
+   "en": "...When the time comes... I will fulfill my duty.[n]I am prepared for that.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:171",
    "jp": "…ですが、それとこれとは……[n]……今すぐ騎士団に戻らなくても…。",
-   "en": "",
+   "en": "...But that is another matter...[n]Surely I need not return to the[n]Knights right now...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:174",
    "jp": "安心するが良い。[n]丁度よい機会だからな。",
-   "en": "",
+   "en": "Set your mind at ease. This is a[n]fine opportunity.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:1:176",
    "jp": "貴様の悩みの元を[n]絶つように命じておいた。",
-   "en": "",
+   "en": "I have given orders to cut off your[n]worries at the root.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
@@ -584,35 +584,35 @@
   {
    "id": "scn107:1:180",
    "jp": "それは…どういう意味ですか……。",
-   "en": "",
+   "en": "What... do you mean by that...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:1:182",
    "jp": "薄汚いどぶ鼠を駆除する。[n]…それだけの話だ。",
-   "en": "",
+   "en": "Some filthy sewer rats are to be[n]exterminated. ...That is all.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn107:2:1",
    "jp": "あの村から出ているのって…[n]煙……かな？",
-   "en": "",
+   "en": "That stuff rising from the village... is[n]that... smoke?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn107:2:3",
    "jp": "…%sさん。[n]村の様子がおかしい。[n]急ぎましょう。",
-   "en": "",
+   "en": "...%s-san. Something is wrong in[n]the village. We must hurry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn107:2:5",
    "jp": "うん。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   }

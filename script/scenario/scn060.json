@@ -3,49 +3,49 @@
   {
    "id": "scn060:1:1",
    "jp": "頃合か。",
-   "en": "",
+   "en": "The time has come.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn060:2:1",
    "jp": "シキさん。[n]どうしてこんなことを。",
-   "en": "",
+   "en": "Shiki-san. Why are you doing this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn060:2:3",
    "jp": "知りたくば、[n]追って来い。",
-   "en": "",
+   "en": "If you wish to know, come after me.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn060:3:1",
    "jp": "『ナトゥプラック』。",
-   "en": "",
+   "en": "'Natuplak.'",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn060:3:8",
    "jp": "魔物が消えていく。",
-   "en": "",
+   "en": "The monsters are vanishing.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn060:3:10",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn060:3:14",
    "jp": "待ちなさい！！",
-   "en": "",
+   "en": "Stop right there!!",
    "box": "shout",
    "speaker": "リア"
   }

@@ -3,140 +3,140 @@
   {
    "id": "scn148:1:1",
    "jp": "……あ～酷い目にあった。",
-   "en": "",
+   "en": "...Ugh, that was horrible.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:3",
    "jp": "いいのかな？[n]あの娘、置いてきちゃって。[n]随分慕ってたみたいだけど。",
-   "en": "",
+   "en": "Was it okay to leave that girl behind? She[n]seemed to really adore you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn148:1:5",
    "jp": "いい迷惑よ。",
-   "en": "",
+   "en": "It's a nuisance, that's what it is.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:7",
    "jp": "けど、やっぱり、リアが[n]学園にいた時の友達だったんだね。",
-   "en": "",
+   "en": "But she was a friend from your Academy[n]days after all, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn148:1:9",
    "jp": "友達って言うのとは、[n]ちょっと違うけどね。",
-   "en": "",
+   "en": "\"Friend\" isn't quite the word for it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:11",
    "jp": "別に、嫌いじゃないんだけど…[n]あそこまで、引っ付かれてると[n]鬱陶しくてね。",
-   "en": "",
+   "en": "I don't dislike her or anything... But[n]having someone cling to me that much[n]gets on my nerves.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:13",
    "jp": "ただいま～[n]ねぇねぇ、さっき帰り際に[n]ギルドを覗いてきたんだけどね。",
-   "en": "",
+   "en": "I'm back! Hey, hey, I took a peek in at the[n]guild on my way home, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn148:1:14",
    "jp": "凄いわよ。お姉さん達の部隊直指定で[n]入りたいって人がいてね～。[n]この人なんだけどどうかな？",
-   "en": "",
+   "en": "It's amazing! Somebody's asked to join[n]our party, by name! Here's who it is.[n]What d'you think?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn148:1:16",
    "jp": "珍しいわね。[n]どんな人がって……",
-   "en": "",
+   "en": "That's unusual. What sort of[n]person would...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:18",
    "jp": "どうしたのリア。",
-   "en": "",
+   "en": "What's wrong, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn148:1:20",
    "jp": "却下！",
-   "en": "",
+   "en": "Denied!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:22",
    "jp": "え～、お姉さん面白くなると[n]思うのにな～。",
-   "en": "",
+   "en": "Aww, but big sis thinks it'd[n]be so much fun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn148:1:24",
    "jp": "絶対に却下。[n]わたしは全然面白くない。",
-   "en": "",
+   "en": "Absolutely denied. It would be no[n]fun for me at all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:26",
    "jp": "え～と……あぁ、なるほど。[n]入りたい人って…サーラさんなんだ。",
-   "en": "",
+   "en": "Um... Oh, I see. The person who wants to[n]join... is Sarah-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn148:1:28",
    "jp": "わかってるでしょうね。[n]%s。",
-   "en": "",
+   "en": "You do understand, don't you,[n]%s?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:29",
    "jp": "もし、私に黙ってあの子を[n]入れようとしたらどうなるか。",
-   "en": "",
+   "en": "What will happen if you try to let that girl[n]in without telling me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:31",
    "jp": "わかってるよ。[n]それに、僕がリアの嫌がることを[n]するわけないだろ。",
-   "en": "",
+   "en": "I understand. Besides, I'd never do[n]anything you didn't like, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn148:1:33",
    "jp": "そ、そう。[n]それなら、いいけど…。",
-   "en": "",
+   "en": "O-Oh. Well, as long as that's clear...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn148:1:35",
    "jp": "面白そうなのにな……。",
-   "en": "",
+   "en": "But it sounded like fun...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn148:1:37",
    "jp": "しつこい！！",
-   "en": "",
+   "en": "Give it up!",
    "box": "shout",
    "speaker": "リア"
   }

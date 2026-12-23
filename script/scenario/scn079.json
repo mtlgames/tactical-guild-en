@@ -3,427 +3,427 @@
   {
    "id": "scn079:5:7",
    "jp": "ナツ！[n]大丈夫！？",
-   "en": "",
+   "en": "Natsu! Are you all right!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:5:9",
    "jp": "%s！？[n]どうして来たの！[n]危ないよ！！",
-   "en": "",
+   "en": "%s!? Why'd you come!?[n]It's dangerous!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:5:11",
    "jp": "それは、[n]お姉さん達の台詞かな？",
-   "en": "",
+   "en": "Isn't that big sis's line?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn079:5:13",
    "jp": "とにかく、この状況を[n]何とかしないとね。",
-   "en": "",
+   "en": "Anyway, we have to do something[n]about this mess.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:5:15",
    "jp": "まずは、この魔物達を[n]おとなしくさせないと…。",
-   "en": "",
+   "en": "First, we need to calm these[n]monsters down...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:25",
    "jp": "えぇい何をやっている。[n]なんであんなガキ相手に[n]てこずっていやがるんだ。",
-   "en": "",
+   "en": "Argh, what are you doing!? How can you[n]be having trouble with a few brats?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:27",
    "jp": "もっと、強力な奴だ。[n]もっと、強力な魔物よ来い。",
-   "en": "",
+   "en": "Something stronger. Come to me! Give me a[n]stronger monster!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:29",
    "jp": "ダメ！！[n]それ以上は、本当に危険なの！！",
-   "en": "",
+   "en": "No!! Any more is really, really dangerous!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:31",
    "jp": "命乞いしても遅いわ。",
-   "en": "",
+   "en": "Too late to beg for your lives!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:33",
    "jp": "素直に殺されなかった[n]お前らが悪いんだ。",
-   "en": "",
+   "en": "It's your own fault for not dying when[n]you were told to.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:40",
    "jp": "[n]ガゥアアアァァァ！！",
-   "en": "",
+   "en": "Grauaaaaargh!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:42",
    "jp": "おぉ、素晴らしい！",
-   "en": "",
+   "en": "Ooh, magnificent!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:49",
    "jp": "[n]ゴアアァァァ！",
-   "en": "",
+   "en": "Goaaaargh!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:55",
    "jp": "[n]グォガァァァ！",
-   "en": "",
+   "en": "Gwogaaaargh!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:57",
    "jp": "な、何だ。[n]俺はこんなに呼び出したおぼえは…[n]おい、止まれ。止まれ！",
-   "en": "",
+   "en": "Wh-What? I don't remember calling this[n]many... Hey, stop. Stop!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:60",
    "jp": "[n]ギシャァーッ！",
-   "en": "",
+   "en": "Gishaaa!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:62",
    "jp": "きゃぁぁぁぁ！！",
-   "en": "",
+   "en": "Eeeeeeek!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn079:9:64",
    "jp": "こ、こっちに来たぞ！！",
-   "en": "",
+   "en": "Th-They're coming this way!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn079:9:68",
    "jp": "[n]ギシャァーッ！",
-   "en": "",
+   "en": "Gishaaa!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:70",
    "jp": "なんで私が…。",
-   "en": "",
+   "en": "Why me...?",
    "box": "msg",
    "speaker": "観客"
   },
   {
    "id": "scn079:9:72",
    "jp": "逃げろ！！！",
-   "en": "",
+   "en": "Run for it!!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn079:9:77",
    "jp": "あ～あ、[n]何か大変なことになっちゃったね。",
-   "en": "",
+   "en": "Uh-oh. Looks like things just[n]got kinda awful.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn079:9:79",
    "jp": "いけない！！[n]街の方に、魔物が！！",
-   "en": "",
+   "en": "Oh no!! The monsters are[n]heading into town!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:81",
    "jp": "早くそれを止めて！！！！[n]暴走してるんだよ！！",
-   "en": "",
+   "en": "Hurry, make it stop!!! It's out of control!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:83",
    "jp": "うるさい！！[n]お前に言われなくてもわかってるわ。",
-   "en": "",
+   "en": "Shut up!! I don't need you to tell me that!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:84",
    "jp": "止まれ！　止まれよ！[n]止まれって言ってるだろ[n]このガラクタが！！",
-   "en": "",
+   "en": "Stop! Stop, damn it! I said stop, you[n]piece of junk!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:92",
    "jp": "[n]ガァウゥゥッ！",
-   "en": "",
+   "en": "Grawwwr!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:94",
    "jp": "な、なんだお前は、[n]この俺が誰だか、わかってんのか！",
-   "en": "",
+   "en": "Wh-What do you want!? Do you have any[n]idea who I am!?",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:106",
    "jp": "ぐぇ。",
-   "en": "",
+   "en": "Gweh.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn079:9:113",
    "jp": "アドラー様しっかりしてください。",
-   "en": "",
+   "en": "Adler-sama, please, hold on!",
    "box": "shout",
    "speaker": "イングリッド"
   },
   {
    "id": "scn079:9:115",
    "jp": "ここは僕達に任せて、[n]あなた達はその人を安全なところへ。",
-   "en": "",
+   "en": "We'll handle things here. Please get him[n]somewhere safe.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:117",
    "jp": "すまない。[n]助かる。",
-   "en": "",
+   "en": "Much obliged. You have our thanks.",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn079:9:130",
    "jp": "[n]グルルァァァ！！",
-   "en": "",
+   "en": "Grrruaaargh!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn079:9:140",
    "jp": "あ～あ。[n]あの魔物……アート食べちゃったよ。",
-   "en": "",
+   "en": "Aw, man. That monster... just ate the Art.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn079:9:142",
    "jp": "ナツちゃん。[n]これで、止まったりとかは……[n]しないんだよね。やっぱり。",
-   "en": "",
+   "en": "Natsu-chan, does that mean it'll all stop[n]now, or... No. Didn't think so.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn079:9:144",
    "jp": "うん………。[n]まだ、あのアートは動いてる。",
-   "en": "",
+   "en": "Yeah... That Art's still going.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:146",
    "jp": "あのアートを止める以外に[n]この状況をなんとかする方法は[n]ないんだよね？",
-   "en": "",
+   "en": "So the only way to fix this is to stop[n]that Art, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:148",
    "jp": "ごめんなさい……。[n]本当はあるかもしれないけど…[n]……わかんない。",
-   "en": "",
+   "en": "I'm sorry... Maybe there's some other way,[n]but... I dunno.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:150",
    "jp": "…どうしよう……[n]どうやって止めたら……。",
-   "en": "",
+   "en": "...What do we do...? How do we stop it...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:152",
    "jp": "わかった。　",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:154",
    "jp": "まずは、あいつを倒してアートを[n]取り戻そう。",
-   "en": "",
+   "en": "First, let's beat that monster and get[n]the Art back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:156",
    "jp": "アートを取り戻したら、[n]なんとかなるんだよね？",
-   "en": "",
+   "en": "Once we have the Art, we can do[n]something, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:158",
    "jp": "うん。たぶんだけど……[n]止められると思う。",
-   "en": "",
+   "en": "Yeah. I'm not sure, but... I think[n]I can stop it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:160",
    "jp": "%sは……[n]ボクを信じてくれるの？",
-   "en": "",
+   "en": "%s... do you believe me?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:9:162",
    "jp": "信じるよ。[n]当たり前じゃないか。",
-   "en": "",
+   "en": "I believe you. Of course I do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:9:164",
    "jp": "それじゃあ、[n]サクッとあの魔物を退治[n]しちゃいましょ。",
-   "en": "",
+   "en": "Okaaay, then let's go take out that[n]monster, nice and quick!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn079:15:1",
    "jp": "ナツは、あの人が使っていた[n]アートについて何か知ってるの？",
-   "en": "",
+   "en": "Natsu, do you know something about the[n]Art he was using?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:15:3",
    "jp": "わかんない……[n]ボクもあのアートは初めて見るよ。",
-   "en": "",
+   "en": "I dunno... Today's the first time I ever[n]saw that Art.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:15:5",
    "jp": "でもね……ボクはあのアートのこと[n]知ってるんだよ。",
-   "en": "",
+   "en": "But, see... I know about that[n]Art. I just do.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:15:7",
    "jp": "名前が『セテク』って言うこと。[n]魔物を呼び出したり、支配する[n]力があること……。",
-   "en": "",
+   "en": "I know its name's 'Setek'. I know it can call[n]monsters and rule them...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:15:9",
    "jp": "なんでだろう……[n]ボクにもわかんないよ……。[n]%s……怖いよ。",
-   "en": "",
+   "en": "Why do I know that...? I dunno why...[n]%s... I'm scared.",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:15:11",
    "jp": "多分だけど……ナツが[n]無くした記憶に関係あると思う。",
-   "en": "",
+   "en": "I'm not certain, but... I think it has to do[n]with the memories you lost, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:15:13",
    "jp": "ボクの……記憶？",
-   "en": "",
+   "en": "My... memories?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:15:15",
    "jp": "だから、きっとそれは怖がる[n]必要はないことだと思う。",
-   "en": "",
+   "en": "So I'm sure it's nothing you need[n]to be afraid of.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:15:17",
    "jp": "うん。わかったよ。[n]%s。[n]ありがとう。",
-   "en": "",
+   "en": "Yeah. Okay. Thank you, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:16:1",
    "jp": "%s……[n]どうしよう……。",
-   "en": "",
+   "en": "%s... what do we do...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:16:2",
    "jp": "ボクがちゃんと、あの人を[n]止めていたら、こんなことには……",
-   "en": "",
+   "en": "If I'd stopped him like I should've, this[n]wouldn't have...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:16:4",
    "jp": "ナツ………。",
-   "en": "",
+   "en": "Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:16:6",
    "jp": "今は、この状況を[n]何とかすることだけに集中しよう。",
-   "en": "",
+   "en": "For now, let's think only about getting[n]through this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn079:16:8",
    "jp": "……うん。[n]わかったよ。",
-   "en": "",
+   "en": "...Yeah. Okay.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn079:16:10",
    "jp": "よし。それじゃあ行こう。",
-   "en": "",
+   "en": "Good. Then let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

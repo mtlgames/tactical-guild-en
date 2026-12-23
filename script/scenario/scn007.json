@@ -3,545 +3,545 @@
   {
    "id": "scn007:0:7",
    "jp": "ねぇ？[n]なんであなたがここにいるの？",
-   "en": "",
+   "en": "Excuse me? Why are you here?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:9",
    "jp": "決まってるだろう。[n]今日からこの坊主が俺達の部隊に[n]加わるからだ。",
-   "en": "",
+   "en": "Ain't it obvious? 'Cause starting today,[n]the kid's joining our party.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:11",
    "jp": "えぇ！！！！",
-   "en": "",
+   "en": "Whaaat!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:13",
    "jp": "ロイ！　[n]あなた一体何考えてるのよ！",
-   "en": "",
+   "en": "Roy! What on earth are you thinking!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:15",
    "jp": "何って、お嬢。[n]前から言ってるだろう？",
-   "en": "",
+   "en": "What d'you mean, missy? I've been telling[n]you all along, haven't I?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:16",
    "jp": "あと一人くらい誰か欲しいってな。[n]ちょうどいいじゃねぇか。",
-   "en": "",
+   "en": "That I wanted one more body. So this[n]works out just great.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:18",
    "jp": "その誰かって、[n]誰でもいいって意味なの？",
-   "en": "",
+   "en": "And by \"one more body\", you meant that[n]anybody would do?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:20",
    "jp": "そんなことはねぇぞ。[n]最低限、見ていて面白い奴[n]じゃねぇとな。",
-   "en": "",
+   "en": "No way. At the very least, it's gotta be[n]somebody who's fun to watch.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:22",
    "jp": "あなたはどうなの？[n]嫌でしょ。嫌なんでしょ？　",
-   "en": "",
+   "en": "What about you? You don't want to, do[n]you? You hate the idea, right?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:23",
    "jp": "ほらはっきり言いなさい。",
-   "en": "",
+   "en": "Go on, say it straight out.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:25",
    "jp": "僕で…いいんですか？",
-   "en": "",
+   "en": "Are you sure... you want me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:27",
    "jp": "あぁ。勿論だ。",
-   "en": "",
+   "en": "Yeah. 'Course I am.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:28",
    "jp": "まぁ、実戦経験やらは色々と[n]足りないみたいだからな。[n]そこら辺は、厳しく教えるがな。",
-   "en": "",
+   "en": "Well, you're short on real fighting[n]experience and whatnot. I'll be drilling[n]that into you, and hard.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:31",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:33",
    "jp": "勝手に決めないで！！[n]フィンチはいいの！？[n]他のみんなは！？",
-   "en": "",
+   "en": "Don't decide this on your own!! Finch, are[n]you all right with this!? What about[n]everyone else!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:35",
    "jp": "あきらめろお嬢。[n]俺の部隊は既に掌握済みだ。[n]俺の決定に逆らう奴はいない。",
-   "en": "",
+   "en": "Give it up, missy. I've got this party in the[n]palm of my hand. Nobody here goes[n]against what I decide.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:37",
    "jp": "いつものことですから。",
-   "en": "",
+   "en": "The usual, I'm afraid.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:39",
    "jp": "わかったわよ！[n]わたしが我慢すればいいんでしょ！！[n]我慢すれば！",
-   "en": "",
+   "en": "Fine! I just have to put up with it, right!?[n]Just put up with it!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:41",
    "jp": "なんで…こんな素人を……。[n]……わたし一人だけ反対して……[n]わたしが悪いみたいじゃない……。",
-   "en": "",
+   "en": "Why... some amateur... ...I'm the only[n]one against it... ...so now I look like[n]the bad one...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:43",
    "jp": "……お嬢…[n]我慢するんじゃねぇのかよ。",
-   "en": "",
+   "en": "...Missy... I thought you were gonna[n]put up with it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:45",
    "jp": "何よ。ちゃんとわかったって[n]言ってるでしょ。",
-   "en": "",
+   "en": "What? I said fine, didn't I?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:47",
    "jp": "はぁ…しゃあねぇな。",
-   "en": "",
+   "en": "Haah... Can't be helped.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:48",
    "jp": "よし、んじゃなんか、[n]適当な依頼を取ってくるか…[n]ちょっと待ってろ。",
-   "en": "",
+   "en": "All right, guess I'll go grab us some job or[n]other... Wait here a bit.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:53",
    "jp": "あの、フィンチさん。[n]隊長はどこに？",
-   "en": "",
+   "en": "Um, Finch-san? Where did the Captain go?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:55",
    "jp": "ギルドに依頼を受けに行ったのよ。",
-   "en": "",
+   "en": "He went to the Guild to take on a job.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:57",
    "jp": "依頼ですか？",
-   "en": "",
+   "en": "A job?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:59",
    "jp": "ねぇ、%sさん。[n]この建物、この部隊のためにギルドが[n]くれたって言ったらどう思う？",
-   "en": "",
+   "en": "Tell me, %s-san. What would you[n]say if I told you the Guild gave us this[n]building for our party?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:61",
    "jp": "ここをですか？",
-   "en": "",
+   "en": "This whole place?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:63",
    "jp": "本当のことですよ。[n]ここだけじゃなく、この国にある[n]主要な全ての街に",
-   "en": "",
+   "en": "It is quite true. And not only here. In[n]every major city in this country,",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:64",
    "jp": "同じような拠点をギルドが、[n]用意してくれています。",
-   "en": "",
+   "en": "the Guild has prepared a base like[n]this one for us.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:66",
    "jp": "そうなんですか…。[n]でも、どうして？",
-   "en": "",
+   "en": "I see... But why?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:68",
    "jp": "別にたいしたことじゃないわ。[n]正当な契約によるものよ。",
-   "en": "",
+   "en": "It's nothing special. It's all part of a[n]proper contract.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:69",
    "jp": "ここは、正式にギルドに登録している[n]冒険隊だから、ギルドが拠点を[n]用意してくれているの。",
-   "en": "",
+   "en": "We're a party officially registered[n]with the Guild, so the Guild provides[n]us with bases.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:70",
    "jp": "ただし、定期的に、ギルドから依頼を[n]受けないといけないことになってる。",
-   "en": "",
+   "en": "In return, we're required to take on jobs[n]from the Guild at regular intervals.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:72",
    "jp": "少し、順番が前後したけど[n]ギルドは一般の人と冒険隊の[n]仲介をやっているんですよ。",
-   "en": "",
+   "en": "This is a little out of order, but the Guild[n]acts as a go-between for ordinary[n]people and parties.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:73",
    "jp": "依頼人からは仲介料を、私達からは[n]紹介料を取りますし、善意で行って[n]いるという訳ではないですけどね。",
-   "en": "",
+   "en": "It charges the clients a commission and[n]us a referral fee, so it is not done out of[n]kindness, mind you.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:77",
    "jp": "お～う。[n]適当な依頼を見つけきたぞ。",
-   "en": "",
+   "en": "Heeey. Found us a decent job.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:78",
    "jp": "ご苦労なことに、さっきの盗賊団を[n]追いかけていった奴がいるらしくてな[n]アジトの場所がわかったらしい。",
-   "en": "",
+   "en": "Some hardworking soul went after that[n]bandit gang from before, and now they[n]know where the hideout is.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:79",
    "jp": "さっき、引き受けるって[n]確かに言ったよな～。",
-   "en": "",
+   "en": "You did say you'd take it on[n]just now, riiight?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:81",
    "jp": "それはいいけど……[n]いったいどうしたのよ。[n]いきなり依頼を受けるなんて。",
-   "en": "",
+   "en": "That's fine, but... what's gotten into you?[n]Taking on a job all of a sudden.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:83",
    "jp": "あん、お嬢が不満そうだから、[n]実際に仕事をやって、坊主が[n]ちゃんと働くことがわかれば",
-   "en": "",
+   "en": "Huh? Well, you don't look happy, missy.[n]So we do a real job, you see the kid can[n]pull his weight,",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:84",
    "jp": "お嬢の不満も解決するだろう？",
-   "en": "",
+   "en": "and then you've got nothing to be[n]unhappy about, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:86",
    "jp": "そういうことね。[n]でも、なら1つだけ条件があるわ。",
-   "en": "",
+   "en": "So that's it. In that case, I have just[n]one condition.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:87",
    "jp": "%sが次の依頼で、[n]わたしより活躍すること。",
-   "en": "",
+   "en": "On the next job, %s has to do[n]better than me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:88",
    "jp": "それができないなら、[n]部隊に加わるという話をなしにする。[n]どう？",
-   "en": "",
+   "en": "If he can't, then this talk of him joining[n]the party is off. Well?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:90",
    "jp": "面白い。[n]いいだろう。",
-   "en": "",
+   "en": "Sounds fun. You're on.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:92",
    "jp": "えぇ！！！",
-   "en": "",
+   "en": "Whaaat!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:94",
    "jp": "その言葉、忘れないでよね。[n]なら、さっさと行きましょう。",
-   "en": "",
+   "en": "Don't you forget you said that. Now let's[n]hurry up and go.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:95",
    "jp": "%s、覚悟しなさい。[n]絶対に追い出してあげる。",
-   "en": "",
+   "en": "Prepare yourself, %s. I will drive[n]you out, no matter what.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn007:0:99",
    "jp": "隊長、僕は何か彼女を[n]怒らせるようなことしたん[n]でしょうか？",
-   "en": "",
+   "en": "Captain, did I do something to[n]make her angry?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:101",
    "jp": "したといやあ、したかもしれんが……[n]まぁ気にするな。",
-   "en": "",
+   "en": "If you ask me, maybe you did, maybe you[n]didn't... Ah, don't worry about it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:102",
    "jp": "これが坊主じゃなくても、[n]お嬢は反対しただろうしな。",
-   "en": "",
+   "en": "Even if it wasn't you, kid, missy would've[n]been against it anyway.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:104",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:106",
    "jp": "まぁ、お嬢にも色々あるってことだ。[n]今はちょいと、苛立ってるが、[n]こいつは坊主のせいじゃない。",
-   "en": "",
+   "en": "Well, missy's got a lot going on too. She's[n]kinda touchy right now, but that ain't[n]your fault, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:107",
    "jp": "だからまぁ、坊主はそういうことは[n]気にせずにお嬢と付き合えば[n]いいんだよ。",
-   "en": "",
+   "en": "So don't you worry about any of that,[n]kid. Just get along with her like normal.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:109",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:111",
    "jp": "さて、行くか。",
-   "en": "",
+   "en": "Now then, let's go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:112",
    "jp": "おっと、その前に、坊主に[n]言っておかないとな。",
-   "en": "",
+   "en": "Whoops, before that, there's something I[n]gotta tell you, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:113",
    "jp": "お前、戦闘中の指揮をとれ。",
-   "en": "",
+   "en": "You're gonna take command in battle.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:115",
    "jp": "えっ、えぇ！！！[n]む、無理ですよ、僕なんかに[n]そんなこと……。",
-   "en": "",
+   "en": "Huh? Whaaat!!! I-I can't! Someone like me[n]could never do that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:117",
    "jp": "言っただろう。お前に足りない経験を[n]色々教えてやるってな。",
-   "en": "",
+   "en": "I told you, didn't I? I'm gonna see you get[n]all that experience you're lacking.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:118",
    "jp": "人の動きを良く見ることで、自分の[n]動きって奴が良く見えることがある。",
-   "en": "",
+   "en": "Watch how other people move, and[n]sometimes you get a good look at how[n]you move yourself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:119",
    "jp": "そう大げさに考えるな。[n]やばくなったら俺達がなんとか[n]してやるからよ。",
-   "en": "",
+   "en": "Don't make such a big deal of it. If things[n]get hairy, we'll do something about it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:120",
    "jp": "それにだ坊主。勘違いするなよ。[n]こいつは決定事項だ。[n]お前がどうこう言っても変わらん。",
-   "en": "",
+   "en": "And don't get the wrong idea, kid. This is[n]already decided. Nothing you say is[n]gonna change it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:122",
    "jp": "わかりました。[n]引き受けさせてもらいます。",
-   "en": "",
+   "en": "I understand. I'll accept the job.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:124",
    "jp": "よし、よく言った。",
-   "en": "",
+   "en": "Good, well said.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:126",
    "jp": "ちなみにだ、指揮を取る以上は、[n]部隊の買い物、編成なんてのも、[n]お前の仕事になるからな。",
-   "en": "",
+   "en": "By the way, since you're in command,[n]the party's shopping and lineup are[n]your job too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:128",
    "jp": "えぇ！！！",
-   "en": "",
+   "en": "Whaaaat!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:130",
    "jp": "さらに、金が無い、装備が足りない、[n]修行が足りないと思ったら、ギルドで[n]適当な依頼を引き受けてくるのも",
-   "en": "",
+   "en": "And if you figure we're short on money,[n]gear or training, then picking up some[n]job at the Guild",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:131",
    "jp": "お前の仕事だ。",
-   "en": "",
+   "en": "is your job too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:133",
    "jp": "えええぇぇぇ！！！！",
-   "en": "",
+   "en": "Whaaaaaaaat!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:135",
    "jp": "当然。[n]男に二言はねぇよな。",
-   "en": "",
+   "en": "Naturally. A man don't go back on[n]his word, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:136",
    "jp": "さっき、引き受けるって[n]確かに言ったよな～。",
-   "en": "",
+   "en": "You did say you'd take it on[n]just now, riiight?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:138",
    "jp": "……………はい。[n]……頑張ります……。",
-   "en": "",
+   "en": "............Yes, sir. ...I'll do my best...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn007:0:140",
    "jp": "さぁ～て、それじゃ出発だ。",
-   "en": "",
+   "en": "Aaall right, then we're off.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn007:0:156",
    "jp": "編成や街でできることの[n]説明は要りますか？",
-   "en": "",
+   "en": "Do you need an explanation of the party[n]lineup and what you can do in town?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn007:0:157:0",
    "jp": "お願いします。",
-   "en": "",
+   "en": "Yes, please.",
    "box": "choice"
   },
   {
    "id": "scn007:0:157:1",
    "jp": "大丈夫です。",
-   "en": "",
+   "en": "I'll be fine.",
    "box": "choice"
   }
  ]

@@ -3,42 +3,42 @@
   {
    "id": "scn213:0:7",
    "jp": "おぉ～、よくぞ来た。[n]ついに、ついについに我輩の[n]研究が完成したのだ！！",
-   "en": "",
+   "en": "Ohhh, you have come! At last, at last, at[n]long last, my research is complete!!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn213:0:9",
    "jp": "研究って、あの形が変わる[n]金属のことですよね。",
-   "en": "",
+   "en": "By your research, you mean that[n]shape-changing metal, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn213:0:11",
    "jp": "その通り。",
-   "en": "",
+   "en": "Precisely!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn213:0:13",
    "jp": "学会への発表前ではあるが[n]お主には世話になったであるからな。",
-   "en": "",
+   "en": "I have yet to announce it to the Society,[n]but you have been a great help to me.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn213:0:15",
    "jp": "特別に、研究成果を[n]見せてやるのである。",
-   "en": "",
+   "en": "So, as a special favor, I shall show you[n]the results of my research!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn213:0:17",
    "jp": "さぁさぁ、いざ我輩の[n]研究室へ急ぐのである。",
-   "en": "",
+   "en": "Come, come! Make haste to my laboratory!",
    "box": "msg",
    "speaker": "フランケン"
   }

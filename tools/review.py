@@ -1,0 +1,81 @@
+"""review.py: independent read-only reviews by the review agent (docs/decisions.md D8), several at a time.
+
+    python -X utf8 tools/review.py batch work/review/r01.txt .. [--notes docs/story/A_common1.md]   -> r01.report.md
+    python -X utf8 tools/review.py story CHAPTER.txt ..       chapter files of `batches.py chapters`
+                                                              -> work/qa/story/reports/CHAPTER.md
+    python -X utf8 tools/review.py fixes REPORT.md .. --out F.tsv    the Fixes rows (C and I) of reports as id<TAB>English
+
+A report on the same text is kept (its input's hash stands beside it; --again runs it anyway). Exit 1 if a report is missing or has no Assessment."""
+import argparse
+import hashlib
+import re
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parent))
+from skill import SKILL  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+AGENT = "claude:claude-opus-5-6:high"
+STORY = ROOT / "work" / "qa" / "story" / "reports"
+PROMPT = {
+    "batch": "Read docs/reviewer-brief.md and follow it for the pairs file {f}. Story notes: {n}. "
+             "Your final message is the report in the form the brief asks for, nothing before it.",
+    "story": "Read docs/story-reviewer-brief.md and follow it for the chapter file {f}. "
+             "Your final message is the report in the form the brief asks for, nothing before it."}
+ROW = re.compile(r"^`?([a-z0-9_]+(?::[A-Za-z0-9_]+)+)`?\t\W*([CIM])\W*\t([^\t]*)\t(.+?)\s*$")
+
+
+def rel(p):
+    return Path(p).resolve().relative_to(ROOT).as_posix()
+
+
+def run(kind, path, notes, again):
+    path = Path(path)
+    out = STORY / f"{path.stem}.md" if kind == "story" else path.with_suffix(".report.md")
+    stamp, key = out.with_suffix(".sha1"), hashlib.sha1(path.read_bytes()).hexdigest()
+    if again or not out.exists() or not stamp.exists() or stamp.read_text() != key:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        stamp.write_text(key)
+        subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "review_agent.py"), AGENT, "--out", str(out)],
+                       input=PROMPT[kind].format(f=rel(path), n=notes), text=True, encoding="utf-8", cwd=ROOT,
+                       capture_output=True, timeout=3000)
+    text = out.read_text(encoding="utf-8") if out.exists() else ""
+    ok = "### Assessment" in text
+    kinds = [m[2] for m in map(ROW.match, text.splitlines()) if m]
+    print(f"{out.name}: {'done' if ok else 'NO REPORT'}  C {kinds.count('C')} I {kinds.count('I')} M {kinds.count('M')}", flush=True)
+    return ok
+
+
+def fixes(reports, out):
+    rows, odd = {}, 0
+    for r in reports:
+        part = ""
+        for line in Path(r).read_text(encoding="utf-8").splitlines():
+            part = line if line.startswith("###") else part
+            m = ROW.match(line)
+            if m and m[2] in "CI":
+                rows[m[1]] = m[4].strip("`")
+            elif "Fixes" in part and line and not line.startswith("#") and not m:
+                odd += 1
+                print(f"{Path(r).name}: not a row: {line[:150]}")
+    Path(out).write_text("".join(f"{k}\t{v}\n" for k, v in rows.items()), encoding="utf-8", newline="\n")
+    print(f"{len(rows)} fixes -> {out}; {odd} other lines")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("cmd", choices=["batch", "story", "fixes"])
+    ap.add_argument("files", nargs="+")
+    ap.add_argument("--notes", default="see docs/synopsis.md for the file of your scenes")
+    ap.add_argument("--jobs", type=int, default=5)
+    ap.add_argument("--again", action="store_true")
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    if a.cmd == "fixes":
+        fixes(a.files, a.out)
+    else:
+        with ThreadPoolExecutor(a.jobs) as pool:
+            sys.exit(0 if all(list(pool.map(lambda f: run(a.cmd, f, a.notes, a.again), a.files))) else 1)

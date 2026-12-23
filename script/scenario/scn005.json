@@ -3,1475 +3,1475 @@
   {
    "id": "scn005:7:4",
    "jp": "ひゃあははははははっ。[n]やれ、やっちまえ！！",
-   "en": "",
+   "en": "Hyahahahahaha! Get 'em! Get 'em good!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn005:7:12",
    "jp": "俺たち最強！！",
-   "en": "",
+   "en": "We're the best!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn005:7:21",
    "jp": "うっわぁ。[n]頭わるそ～～",
-   "en": "",
+   "en": "Ugh. They look sooo stupid.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:26",
    "jp": "あれは……魔法？",
-   "en": "",
+   "en": "Is that... magic?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:28",
    "jp": "いや。あいつらが使ってるのは[n]『マイト鉱石』だ。",
-   "en": "",
+   "en": "Nah. What they're using is 'Mite Ore'.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:29",
    "jp": "見た目ほど威力はねぇが、[n]油断するんじゃねぇぞ。[n]あれでも『アート』の一種だ。",
-   "en": "",
+   "en": "It ain't as strong as it looks, but[n]don't let your guard down. Even that's[n]a kind of 'Art'.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:31",
    "jp": "…あれが…アート。",
-   "en": "",
+   "en": "...So that's... an Art.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:33",
    "jp": "ん、知らなかったのか？[n]あれくらいそこら辺で良く[n]見かけるだろう？",
-   "en": "",
+   "en": "Hm, you didn't know? You see that sort of[n]thing all over the place, don't you?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:35",
    "jp": "すみません。[n]実は、今日、ここに着いたばかりで[n]こっちのことあまり知らないんです。",
-   "en": "",
+   "en": "I'm sorry. The truth is, I only arrived[n]here today, so I don't know much[n]about this place.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:36",
    "jp": "一応、師匠からは新大陸には、[n]アートっていう不思議な道具が[n]あるとは聞いていたんですけど、",
-   "en": "",
+   "en": "My master did tell me that there are[n]mysterious tools called Arts on the[n]new continent,",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:37",
    "jp": "本物を見るのはこれが初めてです。",
-   "en": "",
+   "en": "but this is the first time I've[n]seen a real one.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:39",
    "jp": "怖いか？　坊主。[n]見た目は魔法に似ているが、効果は[n]全くの別物だぞ。",
-   "en": "",
+   "en": "Scared, kid? It looks like magic, but what[n]it does is a whole different thing.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:41",
    "jp": "大丈夫だと…思います。[n]実戦は初めてですけど、訓練だけなら[n]師匠につけてもらっていました。",
-   "en": "",
+   "en": "I think... I'll be all right. I've never been in[n]a real fight, but my master did train me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:7:43",
    "jp": "よし、じゃあ。行くぞ。",
-   "en": "",
+   "en": "Good. Then let's go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:45",
    "jp": "ちょっと待ちなさい！",
-   "en": "",
+   "en": "Hold it right there!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:47",
    "jp": "ロイ、そいつ誰？[n]一緒に戦うみたいなこと[n]言ってるけど？",
-   "en": "",
+   "en": "Roy, who is that? You're talking as if he's[n]going to fight with us.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:49",
    "jp": "おう。良く聞いてくれたな。[n]この坊主は本日の特別ゲストだ。",
-   "en": "",
+   "en": "Oh, glad you asked. The kid here is[n]today's special guest.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:50",
    "jp": "なんと、俺たちと一緒に[n]戦ってくれるんだとよ。",
-   "en": "",
+   "en": "Believe it or not, he says he's gonna[n]fight alongside us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:52",
    "jp": "そう、却下。[n]いらないから、返品してきて。",
-   "en": "",
+   "en": "I see. Denied. We don't need him.[n]Send him back.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:54",
    "jp": "おいおい。[n]いきなりそれはないだろう。",
-   "en": "",
+   "en": "Hey, hey. That's a bit sudden, ain't it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:56",
    "jp": "せっかく坊主が、力を貸して[n]くれるってんだから、ありがたく[n]受け取るのが礼儀だぜ。",
-   "en": "",
+   "en": "The kid's kind enough to lend us a[n]hand. It's only good manners to[n]accept with thanks.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:58",
    "jp": "なんでよ。[n]わたしはそんなこと頼んだ[n]覚えも無いし。",
-   "en": "",
+   "en": "Why should I? I don't remember asking for[n]anything of the sort.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:59",
    "jp": "あなたが勝手に連れてきたん[n]じゃない。",
-   "en": "",
+   "en": "You're the one who dragged him along[n]without asking.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:61",
    "jp": "そうは言うがなお嬢よ。[n]2人だけで、飛び道具付きの奴と[n]やるのは、ちょいとしんどくねぇか？",
-   "en": "",
+   "en": "Be that as it may, missy, just two of us[n]against guys who can hit from range? Bit[n]rough, ain't it?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:7:63",
    "jp": "それは…そうだけど……。",
-   "en": "",
+   "en": "Well... that's true, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:65",
    "jp": "そうだ。さっき実戦は初めてだって[n]言ってたけど、まさか、戦い方も[n]知らないなんて、言わないわよね？",
-   "en": "",
+   "en": "Wait. You just said this is your first[n]real fight. You do at least know how to[n]fight, don't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:7:68:0",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "box": "choice"
   },
   {
    "id": "scn005:7:68:1",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "box": "choice"
   },
   {
    "id": "scn005:7:72",
    "jp": "うん。[n]それは大丈夫だよ。",
-   "en": "",
+   "en": "Yeah. That much I can do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:8:1",
    "jp": "なぁ？[n]俺の見込みに間違いはないだろう？",
-   "en": "",
+   "en": "See? I sure can pick 'em, can't I?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:8:3",
    "jp": "…まぁいいわ。[n]せいぜい足手まといには[n]ならないでよね。",
-   "en": "",
+   "en": "...Oh, fine. Just try not to drag us down.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:9:1",
    "jp": "ロイ。[n]言い訳があるなら聞くわよ？",
-   "en": "",
+   "en": "Roy. If you have an excuse, I'm listening.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:9:3",
    "jp": "いやいや、まぁまてお嬢。[n]戦い方を知らねぇなんてたいした[n]ことねぇだろ？",
-   "en": "",
+   "en": "Now, now, hold on, missy. So he don't know[n]how to fight. That's no big deal, right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:9:4",
    "jp": "誰だって最初は知らないもんだ。[n]実際に戦いながら、俺たちが[n]教えてやれば問題ないだろう？",
-   "en": "",
+   "en": "Nobody knows how at first. We'll just[n]teach him while we're fighting. No[n]problem, yeah?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:9:6",
    "jp": "わたしにはどこが問題ないのか[n]全然わからないけど。",
-   "en": "",
+   "en": "I completely fail to see how that is[n]not a problem.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:9:8",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:9:10",
    "jp": "おいおい。謝ることねぇって。[n]坊主が悪いわけじゃねぇだろ。",
-   "en": "",
+   "en": "Hey, hey. No need to say sorry. It ain't[n]your fault, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:9:11",
    "jp": "まぁ、あんな奴ら、少しばかり数が[n]多いだけで大したことねぇ。",
-   "en": "",
+   "en": "Anyway, that lot's nothing much. There's[n]just a few too many of 'em, that's all.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:9:13",
    "jp": "さっき、数が多いからしんどい[n]とか言ってたのは誰だったっけ？",
-   "en": "",
+   "en": "And who was it that just said it'd[n]be rough because there are so[n]many of them?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:9:15",
    "jp": "あぁもう、うるせぇ！！[n]つまらないこと言ってないで、[n]行くぞ！！　お嬢！　坊主！",
-   "en": "",
+   "en": "Aaah, shut up already!! Quit yapping and[n]let's go!! Missy! Kid!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:5",
    "jp": "まずは、出撃選択だ。",
-   "en": "",
+   "en": "First up, choosing who to deploy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:6",
    "jp": "ここでは、部隊の中から誰が[n]戦いに行くのかを選ぶことになる。",
-   "en": "",
+   "en": "This is where you pick who in the party[n]goes out to fight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:7",
    "jp": "場所によって、出撃できる人数が[n]変わったり、既に出撃済みの奴が[n]いたりするから気を付けろよ。",
-   "en": "",
+   "en": "Depending on the place, the number you[n]can deploy changes, or some are already[n]out there. Watch for that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:8",
    "jp": "他にも、装備の変更や[n]セーブとかロードも可能だ。",
-   "en": "",
+   "en": "You can also change equipment here, or[n]save and load.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:9",
    "jp": "本来はこの後、誰を出撃させる[n]のかを選ぶ所なんだが、俺とお嬢に[n]坊主は既に出撃済みだ。",
-   "en": "",
+   "en": "Normally you'd pick who to deploy next,[n]but me, missy and you are already[n]deployed, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:10",
    "jp": "他に出撃できる奴もいねぇから、[n]出撃決定にカーソルを合わせて[n]Aボタンを押して戦場に出てくれ。",
-   "en": "",
+   "en": "There's nobody else to send, so move[n]the cursor to Deploy and press the A[n]Button to take the field.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:11",
    "jp": "後、勝手に装備を外されると[n]まずいからな。俺達は出撃選択の[n]一覧からは外させてもらってるぜ。",
-   "en": "",
+   "en": "Oh, and I can't have you stripping our[n]gear without asking. So I took us off the[n]deployment list.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:12",
    "jp": "戦場に出たあとは、配置の変更だ。[n]変更が可能な範囲は、青く色が[n]変わってるからすぐにわかる。",
-   "en": "",
+   "en": "Once you're on the field, you can change[n]positions. The area you can use turns[n]blue, so it's easy to spot.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:13",
    "jp": "移動させたい奴をAボタンで選択して[n]移動先にカーソルを合わせる。[n]そこでAボタンを押せば大丈夫だ。",
-   "en": "",
+   "en": "Pick who to move with the A Button, put[n]the cursor where you want 'em, and[n]press A again. That's it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:14",
    "jp": "ただし、今回のお前みたいに既に[n]出撃済みの奴の配置を変える[n]ことはできねぇぞ。",
-   "en": "",
+   "en": "But you can't change the position of[n]anyone who's already deployed, like[n]you this time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:15",
    "jp": "ここも今はやることがねぇから[n]さっさとSTARTボタンを押して、[n]戦闘開始の合図を出してくれ。",
-   "en": "",
+   "en": "Nothing to do here right now either, so[n]hurry up and press START to give the[n]signal to begin.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:10:16",
    "jp": "出撃選択の説明は以上だ。[n]よし、さっそくやってみろ。",
-   "en": "",
+   "en": "That's all there is to deploying. Right, go[n]ahead and try it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:13",
    "jp": "それじゃあ、戦闘を開始するぞ。",
-   "en": "",
+   "en": "All right, let's get this fight started.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:14",
    "jp": "戦闘の基本は移動と攻撃だ。",
-   "en": "",
+   "en": "The basics of battle are moving[n]and attacking.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:15",
    "jp": "よし、まずは移動からだ。",
-   "en": "",
+   "en": "Right, we'll start with moving.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:16",
    "jp": "自分にカーソルを合わせて、[n]Aボタンを押すと、コマンドが[n]表示される。",
-   "en": "",
+   "en": "Put the cursor on yourself and[n]press the A Button, and you'll see[n]the commands.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:17",
    "jp": "その中から、移動ってコマンドを[n]選択してみろ。",
-   "en": "",
+   "en": "Try picking the one called Move.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:18",
    "jp": "移動可能な範囲が青く見えるぞ。[n]ちなみに赤くみえてる場所は攻撃[n]可能な場所だ。",
-   "en": "",
+   "en": "The area you can move to shows up blue.[n]The spots that look red are where you[n]can attack, by the way.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:11:19",
    "jp": "とりあえず、俺の側まで来い。[n]移動を選択した時に黄色く見える[n]場所だから、間違えるなよ。",
-   "en": "",
+   "en": "For now, come over next to me. It's the[n]spot that turns yellow when you pick[n]Move, so don't get it wrong.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:4",
    "jp": "よし、その調子だ。[n]それが移動だ。",
-   "en": "",
+   "en": "Good, that's the way. That's[n]how you move.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:5",
    "jp": "で、次は攻撃だ。[n]攻撃は武器を使って行う。",
-   "en": "",
+   "en": "Next up is attacking. You attack[n]with a weapon.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:6",
    "jp": "一般的な武器は、[n]剣、槍、弓、杖そして拳。[n]この5種類だ。",
-   "en": "",
+   "en": "The common weapons are swords, spears,[n]bows, staves and fists. Those five kinds.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:7",
    "jp": "武器にはそれぞれ[n]間合いと射程ってのがある。",
-   "en": "",
+   "en": "Every weapon has what we call a[n]reach and a range.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:8",
    "jp": "剣、杖、拳の間合いは近距離。[n]射程が1だから、相手の隣まで[n]行かないと攻撃できない。",
-   "en": "",
+   "en": "Swords, staves and fists have Close[n]reach. Their range is 1, so you gotta be[n]right next to the enemy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:9",
    "jp": "俺が持つ槍の間合いは中距離。[n]こいつの射程は1～2だ。[n]少し離れた場所まで攻撃できる。",
-   "en": "",
+   "en": "The spear I use has Middle reach. Its[n]range is 1 to 2. It can hit things a[n]little way off.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:10",
    "jp": "弓の間合いは遠距離。[n]種類によっては最大射程が5まで[n]あるものがある。",
-   "en": "",
+   "en": "Bows have Long reach. Depending[n]on the kind, some have a maximum[n]range of up to 5.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:11",
    "jp": "ちなみに、間合いには相性がある。[n]これを知らないと痛い目を見るぞ。",
-   "en": "",
+   "en": "By the way, some reaches beat[n]others. If you don't know that, you're[n]gonna get hurt.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:12",
    "jp": "近距離は、遠距離に強い。[n]中距離は、近距離に強い。[n]遠距離は、中距離に強い。",
-   "en": "",
+   "en": "Close is strong against Long. Middle is[n]strong against Close. Long is strong[n]against Middle.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:13",
    "jp": "さらに、間合いが[n]長い方が先に攻撃できる。",
-   "en": "",
+   "en": "On top of that, whoever has the longer[n]reach gets to attack first.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:18",
    "jp": "坊主が持ってる剣で、[n]槍を持った敵に攻撃したとするぞ。",
-   "en": "",
+   "en": "Say you take that sword of yours, kid,[n]and attack an enemy who's got a spear.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:21",
    "jp": "坊主が持ってる杖で、[n]槍を持った敵に攻撃したとするぞ。",
-   "en": "",
+   "en": "Say you take that staff of yours, kid,[n]and attack an enemy who's got a spear.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:24",
    "jp": "坊主の拳で、[n]槍を持った敵に攻撃したとするぞ。",
-   "en": "",
+   "en": "Say you go at an enemy who's got[n]a spear, kid, and all you're using[n]is your fists.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:25",
    "jp": "坊主が、走って相手の間合いに[n]入った瞬間、先に、グサッとやられる[n]わけだ。",
-   "en": "",
+   "en": "You run in, and the moment you're inside[n]his reach, shunk! He's stabbed you first.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:28",
    "jp": "坊主が持ってる槍で、[n]弓を持った敵に攻撃したとするぞ。",
-   "en": "",
+   "en": "Say you take that spear of yours, kid,[n]and attack an enemy who's got a bow.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:29",
    "jp": "坊主が走りだそうとした時に、[n]パスッと先に弓で攻撃されるわけだ。",
-   "en": "",
+   "en": "Just as you start to run, thwip! He's[n]shot you with his bow first.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:32",
    "jp": "坊主が槍で攻撃されたとするぞ。[n]ただし、すぐ側まで近寄られるなよ[n]反撃できる位置にいるのが前提だ。",
-   "en": "",
+   "en": "Say someone attacks you with a spear,[n]kid. And you ain't let him get right up[n]close, so you can counter.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:33",
    "jp": "相手が走りだそうとした所を、[n]弓で狙い撃ちにできるってわけだ。",
-   "en": "",
+   "en": "Just as he starts to run, you get to pick[n]him off with your bow.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:38",
    "jp": "よし、それじゃあ早速手本って[n]奴を見せてやるか。上手い具合に[n]近づいて来た奴もいやがるし。",
-   "en": "",
+   "en": "Good, then let me show you how it's[n]done. One of 'em's even come nice[n]and close for us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:39",
    "jp": "さっそく攻撃するぞ。",
-   "en": "",
+   "en": "Let's get right to attacking.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:40",
    "jp": "俺にカーソルを合わせてAボタン。[n]コマンドの中から、攻撃を選択だ。",
-   "en": "",
+   "en": "Put the cursor on me and press[n]the A Button. Then pick Attack from[n]the commands.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:12:41",
    "jp": "攻撃できる範囲が青く見えるから、[n]あいつにカーソルを合わせて攻撃だ。",
-   "en": "",
+   "en": "The area I can attack shows up blue, so[n]put the cursor on that guy and attack.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:4",
    "jp": "この程度で倒れるのかよ。[n]まったく、歯ごたえのない野郎だな。",
-   "en": "",
+   "en": "That's all it took to drop him? Sheesh,[n]what a pushover.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:5",
    "jp": "まぁいい。[n]基本的にはさっきの攻撃と移動が[n]できれば、十分戦えるが、",
-   "en": "",
+   "en": "Ah well. Basically, you can fight just fine if[n]you can move and attack like that,",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:6",
    "jp": "よりうまく戦うには[n]技や魔法といった『特殊』を[n]使う必要がある。",
-   "en": "",
+   "en": "but to fight better, you gotta use[n]'Specials', meaning skills and magic.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:7",
    "jp": "技はAT、魔法はMAT[n]の高さでダメージが変動する。",
-   "en": "",
+   "en": "The damage depends on how high your AT[n]is for skills, and your MAT for magic.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:8",
    "jp": "技も魔法もMPを消費するから、[n]使いすぎには気をつけろよ。",
-   "en": "",
+   "en": "Skills and magic both use up MP, so be[n]careful not to overdo it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:9",
    "jp": "技には一発逆転の大技から、[n]相手を眠らせたり、武器を落とさせた[n]りと便利な奴が多い。",
-   "en": "",
+   "en": "There's big skills that turn a fight[n]around, and lots of handy ones that put[n]foes to sleep or disarm 'em.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:10",
    "jp": "ちなみに、技には個別に[n]間合いがあり、本来の武器の間合い[n]とは違う戦い方が可能だ。",
-   "en": "",
+   "en": "By the way, each skill has its own reach,[n]so you can fight differently from your[n]weapon's usual reach.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:11",
    "jp": "例えば、近距離用の剣から繰り出す[n]遠距離技、ソニックエッジ。",
-   "en": "",
+   "en": "Take Sonic Edge, a Long skill you unleash[n]from a Close weapon, the sword.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:12",
    "jp": "遠距離用の弓から繰り出す[n]近距離技、ゼロショット。[n]この二つが代表的だな。",
-   "en": "",
+   "en": "Or Zero Shot, a Close skill you fire from a[n]Long weapon, the bow. Those two are[n]the classics.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:14",
    "jp": "次は魔法だが……[n]あ～、悪い。[n]お嬢、説明頼む。",
-   "en": "",
+   "en": "Next is magic, but... Uh, sorry. Missy, you[n]explain it, will ya?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:16",
    "jp": "何でわたしがそんなこと[n]しなくちゃいけないのよ。",
-   "en": "",
+   "en": "Why do I have to do something like that?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:18",
    "jp": "いいじゃねぇか。[n]減るもんじゃねぇしよ。",
-   "en": "",
+   "en": "Aw, why not? It won't cost you anything.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:20",
    "jp": "それとも、お嬢は魔法について誰かに[n]説明できる自信がねぇのか？",
-   "en": "",
+   "en": "Or is it that you ain't confident you can[n]explain magic to somebody, missy?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:13:22",
    "jp": "そんなわけないでしょ！！[n]わかったわよ。してあげるわよ。",
-   "en": "",
+   "en": "Of course I can!! All right, I get it. I'll[n]explain it for you.",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:23",
    "jp": "ほら、あなたもよく聞きなさいよ。[n]あなたのためにわざわざ、[n]説明してあげるんだからね。",
-   "en": "",
+   "en": "Hey, you listen carefully too. I'm going out[n]of my way to explain this for your sake.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:25",
    "jp": "まず、魔法が技や攻撃と大きく[n]違う点は、MATとMDFを使うところ。[n]力の強さとは基準がちがうの。",
-   "en": "",
+   "en": "First, magic is very different from skills[n]and attacks: it uses MAT and MDF, not[n]physical strength.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:26",
    "jp": "MATは、魔法の威力。[n]MDFは、魔法に対する抵抗力。",
-   "en": "",
+   "en": "MAT is the power of your magic. MDF is[n]your resistance to magic.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:27",
    "jp": "鍛えた体に、重装甲の鎧を装備した[n]男が、魔法であっさりと倒されたって[n]話があるくらい。",
-   "en": "",
+   "en": "There's even a story about a man with a[n]trained body and heavy plate armor who[n]fell to magic just like that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:28",
    "jp": "それと、魔法には属性がつくのも[n]特徴的ね。",
-   "en": "",
+   "en": "Another feature of magic is that it[n]has an element.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:29",
    "jp": "魔法には、基本的に火、水、風、土、[n]のいずれかの属性が付いているわ。",
-   "en": "",
+   "en": "Basically, every spell has one of these[n]elements: fire, water, wind or earth.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:30",
    "jp": "もし、防具に属性に対する抵抗が[n]ない場合は、この属性の分だけ[n]ダメージが増えることになる。",
-   "en": "",
+   "en": "If your armor has no resistance to[n]that element, the damage goes up[n]by that much.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:31",
    "jp": "ただの衝撃と、炎による衝撃じゃ[n]炎で燃やされる分、ダメージが[n]増えるってことよ。",
-   "en": "",
+   "en": "Compare a plain blast with a blast of[n]flame. The flames burn you too, so the[n]damage is higher.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:32",
    "jp": "あとは………そうね。[n]魔法は技と違って装備している[n]武器に左右されないこと。",
-   "en": "",
+   "en": "What else... Oh, yes. Unlike skills, magic[n]doesn't depend on the weapon you[n]have equipped.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:33",
    "jp": "剣を使った技は、剣を装備している[n]時にしか使えないけど、魔法は何を[n]装備していても使うことができるわ。",
-   "en": "",
+   "en": "A sword skill can only be used with a[n]sword equipped, but magic works[n]whatever you have equipped.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:34",
    "jp": "魔法に関しては、以上で説明は[n]終わり。",
-   "en": "",
+   "en": "That concludes the explanation of magic.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:35",
    "jp": "それじゃあ、[n]実際に、どんなものか使って[n]見せてあげるわ。",
-   "en": "",
+   "en": "Now I'll use some and show you what[n]it's really like.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:36",
    "jp": "さっきやっていた、移動や攻撃と[n]同じ要領でわたしにカーソルを[n]あわせてコマンドを出して。",
-   "en": "",
+   "en": "Put the cursor on me and bring up the[n]commands, the same way you did for[n]moving and attacking.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:37",
    "jp": "その中から、特殊を選んで[n]魔法を選択。",
-   "en": "",
+   "en": "From those, pick Special and[n]choose a spell.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:13:41",
    "jp": "それじゃあ、あいつに向かって[n]一発使って見せてあげるわ。",
-   "en": "",
+   "en": "Now I'll fire one off at that one over[n]there and show you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:14:4",
    "jp": "まっ、ざっとこんな所ね。",
-   "en": "",
+   "en": "There. That's about the size of it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:14:6",
    "jp": "おう、いつもながら、[n]お嬢の魔法は見事なもんだな。",
-   "en": "",
+   "en": "Yep, your magic's a fine sight as[n]always, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:8",
    "jp": "はいはい。[n]せいぜいそいつが足を引っ張らない[n]ように教えてあげるといいわ。",
-   "en": "",
+   "en": "Yes, yes. Just make sure you teach[n]that one well enough that he doesn't[n]hold us back.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:14:9",
    "jp": "わたしはこれ以上、何かを[n]教えるつもりはないからね。",
-   "en": "",
+   "en": "I have no intention of teaching him[n]anything more.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:14:11",
    "jp": "おう。ありがとな。[n]お嬢。",
-   "en": "",
+   "en": "Sure. Thanks, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:12",
    "jp": "さてと、これで俺達3人の行動は[n]終了したな。",
-   "en": "",
+   "en": "Now then, that's all three of[n]us done acting.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:13",
    "jp": "部隊全員の行動が終了したら[n]俺達のターンは終了だ。",
-   "en": "",
+   "en": "Once everybody in the party's done[n]acting, our turn is over.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:14",
    "jp": "続いて相手のターンになる。",
-   "en": "",
+   "en": "Next comes the enemy's turn.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:15",
    "jp": "まぁ、相手のターンだからと言って[n]動けないわけじゃねぇぞ。",
-   "en": "",
+   "en": "'Course, just 'cause it's their turn don't[n]mean you can't do anything.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:16",
    "jp": "攻撃されれば、[n]攻撃に対して、反撃、防御、回避[n]が選択できる。",
-   "en": "",
+   "en": "When you're attacked, you can choose[n]to Counter, Guard or Evade.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:17",
    "jp": "反撃は、持っている武器を[n]使って相手に攻撃する。",
-   "en": "",
+   "en": "Counter means you hit back at the enemy[n]with the weapon you're holding.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:18",
    "jp": "防御は、とにかくダメージを抑える。[n]その分回避がおろそかになるのが[n]欠点だな。",
-   "en": "",
+   "en": "Guard is all about keeping the[n]damage down. The downside is you[n]get sloppy at dodging.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:19",
    "jp": "回避は、とにかく避けることを[n]優先する。その分、当たった時の[n]ダメージが増えるから気をつけろ。",
-   "en": "",
+   "en": "Evade puts dodging before everything[n]else. If you do get hit, it hurts more,[n]so watch out.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:20",
    "jp": "ただし、反撃ができるのは[n]あくまでも、相手の攻撃に対して[n]だけってのは注意しろよ。",
-   "en": "",
+   "en": "Just remember, you can only counter[n]when the enemy uses a normal attack.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:21",
    "jp": "技や魔法に対しては、[n]反撃を行うことはできねぇからな。",
-   "en": "",
+   "en": "You can't counter skills or magic.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:22",
    "jp": "おっと、相手さんが動き出した[n]みてえだな。",
-   "en": "",
+   "en": "Whoops, looks like our friends over there[n]are on the move.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:14:23",
    "jp": "攻撃された時、どうすればいいのかは[n]臨機応変だ。答えなんてねぇ。[n]よし、くるぞ。",
-   "en": "",
+   "en": "What to do when you're attacked[n]depends on the moment. There's no right[n]answer. Okay, here they come!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:4",
    "jp": "相手の行動が終了すると[n]相手のターンは終わり。",
-   "en": "",
+   "en": "When the enemy's done acting,[n]their turn is over.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:5",
    "jp": "また、俺たちのターンになる。[n]基本的にはこれを交互に繰り返す。",
-   "en": "",
+   "en": "Then it's our turn again. Basically, we just[n]keep taking turns like that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:6",
    "jp": "で、最後は、オブジェクトと道具だ。[n]あそこに青い玉が見えるよな。",
-   "en": "",
+   "en": "Last up, objects and items. You see that[n]blue orb over there?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:7",
    "jp": "あれは、プラーナルって言って、[n]癒しの効果のあるアートだ。",
-   "en": "",
+   "en": "That's called a Pranal. It's an Art with[n]healing powers.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:8",
    "jp": "あれは設置型のアートでな、そこに[n]あるだけで常に効果を発揮する。[n]近くにいると怪我を治してくれるぞ。",
-   "en": "",
+   "en": "It's a stationary Art, so it's always[n]working, just by being there. Stay close[n]and it'll heal your wounds.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:9",
    "jp": "他にも、体の異常を治してくれる[n]ものや、攻撃から守ってくれるもの[n]等がある。",
-   "en": "",
+   "en": "There's others too, like ones that cure[n]what ails you, or ones that protect you[n]from attacks.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:10",
    "jp": "ただし、衝撃に弱くてな。[n]1、2発も殴れば砕けて消えて[n]しまう。",
-   "en": "",
+   "en": "But they don't take knocks well. Hit one[n]once or twice and it'll shatter and vanish.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:11",
    "jp": "こっちが使う分にはいいが、相手に[n]利用されるくらいならさっさと[n]壊しちまうってのも1つの手だな。",
-   "en": "",
+   "en": "Fine if we're the ones using it, but[n]smashing it before the enemy can is[n]one way to go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:12",
    "jp": "で、ああいう設置型のアートとか、[n]そこら辺の樽とか木箱、宝箱なんかを[n]まとめてオブジェクトって呼んでる。",
-   "en": "",
+   "en": "Stationary Arts, plus the barrels,[n]crates, treasure chests and whatnot[n]lying around, we call 'objects'.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:13",
    "jp": "次に、道具だが、基本的には魔法で[n]代用できるものが多いが、道具にしか[n]無い特殊なのが、",
-   "en": "",
+   "en": "Next, items. Magic can do the job of most[n]of 'em, but there's a special one only[n]items can manage,",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:14",
    "jp": "このアートの素って道具だ。[n]原理は知らねぇが、オブジェクトを[n]好きな場所に作ることができる。",
-   "en": "",
+   "en": "and that's this Art Seed. Dunno how it[n]works, but it lets you make an object[n]anywhere you like.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:15",
    "jp": "ちょうど、1つ持ってるからよ。[n]試しに使ってみろ。",
-   "en": "",
+   "en": "I just happen to have one on me. Go[n]on, give it a try.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:16",
    "jp": "使い方はわかるよな。[n]コマンドを出して、道具を選択して[n]使いたい道具を選べばいい。",
-   "en": "",
+   "en": "You know how to use it, right? Bring up[n]the commands, pick Items, and choose[n]the one you want.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:15:17",
    "jp": "道具は一度使うとなくなっちまうが、[n]まぁどうせ拾いもんだ。[n]気にせず使ってくれ。",
-   "en": "",
+   "en": "An item's gone once you use it, but hey,[n]I only picked it up somewhere. Use it[n]and don't fret.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:4",
    "jp": "よし、上手くいったみたいだな。",
-   "en": "",
+   "en": "Good, looks like that worked.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:5",
    "jp": "アートの素は便利な道具だが、[n]同時に存在できるオブジェクトの数は[n]40個までだ。",
-   "en": "",
+   "en": "Art Seeds are handy, but there can only[n]be 40 objects around at the same time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:6",
    "jp": "それ以上、作ろうとすると[n]失敗して何も作れないから[n]気をつけろよ。",
-   "en": "",
+   "en": "Try to make more than that and it'll fail,[n]and you'll get nothing. So watch out.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:7",
    "jp": "後は……そうだな。[n]メニューがあったな。",
-   "en": "",
+   "en": "What else... Oh yeah. There's the menu.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:8",
    "jp": "Xボタンでメニューを開けば、[n]終了、一覧、設定、中断を[n]行うことができる。",
-   "en": "",
+   "en": "Open the menu with the X Button, and you[n]can use End, List, Settings and Suspend.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:9",
    "jp": "終了は、ターンをすぐに終了する。[n]まだ行動していない奴は強制的に[n]待機になるから気をつけろ。",
-   "en": "",
+   "en": "End finishes your turn right away.[n]Anyone who hasn't acted yet is forced to[n]wait, so be careful.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:10",
    "jp": "一覧は、相手やこっちにいる奴の[n]情報を一度に確認できる。",
-   "en": "",
+   "en": "List lets you check up on everybody at[n]once, theirs and ours.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:11",
    "jp": "設定では、戦闘中の演出をなしに[n]したりとか色々な設定が変更[n]できる。",
-   "en": "",
+   "en": "Settings lets you change all sorts[n]of things, like turning off the[n]battle animations.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:12",
    "jp": "中断は、現在の状態を保存することが[n]できる。",
-   "en": "",
+   "en": "Suspend lets you save things just as[n]they are now.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:13",
    "jp": "まっ、ざっと説明したが、[n]後はまぁ、戦いながら何となく[n]覚えていくだろう。",
-   "en": "",
+   "en": "Well, that was the quick version.[n]You'll pick up the rest as you fight,[n]more or less.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:14",
    "jp": "さぁ、坊主。[n]ここからが本番だぜ。",
-   "en": "",
+   "en": "All right, kid. This is where it gets real.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:16:15",
    "jp": "行くぞ。",
-   "en": "",
+   "en": "Let's go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:8",
    "jp": "よぉ、坊主。[n]大丈夫か？",
-   "en": "",
+   "en": "Hey, kid. You okay?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:10",
    "jp": "はい。なんとか。",
-   "en": "",
+   "en": "Yes. Just about.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:19:12",
    "jp": "あぁ、まぁそれならいいんだけどな。",
-   "en": "",
+   "en": "Yeah, well, good. That's fine, then.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:13",
    "jp": "しかし、悪かったな。[n]無理やり巻き込んじまってよ。",
-   "en": "",
+   "en": "Still, sorry about this. Dragging you into[n]it by force and all.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:14",
    "jp": "俺だけなら、適当に暴れて終わり[n]なんだけどよ。",
-   "en": "",
+   "en": "If it was just me, I'd go a little wild and[n]that'd be the end of it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:15",
    "jp": "お嬢がいる以上、俺が突っ込んだ後[n]お嬢の側に残る奴が欲しくてな。",
-   "en": "",
+   "en": "But with missy here, I wanted somebody[n]to stay by her side after I charge in.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:17",
    "jp": "気にしないで下さい。",
-   "en": "",
+   "en": "Please don't worry about it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:19:18",
    "jp": "僕だって、街中でこんなことを[n]するような人達を見過ごしちゃ[n]いけないって思います。",
-   "en": "",
+   "en": "I also think we can't just ignore[n]people who do things like this in the[n]middle of a city.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:19:19",
    "jp": "それに、武器の使い方はそれなりに[n]学んで来たつもりです。",
-   "en": "",
+   "en": "Besides, I think I've learned how to use a[n]weapon well enough.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:19:21",
    "jp": "よし、それじゃ[n]一つあの馬鹿どもに現実って奴を[n]思い知らせてやるか！！",
-   "en": "",
+   "en": "Good! Then let's go give those idiots a[n]taste of reality!!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:19:23",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:20:10",
    "jp": "あ～、その。お嬢よ。[n]もしかして、怒ってるか？",
-   "en": "",
+   "en": "Uhh, say, missy. You wouldn't happen to[n]be mad, would ya?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:20:12",
    "jp": "当たり前でしょう！！[n]なんであんなのを連れてくるのよ！！",
-   "en": "",
+   "en": "Of course I am!! Why would you bring[n]someone like that along!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn005:20:13",
    "jp": "本気で、他にいなかったから、[n]としか思いつかないわよ！！",
-   "en": "",
+   "en": "The only reason I can think of is that[n]you honestly couldn't find anyone else!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn005:20:15",
    "jp": "お嬢。だから言ってるだろ。[n]知らないことがあるなら、教えて[n]やればいいだけだって。",
-   "en": "",
+   "en": "Missy, I told you already. If there's[n]something he don't know, we just[n]gotta teach him.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:20:16",
    "jp": "それとも、お嬢は、誰かに教わる[n]前に全てを知ってなきゃいけない[n]なんてことを言うのか？",
-   "en": "",
+   "en": "Or are you saying people gotta know[n]everything before anybody's taught 'em?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:20:18",
    "jp": "それとこれとは、話が違う[n]でしょう！！[n]話をすりかえないで！",
-   "en": "",
+   "en": "That's a completely different matter!![n]Don't change the subject!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn005:20:20",
    "jp": "わかったわかった。[n]わかりました。俺が悪かったです。[n]しかしな、もう戦いは始まってんだ。",
-   "en": "",
+   "en": "Okay, okay. I hear you. I was[n]wrong, ma'am. But look, the fight's[n]already started.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:20:22",
    "jp": "文句はあとにしてだな、[n]さっさと、あの馬鹿どもを[n]片付けちまおうぜ。",
-   "en": "",
+   "en": "Save the complaints for later, and let's[n]hurry up and clean up those idiots.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:20:24",
    "jp": "わかってるわよ。[n]けど、後で覚えておきなさいよ。",
-   "en": "",
+   "en": "I know that. But just you wait. You're[n]going to hear about this later!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:21:10",
    "jp": "あなたまだいたの？",
-   "en": "",
+   "en": "You're still here?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:21:12",
    "jp": "当たり前だろ。[n]早く、あいつらを止めないと。",
-   "en": "",
+   "en": "Of course I am. We have to stop[n]them, quickly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:21:14",
    "jp": "何か勘違いしているんじゃない？[n]わたしはあなたじゃ足手まといだって[n]言ってるの。",
-   "en": "",
+   "en": "I think you've misunderstood[n]something. I'm telling you that you'd[n]only be in the way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:21:16",
    "jp": "協力したいなら、わたしの視界に[n]入らないように影に隠れていてよ。",
-   "en": "",
+   "en": "If you want to help, go hide in the[n]shadows where I can't see you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:21:18",
    "jp": "そんなことできる訳ないじゃないか。[n]僕一人だけ、何もせず隠れるなんて。",
-   "en": "",
+   "en": "I can't do that. Not hide all by myself[n]and do nothing.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:21:20",
    "jp": "そう。なら勝手にすれば。[n]でも、背中には気をつけた方が[n]いいかもね。",
-   "en": "",
+   "en": "I see. Then do what you want. But you[n]may want to watch your back.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:28:6",
    "jp": "よし、もう一息って所だな。",
-   "en": "",
+   "en": "Good, just one more push.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:28:12",
    "jp": "何やってんだお前ら。[n]いつまでかかってんだよ。",
-   "en": "",
+   "en": "What're you guys doing? How long are you[n]gonna take?",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn005:28:14",
    "jp": "良い所に来たな。助かったぜ。[n]こいつらに邪魔されちまってよ。",
-   "en": "",
+   "en": "Great timing! You're a lifesaver. These[n]guys keep getting in our way.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn005:28:16",
    "jp": "はっ、こんな所にも俺達に逆らう[n]馬鹿がいたか。[n]やってやろうじゃねぇか。",
-   "en": "",
+   "en": "Hah, so there's idiots who'll stand up to[n]us even here? Then let's give it to 'em!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn005:28:20",
    "jp": "馬鹿はそっちでしょう。[n]頭の悪そうな顔してるくせに。",
-   "en": "",
+   "en": "You're the idiots. Just look at those[n]stupid faces.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:28:22",
    "jp": "しかし、さすがにあの人数を[n]相手に3人だけってのは[n]ちときついな。",
-   "en": "",
+   "en": "Still, just three of us against that many[n]is gonna be a bit rough.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:28:24",
    "jp": "さて、どうするかな。",
-   "en": "",
+   "en": "Now, what to do...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:16",
    "jp": "隊長。お待たせしました。[n]大丈夫ですか。",
-   "en": "",
+   "en": "Captain. I am sorry to have kept you[n]waiting. Are you all right?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn005:30:19",
    "jp": "おう。フィンチか。[n]ちょうどいい所に来たな。",
-   "en": "",
+   "en": "Hey, Finch. You're just in time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:21",
    "jp": "すみません。[n]急なことでしたので、準備に[n]手間取りました。",
-   "en": "",
+   "en": "I'm sorry. It was all so sudden that my[n]preparations took a while.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:30:23",
    "jp": "な～に。[n]面白くなってきた所だ。",
-   "en": "",
+   "en": "Naaah. It was just getting fun.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:25",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:30:27",
    "jp": "ところで……彼は？",
-   "en": "",
+   "en": "By the way... who is he?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:30:29",
    "jp": "ん、あぁ、あの坊主か？",
-   "en": "",
+   "en": "Hm? Oh, that kid?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:30",
    "jp": "ギルドで見かけてな。[n]活きがよさそうだったから、[n]連れて来た。",
-   "en": "",
+   "en": "Spotted him at the Guild. He looked lively,[n]so I brought him along.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:31",
    "jp": "まぁ、腕はまだまだだが、[n]見込みはあるんじゃねぇか？　[n]育てれば面白くなるぞ。",
-   "en": "",
+   "en": "He's still pretty green, but I'd say[n]he's got promise. Train him up and he'll[n]get interesting.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:33",
    "jp": "そうですね。[n]育てば、案外あなたみたいになるかも[n]しれませんね。",
-   "en": "",
+   "en": "Indeed. Once he is trained, he may turn[n]out surprisingly like you.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:30:35",
    "jp": "そいつはゾッとしねぇな。[n]さぁ～て、行くか。",
-   "en": "",
+   "en": "Now there's a grim thought. Aaall[n]right, let's go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn005:30:37",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:31:10",
    "jp": "はじめまして。[n]%sさん。",
-   "en": "",
+   "en": "How do you do, %s-san?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:31:12",
    "jp": "えっ、あ、はい。[n]どうして僕の名前を？",
-   "en": "",
+   "en": "Huh? Oh, hello. How do you know my name?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:31:14",
    "jp": "隊長から聞きましたよ。[n]大変だったみたいですね。",
-   "en": "",
+   "en": "The Captain told me. It sounds as if you[n]have had a hard time.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:31:16",
    "jp": "隊長って……あのロイって人の[n]ことですよね？[n]あなたは？",
-   "en": "",
+   "en": "The Captain... You mean that man called[n]Roy, don't you? And who are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn005:31:18",
    "jp": "詳しい挨拶は、また後でしましょう。[n]さ、後もう一息です。[n]頑張りましょう。",
-   "en": "",
+   "en": "Let us save the proper introductions[n]for later. Now, just one more push.[n]Let's do our best.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:32:10",
    "jp": "あっ、フィンチ。[n]遅かったわね。",
-   "en": "",
+   "en": "Oh, Finch. You took your time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:32:12",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:32:14",
    "jp": "別に謝る必要はないわよ。[n]そっちも大変だったんでしょ。",
-   "en": "",
+   "en": "There's no need to apologize. You had it[n]hard too, didn't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:32:15",
    "jp": "まぁ、こっちはこっちで、[n]あの馬鹿が余計なことするから、[n]いらない苦労してるけど…",
-   "en": "",
+   "en": "Well, over here that idiot went and did[n]something uncalled for, so I'm stuck with[n]extra trouble...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:32:17",
    "jp": "ふふふふ。[n]でも、あの人はあの人なりに色々[n]考えているんですよ？",
-   "en": "",
+   "en": "Hee hee. But he does think about all[n]sorts of things, in his own way, you know.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn005:32:19",
    "jp": "わたしには、そう思えるあなたが[n]信じられないけど。",
-   "en": "",
+   "en": "I can't believe you're able to[n]see it that way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:32:21",
    "jp": "騙されてるんじゃないの？",
-   "en": "",
+   "en": "Are you sure you're not being fooled?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn005:32:23",
    "jp": "そうかもしれませんね。",
-   "en": "",
+   "en": "Perhaps I am.",
    "box": "msg",
    "speaker": "フィンチ"
   }

@@ -3,245 +3,245 @@
   {
    "id": "scn232:0:6",
    "jp": "つまり……リカルド君を[n]試したということなんですか？",
-   "en": "",
+   "en": "So you mean... you were testing[n]Ricardo-kun?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:8",
    "jp": "はい。[n]そうなります。",
-   "en": "",
+   "en": "Yes. That is what it comes to.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:10",
    "jp": "ゴールは、お坊ちゃまが[n]自らの意思で屋敷まで来ること。",
-   "en": "",
+   "en": "The goal was for the Young Master to[n]come to the mansion of his own free will.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:12",
    "jp": "それまでの間、考えうる全ての[n]方法を用いて、お坊ちゃまを連れ戻す[n]ように行動せよとのことでした。",
-   "en": "",
+   "en": "Until he did, my orders were to use every[n]conceivable means to bring the Young[n]Master back.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:14",
    "jp": "どうして、そんなことを？",
-   "en": "",
+   "en": "Why do something like that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:16",
    "jp": "お坊ちゃまは、[n]自覚されておりませんが……。",
-   "en": "",
+   "en": "The Young Master is not aware of[n]it himself, but...",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:18",
    "jp": "お坊ちゃまが、この国で有数の商人の[n]息子であることは事実です。",
-   "en": "",
+   "en": "it is a fact that he is the son of one of[n]the foremost merchants in this country.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:20",
    "jp": "屋敷の中にいるのであれば、私達が[n]全力でお守りすればいいでしょう。",
-   "en": "",
+   "en": "As long as he is inside the mansion,[n]we need only protect him with all[n]our strength.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:22",
    "jp": "ですが、家を出るということは、[n]自らの力で脅威と戦う必要が[n]あるということです。",
-   "en": "",
+   "en": "But to leave home means that he must[n]fight whatever threatens him with his[n]own strength.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:24",
    "jp": "旦那様は、お坊ちゃまにその覚悟が[n]あるのかを試したかったのです。",
-   "en": "",
+   "en": "The master wished to test whether the[n]Young Master was prepared for that.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:26",
    "jp": "そして、お坊ちゃまは、[n]自らの意思で屋敷まで赴き[n]旦那様に自らの意思を伝えた。",
-   "en": "",
+   "en": "And the Young Master came to the[n]mansion of his own free will, and told the[n]master what he wanted.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:28",
    "jp": "1つ聞いてもいいですか？",
-   "en": "",
+   "en": "May I ask you one thing?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:30",
    "jp": "どうぞ。",
-   "en": "",
+   "en": "Please do.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:32",
    "jp": "リカルド君が、屋敷に訪れた[n]時点で、合格だったんですよね。",
-   "en": "",
+   "en": "Ricardo-kun had already passed[n]the moment he came to the[n]mansion, hadn't he?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:34",
    "jp": "どうして、戦う必要が[n]あったんですか？",
-   "en": "",
+   "en": "Then why did you have to fight us?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:36",
    "jp": "あぁ、それですか。",
-   "en": "",
+   "en": "Ah, that.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:39",
    "jp": "負けっぱなしでは………[n]私が悔しいではありませんか。",
-   "en": "",
+   "en": "If I had done nothing but lose...... it would[n]have been vexing.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:41",
    "jp": "え～と、それだけですか？",
-   "en": "",
+   "en": "Um... Is that all?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:43",
    "jp": "はい。それだけです。[n]私も男ですので、少し熱くなって[n]しまいました。お恥ずかしい話です。",
-   "en": "",
+   "en": "Yes. That is all. I am a man too, and I got a[n]little carried away. It is quite[n]embarrassing.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:45",
    "jp": "さて、少し長居してしまいましたね。[n]それでは、私はこれで。",
-   "en": "",
+   "en": "Now then, I have stayed rather too long.[n]If you will excuse me.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn232:0:54",
    "jp": "やぁ！！[n]はぁ！！[n]たぁ！！",
-   "en": "",
+   "en": "Yah!! Hah!! Taah!!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:56",
    "jp": "こんにちは。[n]リカルド君。",
-   "en": "",
+   "en": "Hello, Ricardo-kun.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:58",
    "jp": "%sさん。[n]この前はありがとうございました。",
-   "en": "",
+   "en": "%s-san. Thank you very much[n]for the other day.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:60",
    "jp": "元気そうだね。[n]何してるの？",
-   "en": "",
+   "en": "You look well. What are you doing?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:62",
    "jp": "オイラ。%sさんみたいな[n]冒険者になろうって思うんです。",
-   "en": "",
+   "en": "I'm thinking of becoming an adventurer[n]like you, %s-san.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:64",
    "jp": "親父がどういうつもりかは[n]わからない……。",
-   "en": "",
+   "en": "I don't know what my old[n]man's got in mind...",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:66",
    "jp": "けれど、気が変わってまた[n]オイラを連れ戻そうとした時、",
-   "en": "",
+   "en": "But if he changes his mind and tries to[n]take me back again,",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:67",
    "jp": "オイラの力で妹や母さんを、[n]守れるように強くなりたいんです。",
-   "en": "",
+   "en": "I want to be strong enough to protect[n]my sister and Mom with my own strength.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:69",
    "jp": "けど、それだけじゃない。[n]妹がさらわれるまで、オイラは自分[n]の力でなんでもできるって思ってた。",
-   "en": "",
+   "en": "But that's not all. Until my sister[n]was taken, I thought I could do[n]anything on my own.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:71",
    "jp": "実際はオイラだけの力で[n]できることなんてたかがしれてる。",
-   "en": "",
+   "en": "Really, there's not much I can do with[n]just my own strength.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:73",
    "jp": "でも、そんなオイラの力でも[n]誰かの助けになることはできるんじゃ[n]ないかって思うんです。",
-   "en": "",
+   "en": "But I think that even strength like mine[n]might be able to help somebody.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:75",
    "jp": "だから、オイラは冒険者になる。[n]親父とは別の道を進む。",
-   "en": "",
+   "en": "So I'm going to be an adventurer. I'll take[n]a different path from my old man.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:77",
    "jp": "そうなんだ、がんばってね。",
-   "en": "",
+   "en": "I see. Good luck.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn232:0:79",
    "jp": "オイラがこう思うようになったのは、[n]%sさんのお陰です。",
-   "en": "",
+   "en": "It's thanks to you that I came to feel[n]this way, %s-san.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn232:0:81",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "リカルド"
   }

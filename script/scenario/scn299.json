@@ -3,70 +3,70 @@
   {
    "id": "scn299:1:4",
    "jp": "おぉ～っと！！[n]残念！！",
-   "en": "",
+   "en": "Ohhh, too bad!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn299:1:6",
    "jp": "ついにここで、[n]挑戦者ダウン！！",
-   "en": "",
+   "en": "And here, at last, the[n]challenger goes down!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn299:1:8",
    "jp": "本日のバトルはこれで終了！！[n]それでは、[n]また次のバトルで会いましょう！",
-   "en": "",
+   "en": "That's all for today's battle!! See you at[n]the next one, folks!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:4",
    "jp": "この日この時、この時間！！[n]ついにコロシアムを制した勇者が[n]現れましたぁ！！！",
-   "en": "",
+   "en": "On this day, at this hour, at this[n]very moment!! A hero has conquered[n]the colosseum!!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:9",
    "jp": "それでは、勝者には栄光と[n]特別賞品の[n]『アイスソード』を！",
-   "en": "",
+   "en": "To the winner go the glory and our[n]special prize, the 'Ice Sword'!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:14",
    "jp": "それでは、勝者には栄光と[n]特別賞品の[n]『キングキャップ』を！",
-   "en": "",
+   "en": "To the winner go the glory and our[n]special prize, the 'King Cap'!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:19",
    "jp": "それでは勝者には栄光と[n]特別賞品の[n]『修羅の武闘着』を！",
-   "en": "",
+   "en": "To the winner go the glory and our[n]special prize, the 'Asura Garb'!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:22",
    "jp": "あぁ、なぜ私はこんな日に限って[n]客として賭ける側じゃないのか。",
-   "en": "",
+   "en": "Ahh, why am I not in the crowd placing[n]bets, today of all days!?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:24",
    "jp": "そんなことはさておいて、勝者に[n]惜しみのない声援と拍手を！！",
-   "en": "",
+   "en": "But never mind that! Let's hear it for the[n]winner! Cheer and clap till you drop!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn299:2:26",
    "jp": "本日のバトルはこれで終了！！[n]それでは、[n]また次のバトルで会いましょう！",
-   "en": "",
+   "en": "That's all for today's battle!! See you at[n]the next one, folks!",
    "box": "msg",
    "speaker": "実況"
   }

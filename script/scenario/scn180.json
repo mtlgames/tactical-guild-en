@@ -3,308 +3,308 @@
   {
    "id": "scn180:1:1",
    "jp": "フィンチさん！[n]隊長！！",
-   "en": "",
+   "en": "Finch-san! Captain!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:4",
    "jp": "あら、遅かったわね。[n]もう一通り終わった後よ。",
-   "en": "",
+   "en": "Oh, you're late. It's all over already.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:6",
    "jp": "えっ、リア？[n]どうしてここに？",
-   "en": "",
+   "en": "Huh, Lia? What are you doing here?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:8",
    "jp": "まぁ、簡単に言えば[n]ロイの馬鹿に利用されたって[n]ところかしら。",
-   "en": "",
+   "en": "Well, to put it simply, I suppose that idiot[n]Roy used me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:10",
    "jp": "それで、隊長とフィンチさんは？",
-   "en": "",
+   "en": "So where are the Captain and Finch-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:12",
    "jp": "あそこにいるわよ。",
-   "en": "",
+   "en": "They're over there.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:15",
    "jp": "約束してくれましたよね。[n]もう、勝手に外を出歩かないと。",
-   "en": "",
+   "en": "You did promise me, Captain. That[n]you would not go wandering off on[n]your own again.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:16",
    "jp": "あ～……いや。フィンチよ。[n]これには深い訳があってだな。",
-   "en": "",
+   "en": "Aaah... no, see, Finch. There's a real good[n]reason for this.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn180:1:18",
    "jp": "言ったはずですよね。[n]そうやって、出歩いて、傷口が[n]開いたらどうするのかと。",
-   "en": "",
+   "en": "I did tell you, didn't I? What will you do if[n]you wander about like that and your[n]wounds open up?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:19",
    "jp": "それとも、私の言ったことなど、[n]覚えておく価値もないということ[n]でしょうか。",
-   "en": "",
+   "en": "Or are you saying that my words are not[n]even worth remembering?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:21",
    "jp": "それは……だな…。",
-   "en": "",
+   "en": "That's... well...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn180:1:23",
    "jp": "あ、%sさん。[n]今日はありがとうございました。",
-   "en": "",
+   "en": "Ah, %s-san. Thank you very[n]much for today.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:24",
    "jp": "申し訳ありませんが、[n]少し隊長に用がありますので、[n]先に失礼しますね。",
-   "en": "",
+   "en": "I'm sorry, but I have some business with[n]the Captain, so we will be leaving first.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:26",
    "jp": "えっ……[n]あ、はい。どうぞ。",
-   "en": "",
+   "en": "Huh...? Oh, okay. Go ahead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:28",
    "jp": "それでは、隊長。[n]少し話しがあるので、[n]あちらの方へ。",
-   "en": "",
+   "en": "Now then, Captain. I would like a little talk[n]with you, so if you would step over there.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:34",
    "jp": "まったく。[n]ロイも本当に懲りないわね。",
-   "en": "",
+   "en": "Honestly. Roy really never learns.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:36",
    "jp": "え～と……隊長とフィンチさんって[n]普段はいつもあんな感じなの？",
-   "en": "",
+   "en": "Um... Are the Captain and Finch-san[n]always like that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:38",
    "jp": "まぁ、あんな感じね。[n]それじゃあ、わたし達も[n]帰りましょうか。",
-   "en": "",
+   "en": "Pretty much, yes. Well then, shall we[n]go home too?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:46",
    "jp": "それで、フィンチに無理矢理[n]つき合わされたんだっけ？[n]災難だったわね。",
-   "en": "",
+   "en": "So, Finch dragged you along with her, was[n]it? Rough luck.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:48",
    "jp": "まぁ……そうなるのかな。",
-   "en": "",
+   "en": "Well... I guess you could call it that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:50",
    "jp": "フィンチも、ロイのことになると[n]すぐに暴走するから。",
-   "en": "",
+   "en": "Finch is just as bad. She always loses[n]control the moment Roy's involved.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:51",
    "jp": "わたしもそんなに詳しくないけど…[n]フィンチって昔、ロイに命を助け[n]られたことがあるらしいのよ。",
-   "en": "",
+   "en": "I don't know that much about it either,[n]but... it seems Roy saved Finch's life[n]once, long ago.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:53",
    "jp": "でも、10年も一緒にいれば[n]それくらいよくあることなんじゃあ？",
-   "en": "",
+   "en": "But if they've been together for 10[n]years, doesn't that happen all the time?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:55",
    "jp": "そうじゃなくて、[n]ロイのパートナーになる前によ。",
-   "en": "",
+   "en": "That's not what I mean. This was before[n]she became Roy's partner.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:56",
    "jp": "一族で旅をしていた時に、[n]盗賊に襲われて、その時にロイに[n]助けられたんだって。",
-   "en": "",
+   "en": "She was traveling with her clan when[n]bandits attacked them, and Roy came[n]to her rescue.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:57",
    "jp": "その後、一族から抜けて冒険者に[n]なってまでロイを追いかけたらしい[n]んだけど……。",
-   "en": "",
+   "en": "After that, she even left her clan and[n]became an adventurer to follow Roy,[n]or so I hear...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:59",
    "jp": "でも、ロイ自身はフィンチを[n]助けたことがあるなんて覚えてない[n]んだって。",
-   "en": "",
+   "en": "But Roy himself doesn't remember ever[n]saving Finch.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:61",
    "jp": "ですが、今は一緒にいられますし[n]昔のことは私が覚えていれば[n]それでいいと思います。",
-   "en": "",
+   "en": "But I can be with him now. As for the past,[n]I think it is enough if I remember it.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:63",
    "jp": "早かったわね。[n]もう、説教は終わったの。",
-   "en": "",
+   "en": "That was quick. Is the lecture[n]over already?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:65",
    "jp": "いえ、途中で逃げられて[n]しまいました。",
-   "en": "",
+   "en": "No, he got away from me halfway through.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:67",
    "jp": "本当に、ロイも懲りないわね。",
-   "en": "",
+   "en": "Honestly, Roy really never learns.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:69",
    "jp": "大丈夫ですよ。[n]反省しているようでしたし、[n]しばらくは大人しくしてくれます。",
-   "en": "",
+   "en": "It's all right. He seemed to be sorry, so[n]he will behave himself for a while.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:71",
    "jp": "ねぇ、フィンチは今のままでいいの？[n]ロイのこと、好きなんでしょ？",
-   "en": "",
+   "en": "Say, Finch, are you happy with the way[n]things are? You love Roy, don't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:73",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:75",
    "jp": "ですが、隊長がどう思っているか…。",
-   "en": "",
+   "en": "But how the Captain feels about it...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:77",
    "jp": "ダメですね。[n]この歳になると、少し臆病になって[n]しまうんですよ。",
-   "en": "",
+   "en": "It's no good, is it? At my age, one[n]becomes a little timid.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:79",
    "jp": "進むということ、そして[n]変わるということに対して……。[n]ね。",
-   "en": "",
+   "en": "About moving forward, and about[n]change... You see?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:80",
    "jp": "それでは、2人とも今日は[n]迷惑をかけましたね。[n]失礼しますね。",
-   "en": "",
+   "en": "Well then, I am sorry for the[n]trouble I caused you both today.[n]Please excuse me.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn180:1:84",
    "jp": "それじゃあ、僕もこれで行くよ。",
-   "en": "",
+   "en": "Well then, I'll be going too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:86",
    "jp": "あっ、%s！[n]助けに来てくれたこと、[n]一応、お礼を言っておくわ。",
-   "en": "",
+   "en": "Oh, %s! For coming to help me...[n]I'll thank you, just for the record.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:88",
    "jp": "えっ、僕は別にリアを助けに[n]行こうとした訳じゃ…",
-   "en": "",
+   "en": "Huh? But I didn't really come to[n]help you, Lia...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn180:1:90",
    "jp": "はいはい、[n]それじゃあ、そういう事にしておいて[n]あげる。",
-   "en": "",
+   "en": "Yes, yes. I'll let you leave it at that, then.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:92",
    "jp": "それじゃあね。",
-   "en": "",
+   "en": "See you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn180:1:96",
    "jp": "う～ん……本当にリアが[n]いるなんて知らなかったんだけどな…[n]まぁいいか。",
-   "en": "",
+   "en": "Hmmm... I really didn't know Lia was[n]there... Oh well.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,168 +3,168 @@
   {
    "id": "scn033:0:8",
    "jp": "君は確か……[n]今年学士の資格を取得した[n]リア=マティウスだな。",
-   "en": "",
+   "en": "You, if I recall... are Lia Matius, who[n]became a licensed Scholar this year.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:10",
    "jp": "どうして、わたしのことを？",
-   "en": "",
+   "en": "How do you know about me?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn033:0:12",
    "jp": "その歳で学士の資格を[n]取得すれば嫌でも噂になる。",
-   "en": "",
+   "en": "One who earns a Scholar's license[n]at your age will be talked about,[n]like it or not.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:13",
    "jp": "だが、君はロイの部隊に[n]同行していると聞いていたが？",
-   "en": "",
+   "en": "But I had heard that you were traveling[n]with Roy's party.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:15",
    "jp": "隊長のことも[n]知っているんですか？",
-   "en": "",
+   "en": "Do you know our Captain too?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn033:0:17",
    "jp": "あぁ。[n]彼は…色々と有名だからな。",
-   "en": "",
+   "en": "Yes. He is... well known, for many reasons.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:19",
    "jp": "隊長は、怪我をしてしまっていて、[n]今は僕が隊長の代理を[n]務めさせてもらってます。",
-   "en": "",
+   "en": "The Captain's been injured, so I'm serving[n]as acting captain for now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn033:0:21",
    "jp": "なるほどな。",
-   "en": "",
+   "en": "I see.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:22",
    "jp": "ロゼッタ、ダール。[n]彼らと同行しろ。",
-   "en": "",
+   "en": "Rosetta, Dahl. You will accompany them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:24",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn033:0:26",
    "jp": "現在、この国の各地の遺跡で[n]盗掘が行われているのを[n]聞いたことはないか。",
-   "en": "",
+   "en": "Have you not heard that ruins all over[n]this country are being looted?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:27",
    "jp": "その際に、現場に遭遇した[n]学士と冒険者が襲われるという[n]事件が発生している。",
-   "en": "",
+   "en": "In the course of it, Scholars and[n]adventurers who came upon the looters[n]have been attacked.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:28",
    "jp": "そのため、騎士団より、[n]学士の護衛を出すことになった。",
-   "en": "",
+   "en": "For that reason, the Knights are to[n]provide guards for Scholars.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:29",
    "jp": "君達の隊にも、部下を行かせたが[n]……その時はロイに追い返されて[n]しまったが…。",
-   "en": "",
+   "en": "I sent my people to your party as[n]well... though on that occasion Roy[n]drove them off...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:30",
    "jp": "あの2人がいないのでは、[n]手が足りておらぬだろう。",
-   "en": "",
+   "en": "Without those two, you must be[n]short of hands.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:32",
    "jp": "良いんですか？",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn033:0:34",
    "jp": "かまわぬ。",
-   "en": "",
+   "en": "It is no matter.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:35",
    "jp": "二人にしても良い[n]勉強となるであろうからな。",
-   "en": "",
+   "en": "The two of them stand to learn much[n]from it as well.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:37",
    "jp": "了解しました。",
-   "en": "",
+   "en": "Understood, sir.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn033:0:39",
    "jp": "了解っス。[n]それじゃあ、団長も[n]お気をつけてくださいっス。",
-   "en": "",
+   "en": "Sure thing, sir! You take care of yourself[n]too, Commander!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn033:0:41",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn033:0:43",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn033:0:47",
    "jp": "それでは、私達もいきましょう。",
-   "en": "",
+   "en": "Then let us be going as well.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn033:0:50",
    "jp": "わかりました。[n]ロゼッタさん。ダールさん。[n]よろしくお願いします。",
-   "en": "",
+   "en": "All right. Rosetta-san, Dahl-san, I look[n]forward to working with you.",
    "box": "msg",
    "speaker": "(hero)"
   }

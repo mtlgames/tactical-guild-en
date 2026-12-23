@@ -3,665 +3,665 @@
   {
    "id": "scn029:3:5",
    "jp": "邪魔だ。",
-   "en": "",
+   "en": "Out of my way.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:3:8",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn029:3:14",
    "jp": "あれは…。[n]魔物と、あの時の…。",
-   "en": "",
+   "en": "Is that...? Monsters, and... the one[n]from back then...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:3:22",
    "jp": "汝らは…[n]面倒な時に…。",
-   "en": "",
+   "en": "You... At such a troublesome moment...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:3:24",
    "jp": "追いついたわよ！！",
-   "en": "",
+   "en": "We've caught up with you!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn029:3:26",
    "jp": "その様子だと、既にレティアートは[n]回収して、逃げる所って感じ？",
-   "en": "",
+   "en": "By the look of it, you've already[n]collected the Letiart and you're running[n]off with it. Am I right?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:3:28",
    "jp": "だとしても……答える必要はない。",
-   "en": "",
+   "en": "Even if that were so... I have no[n]need to answer.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:3:30",
    "jp": "お前だな！[n]ボクの大事なものを奪った[n]奴っていうのは！！",
-   "en": "",
+   "en": "It's you! You're the one who took[n]my treasure!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:3:32",
    "jp": "汝も来たのか……。",
-   "en": "",
+   "en": "So you have come as well...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:3:40",
    "jp": "そうだな。丁度いい。[n]この魔物の相手はお前達に任せる。",
-   "en": "",
+   "en": "Yes. This is convenient. I leave these[n]monsters to you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:3:44",
    "jp": "待ちなさい！！",
-   "en": "",
+   "en": "Stop right there!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn029:3:46",
    "jp": "待てぇ！！",
-   "en": "",
+   "en": "Waaait!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:3:57",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn029:3:59",
    "jp": "くっ、どきなさい！！",
-   "en": "",
+   "en": "Ngh, out of the way!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn029:3:61",
    "jp": "どいてよ！[n]ボクは大事な物を取り返さないと[n]いけないんだ。",
-   "en": "",
+   "en": "Move it! I gotta get my treasure back!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:3:64",
    "jp": "ガァァァアア",
-   "en": "",
+   "en": "GRAAAAAH!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn029:3:66",
    "jp": "けど、むこうは通す気ないうえ[n]やる気一杯みたいね。[n]これはやるしかないってこと？",
-   "en": "",
+   "en": "They're not gonna let us by, though,[n]and they look raring to go. Guess we've[n]gotta fight, huh?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:3:68",
    "jp": "そうみたいですね。",
-   "en": "",
+   "en": "It looks that way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:14:8",
    "jp": "やるな。[n]だが、我の目的は汝らと戦うこと[n]ではないのでな。",
-   "en": "",
+   "en": "You are skilled. But fighting you is not my[n]purpose here.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:15:12",
    "jp": "さて、我は先に失礼させてもらうが、[n]これ以上、汝らと会うことが[n]ないことを祈る。",
-   "en": "",
+   "en": "Now, I shall take my leave of you. I pray[n]that we do not meet again.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:15:14",
    "jp": "あっ、待て！！[n]逃げるな！",
-   "en": "",
+   "en": "Ah, wait!! Don't run away!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:15:16",
    "jp": "あまり無理をするな。[n]引き返した方が身のためだぞ。",
-   "en": "",
+   "en": "Do not push yourselves too far. You[n]would do well to turn back.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:15:18",
    "jp": "そんなこと、[n]あなたにだけは言われたくないわね。",
-   "en": "",
+   "en": "You're the last one I want to[n]hear that from.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:15:20",
    "jp": "やれやれ。[n]ではな。",
-   "en": "",
+   "en": "Good grief. Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:20:6",
    "jp": "これは…キリがないわね。[n]一度退却した方が[n]いいんじゃないかな？",
-   "en": "",
+   "en": "There's just... no end to them. Don't you[n]think we'd better fall back for now?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:20:8",
    "jp": "ダメだよ。[n]早く追いかけないと逃げられちゃう。",
-   "en": "",
+   "en": "No! We gotta go after them quick, or[n]they'll get away!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:20:10",
    "jp": "けど、このままじゃ。[n]僕達が持たないよ。",
-   "en": "",
+   "en": "But at this rate, we won't last.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:20:23",
    "jp": "ギャウゥァァ！！",
-   "en": "",
+   "en": "GYAAAARGH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn029:20:26",
    "jp": "ダール。ロゼッタ。[n]殲滅するぞ。",
-   "en": "",
+   "en": "Dahl. Rosetta. We will wipe them out.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn029:20:28",
    "jp": "はっ。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn029:20:30",
    "jp": "うっス。ヴァーラ団長。",
-   "en": "",
+   "en": "Yessir, Commander Vaara!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn029:20:35",
    "jp": "誰か来たみたいね。[n]これはチャンスなんじゃないかな？",
-   "en": "",
+   "en": "Looks like somebody's here. Isn't this[n]kinda our big chance?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:20:37",
    "jp": "それはどうかしら？[n]案外、新手かもしれないけどね。",
-   "en": "",
+   "en": "Is it? For all we know, it's more enemies.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:20:39",
    "jp": "わからない。[n]とにかく話を聞いてみよう。",
-   "en": "",
+   "en": "I don't know. Anyway, let's try[n]talking to them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:21:9",
    "jp": "見つけた。[n]あの時の借り、倍にして返してやる。",
-   "en": "",
+   "en": "Found you. I'll pay you back[n]double for last time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:21:11",
    "jp": "でも……僕達であいつに勝てるかな。",
-   "en": "",
+   "en": "But... can we really win against an[n]enemy like that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:21:13",
    "jp": "弱気なこと言わない。[n]勝てるかどうかじゃない。[n]勝つか、勝たないかなの。",
-   "en": "",
+   "en": "Don't be such a coward. It's not[n]about whether we CAN win. We win or[n]we don't, that's all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:21:14",
    "jp": "%s。今はあなたが[n]隊長でしょう。あなたが弱気なこと[n]言ってどうするのよ！！",
-   "en": "",
+   "en": "%s, you're the captain[n]now. What good is a captain who[n]whimpers like that!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn029:21:16",
    "jp": "……そうだったね。[n]今は僕が隊長の代理。",
-   "en": "",
+   "en": "...You're right. I'm the acting captain now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:21:17",
    "jp": "隊長なら、こんな時、[n]絶対に弱気なこと言わないと思う。[n]僕がしっかりしないと。",
-   "en": "",
+   "en": "The Captain would never whimper at a time[n]like this. I have to pull myself together.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:21:19",
    "jp": "リア、励ましてくれてありがとう。",
-   "en": "",
+   "en": "Thank you for cheering me up, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:21:21",
    "jp": "わ、わかればいいのよ。[n]別にそんなの礼を言われるような[n]ことじゃないし。",
-   "en": "",
+   "en": "W-Well, as long as you get it. It's nothing[n]you need to thank me for.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:21:23",
    "jp": "さっ、行くわよ。",
-   "en": "",
+   "en": "Come on, let's go.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:22:9",
    "jp": "%s。[n]あいつが、僕の大切な物を[n]奪った奴なんだよね。",
-   "en": "",
+   "en": "%s. That's the one who took my[n]treasure, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:22:11",
    "jp": "覚えてるの？",
-   "en": "",
+   "en": "Do you remember?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:22:13",
    "jp": "わかんない。けど……ボク。[n]あの人のことを知ってる気がする。",
-   "en": "",
+   "en": "Dunno. But... I feel like I know that person.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:22:15",
    "jp": "だから、多分そうだって思う。[n]協力してくれるよね。%s。",
-   "en": "",
+   "en": "So I think that's the one. You'll help me,[n]right, %s?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:22:17",
    "jp": "当然だよ。約束したよね。[n]ナツの大切な物を取り戻すのに[n]協力するって。",
-   "en": "",
+   "en": "Of course. I promised, didn't I? That we'd[n]help you get your treasure back, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:22:19",
    "jp": "ありがとう。%s。",
-   "en": "",
+   "en": "Thank you, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:23:9",
    "jp": "先に言っておくけど、[n]今度は足を引っ張らないでよね。",
-   "en": "",
+   "en": "I'll say this up front. Don't drag us[n]down this time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:23:11",
    "jp": "そういうリアこそ。[n]足を引っ張らないでよ。",
-   "en": "",
+   "en": "Don't YOU drag us down, Lia.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:23:13",
    "jp": "失礼ね。[n]前の時はちょっと油断しただけよ。[n]油断しなければあんな奴に。",
-   "en": "",
+   "en": "How rude. Last time I just let my guard[n]down a bit. If I hadn't, someone like that[n]would never...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:23:15",
    "jp": "前？",
-   "en": "",
+   "en": "Last time?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:23:17",
    "jp": "前っていったらあの時のこと……[n]あぁ、そっか記憶がないんだっけ。",
-   "en": "",
+   "en": "Last time means when we... Oh, right. You[n]don't have your memory.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:23:19",
    "jp": "ねぇねぇ。[n]前っていつのこと？",
-   "en": "",
+   "en": "Hey, hey. When was last time?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:23:21",
    "jp": "そ、そんなの[n]いつだっていいでしょ。[n]関係ないことよ。",
-   "en": "",
+   "en": "I-It doesn't matter when it was! It has[n]nothing to do with you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:23:23",
    "jp": "リアが先に言い出したのに……[n]……リアのケチ。",
-   "en": "",
+   "en": "But you said it first, Lia... ...Lia's a meanie.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:23:25",
    "jp": "ほら、そんなことより、[n]早く追わないとあいつに逃げられる。[n]追うわよ。",
-   "en": "",
+   "en": "Look, never mind that. If we don't[n]hurry, Shiki's going to get away. Come[n]on, after them!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:23:27",
    "jp": "あっ、そうだった。[n]早く追いかけないと。",
-   "en": "",
+   "en": "Oh, yeah! We gotta go after them quick!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:24:9",
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn029:24:11",
    "jp": "助かりました。[n]あの、あなた達は？",
-   "en": "",
+   "en": "You saved us. Um, who are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:24:13",
    "jp": "私はロゼッタ。[n]ヴァレスロア王国騎士団のものです。",
-   "en": "",
+   "en": "I am Rosetta, of the Royal[n]Knights of Valesroa.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn029:24:15",
    "jp": "遺跡盗掘団を追っていたのですが[n]……事情はわかりませんが[n]加勢いたします。",
-   "en": "",
+   "en": "We were pursuing a band of ruin[n]looters... I do not know your situation,[n]but we will assist you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn029:24:17",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:25:9",
    "jp": "何故、我を追う。[n]そこにどんな意味がある。",
-   "en": "",
+   "en": "Why do you pursue me? What meaning[n]is there in it?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:25:11",
    "jp": "リアの探している[n]アートを見つけるため。",
-   "en": "",
+   "en": "To find the Art that Lia's looking for.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:25:13",
    "jp": "あの娘のためか……[n]汝……あの娘に惚れているのか？",
-   "en": "",
+   "en": "For that girl's sake...? You... Are you in[n]love with her?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:25:15",
    "jp": "惚れて……って、[n]べ、別に僕はそんなつもりじゃ…。",
-   "en": "",
+   "en": "In lo— N-No, I, um, it's not like that at all...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:25:17",
    "jp": "…それに…リアは僕のことなんて[n]好きじゃないと思うし……。",
-   "en": "",
+   "en": "...Besides... I don't think Lia even likes me...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:25:19",
    "jp": "惚れてもいない女のために[n]命を掛けるか……。",
-   "en": "",
+   "en": "You risk your life for a woman you do[n]not even love...?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:25:21",
    "jp": "やはり、男という生き物は[n]理解できぬな。",
-   "en": "",
+   "en": "Men are indeed creatures beyond my[n]understanding.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:25:23",
    "jp": "そ、そんなこと今は関係ないだろ。[n]行くぞ！",
-   "en": "",
+   "en": "Th-That has nothing to do with[n]this! Here I come!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn029:26:9",
    "jp": "また、汝か。[n]しつこいな。",
-   "en": "",
+   "en": "You again. You are persistent.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:26:11",
    "jp": "そっちこそね。",
-   "en": "",
+   "en": "So are you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:26:12",
    "jp": "ねぇ、この遺跡に[n]あったレティアートは何。",
-   "en": "",
+   "en": "Tell me. Which Letiart was in these ruins?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:26:14",
    "jp": "こんなに魔物に追われて……",
-   "en": "",
+   "en": "With this many monsters chasing you...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:26:16",
    "jp": "当然、 見つけたんでしょう。",
-   "en": "",
+   "en": "Obviously, you found it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:26:18",
    "jp": "さてな、単にドジを踏んでしまい[n]逃げだしている途中かも知ぬぞ。",
-   "en": "",
+   "en": "Who can say? Perhaps I merely[n]blundered, and am now running away.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:26:20",
    "jp": "面白い冗談ね。",
-   "en": "",
+   "en": "Very funny.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn029:26:22",
    "jp": "言う気がないなら、[n]力付くで聞き出してあげるわ！",
-   "en": "",
+   "en": "If you won't talk, I'll beat it out of you!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn029:27:9",
    "jp": "ボクの大事な物を返せ！！",
-   "en": "",
+   "en": "Give me back my treasure!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:27:11",
    "jp": "汝か……汝はアレを[n]どうするつもりだ。",
-   "en": "",
+   "en": "You... What do you intend to do with it?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:27:13",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:27:15",
    "jp": "また……[n]あの棺桶のような穴倉で眠るのか？",
-   "en": "",
+   "en": "Will you sleep again... in that hole so[n]like a coffin?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:27:16",
    "jp": "二度と……[n]目覚めぬかもしれぬ眠りに……。",
-   "en": "",
+   "en": "A sleep from which... you may never wake...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:27:18",
    "jp": "何言ってるのか。[n]全然わかんない！！",
-   "en": "",
+   "en": "I don't get anything you're saying!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:27:19",
    "jp": "そんなことで、[n]誤魔化そうとしても無駄なんだから。",
-   "en": "",
+   "en": "You can't trick me with that stuff. No way!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn029:27:21",
    "jp": "やはり……今の汝には[n]何を言っても無駄なのだな。",
-   "en": "",
+   "en": "So it is... Whatever I say to you[n]now is wasted.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:27:23",
    "jp": "だが、我にも退けぬ理由がある。[n]通してもらうぞ。",
-   "en": "",
+   "en": "But I, too, have reasons not to yield. You[n]will let me pass.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:28:9",
    "jp": "あはははっ[n]こんな所で会うなんて奇遇だね。",
-   "en": "",
+   "en": "Ahahaha! Fancy running into you in a[n]place like this.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:28:11",
    "jp": "なるほど、汝の仕業か。",
-   "en": "",
+   "en": "I see. So this is your doing.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:28:13",
    "jp": "あたしもまさか、[n]ばったり会っちゃうなんて[n]思わなかったけどね。",
-   "en": "",
+   "en": "Hey, I never thought I'd just bump[n]into you, either.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:28:15",
    "jp": "これも、一種の運命って奴かな？",
-   "en": "",
+   "en": "Maybe it's kinda like fate?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn029:28:17",
    "jp": "そうかも知れぬな。",
-   "en": "",
+   "en": "Perhaps it is.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn029:28:19",
    "jp": "汝は今日ここで、[n]我に殺される運命だ。",
-   "en": "",
+   "en": "It is your fate to die here[n]today, by my hand.",
    "box": "msg",
    "speaker": "シキ"
   }

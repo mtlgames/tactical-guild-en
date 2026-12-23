@@ -3,14 +3,14 @@
   {
    "id": "scn136:0:1",
    "jp": "あっ、%sさん！！[n]少し待って下さい！！",
-   "en": "",
+   "en": "Ah, %s-san! Please[n]wait a moment!",
    "box": "shout",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:3",
    "jp": "すみません。[n]……今は…他の依頼を行ってい……。",
-   "en": "",
+   "en": "I'm sorry. Right now... I can't[n]take any other...",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 90
@@ -18,77 +18,77 @@
   {
    "id": "scn136:0:6",
    "jp": "余裕がないんですよね。",
-   "en": "",
+   "en": "You can't spare the time, can you?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:8",
    "jp": "えっ？！[n]どうして……。",
-   "en": "",
+   "en": "Huh!? How did you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:0:10",
    "jp": "私も伊達にギルドで受け付けを[n]していませんから。",
-   "en": "",
+   "en": "I don't sit at this guild's reception desk[n]just for show, you know.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:12",
    "jp": "今の%sさんは、[n]ギルドに来る依頼人の方のような[n]顔をしています。",
-   "en": "",
+   "en": "Right now, %s-san, you look just[n]like the clients who come to our guild.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:13",
    "jp": "絶対にやらないといけないことが[n]あるけれど、自分にできるかどうか[n]不安で……。",
-   "en": "",
+   "en": "There's something they absolutely[n]have to do, but they're afraid they[n]won't be able to...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:15",
    "jp": "けれど、やっぱり自分がやるしか[n]ないって自分に言い聞かせて……。",
-   "en": "",
+   "en": "And still they tell themselves that nobody[n]else can do it for them...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:16",
    "jp": "そんな、不安の堂々巡り……。",
-   "en": "",
+   "en": "And so the worry just goes[n]round and round...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:20",
    "jp": "リアさんのことですよね？",
-   "en": "",
+   "en": "It's about Lia-san, isn't it?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:23",
    "jp": "ナツさんのことですよね？",
-   "en": "",
+   "en": "It's about Natsu-san, isn't it?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:26",
    "jp": "ロゼッタさんのことですよね？",
-   "en": "",
+   "en": "It's about Rosetta-san, isn't it?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:28",
    "jp": "違いますか？",
-   "en": "",
+   "en": "Am I wrong?",
    "box": "msg",
    "speaker": "受け付け"
   },
@@ -102,918 +102,918 @@
   {
    "id": "scn136:0:32",
    "jp": "凄いですね。当たりですよ。",
-   "en": "",
+   "en": "That's amazing. You're exactly right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:0:34",
    "jp": "なら、今度は私達の番ですね。",
-   "en": "",
+   "en": "Then this time, it's our turn.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:36",
    "jp": "%sさんには、今まで[n]ギルドの仕事をしてもらったりと[n]色々お世話になりました。",
-   "en": "",
+   "en": "You've done so much for us,[n]%s-san, with all the guild work[n]you've taken on and everything else.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:37",
    "jp": "ですから、今度は私達が[n]%sさんの力になります。",
-   "en": "",
+   "en": "So this time, we're going to help you,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:39",
    "jp": "えっ？！",
-   "en": "",
+   "en": "Huh!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:0:41",
    "jp": "少し待って下さい。[n]今、ギルドネットワークを利用して[n]国中から%sさんの",
-   "en": "",
+   "en": "Just wait a little, %s-san. I'll[n]use the Guild Network to search the[n]whole country",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:42",
    "jp": "力になってくれる方を探して[n]来ますから。",
-   "en": "",
+   "en": "for people who will lend you[n]their strength.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:44",
    "jp": "待って下さい！！",
-   "en": "",
+   "en": "Please wait!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:0:46",
    "jp": "そんなことまでしてもらっても……[n]…僕には返せるものが……。",
-   "en": "",
+   "en": "I can't let you go that far for me... I have[n]nothing to give you in return...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:0:48",
    "jp": "違いますよ%sさん。[n]言いましたよね、[n]今度は私達の番だって。",
-   "en": "",
+   "en": "That's not how it works, %s-san.[n]I told you, didn't I? This time it's our turn.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:50",
    "jp": "私がすることは、これまであなたが[n]受けた依頼の関係者に、今のあなたの[n]ことを伝えるだけです。",
-   "en": "",
+   "en": "All I'll do is let the people from your[n]past requests know how things are[n]with you now.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:51",
    "jp": "実際に来てくれるかは、[n]その人次第、%sさんの[n]今までの行い次第です。",
-   "en": "",
+   "en": "Whether they really come is up to them,[n]and to how you've treated them,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:53",
    "jp": "ですから、これ以上[n]%sさんに何かしてもらおう[n]という気はありません。",
-   "en": "",
+   "en": "So I'm not going to ask you to do[n]anything more for us, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:54",
    "jp": "断ったって駄目ですよ。[n]だってもう、ギルドネットワーク[n]に伝えちゃいましたから。",
-   "en": "",
+   "en": "And it's no good saying no. I've[n]already sent word over the Guild[n]Network, you see.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:56",
    "jp": "今までの自分の行いが、[n]周りからどう思われているのか、[n]知るのは少し怖いとは思いますが、",
-   "en": "",
+   "en": "I'm sure it's a little scary to find out what[n]people really think of all you've done,",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:57",
    "jp": "せめて、結果が出るまでは[n]待ってもらえませんか？",
-   "en": "",
+   "en": "but won't you at least wait until[n]we hear back?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:0:59",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:2:3",
    "jp": "%sさんにお礼をしたいと[n]いう人が集まってくれたみたいです。",
-   "en": "",
+   "en": "It looks like some people have gathered[n]who want to thank you, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:2:5",
    "jp": "けれど、実際に会うかどうかを[n]決めるのは%sさんに[n]お任せします。",
-   "en": "",
+   "en": "But whether you actually meet them is up[n]to you, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:3:3",
    "jp": "すみません……。[n]%sさんにお礼をしたい[n]という人が一人しかいませんでした。",
-   "en": "",
+   "en": "I'm so sorry... There was only one person[n]who wanted to thank you,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:3:5",
    "jp": "謝らないで下さい。[n]それに、一人でもいたということに[n]驚いています。",
-   "en": "",
+   "en": "Please don't apologize. I'm surprised[n]there was even one.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:3:7",
    "jp": "それで、その人というのは？",
-   "en": "",
+   "en": "So, who is it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:5:1",
    "jp": "サーラさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Sarah-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:5:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:5:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:6:1",
    "jp": "アドラーさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Adler-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:6:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:6:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:7:1",
    "jp": "インナさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Inna-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:7:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:7:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:8:1",
    "jp": "トーマスさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Thomas-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:8:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:8:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:9:1",
    "jp": "バルザックさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Balzac-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:9:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:9:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:10:1",
    "jp": "カルディナさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Cardina-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:10:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:10:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:11:1",
    "jp": "フランケンさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Franken-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:11:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:11:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:12:1",
    "jp": "ヴィクターさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Victor-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:12:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:12:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:13:1",
    "jp": "リカルドさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Ricardo-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:13:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:13:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:14:1",
    "jp": "ロベルトさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Roberto-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:14:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:14:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:15:1",
    "jp": "ジャンゴさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Django-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:15:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:15:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:16:1",
    "jp": "アトラさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Atra-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:16:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:16:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:17:1",
    "jp": "クシュナさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Kushna-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:17:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:17:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:18:1",
    "jp": "セルビオさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Servio-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:18:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:18:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:19:1",
    "jp": "謎の男さんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Mystery Man-san seems[n]to be here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:19:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:19:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:20:1",
    "jp": "ネーネさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Nene-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:20:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:20:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:21:1",
    "jp": "デッドランさんという人が[n]来ているみたいですけど、[n]どうしますか？",
-   "en": "",
+   "en": "Someone named Deadran-san seems to be[n]here. What would you like to do?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:21:3:0",
    "jp": "会う",
-   "en": "",
+   "en": "Meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:21:3:1",
    "jp": "会わない",
-   "en": "",
+   "en": "Don't meet the visitor",
    "box": "choice"
   },
   {
    "id": "scn136:22:1",
    "jp": "%sさん。[n]どうやら次の方で最後のようです。",
-   "en": "",
+   "en": "%s-san, it looks like the next[n]visitor is the last one.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:22:3",
    "jp": "わかりました。[n]誰ですか？",
-   "en": "",
+   "en": "All right. Who is it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:22:5",
    "jp": "それは……",
-   "en": "",
+   "en": "Well...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:23:1",
    "jp": "貴方は、こんな所で何を[n]やっているのですか！！！",
-   "en": "",
+   "en": "What do you think you are doing in a[n]place like this!?",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:2",
    "jp": "こんな所に来る暇があるのでしたら[n]早くリアお姉様の所に行って下さい！",
-   "en": "",
+   "en": "If you have time to dawdle here, then go[n]to dear Sister Lia this instant!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:4",
    "jp": "どうして、リアが[n]いなくなったって……？",
-   "en": "",
+   "en": "How did you know Lia was gone...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:6",
    "jp": "貴方の側に、お姉様がいない。[n]お気楽そうな貴方が沈んでいる。",
-   "en": "",
+   "en": "Dear Sister is not at your side. And[n]you, always so carefree, are down[n]in the dumps.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:7",
    "jp": "この2つを結びつければ、お姉様に[n]何かがあった、という事くらいは[n]馬鹿でもわかりますわ。",
-   "en": "",
+   "en": "Put those two together, and even an[n]idiot could tell that something has[n]happened to dear Sister.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:9",
    "jp": "せっかく……私がお姉様のことを[n]諦めようとしているのに……。[n]貴方は何をしているのですか！！",
-   "en": "",
+   "en": "And just when I... was trying to give dear[n]Sister up... What on earth are you doing!?",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:11",
    "jp": "リアを……諦める？",
-   "en": "",
+   "en": "Give up... Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:13",
    "jp": "……私が始めて会ったとき、[n]お姉様は…凄く格好よかったです。",
-   "en": "",
+   "en": "...When I first met her, dear Sister was...[n]so terribly dashing.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:14",
    "jp": "魔術の腕も、知識も、周りの大人[n]達よりも、一枚も二枚も上手でした。",
-   "en": "",
+   "en": "In magic and in learning, she was[n]more than a cut above all the[n]adults around her.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:16",
    "jp": "最初は、憬れでした…ですが、一緒に[n]いてすぐにわかりました。お姉様は[n]弱いから…強いふりをしていると…。",
-   "en": "",
+   "en": "At first I idolized her... But I soon saw it.[n]Dear Sister is weak... so she pretends[n]to be strong...",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:18",
    "jp": "…そうだね。[n]リアは……そういうところ[n]…あるよね。",
-   "en": "",
+   "en": "...You're right. Lia does... have[n]that side to her.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:20",
    "jp": "はい。ですから、私がお姉様を[n]支えてあげようと思いました。[n]いつも、隣にいようと思いました。",
-   "en": "",
+   "en": "Yes. And so I decided that I would[n]support dear Sister. That I would always[n]be beside her.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:21",
    "jp": "ですがそれは……お姉様にとっては[n]ただ、犬がじゃれついてる程度にしか[n]感じておられなかったのでしょうね。",
-   "en": "",
+   "en": "But to dear Sister... I suppose I was[n]never more than a puppy romping[n]at her heels.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:23",
    "jp": "ある日、お姉様の姿は学園から消え[n]てしまいました。",
-   "en": "",
+   "en": "Then one day, dear Sister vanished from[n]the Academy.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:24",
    "jp": "お姉様が、学士の試験に合格し[n]旅にでたことを知ったのは随分と[n]後になりますわね。",
-   "en": "",
+   "en": "It was a long while before I learned she[n]had passed the Scholar's exam and set[n]out on a journey.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:26",
    "jp": "ですからこの前、街が魔物に[n]襲われた時、お姉様の姿を見かけ[n]とても嬉しかったのです。",
-   "en": "",
+   "en": "So when monsters attacked the city the[n]other day and I caught sight of dear[n]Sister, I was overjoyed.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:27",
    "jp": "声をかけようとしました……。[n]ですが、私が目指した場所には[n]すでに貴方がいました。",
-   "en": "",
+   "en": "I meant to call out to her... But the[n]place I was making for was already[n]taken. By you.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:29",
    "jp": "僕が……。",
-   "en": "",
+   "en": "By me...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:31",
    "jp": "貴方に、これをくれてやりますわ。",
-   "en": "",
+   "en": "I shall let you have these.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:33",
    "jp": "【ウィッチブルーム】[n]【エルダーハット】[n]【エルダードレス】を手に入れた",
-   "en": "",
+   "en": "Obtained the Witch Broom,[n]the Elder Hat,[n]and the Elder Dress!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:23:38",
    "jp": "これは……？",
-   "en": "",
+   "en": "What are these...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:40",
    "jp": "私が、お姉様と再会したら[n]プレゼントしようと思って用意[n]しておいた物ですわ。",
-   "en": "",
+   "en": "Presents. I had them ready for the day I[n]was reunited with dear Sister.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:42",
    "jp": "それをもって、貴方は早く[n]お姉様を迎えにいきなさい！！",
-   "en": "",
+   "en": "Now take them, and go and bring dear[n]Sister back at once!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:23:44",
    "jp": "うん。わかった。[n]ありがとう。",
-   "en": "",
+   "en": "Okay. I will. Thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:23:46",
    "jp": "お姉様のこと……お願いします。",
-   "en": "",
+   "en": "Dear Sister is... in your hands. Please.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn136:24:1",
    "jp": "よぉ、久しぶりだな。[n]聞いてるぜ。",
-   "en": "",
+   "en": "Yo, been a while. I've heard the news.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:2",
    "jp": "騎士団と[n]やりあってるんだってな。",
-   "en": "",
+   "en": "Word is you're trading blows[n]with the Knights.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:4",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yes.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:24:6",
    "jp": "そして今、騎士団には、[n]何故かナツちゃんがいる……。[n]関係あるんだよな。",
-   "en": "",
+   "en": "And now, for some reason, Natsu-chan's[n]with the Knights... The two are[n]connected, right?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:8",
    "jp": "はい。[n]……僕は、ナツを助けに行かない[n]といけない。",
-   "en": "",
+   "en": "Yes. ...I have to go and save Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:24:10",
    "jp": "情けねぇな。[n]あんた達2人のお陰で、俺は[n]全て取り戻したってのに……。",
-   "en": "",
+   "en": "I'm a sorry case. Thanks to you two, I[n]got back everything I'd lost, and yet...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:11",
    "jp": "そんなあんた達の、役に立てる[n]情報すらもっちゃいねぇ。",
-   "en": "",
+   "en": "I don't have one scrap of information in[n]stock that's any use to you.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:13",
    "jp": "騎士団の警備情報とか……[n]本部の抜け穴とか……。",
-   "en": "",
+   "en": "The Knights' guard schedules, say... or a[n]secret way into their headquarters...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:15",
    "jp": "その気持ちだけで十分ですよ。",
-   "en": "",
+   "en": "The thought alone is more than enough.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:24:17",
    "jp": "いいや駄目だ！！",
-   "en": "",
+   "en": "No, it damn well isn't!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:18",
    "jp": "俺は商人だ。気持ちなんて値段の[n]ないものはクソの役にも立たないって[n]よく知っている。",
-   "en": "",
+   "en": "I'm a merchant. I know full well a[n]thought's got no price tag, and that[n]makes it worth squat.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:20",
    "jp": "だからよ、黙ってこいつを[n]受け取ってくれねぇか。",
-   "en": "",
+   "en": "So how about you shut up and take[n]these off my hands?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:22",
    "jp": "【ミスリルナックル】[n]【ファイナルブロー】を手に入れた",
-   "en": "",
+   "en": "Obtained the Mithril Knuckles[n]and Final Blow!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:26",
    "jp": "俺のこのぶよぶよの身体じゃ、[n]あんた達の力にはなれない。[n]だから、代わり使ってくれ。",
-   "en": "",
+   "en": "This flabby body of mine can't fight for[n]you. So use those in my place.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:27",
    "jp": "苦労したんだぜ。[n]昔のコネを全部使いきっちまった[n]からな。",
-   "en": "",
+   "en": "They cost me plenty. I used up every last[n]one of my old connections.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:29",
    "jp": "すみません。[n]僕のために……。",
-   "en": "",
+   "en": "I'm sorry. You did all that for me...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:24:31",
    "jp": "絶対に、ナツちゃんを連れ戻して[n]2人で俺の所に来てくれよな。",
-   "en": "",
+   "en": "You bring Natsu-chan back, no[n]matter what, and then the two of you[n]come and see me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:33",
    "jp": "美味しい料理の店とか、美味しい[n]お菓子の店とか、どんな情報も[n]そろえて見せるからよ。",
-   "en": "",
+   "en": "Places with tasty food, places with tasty[n]sweets... I'll have any information you[n]want in stock.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:35",
    "jp": "どんな情報もって言うわりには、[n]随分と偏ってる気がしますけど。",
-   "en": "",
+   "en": "For \"any information\", that sounds[n]awfully one-sided to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:24:37",
    "jp": "ナツちゃんの顔を思い浮かべたら[n]他に思いつかなくてな。",
-   "en": "",
+   "en": "I pictured Natsu-chan's face, and I[n]couldn't think of anything else.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:39",
    "jp": "それじゃあ、頑張ってくれよ。",
-   "en": "",
+   "en": "Well then, go give it all you've got.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn136:24:41",
    "jp": "はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "I will. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:1",
    "jp": "久しぶりだね。[n]%s君。",
-   "en": "",
+   "en": "It has been a while, %s-kun.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:3",
    "jp": "インナさん……僕を…[n]捕まえにきたんですか？",
-   "en": "",
+   "en": "Inna-san... Have you come... to arrest me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:5",
    "jp": "そう、警戒しなくてもいいよ。[n]それに、本気でそう思っていたら[n]私と会おうとなんて思わないよね。",
-   "en": "",
+   "en": "Now, now, no need to be so wary. If you[n]truly thought so, you would hardly have[n]agreed to see me.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:6",
    "jp": "僕はもう、騎士団とは[n]関係のない身さ。",
-   "en": "",
+   "en": "I no longer have anything to do[n]with the Knights.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:8",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:10",
    "jp": "ヴァーラに一杯してやれたよ。[n]あの時の怪我で、私は再帰不能[n]ということにされてしまった。",
-   "en": "",
+   "en": "Vaara got the better of me, I'm afraid.[n]Officially, my injuries that day have left[n]me unfit to serve.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:12",
    "jp": "すみません……僕達のせいで。",
-   "en": "",
+   "en": "I'm sorry... That's our fault.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:14",
    "jp": "あぁ、違うよ。早まらないでくれ。[n]それは、あくまでも表向きの理由。[n]私の身体は健康さ。",
-   "en": "",
+   "en": "Ah, no. Don't jump to conclusions. That[n]is merely the official reason. I am in[n]perfect health.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:16",
    "jp": "裏向きは、僕があの村と結託し[n]ていた、とされて責任の追求が[n]なされたわけだ。",
-   "en": "",
+   "en": "Unofficially, I was said to be in league[n]with that village, and was made to[n]answer for it.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:17",
    "jp": "しかし、私にはこれまでの実績が[n]あったため罪には問われず、[n]騎士団から追放ということになった。",
-   "en": "",
+   "en": "But thanks to my past service, I was[n]not charged with a crime, merely expelled[n]from the Knights.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:19",
    "jp": "やっぱり…[n]僕達のせいじゃないですか。",
-   "en": "",
+   "en": "So it is... our fault after all.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:21",
    "jp": "ちょうど、よかったのかもしれない。[n]私はね。ずっとこうなることを望んで[n]いた気がするよ。",
-   "en": "",
+   "en": "Perhaps it was just as well. You see, I feel[n]I had been hoping for this all along.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:22",
    "jp": "自分から、騎士団をやめることは[n]できない。けれど、騎士団には[n]嫌気がさしていた。",
-   "en": "",
+   "en": "I could not leave the Knights of my[n]own accord. And yet I was sick and[n]tired of them.",
    "box": "msg",
    "speaker": "インナ"
   },
@@ -1027,2317 +1027,2317 @@
   {
    "id": "scn136:25:26",
    "jp": "ひとつ教えて下さい。[n]あの時、ロゼッタさんが言っていた。[n]12年前の村って……",
-   "en": "",
+   "en": "Please tell me one thing. That village[n]Rosetta-san spoke of that day, the one[n]from 12 years ago...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:27",
    "jp": "ロゼッタさんが生まれた村の[n]ことですよね。",
-   "en": "",
+   "en": "It was the village where Rosetta-san was[n]born, wasn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:29",
    "jp": "あぁ、そうさ。[n]彼女も薄々気付いていたみたい[n]だったけどね。",
-   "en": "",
+   "en": "Ah, yes. It was. She seemed to have an[n]inkling of it herself.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:31",
    "jp": "彼女から、彼女の家のことは[n]聞いているよね？",
-   "en": "",
+   "en": "She has told you about her family,[n]has she not?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:33",
    "jp": "はい。[n]この国で、1、2を争う程の[n]偉い貴族だと……。",
-   "en": "",
+   "en": "Yes. She said they're one of the two[n]greatest noble houses in this country...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:35",
    "jp": "そう。そして、ロゼッタは、[n]その偉い貴族が1番になるための[n]大切な駒。",
-   "en": "",
+   "en": "Quite. And Rosetta is a precious pawn,[n]meant to make that great house the[n]very greatest.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:36",
    "jp": "その駒が、元奴隷だったなんて[n]誰にも知られるわけにはいかない。",
-   "en": "",
+   "en": "No one can ever be allowed to learn that[n]their pawn was once a slave.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:38",
    "jp": "本当はね。村だけじゃないんだよ。",
-   "en": "",
+   "en": "The truth is, you see, it wasn't[n]only the village.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:40",
    "jp": "えっ？！",
-   "en": "",
+   "en": "Huh!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:42",
    "jp": "あの村を治めていた領主……[n]ロゼッタを買った商人……[n]その仲介をした商人……。",
-   "en": "",
+   "en": "The lord who governed that village... The[n]merchant who bought Rosetta... The[n]merchant who brokered the sale...",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:43",
    "jp": "およそ関係があると思われる[n]全ての人間の口を封じた。",
-   "en": "",
+   "en": "Every last person thought to be[n]connected with it was silenced.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:44",
    "jp": "ひどい……話さ。[n]そして、それを実行した私は[n]汚い大人。",
-   "en": "",
+   "en": "A dreadful... story. And I, who carried it[n]out, am a man with dirty hands.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:46",
    "jp": "……インナさんは、[n]本当に黙って従ったんですか？",
-   "en": "",
+   "en": "...Inna-san, did you really just obey[n]without a word?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:48",
    "jp": "あぁ、そうだよ。[n]私の家は、格が低くてね。[n]領地なんて持っていない。",
-   "en": "",
+   "en": "Ah, yes. I did. My house is a lowly one, you[n]see. We hold no land at all.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:49",
    "jp": "名前だけの貴族。[n]私は家のためにも騎士でありつづけ[n]なくてはならなかった。",
-   "en": "",
+   "en": "Nobles in name only. For the sake of my[n]house, too, I had to remain a knight.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:50",
    "jp": "今となっては……[n]どうでもいい話だけどね。",
-   "en": "",
+   "en": "Though by now... none of that matters.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:52",
    "jp": "………ロゼッタさんは、[n]貴族をなくしたいと言っていました。",
-   "en": "",
+   "en": "......Rosetta-san said she wants to do[n]away with the nobility.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:53",
    "jp": "王子と結婚し、その王の力で[n]貴族を廃止すると。",
-   "en": "",
+   "en": "That she'll marry the prince, and use his[n]power as king to abolish it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:55",
    "jp": "インナさんも、貴族ですよね。[n]なら、ロゼッタさんに手を貸して[n]くれませんか？",
-   "en": "",
+   "en": "You're a noble too, aren't you, Inna-san?[n]Then won't you please help Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:57",
    "jp": "僕はただの平民で……[n]外から来た人間です。[n]…ロゼッタさんの力にはなれない。",
-   "en": "",
+   "en": "I'm only a commoner... and an outsider[n]here. ...I can't be of any help to[n]Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:59",
    "jp": "君は……ロゼッタが好きなんだろう？[n]いいのかい？　彼女が他の誰かの[n]ものになってしまっても。",
-   "en": "",
+   "en": "You... love Rosetta, don't you? Are you all[n]right with that? With her belonging to[n]someone else?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:61",
    "jp": "それが、ロゼッタさんの為なら、[n]耐えてみせますよ。",
-   "en": "",
+   "en": "If it's for Rosetta-san's sake, I'll bear it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:63",
    "jp": "力を、貸してくれませんか？",
-   "en": "",
+   "en": "Won't you lend us your strength?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:65",
    "jp": "これを、もっていきなさい。",
-   "en": "",
+   "en": "Take these with you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:67",
    "jp": "【誓いの剣】と[n]【ゴールドアーマー】を手に入れた。",
-   "en": "",
+   "en": "Obtained the Oath Sword[n]and the Gold Armor!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:25:71",
    "jp": "私が、愛用していた剣と鎧。[n]もう、私には必要のないものさ。",
-   "en": "",
+   "en": "The sword and armor I was so fond of. I[n]have no more need of them.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:72",
    "jp": "悪いけれど、私はまだ、[n]君達の力にはなれない。",
-   "en": "",
+   "en": "I'm afraid I cannot join forces with[n]you just yet.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:74",
    "jp": "どうしてですか？",
-   "en": "",
+   "en": "Why not?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:76",
    "jp": "ヴァーラには借りがあるからね。[n]敵になることはできない。",
-   "en": "",
+   "en": "I owe Vaara a debt, you see. I cannot[n]become his enemy.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:77",
    "jp": "けれど、約束しよう。",
-   "en": "",
+   "en": "But I will make you a promise.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:78",
    "jp": "君達が、貴族をなくすために戦う[n]その時は、この私の全力を持って[n]君達と共に戦うことを。",
-   "en": "",
+   "en": "When the day comes that you fight to[n]end the nobility, I shall fight beside you[n]with all my might.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:80",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:25:82",
    "jp": "行きたまえ。%s君。[n]彼女はきっと、君を待っているよ。",
-   "en": "",
+   "en": "Off you go, %s-kun. I am sure[n]she is waiting for you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn136:25:84",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:1",
    "jp": "あんたが、%sか。",
-   "en": "",
+   "en": "So you're %s, eh?",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:3",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:5",
    "jp": "そう硬くならんでもいい。[n]まぁ、初めて会った時があれだから[n]気持ちはわからんでもないがな。",
-   "en": "",
+   "en": "No need to be so stiff. Well, seeing how we[n]first met, I can't say I blame you.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:7",
    "jp": "あの時は、すみませんでした。",
-   "en": "",
+   "en": "I'm sorry about what[n]happened back then.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:9",
    "jp": "な～に。[n]偽者も一掃できたから、[n]気にすることはない。",
-   "en": "",
+   "en": "Bah! We cleaned out those impostors too,[n]so don't you worry about it.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:10",
    "jp": "あの後、しっかり盗んだ物も[n]返してくれたみたいだからな。",
-   "en": "",
+   "en": "And I hear the stolen goods were all[n]given back afterwards, good and proper.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:12",
    "jp": "さて、今日はあんたに[n]お礼を言いに来た。",
-   "en": "",
+   "en": "Now then. I came here today[n]to thank you.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:14",
    "jp": "僕にですか？",
-   "en": "",
+   "en": "To thank me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:16",
    "jp": "あぁ、そうだ。[n]あんたには、アシュナが世話に[n]なってるだろう。",
-   "en": "",
+   "en": "That's right. You've been looking after[n]Ashna, haven't you?",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:18",
    "jp": "おっと、いかんな。[n]そう言えば、ちゃんと自己紹介を[n]しておらんかったな。",
-   "en": "",
+   "en": "Whoops, that won't do. Come to think of it,[n]I never introduced myself properly.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:19",
    "jp": "わしは、トーマス=フレイム。[n]街で自警団をしておる。",
-   "en": "",
+   "en": "I'm Thomas Flame. I serve in[n]the town watch.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:21",
    "jp": "えっ！！[n]フレイムって……。",
-   "en": "",
+   "en": "Huh!? Flame? You mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:23",
    "jp": "あぁ、そうだ。[n]あのアシュナとかいう馬鹿者は、[n]わしの娘だ。",
-   "en": "",
+   "en": "That's right. That fool who goes by Ashna[n]is my daughter.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:24",
    "jp": "自警団の仕事が忙しくてな。[n]全然、構ってやれんかった。",
-   "en": "",
+   "en": "The town watch kept me busy, see. I[n]never had any time for her.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:25",
    "jp": "その反発だろうな、[n]あいつが、盗賊を始めたのは。",
-   "en": "",
+   "en": "I reckon that's what she was rebelling[n]against when she took up thieving.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:27",
    "jp": "だが、困ったことに、[n]盗賊とは名ばかりの突撃娘でな。",
-   "en": "",
+   "en": "Trouble is, she's a thief in name only. That[n]girl just charges straight in.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:28",
    "jp": "どこの世界に、厳重に警備を[n]敷いている所へ、真正面から突撃[n]してくる盗賊がいる。",
-   "en": "",
+   "en": "Who ever heard of a thief who[n]charges the front door of a place[n]crawling with guards?",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:30",
    "jp": "アシュナさんらしいですね。",
-   "en": "",
+   "en": "That sounds just like Ashna-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:32",
    "jp": "まぁ、他の奴らも、お遊び[n]感覚で付き合ってくれてな。",
-   "en": "",
+   "en": "Well, the rest of the watch played along[n]with her too, like it was a game.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:33",
    "jp": "あの馬鹿の狙いがむかつく商人[n]だった時はわざと、見逃したりも[n]したもんだ。",
-   "en": "",
+   "en": "When that fool girl was after some[n]merchant we couldn't stand, we'd even let[n]her go on purpose.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:35",
    "jp": "そんなことが……。",
-   "en": "",
+   "en": "I had no idea...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:37",
    "jp": "だけどな。[n]わしが自警団の仕事を愛したように。",
-   "en": "",
+   "en": "But you see, just like I loved my work in[n]the town watch,",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:38",
    "jp": "どういうわけか、[n]盗賊があたしの生き方だと言って、[n]飛び出して行ってしまってな。",
-   "en": "",
+   "en": "she somehow got it into her head[n]that thieving was her way of life,[n]and off she flew.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:39",
    "jp": "それっきり、何年も[n]連絡1つよこさない。",
-   "en": "",
+   "en": "And that was that. Not one word from[n]her in years.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:41",
    "jp": "だからな。嬉しかったんだよ。[n]久しぶりに、その姿を見ることが[n]できてな。",
-   "en": "",
+   "en": "So it made me happy, you know. Getting to[n]see her again after all that time.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:42",
    "jp": "他の奴らも、あぁ、これが親父さんの[n]言っていた突撃娘か～って楽しそうに[n]ぶっ飛ばされてたよ。",
-   "en": "",
+   "en": "The others had a grand time too. \"So this[n]is the old man's charging girl!\" they said,[n]as she sent them flying.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:44",
    "jp": "それは………。",
-   "en": "",
+   "en": "That's...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:46",
    "jp": "あの馬鹿娘は、元気にやってるか。[n]迷惑とか、かけとらんか。",
-   "en": "",
+   "en": "Is that fool girl keeping well? She's not[n]making a nuisance of herself, is she?",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:48",
    "jp": "そんなことないですよ。[n]アシュナさんにはいつも[n]助けられてます。",
-   "en": "",
+   "en": "Not at all. Ashna-san is always[n]helping us out.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:26:50",
    "jp": "そいつはよかった。[n]それじゃあ、こいつをあの馬鹿に[n]渡しといてくれ。",
-   "en": "",
+   "en": "Glad to hear it. Here, then. Pass this on[n]to that fool for me.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:52",
    "jp": "[n]【ミスリルクロー】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Mithril Claw!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:26:55",
    "jp": "おっと、わしが渡したとは[n]絶対に言わんでくれよ。",
-   "en": "",
+   "en": "Whoops, and don't you ever tell[n]her it's from me.",
    "box": "msg",
    "speaker": "トーマス"
   },
   {
    "id": "scn136:26:57",
    "jp": "はい。",
-   "en": "",
+   "en": "I won't.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:27:1",
    "jp": "いよう。兄ちゃん。[n]大変なことになってるんだってな。",
-   "en": "",
+   "en": "Hey there, lad. I hear you've got a real[n]mess on your hands.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:2",
    "jp": "兄ちゃんには、マルティーニの[n]奴を捕まえてもらった恩がある。",
-   "en": "",
+   "en": "I owe you one, lad, for catching that[n]Martini for me.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:3",
    "jp": "だから、こいつを使ってくれ。",
-   "en": "",
+   "en": "So here, put this to use.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:5",
    "jp": "[n]【ゴールドサムライ】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Gold Samurai!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:27:8",
    "jp": "前に知り合いからもらった[n]ものなんだけどな。",
-   "en": "",
+   "en": "Somebody I know gave it to[n]me a while back.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:9",
    "jp": "あいにく俺には刀剣を集める趣味は[n]ないし、上手く使うこともできない。",
-   "en": "",
+   "en": "Trouble is, I'm no sword collector, and I[n]couldn't swing it right if I tried.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:10",
    "jp": "だから、遠慮なく使ってくれ。",
-   "en": "",
+   "en": "So don't you be shy. Use it.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:27:12",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:27:14",
    "jp": "頑張れよ。兄ちゃん。",
-   "en": "",
+   "en": "You hang in there, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:1",
    "jp": "いよう。兄ちゃん。[n]大変なことになってるんだってな。",
-   "en": "",
+   "en": "Hey there, lad. I hear you've got a real[n]mess on your hands.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:3",
    "jp": "お久しぶりです。[n]バルザックさん。",
-   "en": "",
+   "en": "It's been a long time, Balzac-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:28:6",
    "jp": "何で俺様まで[n]ついてこなくちゃいけねぇんだよ。",
-   "en": "",
+   "en": "Why's the great Martini gotta[n]tag along too?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:8",
    "jp": "師匠の行く所には、[n]ついて行くのが弟子の仕事だって、[n]怒られたでしょう。",
-   "en": "",
+   "en": "You were told off about that, remember?[n]Where the master goes, the apprentice[n]follows. That's your job.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:10",
    "jp": "だったら、なんでお前まで[n]一緒にいるんだよ。",
-   "en": "",
+   "en": "Then what are YOU doing here with us?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:12",
    "jp": "私には、彼らにあなたを助けて[n]もらったという恩がありますから。",
-   "en": "",
+   "en": "I'm in their debt. They saved you[n]for me, after all.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:14",
    "jp": "カルディナさん！！[n]マルティーニさん！！",
-   "en": "",
+   "en": "Cardina-san! Martini-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:28:16",
    "jp": "こんにちは。",
-   "en": "",
+   "en": "Hello.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:18",
    "jp": "……いよぅ。",
-   "en": "",
+   "en": "...Hey.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:21",
    "jp": "こら、マルティーニ！！[n]恩人にはちゃんと、挨拶しやがれ！！",
-   "en": "",
+   "en": "Oi, Martini! Give the man you owe a[n]proper greeting!",
    "box": "shout",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:23",
    "jp": "おひさしぶりです。[n]その節はどうもお世話になりました。",
-   "en": "",
+   "en": "It has been a long time. Thank you[n]ever so much for your kind help on[n]that occasion.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:24",
    "jp": "これでいいんだろ。",
-   "en": "",
+   "en": "There. Happy now?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:26",
    "jp": "バルザックさん。[n]マルティーニさんを弟子にして[n]くれたんですね。",
-   "en": "",
+   "en": "Balzac-san, you took Martini-san on as[n]your apprentice, then.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:28:28",
    "jp": "あぁ、言っただろう。[n]元奴隷の1人や2人。[n]たいした違いはねぇってな。",
-   "en": "",
+   "en": "Aye, I told you, didn't I? One ex-slave or[n]two, it makes no odds to me.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:31",
    "jp": "ちょっと待て！！[n]やっぱりてめぇの差し金か！！",
-   "en": "",
+   "en": "Hold it! So this WAS your doing!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:33",
    "jp": "俺様をあんまり舐めんなよ。[n]やられっぱなしってのが一番[n]むかつくんだよ。",
-   "en": "",
+   "en": "Don't you take the great Martini[n]lightly. What I hate most is not getting[n]to pay a fella back.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:35",
    "jp": "おら、受け取れ！！",
-   "en": "",
+   "en": "Here, take it!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:37",
    "jp": "[n]【疾風のブーツ】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Gale Boots!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:28:40",
    "jp": "バルザック様。俺はちょっと、[n]気分が悪いんで外で休んで来ます。",
-   "en": "",
+   "en": "Balzac-sama. I'm feelin' a bit poorly, so I'll[n]go and rest outside.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn136:28:44",
    "jp": "あの……これは？",
-   "en": "",
+   "en": "Um... What are these?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:28:46",
    "jp": "受け取ってあげてください。[n]あの人からのお礼なんです。それ。",
-   "en": "",
+   "en": "Please, do accept them. They're his way[n]of thanking you.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:48",
    "jp": "最後まで、顔を出すのを[n]嫌がっていたのにちゃんとお礼を[n]用意していたんですね。",
-   "en": "",
+   "en": "He was against showing his face right to[n]the end, and all the while he had a[n]proper gift ready.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:50",
    "jp": "それで、これは私からです。",
-   "en": "",
+   "en": "And these are from me.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:52",
    "jp": "【スペルブレイカー】[n]【スターダンサー】を手に入れた。",
-   "en": "",
+   "en": "Obtained the Spellbreaker[n]and the Star Dancer!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:28:56",
    "jp": "あの人を助けてくれて、[n]本当にありがとうございました。",
-   "en": "",
+   "en": "Thank you so very much for saving him.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:58",
    "jp": "それでは、私はこれで。",
-   "en": "",
+   "en": "Well then, if you'll excuse me.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:60",
    "jp": "こら！！　マルティーニ！！[n]ひとりだけ先に退出するなんて[n]どういうつもり！！",
-   "en": "",
+   "en": "Hey! Martini! What's the idea, walking out[n]ahead of everyone!?",
    "box": "shout",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:28:64",
    "jp": "まぁ、そういうわけだ。[n]それで、俺からはこいつだ。",
-   "en": "",
+   "en": "Well, there you have it. And here's what[n]I've got for you.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:66",
    "jp": "【ゴールドサムライ】[n]【ブレイブランス】を手に入れた。",
-   "en": "",
+   "en": "Obtained the Gold Samurai[n]and the Brave Lance!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:28:70",
    "jp": "まさか、俺もカルディナと[n]マルティーニが幼馴染だとは[n]知らなくてな。",
-   "en": "",
+   "en": "I'd no idea myself that Cardina and Martini[n]were childhood friends.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:72",
    "jp": "兄ちゃんのおかげで、俺は新しい[n]弟子ができて、しかも退屈しない[n]毎日って奴を過ごすことができる。",
-   "en": "",
+   "en": "Thanks to you, lad, I've got a new[n]apprentice, and there's never a dull day[n]with him around.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:73",
    "jp": "だから兄ちゃんも、今は大変だとは[n]思うけどよ。頑張ってくれよな。",
-   "en": "",
+   "en": "So I know it's rough for you right now,[n]lad, but you hang in there too.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn136:28:75",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:29:1",
    "jp": "お久しぶりです。",
-   "en": "",
+   "en": "It's been a long time.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:29:3",
    "jp": "カルディナさん。[n]お久しぶりです",
-   "en": "",
+   "en": "Cardina-san. It's been a long time.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:29:5",
    "jp": "これを使ってください。",
-   "en": "",
+   "en": "Please use this.",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:29:7",
    "jp": "[n]【スペルブレイカー】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Spellbreaker!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:29:10",
    "jp": "こんなもので、あの人を[n]助けてもらった恩を返せたとは[n]思いませんが……。",
-   "en": "",
+   "en": "I don't imagine something like this could[n]ever repay you for saving him, but...",
    "box": "msg",
    "speaker": "カルディナ"
   },
   {
    "id": "scn136:29:12",
    "jp": "十分ですよ。[n]ありがとうございます。",
-   "en": "",
+   "en": "It's more than enough. Thank[n]you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:30:1",
    "jp": "しばらくぶりである！[n]我が友、%sよ！！",
-   "en": "",
+   "en": "It has been too long![n]%s, my friend!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:3",
    "jp": "水臭いではないか、[n]我輩とお主は魂の絆でつながれた[n]ソウルブラザー！！",
-   "en": "",
+   "en": "Why so distant? You and I are[n]Soul Brothers, joined by the[n]bonds of the spirit!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:5",
    "jp": "いかなる苦難をも分ち合い、[n]喜びだけは独占しようと[n]誓いあった仲ではないか。",
-   "en": "",
+   "en": "Did we two not swear to share every[n]hardship, and for each to keep the joys[n]all to himself?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:7",
    "jp": "相変わらずですね。[n]フランケンさん。",
-   "en": "",
+   "en": "You haven't changed a bit, Franken-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:30:9",
    "jp": "その笑みの下には、相変わらずの[n]馬鹿野郎だなという呆れが含まれて[n]いると推測します。",
-   "en": "",
+   "en": "I infer that said smile conceals dismay at[n]Master being the same old idiot as ever.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn136:30:11",
    "jp": "えっ、メアリーさん？！",
-   "en": "",
+   "en": "Huh? Mary-san!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:30:13",
    "jp": "肯定です。魂までも汚染され穢れ[n]きったマスターの魂の片割れの方。",
-   "en": "",
+   "en": "Affirmative, O other half of the soul of[n]Master, whose own soul is polluted and[n]defiled throughout.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn136:30:15",
    "jp": "素晴らしいであろう。[n]旅の間にメアリーはジョークを学習[n]したのである。",
-   "en": "",
+   "en": "Splendid, is it not? On our travels, Mary[n]has learned to make jokes!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:17",
    "jp": "さて、話は全て聞いているであるよ。",
-   "en": "",
+   "en": "Now then, I have heard the whole story.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:19",
    "jp": "友のピンチ……[n]そんな時、錬金術師である我輩に[n]できることはただ1つ。",
-   "en": "",
+   "en": "A friend in peril... At such a time,[n]there is but one thing that I, an[n]alchemist, can do.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:21",
    "jp": "こんなこともあろうかと、といって[n]便利な道具を渡すだけ。[n]受け取るのである。",
-   "en": "",
+   "en": "Say \"I thought this might happen!\"[n]and hand over a handy device.[n]Behold! Take them!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:24",
    "jp": "【ホワイトバンド】と[n]【ホワイトウィング】と[n]【ホワイトスカート】を手に入れた",
-   "en": "",
+   "en": "Obtained the White Band,[n]the White Wing,[n]and the White Skirt!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:30:29",
    "jp": "現在、ヴァルキリーの飛行の術を[n]研究していてな。そして、できたのが[n]これである。役に立てて欲しい。",
-   "en": "",
+   "en": "I am now studying the Valkyries' art of[n]flight. These are the fruits of it. May they[n]serve you well.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:31",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:30:33",
    "jp": "まぁ、それをつけても飛べない[n]けどね。",
-   "en": "",
+   "en": "Well, wearing them will not make[n]you fly, though.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn136:30:35",
    "jp": "それを言うならメアリー。[n]ヴァルキリー達は、何を着ていても[n]飛んでいるのであるよ。",
-   "en": "",
+   "en": "If it comes to that, Mary, the Valkyries[n]fly no matter what they are wearing.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:36",
    "jp": "つまり、あの羽と飛行の術は[n]実は無関係なのではないかと我輩は[n]睨んでいる。",
-   "en": "",
+   "en": "In other words, I suspect that those[n]wings may in fact have nothing to do[n]with their flight.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:38",
    "jp": "へぇ、マスターの研究はつまり[n]何の意味もなかったってことですね。[n]この役立たず。",
-   "en": "",
+   "en": "I see. So Master's research was of no[n]use whatsoever. Just like Master.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn136:30:40",
    "jp": "錬金術とは100の挫折の上に[n]成立するものである。これもまた、[n]次なる成功のためである。",
-   "en": "",
+   "en": "Alchemy is built upon a hundred[n]failures! This, too, paves the way to[n]the next success.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:30:42",
    "jp": "それでは、我が友。[n]また、会おうである。",
-   "en": "",
+   "en": "Well then, my friend. Let us meet again!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:1",
    "jp": "しばらくぶりである！[n]お主より受けた恩を返しに[n]来たのであるよ。",
-   "en": "",
+   "en": "It has been too long! I have come to[n]repay the debt I owe you.",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:3",
    "jp": "さぁ、受け取るがいいのである。[n]我輩の新たな研究の成果。",
-   "en": "",
+   "en": "Now, take it! The fruit of my[n]latest research.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:5",
    "jp": "威力は残しつつも、[n]殴られてもあまり痛くなさそうな、[n]スペシャルウェポンを！！",
-   "en": "",
+   "en": "Behold! A special weapon that[n]keeps its power, yet looks as if it[n]would barely hurt!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:7",
    "jp": "[n]【ピコピコハンマー】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Squeaky Hammer!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:31:10",
    "jp": "ありがとうございます。[n]相変わらず元気そうですね。",
-   "en": "",
+   "en": "Thank you very much. You seem as[n]cheerful as ever.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:31:12",
    "jp": "上辺だけである。[n]そうすぐに立ち直れる程、[n]我輩強くないであるからな。",
-   "en": "",
+   "en": "Only on the surface. I am not strong[n]enough to get over it so soon.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:13",
    "jp": "だがしかし、上辺だけのカラ元気でも[n]こうしてお主を励ませるのなら我輩は[n]いくらでも元気を出すのである。",
-   "en": "",
+   "en": "Yet if even hollow cheer can lift your[n]spirits like this, then I shall be as[n]cheerful as you please.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:31:15",
    "jp": "フランケンさん……。",
-   "en": "",
+   "en": "Franken-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:31:17",
    "jp": "我輩は１度や2度の失敗では[n]諦めないのである。だからお主も[n]頑張るのであるよ。",
-   "en": "",
+   "en": "I do not give up after a failure or two. So[n]you must not give up either.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn136:32:1",
    "jp": "やぁ、久しぶりだな。[n]たしか、%s君で[n]よかったよな。",
-   "en": "",
+   "en": "Hey, it's been a while. It was[n]%s-kun, wasn't it?",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:3",
    "jp": "ヴィクターさん！！",
-   "en": "",
+   "en": "Victor-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:32:5",
    "jp": "まぁ、驚くのも[n]無理はないか。",
-   "en": "",
+   "en": "Well, I can't blame you for being surprised.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:7",
    "jp": "何も言わず、[n]まずはこれを受け取ってくれ。",
-   "en": "",
+   "en": "Don't say anything. Just take this first.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:9",
    "jp": "[n]【死神の杖】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Reaper Staff!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:32:12",
    "jp": "これは……？",
-   "en": "",
+   "en": "What's this...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:32:14",
    "jp": "……錬金術師になる前…[n]魔術師だった頃に俺が[n]愛用していた杖だ。",
-   "en": "",
+   "en": "...My favorite staff, from before I was an[n]alchemist... back when I was a mage.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:15",
    "jp": "あの頃の俺は、井の中の蛙。[n]なんでもできると信じていた。",
-   "en": "",
+   "en": "I was a frog in a well in those days. I[n]believed there was nothing I couldn't do.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:17",
    "jp": "そして、それを打ち破ったのが、[n]フランケン博士が作ったゴーレムだ。",
-   "en": "",
+   "en": "And what shattered that belief was a[n]golem built by Dr. Franken.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:19",
    "jp": "恐れ入ったよ。完敗だった。[n]魔法を使う暇すらなかった。",
-   "en": "",
+   "en": "It floored me. I lost completely. I never[n]even had time to cast a spell.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:21",
    "jp": "馬鹿な俺は、さらに間違ったことを[n]考えた。最強は魔法なんかじゃない。[n]錬金術だってな。",
-   "en": "",
+   "en": "And fool that I am, I went further wrong.[n]\"Magic isn't the strongest after all.[n]Alchemy is,\" I thought.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:22",
    "jp": "だけどそれも行き詰まり、[n]挙句の果てにフランケン博士の[n]研究を盗み出そうとした。",
-   "en": "",
+   "en": "But I hit a wall there too, and in the end I[n]tried to steal Dr. Franken's research.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:23",
    "jp": "まったく、たちの悪い男だ。",
-   "en": "",
+   "en": "A real piece of work, aren't I?",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:25",
    "jp": "ヴィクターさん……。",
-   "en": "",
+   "en": "Victor-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:32:27",
    "jp": "だけど、そんな馬鹿な男の[n]目を覚ましてくれたのが君だ。",
-   "en": "",
+   "en": "But you were the one who opened[n]that fool's eyes.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:28",
    "jp": "最強だと信じたフランケン博士の[n]最高傑作に、打ち勝ったんだ。",
-   "en": "",
+   "en": "You beat Dr. Franken's masterpiece,[n]the thing I'd believed was the[n]strongest of all.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:29",
    "jp": "あの時は、目の前のことで[n]精一杯で気づかなかったがね。",
-   "en": "",
+   "en": "At the time, I had my hands too[n]full to notice.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:30",
    "jp": "後から思い返すたびに、[n]胸が震えたよ。",
-   "en": "",
+   "en": "But every time I thought back on it later,[n]it gave me chills.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:32",
    "jp": "人の力も、捨てたもんじゃない。[n]そして、俺は飛び出たつもりが、まだ[n]井の中にいたってことに気づいた。",
-   "en": "",
+   "en": "People aren't so weak after all. I thought[n]I'd climbed out, but I was still at the[n]bottom of that well.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:34",
    "jp": "だから、次の目標は君たちだ。[n]俺は、君達に負けない冒険者になる。",
-   "en": "",
+   "en": "So you're my next goal. I'm going to be an[n]adventurer who's a match for all of you.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:35",
    "jp": "魔法と錬金術の力の両方を[n]利用してな。",
-   "en": "",
+   "en": "Using the power of magic and[n]alchemy both.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:36",
    "jp": "そいつは、[n]俺の挑戦状代わりだ。",
-   "en": "",
+   "en": "Think of that staff as my[n]letter of challenge.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:32:38",
    "jp": "受け取りました。[n]だけど、僕は負けませんよ。",
-   "en": "",
+   "en": "Challenge accepted. But I'm not[n]going to lose.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:32:40",
    "jp": "あぁ、その方が[n]やりがいがあるよ。[n]それじゃあね。",
-   "en": "",
+   "en": "Good. That makes it all the more worth[n]doing. See you around.",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn136:33:1",
    "jp": "%sさん！！[n]お久しぶりです！！",
-   "en": "",
+   "en": "%s-san! It's been a long time!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn136:33:3",
    "jp": "お久しぶりです。",
-   "en": "",
+   "en": "It has been a long time.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn136:33:5",
    "jp": "今、%sさんが[n]大変だって聞きました。",
-   "en": "",
+   "en": "I heard you're in big trouble right now,[n]%s-san.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn136:33:6",
    "jp": "だから、これを使ってください！！",
-   "en": "",
+   "en": "So please use this!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn136:33:8",
    "jp": "[n]【ダークショット】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained Dark Shot!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:33:11",
    "jp": "オイラが……直接手伝えたら[n]よかったんだけど…。",
-   "en": "",
+   "en": "I just wish I could... come and[n]help you myself...",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn136:33:13",
    "jp": "ありがとう。[n]でも、リカルド君には妹とお母さんを[n]守るって重要な役目があるよね。",
-   "en": "",
+   "en": "Thank you. But you have an important[n]job, Ricardo-kun: protecting your sister[n]and your mother.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:33:15",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn136:33:17",
    "jp": "%sさん。[n]これは、私からです。",
-   "en": "",
+   "en": "%s-san, this is from me.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn136:33:19",
    "jp": "[n]【ルビーロッド】",
-   "en": "",
+   "en": "[n]Obtained the Ruby Rod!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:33:22",
    "jp": "お兄ちゃんを助けてくれて[n]ありがとうざいました。",
-   "en": "",
+   "en": "Thank you very much for saving[n]my big brother.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn136:33:23",
    "jp": "やっと、ちゃんとお礼が言えました。",
-   "en": "",
+   "en": "I finally got to thank you properly.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn136:33:25",
    "jp": "2人ともありがとう。",
-   "en": "",
+   "en": "Thank you, both of you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:34:1",
    "jp": "これは、%sさん。[n]お久しぶりです。",
-   "en": "",
+   "en": "Why, %s-san. It has[n]been a long time.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:3",
    "jp": "ロ、ロベルトさん！？",
-   "en": "",
+   "en": "R-Roberto-san!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:34:5",
    "jp": "何を驚いているのですか。[n]心外ですね。",
-   "en": "",
+   "en": "Whatever is so surprising? You wound me.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:7",
    "jp": "私達は友達ではありませんか。",
-   "en": "",
+   "en": "Are we not friends?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:9",
    "jp": "友達……ですか？",
-   "en": "",
+   "en": "Friends... are we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:34:11",
    "jp": "はい。男と男が、お互いに本気で拳を[n]交わし合える関係、この関係を友達と[n]呼ばずに何を友達というんですか。",
-   "en": "",
+   "en": "Yes. Two men who can trade blows in[n]earnest. If that is not friendship, then[n]pray tell, what is?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:12",
    "jp": "ですから、受け取ってください。",
-   "en": "",
+   "en": "And so, please accept this.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:14",
    "jp": "[n]【漢の拳】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Manly Fist!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:34:17",
    "jp": "決して、私以外の方に[n]負けないで下さいね。",
-   "en": "",
+   "en": "Do not ever lose to anyone[n]but me, will you?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:19",
    "jp": "約束ですよ。",
-   "en": "",
+   "en": "That is a promise.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn136:34:21",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:35:1",
    "jp": "色々と、忙しそうだな。",
-   "en": "",
+   "en": "Looks like you've got a lot on your plate.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:3",
    "jp": "ジャンゴさん。[n]無事だったんですね。",
-   "en": "",
+   "en": "Django-san. You're all right!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:35:5",
    "jp": "あぁ、なんとかな。",
-   "en": "",
+   "en": "Yeah, more or less.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:6",
    "jp": "無事、ヘルマンのくそ野郎とも[n]けりがついたぜ。",
-   "en": "",
+   "en": "Got things settled with that bastard[n]Hermann, too.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:8",
    "jp": "おめでとうございます。",
-   "en": "",
+   "en": "Congratulations.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:35:10",
    "jp": "だから、やるよ。",
-   "en": "",
+   "en": "So here. It's yours.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:12",
    "jp": "[n]【不屈のパチンコ】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Resolute Slingshot!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:35:15",
    "jp": "そいつは、俺がヘルマンの奴を[n]倒した時に使ったものだ。",
-   "en": "",
+   "en": "That's what I used when I took[n]down Hermann.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:16",
    "jp": "俺は村を離れられない。[n]だけどな、お前らから受けた恩を[n]忘れたわけじゃねぇ。",
-   "en": "",
+   "en": "I can't leave the village. But that don't[n]mean I've forgotten what I owe you lot.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:18",
    "jp": "あの時、お前らから金をもらわな[n]ければ、薬を買えず……村は[n]終わりだった。",
-   "en": "",
+   "en": "If you lot hadn't given me that money, I[n]couldn't have bought the medicine... The[n]village would've been done for.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:20",
    "jp": "しかし、俺からお前らにやれるもの[n]といったら、こいつくらいしかない。",
-   "en": "",
+   "en": "But that thing's about all I've[n]got to give you.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:35:22",
    "jp": "十分ですよ。[n]ありがとうございます。",
-   "en": "",
+   "en": "It's more than enough. Thank[n]you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:35:24",
    "jp": "そうか、お前も負けるなよ。",
-   "en": "",
+   "en": "Yeah? Then don't you go losing either.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn136:36:1",
    "jp": "来たぜ。[n]約束を果たしにな。",
-   "en": "",
+   "en": "Yo, I'm here. Came to keep my promise.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:3",
    "jp": "お久しぶりです。[n]アトラさん。",
-   "en": "",
+   "en": "It's been a long time, Atra-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:36:5",
    "jp": "もう、1人で先に行かないで下さい。",
-   "en": "",
+   "en": "Honestly, please do not run on[n]ahead by yourself.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:7",
    "jp": "それは、クシュナの足が[n]遅いのが悪いんだろう。",
-   "en": "",
+   "en": "Ain't that your own fault for being so[n]slow, Kushna?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:10",
    "jp": "いいや、守人であるお前が、[n]クシュナ様から離れてどうする。",
-   "en": "",
+   "en": "No. You are her guardian. What business[n]have you leaving Kushna-sama's side?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:36:13",
    "jp": "久しぶりだな。冒険者。",
-   "en": "",
+   "en": "It has been a while, adventurer.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn136:36:15",
    "jp": "クシュナさんに、セルビオさん！！[n]それに、ディエゴさんも！",
-   "en": "",
+   "en": "Kushna-san! Servio-san! And[n]Diego-san too!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:36:17",
    "jp": "悪いな。%s。力に[n]なるとは言ったが、俺はクシュナの[n]そばを離れるわけにはいかない。",
-   "en": "",
+   "en": "Sorry, %s. I did say I'd help you[n]out, but I can't go leaving Kushna's side.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:18",
    "jp": "だから、俺の代わりに[n]こいつを持っていってくれ。",
-   "en": "",
+   "en": "So take this along in my place.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:20",
    "jp": "[n]【イモータルソード】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Immortal Sword!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:36:23",
    "jp": "由緒正しい魔剣だけど、[n]不死の呪いとか物騒なのは[n]かかっていないぜ。",
-   "en": "",
+   "en": "It's an evil sword with a fine old[n]pedigree. But no nasty curse of[n]undying on it, promise!",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:25",
    "jp": "当然です。[n]前から思っていたけど、アトラの[n]冗談は笑えません。",
-   "en": "",
+   "en": "Of course not. I have long been[n]meaning to say this, Atra: your jokes[n]are not funny.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:27",
    "jp": "そうかぁ……？　[n]俺は面白いと思うんだけどな……。",
-   "en": "",
+   "en": "Ya think...? I thought that[n]was a good one...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:29",
    "jp": "%s様。[n]私からは、これを。",
-   "en": "",
+   "en": "%s-sama. From me,[n]please take this.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:31",
    "jp": "[n]【精霊の衣】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Spirit Garb!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:36:34",
    "jp": "里に伝わる由緒正しい衣になります。",
-   "en": "",
+   "en": "It is a time-honored garment handed[n]down in our village.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:36",
    "jp": "いいんですか？",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:36:38",
    "jp": "構わぬだろう。[n]里にあったところで、[n]宝の持ち腐れだ。",
-   "en": "",
+   "en": "We do not mind. In the village it would[n]only go to waste.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:36:40",
    "jp": "[n]【キングヘルム】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the King Helm!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:36:43",
    "jp": "私からは、昔倒した山の長の[n]骨を使ったヘルムだ。",
-   "en": "",
+   "en": "This is from me. A helm made from the[n]bones of a mountain lord I once felled.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:36:45",
    "jp": "既に、山の長は成仏しているから[n]安心して使うといい。",
-   "en": "",
+   "en": "The mountain lord has long since passed[n]on in peace, so wear it without fear.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:36:48",
    "jp": "私からは、これだ。[n]少し古いが威力は保証する。",
-   "en": "",
+   "en": "And from me, this. It is a little old, but I[n]can vouch for its power.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn136:36:50",
    "jp": "[n]【ミスリルスパイク】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Mithril Spike!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:36:53",
    "jp": "私も神木を守るという役目が[n]なければ、共にいけるのだが……。",
-   "en": "",
+   "en": "If not for my duty to protect the sacred[n]tree, I could go with you...",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn136:36:55",
    "jp": "十分ですよ。[n]みなさん、わざわざ来てくれて[n]ありがとうございます。",
-   "en": "",
+   "en": "This is more than enough. Thank you all[n]for coming all this way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:36:57",
    "jp": "それは、こっちのセリフだ。[n]ようやく、お前から受けた恩の[n]何百分の一かを返せる機会が",
-   "en": "",
+   "en": "Hey, that's our line. We finally got a[n]chance to pay back a few hundredths of[n]what we owe you,",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:58",
    "jp": "来たんだ。[n]文字通り、飛んで来たぜ。",
-   "en": "",
+   "en": "so we came flying. And I do mean flying.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn136:36:60",
    "jp": "アトラの言うとおりです。[n]どうか、気にしないで下さい。",
-   "en": "",
+   "en": "It is just as Atra says. Please, think[n]nothing of it.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:61",
    "jp": "逆に、こんなことだけしかできなくて[n]申し訳ないくらいなんですから。",
-   "en": "",
+   "en": "If anything, we are sorry that this is[n]all we can do.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:36:63",
    "jp": "応援することしかできないが、[n]頑張ってくれ。%s殿。",
-   "en": "",
+   "en": "We can do no more than cheer you on,[n]but give it your all, %s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:36:65",
    "jp": "はい。",
-   "en": "",
+   "en": "I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:37:1",
    "jp": "お久しぶりです。[n]%s様。",
-   "en": "",
+   "en": "It has been a long time,[n]%s-sama.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:3",
    "jp": "クシュナさん！！",
-   "en": "",
+   "en": "Kushna-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:37:5",
    "jp": "私もいるぞ。[n]%s殿。",
-   "en": "",
+   "en": "I am here as well, %s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:37:7",
    "jp": "セルビオさんも、[n]お久しぶりです。",
-   "en": "",
+   "en": "It's been a long time, Servio-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:37:9",
    "jp": "今、%s様の、[n]大切な方が……大変なことに[n]なっているのですね。",
-   "en": "",
+   "en": "Someone dear to you, %s-sama...[n]is in terrible trouble now, I hear.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:10",
    "jp": "これを、お使いください。",
-   "en": "",
+   "en": "Please, make use of these.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:12",
    "jp": "【獣王の脛当て】[n]【獣王の鎧】を手に入れた。",
-   "en": "",
+   "en": "Obtained the Beast King Greaves[n]and the Beast King Armor!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:37:16",
    "jp": "あの人が、[n]アトラが使っていた鎧です。",
-   "en": "",
+   "en": "It is the armor he wore. Atra's armor.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:18",
    "jp": "いいんですか？[n]そんな大切な物を……。",
-   "en": "",
+   "en": "Are you sure? Something so precious...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:37:20",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:21",
    "jp": "その方が、あの人も喜んで[n]くれると思います。",
-   "en": "",
+   "en": "I believe that would make him happier, too.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn136:37:23",
    "jp": "私からはこいつだ。",
-   "en": "",
+   "en": "From me, there is this.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:37:25",
    "jp": "[n]【ソウルビート】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained Soul Beat!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:37:28",
    "jp": "頑張ってくれ。[n]%s殿。",
-   "en": "",
+   "en": "Give it your all, %s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:37:30",
    "jp": "はい。",
-   "en": "",
+   "en": "I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:38:1",
    "jp": "久しぶりだな。[n]%s殿。",
-   "en": "",
+   "en": "It has been a while, %s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:3",
    "jp": "セルビオさん！！",
-   "en": "",
+   "en": "Servio-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:38:5",
    "jp": "話は聞いている。[n]また、悲劇が起きようと[n]しているのだな。",
-   "en": "",
+   "en": "I have heard the story. Another tragedy[n]is about to unfold, is it not?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:7",
    "jp": "悲劇になんて……[n]僕が、させません。",
-   "en": "",
+   "en": "It won't be a tragedy... I won't let it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:38:9",
    "jp": "そうか、ならば、こいつを[n]%s殿に贈ろう。",
-   "en": "",
+   "en": "I see. Then I shall give you this,[n]%s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:11",
    "jp": "[n]【獣王の脛当て】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Beast King Greaves!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:38:14",
    "jp": "これは、アトラが使っていた。[n]鎧の一部だ。",
-   "en": "",
+   "en": "Atra wore these. They are[n]part of his armor.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:16",
    "jp": "いいんですか？[n]そんな物を、僕に。",
-   "en": "",
+   "en": "Are you sure? Giving something[n]like that to me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:38:18",
    "jp": "今となっては、クシュナ様とアトラの[n]形見ではあるが、",
-   "en": "",
+   "en": "They are all we have now to remember[n]Kushna-sama and Atra by,",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:19",
    "jp": "あの2人も[n]%s殿が使うのならば[n]喜んで下さるだろう。",
-   "en": "",
+   "en": "but if it is you who wears them,[n]%s-dono, I am sure those[n]two will be glad.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn136:38:21",
    "jp": "わかりました。[n]ありがとうございます。",
-   "en": "",
+   "en": "All right. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:39:1",
    "jp": "おぉ、我が友%s。[n]久しぶりであるな。",
-   "en": "",
+   "en": "Ah, %s, my friend! It[n]has been a while!",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:2",
    "jp": "先日はすまぬな。[n]ろくに挨拶もできずに。",
-   "en": "",
+   "en": "Forgive me for the other day. I left with[n]hardly a word of farewell.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:4",
    "jp": "しかたありません。[n]仕事だったんですよね。",
-   "en": "",
+   "en": "Please don't worry about it. You were[n]working, weren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:39:6",
    "jp": "ゼドギアさんは、どうなりました？",
-   "en": "",
+   "en": "What happened to Zedgia-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:39:8",
    "jp": "安心するがよい。[n]周りの貴族連中が妙に庇っておったが[n]余の決定に逆らう度胸はない。",
-   "en": "",
+   "en": "Rest easy. The nobles around him were[n]oddly keen to shield him, but none dares[n]defy my decision.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:10",
    "jp": "今は、独房の中で反省して[n]もらっている。",
-   "en": "",
+   "en": "He is in solitary confinement now,[n]reflecting on his deeds.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:12",
    "jp": "しかし、今は余のことよりも、[n]%s。お主のことだ。[n]こいつを使ってくれ。",
-   "en": "",
+   "en": "But enough about me, %s. It is[n]you who matters now. Use this.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:14",
    "jp": "[n]【ギガントスピア】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained Gigant Spear!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:39:17",
    "jp": "王家に伝わる秘技のひとつでな。[n]闘気の力で、手にした槍を一時的に[n]何倍もの大きさにできる。",
-   "en": "",
+   "en": "A secret technique of the royal house.[n]Fighting spirit makes the spear in your[n]hand many times larger for a while.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:39:19",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:40:1",
    "jp": "おぉ、我が友%s。[n]久しぶりであるな。",
-   "en": "",
+   "en": "Ah, %s, my friend! It[n]has been a while!",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:3",
    "jp": "あれから、ソニアさんの件は[n]どうなりました？",
-   "en": "",
+   "en": "What happened with Sonia-san's[n]case after that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:40:5",
    "jp": "すまぬな。[n]余の力が足りぬばかりに、",
-   "en": "",
+   "en": "Forgive me. My strength was not enough,",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:6",
    "jp": "あと一歩という所で、[n]黒幕を逃がしてしまった。",
-   "en": "",
+   "en": "and the mastermind slipped away when we[n]were but one step behind.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:8",
    "jp": "だが、今日はそんな[n]ことよりもお主だ。",
-   "en": "",
+   "en": "But never mind that today. I am[n]here for you.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:9",
    "jp": "聞いているぞ。[n]大変な目に会っているのだとな。",
-   "en": "",
+   "en": "I have heard. You are going through a[n]terrible ordeal.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:11",
    "jp": "余もできることなら、力を[n]貸してやりたいが、色々と[n]しがらみが多くてな。",
-   "en": "",
+   "en": "I would gladly lend you my strength[n]if I could, but I am bound by all[n]manner of ties.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:12",
    "jp": "余にできることといえば、[n]このくらいだ。",
-   "en": "",
+   "en": "This is about the most that I can do.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:14",
    "jp": "[n]【謎の面】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Mystery Mask!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:40:17",
    "jp": "今の王。先代の謎の男が[n]使っていた由緒正しい仮面だ。",
-   "en": "",
+   "en": "A mask of fine pedigree. It was worn by[n]the last Mystery Man, who is now the king.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:19",
    "jp": "そんなものを、僕に？！",
-   "en": "",
+   "en": "You're giving something like that to me!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:40:21",
    "jp": "受け取るのだ。%s殿。[n]余は、悪を取り逃がしてしまった。[n]もう、謎の男を名乗る資格はない。",
-   "en": "",
+   "en": "Take it, %s-dono. I let evil[n]escape. I am no longer fit to call myself[n]the Mystery Man.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:22",
    "jp": "だから、余の認めた男に、[n]後をついで欲しいのだ。",
-   "en": "",
+   "en": "And so I want a man I have acknowledged[n]to take up the name after me.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:24",
    "jp": "わかりました。[n]これは僕が預かります。",
-   "en": "",
+   "en": "I understand. I'll look after it for you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:40:26",
    "jp": "うむ。[n]頼んだぞ。",
-   "en": "",
+   "en": "Very well! I am counting on you.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:27",
    "jp": "そして、お主は、お主の道を[n]頑張って進むのだぞ。",
-   "en": "",
+   "en": "And see that you press on down your[n]own path with all your might.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn136:40:29",
    "jp": "はい。",
-   "en": "",
+   "en": "I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:41:1",
    "jp": "久しぶりだね。[n]あんたにはパパの件で[n]世話になったよ。",
-   "en": "",
+   "en": "Been a while. I owe you for that[n]business with Papa.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:2",
    "jp": "それにしても、初めてだったよ。[n]あたしが負けるなんてね。",
-   "en": "",
+   "en": "Still, that was a first for me. Me,[n]losing a fight!",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:4",
    "jp": "それは、デッドランさんが[n]手を貸してくれたから…。",
-   "en": "",
+   "en": "That's only because Deadran-san[n]lent us a hand...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:41:6",
    "jp": "そうだね。けど、パパひとりだけなら[n]あたしは負けなかったよ。",
-   "en": "",
+   "en": "True enough. But if it'd been Papa all by[n]himself, I wouldn't have lost.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:8",
    "jp": "一応、まぁ、パパの件で世話に[n]なったからね。",
-   "en": "",
+   "en": "Anyway, well, you did help me[n]out with Papa.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:10",
    "jp": "海賊は受けた恩は絶対に忘れない。[n]だから、これを使いな。",
-   "en": "",
+   "en": "A pirate never forgets a debt. So[n]here, use this.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:12",
    "jp": "[n]【海神のベスト】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Sea God Vest!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:41:15",
    "jp": "あたしは盗賊だからね。[n]いつまでも、未練たらしくそんなもの[n]使うわけにもいかないしね。",
-   "en": "",
+   "en": "I'm a bandit now, see. Can't go on wearing[n]that thing forever like I'm still pining for[n]the old days.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:41:17",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:41:19",
    "jp": "それじゃあ、頑張りなよ。[n]あんた達。",
-   "en": "",
+   "en": "Well then, give it your best, you lot.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn136:42:1",
    "jp": "久しぶりであるな。[n]%s殿。",
-   "en": "",
+   "en": "It has been some time, %s-dono.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:3",
    "jp": "えっ！？[n]成仏したんじゃあ……。",
-   "en": "",
+   "en": "Huh!? I thought you'd passed on...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:42:5",
    "jp": "我輩、往生際が悪いことで[n]有名であるからな。",
-   "en": "",
+   "en": "I am, after all, notorious for not knowing[n]when to quit.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:7",
    "jp": "今はこっそりとネーネの活躍を[n]見守る生活である。[n]このまま隠居するつもりでおったが、",
-   "en": "",
+   "en": "These days I watch over Nene's[n]exploits in secret. I had meant to stay[n]quietly retired,",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:8",
    "jp": "大恩ある%s殿の[n]一大事とあれば、隠居している[n]場合などではない。",
-   "en": "",
+   "en": "but if %s-dono, to whom I owe[n]so much, is in dire straits, this is no time[n]to be retired.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:10",
    "jp": "デッドラン海賊団の掟その1が[n]受けた恩は忘れるな。であるからな。",
-   "en": "",
+   "en": "Rule number one of the Deadran Pirates[n]is, after all, \"Never forget a debt.\"",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:12",
    "jp": "[n]【自由の証】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained the Proof of Freedom!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:42:15",
    "jp": "有効に活用して欲しいのである。",
-   "en": "",
+   "en": "I trust you will put it to good use.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn136:42:17",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:1",
    "jp": "私です。",
-   "en": "",
+   "en": "It's me.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:3",
    "jp": "えっ？！",
-   "en": "",
+   "en": "Huh!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:5",
    "jp": "やっぱり、覚えていないんですね。",
-   "en": "",
+   "en": "I knew it. You don't remember, do you?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:7",
    "jp": "私が誰だかわかりますか？",
-   "en": "",
+   "en": "Do you know who I am?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:8",
    "jp": "%sさんが、初めてこの国に[n]訪れた時に、紹介状を受けとった[n]ギルドの受け付けですよ。",
-   "en": "",
+   "en": "The guild receptionist who took your[n]letter of introduction when you first[n]came to this country, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:10",
    "jp": "あの時の……。",
-   "en": "",
+   "en": "Back then... That was you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:12",
    "jp": "あの時は、盗賊団を追い払ってくれて[n]ありがとうございました。",
-   "en": "",
+   "en": "Thank you very much for driving off that[n]gang of bandits that day.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:14",
    "jp": "でも、あれは……。",
-   "en": "",
+   "en": "But that was really...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:16",
    "jp": "はい。依頼をしろって言ったのは、[n]ロイさんですよね。",
-   "en": "",
+   "en": "Yes. It was Roy-san who told me to make[n]it a request, wasn't it?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:18",
    "jp": "でも、あなたが頑張ってくれたこと、[n]盗賊団を追い払ってくれたことには[n]違いないじゃないですか、",
-   "en": "",
+   "en": "But you're still the one who did his[n]best, and who drove that gang of[n]bandits away.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:19",
    "jp": "ずっと、ちゃんと会ってお礼を[n]言おうと思ってたんですよ。",
-   "en": "",
+   "en": "All this time, I've wanted to meet you and[n]thank you properly.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:21",
    "jp": "ですから、これは私から。",
-   "en": "",
+   "en": "So, this is from me.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:23",
    "jp": "[n]【エターナルエッジ】を手に入れた。",
-   "en": "",
+   "en": "[n]Obtained Eternal Edge!",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn136:43:26",
    "jp": "これは？",
-   "en": "",
+   "en": "What's this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:28",
    "jp": "私には戦う力はありません。",
-   "en": "",
+   "en": "I don't have the strength to fight.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:30",
    "jp": "ですから、それが私の代わりに、[n]きっと、%sさんの力に[n]なってくれるはずです。",
-   "en": "",
+   "en": "So I'm sure that will help you in my place,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:32",
    "jp": "………。[n]ありがとうございます。",
-   "en": "",
+   "en": ".........Thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:34",
    "jp": "%sさん、私達ギルドの[n]モットーは助け合いです。",
-   "en": "",
+   "en": "%s-san, our guild's motto is[n]\"Help one another.\"",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:35",
    "jp": "これは、今日まで%sさんが[n]私達を助けてくれたそのお返しです。",
-   "en": "",
+   "en": "This is to repay you for all the help[n]you've given us up to today,[n]%s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:36",
    "jp": "ですから、今%sさんが、[n]少しでも恩を感じているなら、",
-   "en": "",
+   "en": "So if you feel even a little bit grateful[n]right now, %s-san,",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:37",
    "jp": "それは、私達に何かを[n]するのではなく、また別の誰かを[n]助けることで返して下さい。",
-   "en": "",
+   "en": "then please don't do anything for us. Pay[n]it back by helping somebody else instead.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn136:43:39",
    "jp": "はい。[n]必ず……この恩を返しに来ます。",
-   "en": "",
+   "en": "I will. And I promise... I'll come back and[n]repay this kindness.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn136:43:41",
    "jp": "それでは、%sさん。[n]頑張って下さいね。",
-   "en": "",
+   "en": "Well then, %s-san. Please[n]do your best.",
    "box": "msg",
    "speaker": "受け付け"
   }

@@ -3,35 +3,35 @@
   {
    "id": "scn163:1:6",
    "jp": "あちゃ～[n]やっぱダメか。",
-   "en": "",
+   "en": "Aw, man. No good after all, huh?",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:8",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn163:1:10",
    "jp": "仕方ねぇ……[n]最終手段か。",
-   "en": "",
+   "en": "No choice, then... It's time for[n]the last resort.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:11",
    "jp": "自爆ボタン。[n]ポチッとな。",
-   "en": "",
+   "en": "The self-destruct button. Click!",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:16",
    "jp": "えっ？",
-   "en": "",
+   "en": "Pardon?",
    "box": "msg",
    "speaker": "ロゼッタ",
    "closes": 30
@@ -39,63 +39,63 @@
   {
    "id": "scn163:1:23",
    "jp": "あばよ……相棒。",
-   "en": "",
+   "en": "So long... partner.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:25",
    "jp": "何をやっているんですか！？",
-   "en": "",
+   "en": "What are you doing!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn163:1:28",
    "jp": "何って……漢のロマン自爆ボタンを[n]使ったんだが。",
-   "en": "",
+   "en": "What? I just used every man's dream, a[n]self-destruct button.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:30",
    "jp": "そんなものがあるなら、[n]最初から使ったらいいじゃない[n]ですか。",
-   "en": "",
+   "en": "If you had something like that, why didn't[n]you use it from the start?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn163:1:32",
    "jp": "だってよぉ。[n]負けたみたいでくやしいじゃねぇか。",
-   "en": "",
+   "en": "But c'mon. It'd feel like I lost to it,[n]and that stings.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:34",
    "jp": "ほらほら、細かいこと気にしねぇで[n]剣はちゃんと直してやるからよ。",
-   "en": "",
+   "en": "Now, now, don't sweat the details. I'll fix[n]up that sword for you, all right?",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:1:35",
    "jp": "お前らは先に上に行ってろよ。",
-   "en": "",
+   "en": "You two go on up ahead of me.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:6",
    "jp": "おぃ！　お前ら、離れろ！[n]あぶねぇぞ！！",
-   "en": "",
+   "en": "Hey! You two, get away from it![n]It's dangerous!!",
    "box": "shout",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:8",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 30
@@ -103,49 +103,49 @@
   {
    "id": "scn163:2:16",
    "jp": "あばよ…相棒。",
-   "en": "",
+   "en": "So long... partner.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:18",
    "jp": "いったい……[n]何が………？",
-   "en": "",
+   "en": "What... just happened...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn163:2:20",
    "jp": "ん？[n]ゴーレムの最後ってのは[n]自爆に決まってるじゃねぇか。",
-   "en": "",
+   "en": "Hm? A golem always goes out by[n]self-destructing. Everybody knows that.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:22",
    "jp": "……そんなものがあるなら、[n]先に言って下さいよ。",
-   "en": "",
+   "en": "...If it had something like that, please tell[n]us beforehand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn163:2:24",
    "jp": "あ～悪い、うっかりしてたぜ。[n]よ～し、これでやっと材料が[n]自由に取り出せるぜ。",
-   "en": "",
+   "en": "Aah, sorry, it slipped my mind. Aaall right,[n]now I can finally get at my material[n]whenever I want.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:25",
    "jp": "ほらほら、[n]剣はちゃんと直してやるからよ。",
-   "en": "",
+   "en": "Now, now, I'll fix up that sword for[n]you, all right?",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn163:2:26",
    "jp": "お前らは先に上に行って、[n]そこでゆっくりしてろ。",
-   "en": "",
+   "en": "You two go on up ahead of me and take[n]it easy there.",
    "box": "msg",
    "speaker": "鍛冶屋"
   }

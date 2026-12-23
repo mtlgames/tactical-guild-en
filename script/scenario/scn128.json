@@ -3,245 +3,245 @@
   {
    "id": "scn128:1:13",
    "jp": "はっ、威勢のいいのは最初[n]だけのようだね。",
-   "en": "",
+   "en": "Hah, looks like you were only tough[n]at the start.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:1:15",
    "jp": "くそっ、きりがねぇ……[n]もう少しだってのに…。",
-   "en": "",
+   "en": "Damn, there's no end to 'em... And we[n]were so close...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn128:1:17",
    "jp": "はははははっ！！[n]負け惜しみなんてみっともないね。",
-   "en": "",
+   "en": "Hahahahaha!! Sour grapes? How pathetic.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:2:3",
    "jp": "くそっ！！[n]僕はまだ負けちゃいない！！",
-   "en": "",
+   "en": "Damn it!! I haven't lost yet!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:2:4",
    "jp": "『ルゥコォラ』！！！",
-   "en": "",
+   "en": "'Lukora'!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:2:21",
    "jp": "くそっ、往生際の悪い奴だ。[n]もう少しだってのに…。",
-   "en": "",
+   "en": "Damn, he just don't know when to quit.[n]And we were so close...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn128:3:1",
    "jp": "さぁ、これで終わりだよ。[n]『ルゥコォラ』！！",
-   "en": "",
+   "en": "Now, this is the end for you. 'Lukora'!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:11",
    "jp": "『ナトゥプラック』。",
-   "en": "",
+   "en": "'Natuplak.'",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:36",
    "jp": "ナツ！？",
-   "en": "",
+   "en": "Natsu!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn128:3:39",
    "jp": "ボクのこと、忘れないでよね。[n]みんなには帰ってもらったよ。",
-   "en": "",
+   "en": "Don't you forget about me, okay? I made[n]everybody go home.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:41",
    "jp": "こ、この、人形が！！！[n]余計なことを！！！！",
-   "en": "",
+   "en": "Y-You damn puppet!!! Sticking[n]your nose in!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:52",
    "jp": "きゃぁぁ！！",
-   "en": "",
+   "en": "Kyaaah!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:54",
    "jp": "お前は、僕に逆らえない[n]はずじゃないのか！！",
-   "en": "",
+   "en": "You're not supposed to be[n]able to defy me!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:56",
    "jp": "残念だったね。[n]神の怒りを持ってるだけじゃ、[n]ボクのマスターにはなれないよ。",
-   "en": "",
+   "en": "Too bad for you. Just having the Wrath[n]of God doesn't make you my Master.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:58",
    "jp": "お前……まさか。[n]操られたふりしてたっていうのか。",
-   "en": "",
+   "en": "You... Don't tell me you were only[n]pretending to be controlled!",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:60",
    "jp": "絶対に%sが[n]助けに来るって信じてたもん。",
-   "en": "",
+   "en": "'Cause I believed %s would come[n]and save me, no matter what.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:62",
    "jp": "人形のくせにぃ！！！",
-   "en": "",
+   "en": "You're just a puppet!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:64",
    "jp": "『ルゥコォラ』！！！",
-   "en": "",
+   "en": "'Lukora'!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:75",
    "jp": "往生際が悪いわね。[n]今さら、そんなもの出したところで[n]手遅れよ。",
-   "en": "",
+   "en": "You really don't know when to quit.[n]It's too late to be calling those[n]things out now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn128:3:77",
    "jp": "『フレイムブラスト』！！",
-   "en": "",
+   "en": "'Flame Blast'!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn128:3:88",
    "jp": "本当に……どいつもこいつも……[n]使えない奴らだな…。",
-   "en": "",
+   "en": "Honestly... Every last one of[n]you... is useless...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:90",
    "jp": "僕は……こんな所で[n]死ぬわけには……いかないんだ。",
-   "en": "",
+   "en": "I can't... die in a place... like this.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn128:3:94",
    "jp": "待ちなさい！！",
-   "en": "",
+   "en": "Stop right there!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn128:3:101",
    "jp": "ナツ。大丈夫。",
-   "en": "",
+   "en": "Natsu. Are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn128:3:103",
    "jp": "あっ、%s。[n]さっきは、ごめんね。[n]それに……街でのことも。",
-   "en": "",
+   "en": "Oh, %s. Sorry about before.[n]And... about what happened in town, too.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:105",
    "jp": "ナツ。あなたあの時から[n]操られたふりをしてたっていうの？",
-   "en": "",
+   "en": "Natsu. You mean you've been pretending[n]to be controlled ever since then?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn128:3:107",
    "jp": "うん。何故かわかんないけど、[n]あいつはスペルを間違って[n]覚えてたからね。",
-   "en": "",
+   "en": "Yeah. Dunno why, but he learned the[n]spell word wrong.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:109",
    "jp": "でも…神の怒りはあいつが[n]持ったままだったし……。",
-   "en": "",
+   "en": "But... he still had the Wrath of God...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:110",
    "jp": "神の知恵だけは[n]絶対にあいつに触れさせるわけには[n]いかなかったんだよ。",
-   "en": "",
+   "en": "And I just couldn't let him touch the[n]Knowledge of God, no matter what.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:111",
    "jp": "もし、あいつが神の知恵を[n]手に入れたら、正しいスペルを[n]知っちゃうかもしれなかったから。",
-   "en": "",
+   "en": "'Cause if he got the Knowledge of God, he[n]might've found out the right spell word.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:113",
    "jp": "ナツ……可愛い顔しておいて、[n]本当にいい根性してるじゃない。",
-   "en": "",
+   "en": "Natsu... For someone with such a cute[n]face, you've really got some nerve.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn128:3:115",
    "jp": "でも、まぁいいわ。[n]さっきは、助けられちゃったしね。[n]特別に許してあげるわ。",
-   "en": "",
+   "en": "But, well, fine. You did save us just now. I'll[n]make an exception and forgive you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn128:3:117",
    "jp": "うん。ありがとう。",
-   "en": "",
+   "en": "Yeah. Thank you.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:119",
    "jp": "%s。ボクは少し[n]休んでから行くから、先に行って。[n]ロゼッタひとりじゃ心配だよ。",
-   "en": "",
+   "en": "%s. I'll rest a bit and then come,[n]so you go on ahead. I'm worried about[n]Rosetta all alone.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn128:3:121",
    "jp": "わかったよ。ナツ。[n]後は任せて。",
-   "en": "",
+   "en": "Okay, Natsu. Leave the rest to me.",
    "box": "msg",
    "speaker": "(hero)"
   }

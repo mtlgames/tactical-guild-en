@@ -3,252 +3,252 @@
   {
    "id": "scn109:1:1",
    "jp": "無駄な抵抗はそこまでだ。[n]さぁ、せめてもの情けだ。[n]祈りの時間くらいは与えてやろう。",
-   "en": "",
+   "en": "That is enough futile resistance. As a[n]small mercy, I will grant you time to pray.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:1:3",
    "jp": "それは、[n]サービスしすぎなんじゃないかな。",
-   "en": "",
+   "en": "Isn't that being a little TOO generous?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn109:2:1",
    "jp": "ここまでくれば[n]大丈夫です。",
-   "en": "",
+   "en": "We should be safe now that we have[n]come this far.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn109:2:3",
    "jp": "それは…[n]僕がいなかったらの話だね。",
-   "en": "",
+   "en": "You would be... if I weren't here.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn109:3:5",
    "jp": "きゃぁあ！！！",
-   "en": "",
+   "en": "Aaaah!!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn109:3:10",
    "jp": "不手際だね。ヴァーラ。[n]この僕の手を煩わせるなんてさ。",
-   "en": "",
+   "en": "How sloppy, Vaara. Making me dirty[n]my own hands.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn109:3:12",
    "jp": "これは、フロイ様。[n]申し訳ありません。",
-   "en": "",
+   "en": "Floy-sama. My deepest apologies.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:3:14",
    "jp": "敬語なんて必要ないって[n]言ってるだろ。",
-   "en": "",
+   "en": "Haven't I told you? You don't need to be[n]so formal with me.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:16",
    "jp": "騎士団の中じゃ[n]団長である君の方が立場は[n]上なんだからさ。",
-   "en": "",
+   "en": "You're the Commander. Within the Knights,[n]you outrank me, you know.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:18",
    "jp": "ですが、貴方が我々の[n]盟主であることには[n]変わりありません。",
-   "en": "",
+   "en": "Even so, it does not change the fact[n]that you are our liege.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:3:20",
    "jp": "フロイ！[n]いったい、なんの話を[n]しているのですか！？",
-   "en": "",
+   "en": "Floy! What in the world are you[n]talking about!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn109:3:27",
    "jp": "フ、ロ、イ、様だろ。",
-   "en": "",
+   "en": "That's LORD Floy to you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:29",
    "jp": "しばらく会わないうちに、自分の[n]立場を忘れてしまったようだね。[n]これは、お仕置きが必要だ。",
-   "en": "",
+   "en": "We don't meet for a while, and you[n]forget your place. That calls for[n]some punishment.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:31",
    "jp": "やめろ！！！",
-   "en": "",
+   "en": "Stop it!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn109:3:33",
    "jp": "お前達の狙いは、[n]僕達じゃないのか！[n]彼女に手を出すな。",
-   "en": "",
+   "en": "It's us you're after, isn't it!? Don't[n]you touch her.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn109:3:35",
    "jp": "そう、そうだったね。[n]思わず忘れるところだったよ。",
-   "en": "",
+   "en": "Oh, right, so it is. I nearly forgot.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:37",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thank you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:43",
    "jp": "お礼にたっぷりと苦しめて、じわじわ[n]となぶり殺しにしてあげるよ。",
-   "en": "",
+   "en": "To show my thanks, I'll make you suffer[n]plenty and kill you nice and slow.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:45",
    "jp": "くっ、それは……いったい。",
-   "en": "",
+   "en": "Ngh... What... is that thing?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn109:3:47",
    "jp": "これは、神の怒りと言ってね。[n]僕のとっておきのアートだよ。",
-   "en": "",
+   "en": "This is called the Wrath of God. It's my[n]very special Art.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:49",
    "jp": "伝説のレティアートなんだってさ。[n]ほんの数百万ってはした金で[n]買えたけどね。",
-   "en": "",
+   "en": "A legendary Letiart, they say.[n]Though I got it for pocket change,[n]just a few million.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:51",
    "jp": "へぇ、騎士って、[n]偉い貴族様しかなれないって[n]聞いてたけど……",
-   "en": "",
+   "en": "Huh. And here I'd heard only high and[n]mighty nobles get to be knights...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn109:3:53",
    "jp": "人間のクズでもなれるんだ。[n]玩具は凄いみたいだけど、中身が[n]伴っていないじゃない？",
-   "en": "",
+   "en": "Turns out human trash can too. Fancy[n]toy, hon, but there's nothing much[n]behind it, is there?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn109:3:55",
    "jp": "口の利き方には気をつけなよ。[n]じゃないと、つい…",
-   "en": "",
+   "en": "I'd watch that mouth if I were you. Or[n]else I might just...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:57",
    "jp": "一瞬で消し炭にしちゃいそうに[n]なるじゃないか！！！",
-   "en": "",
+   "en": "...burn you to a cinder in a flash!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:69",
    "jp": "きゃぁぁぁ！！！[n]…ってあれ？　痛くない？",
-   "en": "",
+   "en": "Eeeeek!!! ...Wait, huh? It doesn't hurt?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn109:3:72",
    "jp": "いやぁ～すまないッスね。[n]うちのクズが迷惑を[n]かけてしまったっス。",
-   "en": "",
+   "en": "Whew, sorry 'bout that! Our[n]resident scumbag's been giving you[n]trouble, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:74",
    "jp": "ダールさん。[n]無事だったんですね。",
-   "en": "",
+   "en": "Dahl-san! You're all right!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn109:3:76",
    "jp": "申し訳ないっス。[n]一応村にはいたんスけど、[n]捕まってたっスよ。",
-   "en": "",
+   "en": "Real sorry! I was in the village,[n]sure enough, but they had me[n]locked up, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:80",
    "jp": "いったいこれはどういうことっスか！[n]どうして騎士団がオレの村を[n]襲っているんスか！",
-   "en": "",
+   "en": "What's goin' on here!? Why're the Knights[n]attacking my village!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:82",
    "jp": "うるさいなぁ。[n]そんなことが知りたいのかい？",
-   "en": "",
+   "en": "You're so noisy. Is that really what you[n]want to know?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:84",
    "jp": "まぁ、いいさ。[n]理由もわからずに死ぬんじゃ。[n]納得できないだろうしね。",
-   "en": "",
+   "en": "Oh, fine. I suppose dying without knowing[n]why would be hard to accept.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:86",
    "jp": "寛大なこの僕が[n]特別に教えてあげるよ。",
-   "en": "",
+   "en": "I'm a generous man, so I'll make an[n]exception and tell you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:87",
    "jp": "ちょっと、邪魔な集団がいてさ。[n]騎士団で退治するのに適当な[n]理由が必要なのさ。",
-   "en": "",
+   "en": "There's this group that's in our way.[n]The Knights need a good excuse to[n]wipe them out.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:88",
    "jp": "だから、騎士団で適当な村を[n]襲撃してその罪を被って[n]もらおうかなって思うんだよね。",
-   "en": "",
+   "en": "So I thought, why not have the[n]Knights raid some random village and[n]pin it on them?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:90",
    "jp": "本当なんですか……団長。",
-   "en": "",
+   "en": "Is that true...? Commander!",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -262,112 +262,112 @@
   {
    "id": "scn109:3:95",
    "jp": "オレ、これでも団長のこと…[n]尊敬して、目標にしていたのに。",
-   "en": "",
+   "en": "And here I... I respected you, Commander.[n]I wanted to be like you.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:97",
    "jp": "ほう。そうだったのか。[n]それは、実に……",
-   "en": "",
+   "en": "Oh? Is that so? That is truly...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:3:99",
    "jp": "虫唾が走るな。",
-   "en": "",
+   "en": "...revolting.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:3:101",
    "jp": "平民如きが、この私を目標にする[n]だと？私は、貴様のその図に乗った[n]ところがどうにも耐えられなくてな。",
-   "en": "",
+   "en": "A mere commoner, aspiring to be like me?[n]That presumption of yours is what I[n]cannot abide.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn109:3:103",
    "jp": "けどさ、よく逃げられたね。[n]あんなに縛られていたのにさ。",
-   "en": "",
+   "en": "I'm impressed you got away, though. You[n]were tied up so nice and tight.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:105",
    "jp": "運がよかっただけっスよ。",
-   "en": "",
+   "en": "Just got lucky, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn109:3:107",
    "jp": "あっそ。[n]それじゃ、せっかく出れたとこ[n]悪いんだけどさ。",
-   "en": "",
+   "en": "Oh, really. Well, sorry to do this when[n]you've only just got out, but...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:109",
    "jp": "もう死ねよ！[n]お前！！",
-   "en": "",
+   "en": "Just die already! You!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:116",
    "jp": "なっていないな。[n]その程度では、我の服に[n]煤ひとつ付けられぬぞ。",
-   "en": "",
+   "en": "Pitiful. At that level, you will not put one[n]speck of soot on my clothes.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn109:3:118",
    "jp": "あなたは、シキ。[n]どうしてここに。",
-   "en": "",
+   "en": "You are... Shiki. Why are you here?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn109:3:120",
    "jp": "話は後だ。[n]脱出する。",
-   "en": "",
+   "en": "Talk can wait. We are leaving.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn109:3:128",
    "jp": "ちっ、逃がしたか…。",
-   "en": "",
+   "en": "Tch. They got away...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:130",
    "jp": "まぁ、いいさ。[n]そう簡単に殺しちゃったら面白く[n]ないしね。",
-   "en": "",
+   "en": "Oh, well. It'd be no fun if they[n]died that easily.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:131",
    "jp": "それに、あいつらに[n]何が出来るっていうのさ。",
-   "en": "",
+   "en": "Besides, what could that lot possibly do?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:133",
    "jp": "それじゃあ、[n]後は任せたよヴァーラ。",
-   "en": "",
+   "en": "Right, I'll leave the rest to you, Vaara.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn109:3:135",
    "jp": "僕は予定通り、他の[n]レティアートを集めに行くからさ。",
-   "en": "",
+   "en": "I'm off to collect the other[n]Letiarts, as planned.",
    "box": "msg",
    "speaker": "フロイ"
   }

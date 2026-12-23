@@ -3,91 +3,91 @@
   {
    "id": "scn202:3:6",
    "jp": "よく来たな。[n]逃げずに来たことを誉めてやるぜ。",
-   "en": "",
+   "en": "So you came. I'll give you credit for not[n]running away.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:8",
    "jp": "そっちこそ、今度は[n]途中で逃げ出したりはしないよね。",
-   "en": "",
+   "en": "What about you? You won't run off[n]halfway through this time, will you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn202:3:11",
    "jp": "あぁ、今度ばかりは[n]最後までやってやるぜ。",
-   "en": "",
+   "en": "Yeah. This time I'll see it[n]through to the end.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:13",
    "jp": "てめぇには、借りがあるからな。[n]こいつを返さねぇと、俺は[n]この商売を続けられねぇ。",
-   "en": "",
+   "en": "I owe you one, after all. Till I've paid you[n]back, I can't go on in this trade.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:15",
    "jp": "……盗賊を辞めることは……[n]できないんですか……。",
-   "en": "",
+   "en": "...Can't you... quit being a bandit...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn202:3:17",
    "jp": "あいつがなんて言ったかしらねぇが[n]一度、道を踏み外した奴に戻る[n]道なんて存在しねぇ。",
-   "en": "",
+   "en": "Dunno what she told you, but once a[n]guy's strayed off the path, there's no[n]road back for him.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:18",
    "jp": "だから、俺は、この道で[n]行き着く所まで行かなきゃ[n]ならねぇんだよ。",
-   "en": "",
+   "en": "So I've gotta follow this road as[n]far as it goes.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:20",
    "jp": "……僕には正直、理解できません。",
-   "en": "",
+   "en": "...To be honest, I can't understand that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn202:3:22",
    "jp": "だろうな。",
-   "en": "",
+   "en": "Didn't think so.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:26",
    "jp": "この商売、舐められちゃ。[n]終わりなんだよ。",
-   "en": "",
+   "en": "In this trade, once they stop taking you[n]seriously, you're finished.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:27",
    "jp": "いつまでも、同じ冒険者に負けた[n]なんて評判を流したままにしちゃ[n]おけねぇ。",
-   "en": "",
+   "en": "I can't have folks going on saying I keep[n]losing to the same adventurer!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn202:3:29",
    "jp": "今日こそ、捕まえてやる。",
-   "en": "",
+   "en": "Today I'm going to catch you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn202:3:31",
    "jp": "行くぞ。野郎ども！！[n]手加減抜きだ！！",
-   "en": "",
+   "en": "Let's go, boys!! No holding back!!",
    "box": "shout",
    "speaker": "マルティーニ"
   }

@@ -3,119 +3,119 @@
   {
    "id": "scn256:0:6",
    "jp": "くっ、な、なんだこの光は！！[n]ええぃ。応援はまだ来ないのか！",
-   "en": "",
+   "en": "Ngh, w-what is this light!? Argh, are the[n]reinforcements not here yet!?",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:8",
    "jp": "ゼドギア様。[n]お待たせいたしました。[n]それで、賊はどこに？",
-   "en": "",
+   "en": "Zedgia-sama, sorry to keep you waiting.[n]So, where's the intruder?",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn256:0:10",
    "jp": "やっと来たか、遅かったではないか[n]賊はあそこだ。あの光の中だ。",
-   "en": "",
+   "en": "At last! What kept you? The intruder is[n]over there. Inside that light.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:12",
    "jp": "了解いたしました。",
-   "en": "",
+   "en": "Understood, sir.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn256:0:16",
    "jp": "その、賊ってのは、[n]俺のことか。",
-   "en": "",
+   "en": "This intruder... would that be me?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:18",
    "jp": "貴様は！！　アトラ！！",
-   "en": "",
+   "en": "You!! Atra!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:19",
    "jp": "まっ、まさか、[n]我が神罰が解けたというのか！？",
-   "en": "",
+   "en": "N-No, it cannot be. My divine punishment[n]has been lifted!?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:21",
    "jp": "あぁ、彼女のお陰でな。[n]借りを返しに来たぞ。ゼドギア。",
-   "en": "",
+   "en": "Yeah, thanks to her. I've come to pay[n]you back, Zedgia.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:23",
    "jp": "こっ、こいつだ。[n]こいつが賊だ！　一斉にかかれ！！",
-   "en": "",
+   "en": "H-Him! That is the intruder! All of[n]you, get him!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:25",
    "jp": "ざ、残念だったな。[n]この狭い通路で、この人数が相手だ。[n]勝てると思っているのか。",
-   "en": "",
+   "en": "T-Too bad for you. A narrow passage,[n]and all these men against you. Do you[n]think you can win?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:46",
    "jp": "ぎゃぁぁ！！！",
-   "en": "",
+   "en": "Gyaaah!!!",
    "box": "shout",
    "speaker": "兵士"
   },
   {
    "id": "scn256:0:48",
    "jp": "そうか？[n]どうってことないようだぜ。",
-   "en": "",
+   "en": "Yeah? Doesn't look like much to me.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:51",
    "jp": "や、やせ我慢もそこまでだ。[n]今、確かに槍で貫かれたではないか。[n]それは、致命傷だぞ。",
-   "en": "",
+   "en": "Y-You can stop playing tough. That[n]spear ran you through just now. It is[n]a fatal wound!",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:53",
    "jp": "そうだな。[n]普通なら、致命傷だ。",
-   "en": "",
+   "en": "Yeah. Fatal, for most people.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:55",
    "jp": "ふっ、少しは我慢強いようだが、[n]ならばこの私の手で直接[n]神の裁きを下してくれるわ！！",
-   "en": "",
+   "en": "Hmph, so you can bear a little pain.[n]Then I shall bring God's judgment down[n]on you myself!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:61",
    "jp": "なんだ。その程度か。",
-   "en": "",
+   "en": "What, that's all you've got?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:63",
    "jp": "こ、この化け物め！！[n]この！　この！　この！　このぉ！",
-   "en": "",
+   "en": "Y-You monster!! Die! Die! Die! Diiie!",
    "box": "shout",
    "speaker": "ゼドギア",
    "closes": 50
@@ -123,35 +123,35 @@
   {
    "id": "scn256:0:74",
    "jp": "無駄だ。ゼドギア。[n]忘れたのか、俺を不死にしたのは[n]お前だぞ。",
-   "en": "",
+   "en": "It's no use, Zedgia. Did you forget?[n]You're the one who made me undying.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:76",
    "jp": "な、何を言っている。[n]神罰が効いているなら、何故お前は[n]正気を保っていられる！！",
-   "en": "",
+   "en": "W-What are you saying? If the[n]punishment still works, how can you be in[n]your right mind!?",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:78",
    "jp": "さぁな。[n]さて、無駄話はここで終わりだ。[n]じゃあな、ゼドギア。",
-   "en": "",
+   "en": "Who knows? Well, enough chitchat.[n]So long, Zedgia.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:0:84",
    "jp": "ぎゃぁぁ！！！",
-   "en": "",
+   "en": "Gyaaah!!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn256:0:95",
    "jp": "終わらせて来たぜ。[n]クシュナ。",
-   "en": "",
+   "en": "I've finished it, Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
@@ -165,343 +165,343 @@
   {
    "id": "scn256:1:3",
    "jp": "ゼドギアの奴には、この俺が[n]引導を渡してきた。",
-   "en": "",
+   "en": "I put an end to Zedgia. Did it with[n]my own hands.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:4",
    "jp": "やっと終わったよな。[n]約束通り、お前の好きな所へ[n]ついていくよ。",
-   "en": "",
+   "en": "It's finally over, huh. Like I promised, I'll[n]go with you, anywhere you like.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:5",
    "jp": "どこに行くんだっけ。[n]なぁ、クシュナ。",
-   "en": "",
+   "en": "Where were we going, again? Hey, Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:8",
    "jp": "なぁ……応えてくれよ。[n]俺が、まるでひとりで話してる[n]みたいじゃねぇかよ。",
-   "en": "",
+   "en": "Hey... answer me, will you? It's like I'm[n]sitting here talking to myself.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:9",
    "jp": "なぁ、セルビオの旦那。[n]これが、こんなのが、俺とコイツの[n]結末なのか？",
-   "en": "",
+   "en": "Hey, Servio, pal. Is this it? Is this how it[n]ends for her and me?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:11",
    "jp": "……そう、自分を責めるな。",
-   "en": "",
+   "en": "...Do not blame yourself so.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn256:1:13",
    "jp": "できねぇよ！！　",
-   "en": "",
+   "en": "How can I not!?",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:15",
    "jp": "わかってんだよ。全部俺が悪いって。[n]まんまと敵に騙されて、俺なら制御[n]できるって勝手に信じて……。",
-   "en": "",
+   "en": "I know it. It's all my fault. I fell right[n]into their trap, so sure that I[n]could control it...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:16",
    "jp": "でもよ。",
-   "en": "",
+   "en": "But still...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:18",
    "jp": "だったら、俺だけでいいだろ！？[n]苦しむのは、報いを受けるのは！",
-   "en": "",
+   "en": "Then it should've been just me, right!? Me[n]who suffers, me who pays for it!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:20",
    "jp": "なんで、なんでなんだよ。[n]なんで、クシュナが………。",
-   "en": "",
+   "en": "Why? Why, damn it? Why did[n]Kushna have to...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:22",
    "jp": "ぐっ、ぐはっ。[n]ちぃ、もう時間が、来ちまったか…。",
-   "en": "",
+   "en": "Ngh, gahah! Tch, time's up already, huh...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:24",
    "jp": "アトラさん！！[n]体が！",
-   "en": "",
+   "en": "Atra-san!! Your body!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:1:26",
    "jp": "呪いって奴は本当に勝手だよな。[n]人が悲劇に酔う時間すら与えちゃ[n]くれねぇ。",
-   "en": "",
+   "en": "Curses really do as they please.[n]Won't even give a man time to wallow[n]in his tragedy.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:27",
    "jp": "ゼドギアを倒し呪いが解けた今、[n]俺はこれから、今まで死んだ回数[n]だけ、死に直さなきゃならねぇ。",
-   "en": "",
+   "en": "I beat Zedgia and the curse is gone.[n]So now I've gotta die again, once for[n]every time I died.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:28",
    "jp": "見てて、楽しいもんじゃねぇぞ。[n]お前達は行け。",
-   "en": "",
+   "en": "It won't be fun to watch. You all get going.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:1:30",
    "jp": "そんな。呪いはクシュナさんの[n]力で解けたんじゃ。",
-   "en": "",
+   "en": "No... But didn't Kushna-san's power[n]lift the curse?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:1:32",
    "jp": "はずれだ。[n]クシュナは俺の異常を治しただけだ。[n]俺の精神の異常を……な。",
-   "en": "",
+   "en": "Wrong. Kushna only healed what was[n]wrong with me. Wrong with my mind... that is.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:1",
    "jp": "はい。[n]お疲れ様です。アトラ。",
-   "en": "",
+   "en": "Yes. You have done well, Atra.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:3",
    "jp": "やっと終わったよな。[n]約束通り、お前の好きな所へ[n]ついて行くよ。",
-   "en": "",
+   "en": "It's finally over, huh. Like I promised, I'll[n]go with you, anywhere you like.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:4",
    "jp": "どこに行くんだっけ。[n]なぁ、クシュナ。",
-   "en": "",
+   "en": "Where were we going, again? Hey, Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:6",
    "jp": "もう忘れたのですか？",
-   "en": "",
+   "en": "Have you forgotten already?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:8",
    "jp": "一緒に、この国の外の世界を見よう[n]海の向こうへ行こうって約束したじゃ[n]ないですか。",
-   "en": "",
+   "en": "We promised to go across the sea[n]together and see the world outside[n]this country.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:10",
    "jp": "あぁ、そうだったな。[n]悪いな。約束したことだけは[n]覚えてたんだけどな。",
-   "en": "",
+   "en": "Oh, yeah, that was it. Sorry. All I[n]remembered was that I'd[n]promised something.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:12",
    "jp": "本当にしょうがない人ですね。",
-   "en": "",
+   "en": "You really are hopeless.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:14",
    "jp": "それで………[n]今度もまた、約束を破るのですね。",
-   "en": "",
+   "en": "And so... you break your promise again.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:16",
    "jp": "悪いな。",
-   "en": "",
+   "en": "Sorry.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:17",
    "jp": "俺が馬鹿だったばっかりに、[n]あんな奴に騙されて……。",
-   "en": "",
+   "en": "I was an idiot, and I let a guy like[n]that fool me...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:19",
    "jp": "本当に……しょうがない人……。",
-   "en": "",
+   "en": "You really are... hopeless...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:21",
    "jp": "じゃあな。クシュナ。[n]どうやら、時間のようだ。",
-   "en": "",
+   "en": "So long, Kushna. Looks like it's time.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:24",
    "jp": "アトラさん！！[n]体が！",
-   "en": "",
+   "en": "Atra-san!! Your body!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:2:26",
    "jp": "驚くようなことじゃねぇよ。[n]因果応報って奴だ。",
-   "en": "",
+   "en": "It's nothing to be shocked at. I'm just[n]reaping what I sowed.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:27",
    "jp": "ゼドギアを倒し呪いが解けた今、[n]俺はこれから、今まで死んだ回数[n]だけ、死に直さなきゃならねぇ。",
-   "en": "",
+   "en": "I beat Zedgia and the curse is gone.[n]So now I've gotta die again, once for[n]every time I died.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:28",
    "jp": "見てて、楽しいもんじゃねぇぞ。[n]お前達は行け。",
-   "en": "",
+   "en": "It won't be fun to watch. You all get going.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:2:31",
    "jp": "そんな。呪いはクシュナさんの[n]力で解けたんじゃ。",
-   "en": "",
+   "en": "No... But didn't Kushna-san's power[n]lift the curse?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:2:33",
    "jp": "違いますよ。%s様。[n]私が治せたのは、異常だけ。[n]アトラの精神を縛る異常だけです。",
-   "en": "",
+   "en": "No, %s-sama. I could only heal[n]what was wrong. Only what was wrong[n]with Atra's mind.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:35",
    "jp": "不死の呪いが解けた今、その代償に[n]死に直さないといけないことは……[n]…………正常なことなのです。",
-   "en": "",
+   "en": "The curse of undeath is gone. That he[n]must now die again to pay for it... is not[n]wrong. It is natural.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:37",
    "jp": "本来であれば、[n]呪いごと治せるはずでした……。",
-   "en": "",
+   "en": "I should have been able to heal it all, the[n]curse included...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:38",
    "jp": "……ですが……[n]私の力が足りないばかりに……。",
-   "en": "",
+   "en": "...But... because my power was[n]not enough...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:2:40",
    "jp": "気にするな。クシュナ。[n]俺が馬鹿をやっただけだ。[n]お前が気にすることじゃない。",
-   "en": "",
+   "en": "Don't let it get to you, Kushna. I did[n]something dumb, is all. It's not on you.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:3:2",
    "jp": "なぁ、お前。[n]%sとか呼ばれてたよな。",
-   "en": "",
+   "en": "Hey, you. They called you[n]%s, right?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:3:4",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:3:6",
    "jp": "お前は……頑張れよ。",
-   "en": "",
+   "en": "You... hang in there, okay?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:3:8",
    "jp": "あるんだろ。[n]お前にも大切な物が。",
-   "en": "",
+   "en": "You've got something precious to you[n]too, don't you?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:3:10",
    "jp": "俺みたいには……[n]絶対になるんじゃねぇぞ。",
-   "en": "",
+   "en": "Don't you ever... end up like me.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn256:3:12",
    "jp": "はい。",
-   "en": "",
+   "en": "I won't.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:3:20",
    "jp": "僕は……何もできません…でした。",
-   "en": "",
+   "en": "I... couldn't do anything.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:4:1",
    "jp": "そんなことはない。[n]それに、元々%s殿とは[n]なんの関係もないことだ。",
-   "en": "",
+   "en": "That is not so. And this was never your[n]burden to bear, %s-dono.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn256:4:3",
    "jp": "巻き込んでしまい。[n]申しわけない。",
-   "en": "",
+   "en": "We drew you into it. I am truly sorry.",
    "box": "msg",
    "speaker": "セルビオ"
   },
@@ -515,35 +515,35 @@
   {
    "id": "scn256:4:8",
    "jp": "次は、私の番だな。%s殿。[n]何かあれば、私を頼って欲しい。[n]この恩、いつか必ず報いよう。",
-   "en": "",
+   "en": "Now it is my turn. Should you need aid,[n]%s-dono, call on me. I shall[n]repay this debt one day.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn256:4:10",
    "jp": "僕の方こそ、また何か困ったことが[n]あれば、言ってください。",
-   "en": "",
+   "en": "And if you're ever in trouble again, please[n]let me know too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:4:12",
    "jp": "そうしよう。[n]さて、ではまた会おう。",
-   "en": "",
+   "en": "I shall. Now then, until we meet again.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn256:5:1",
    "jp": "そんなことありません。[n]アトラを救うことができたのは[n]あなたのお陰です。",
-   "en": "",
+   "en": "That is not so. It is thanks to you that[n]Atra could be saved.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:3",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you.",
    "box": "msg",
    "speaker": "クシュナ"
   },
@@ -557,63 +557,63 @@
   {
    "id": "scn256:5:7",
    "jp": "ですが……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:9",
    "jp": "そうですね。[n]私達のことを気にして下さると[n]言うのなら……",
-   "en": "",
+   "en": "Let me see. If you truly wish to do[n]something for us...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:12",
    "jp": "あなたの大事な方を、[n]大切にして下さい。",
-   "en": "",
+   "en": "Please cherish the one who[n]is dear to you.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:14",
    "jp": "僕の……大事な人……。",
-   "en": "",
+   "en": "The one... who's dear to me...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:5:16",
    "jp": "私たちにできなかったことを[n]%s様が叶えて下されば、[n]私達はそれで満足です。",
-   "en": "",
+   "en": "If you can do what we could not,[n]%s-sama, that will be[n]enough for us.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:18",
    "jp": "わかりました。",
-   "en": "",
+   "en": "I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn256:5:20",
    "jp": "それでは、次は、私達の番ですね。[n]この恩は必ずいつかお返しします。",
-   "en": "",
+   "en": "Then next time, it will be our turn. We will[n]surely repay this debt one day.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn256:5:22",
    "jp": "私達は決して受けた恩を忘れない。[n]では、また会おう。",
-   "en": "",
+   "en": "We never forget a debt. Now then, until[n]we meet again.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn256:5:24",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "(hero)"
   }

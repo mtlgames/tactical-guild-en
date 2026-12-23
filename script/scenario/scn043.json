@@ -3,224 +3,224 @@
   {
    "id": "scn043:1:7",
    "jp": "けっこう粘ったみたいだが、[n]グランマイト原石を使う必要[n]すらなかったみたいだな。",
-   "en": "",
+   "en": "You held out pretty long, but looks like I[n]didn't even need the rough Granmite.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:1:11",
    "jp": "お、お頭。大変です。",
-   "en": "",
+   "en": "B-Boss! We got trouble!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:1:13",
    "jp": "くそっ、これからがいい所だってのに[n]で、どうしたんだ。",
-   "en": "",
+   "en": "Damn it, just when it was gettin' good.[n]Well, what is it?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:1:15",
    "jp": "実は……。",
-   "en": "",
+   "en": "It's like this...",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:2:8",
    "jp": "キリがないな。",
-   "en": "",
+   "en": "There is no end to them.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn043:2:10",
    "jp": "あれだよね。[n]盗賊を1人見つけたら、30人は[n]いるぞ～って奴だよね。",
-   "en": "",
+   "en": "It's that thing, right? If you see one[n]bandit, there's thirty more!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn043:2:12",
    "jp": "あっ、オレも知ってるっスよ。[n]ポケットを叩く度に倍に[n]なるんスよね。",
-   "en": "",
+   "en": "Oh, I know that one too! Every time ya[n]pat your pocket, they double, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn043:2:16",
    "jp": "まずいわね。[n]このまま持久戦になったら、[n]こっちが不利だわ。",
-   "en": "",
+   "en": "This is bad. If it turns into a battle of[n]endurance, we're at a disadvantage.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn043:2:18",
    "jp": "そうですね。[n]数が違いすぎます。",
-   "en": "",
+   "en": "Yes. They far outnumber us.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn043:2:20",
    "jp": "でも、どうしたら……。",
-   "en": "",
+   "en": "But what can we do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn043:2:22",
    "jp": "おぃっ！！！[n]いつまでかかってるんだ！",
-   "en": "",
+   "en": "Hey!!! How long are you lot gonna take!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:2:23",
    "jp": "さっさと、グランマイト原石を[n]持って来いって言ってるだろうが！！",
-   "en": "",
+   "en": "I told ya to hurry up and bring me the[n]rough Granmite, didn't I!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:2:27",
    "jp": "おっ、お頭～。",
-   "en": "",
+   "en": "B-Bosssss!",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:2:29",
    "jp": "やっと来たか。[n]おら、さっさとよこせ。",
-   "en": "",
+   "en": "About time. Now hurry up and[n]hand it over.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:2:31",
    "jp": "いえ…それが…。",
-   "en": "",
+   "en": "Well... about that...",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:3:1",
    "jp": "グランマイト原石が[n]なくなってるだと！！！",
-   "en": "",
+   "en": "The rough Granmite's GONE!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:2",
    "jp": "そうか、よくわかったぜ。[n]てめぇから先にバラバラにして[n]欲しいってことだな。",
-   "en": "",
+   "en": "I see. I get it now. You're sayin' you[n]wanna be the first one blown to pieces.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:4",
    "jp": "ほっ、本当になくなってたんですよ！[n]信じてください！！",
-   "en": "",
+   "en": "I-It really was gone! Please believe me!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:3:6",
    "jp": "ねぇねぇ～。[n]ちょっといい？",
-   "en": "",
+   "en": "Hey, heyyy. Got a sec?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:8",
    "jp": "何だ。",
-   "en": "",
+   "en": "What?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:11",
    "jp": "そのグランマイト原石って、[n]もしかして、これのこと？",
-   "en": "",
+   "en": "This rough Granmite of yours. Would it[n]happen to be this thing here?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:16",
    "jp": "なっ！！　てめぇ！！[n]なんでそれを！",
-   "en": "",
+   "en": "Wha—!! Why, you!! How'd you get that!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:18",
    "jp": "いや、ピカピカ光ってたから、[n]宝石かなって思ってついパクっ[n]ちゃったんだよね。",
-   "en": "",
+   "en": "Well, it was all sparkly, so I figured it was[n]a gem and kinda just swiped it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:19",
    "jp": "ごめんね～。",
-   "en": "",
+   "en": "Sorryyy!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:21",
    "jp": "けど、これで形勢逆転ね。",
-   "en": "",
+   "en": "But now the tables have turned.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn043:3:23",
    "jp": "確か、これを使えば、部屋ごと[n]コナゴナになるんだっけ？",
-   "en": "",
+   "en": "If I recall, using this blows up the whole[n]room, doesn't it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn043:3:25",
    "jp": "さぁ、部屋ごとバラバラにされたく[n]なかったら、そこを通しなさい。",
-   "en": "",
+   "en": "Now, if you don't want to be blown to[n]pieces, room and all, let us through.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn043:3:27",
    "jp": "馬鹿かてめぇらは。ここで使えば[n]まず、逃げ場のないてめぇらが[n]真っ先にバラバラになるんだぞ。",
-   "en": "",
+   "en": "Are you lot stupid? Use it here, and[n]you're the first to get blown to pieces.[n]You've got nowhere to run.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:28",
    "jp": "つまらないハッタリが通じると[n]思うな。",
-   "en": "",
+   "en": "Don't think a lame bluff like that's[n]gonna work on me.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:30",
    "jp": "ところでさ。[n]これって使っちゃうとどうなるの？",
-   "en": "",
+   "en": "By the way, what happens when you[n]use this thing?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:32",
    "jp": "そんなことも知らないのか？[n]冥土の土産に教えてやるよ。",
-   "en": "",
+   "en": "Ya don't even know that? Then I'll[n]tell ya, as a little somethin' to take[n]to your grave.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:33",
    "jp": "衝撃を与えると、青く光りだす。[n]青から紫、赤へと段々色が変わる[n]そして、真っ赤になると爆発……",
-   "en": "",
+   "en": "Hit it, and it starts glowin' blue. Then blue[n]turns to purple, and purple to red. And[n]once it's bright red, it blows...",
    "box": "msg",
    "speaker": "ゼバラット",
    "closes": 90
@@ -228,84 +228,84 @@
   {
    "id": "scn043:3:36",
    "jp": "て、ちょっと待て、てめぇ！！！[n]もう、赤くなってんじゃねぇか！！",
-   "en": "",
+   "en": "H-Hey, wait a second, you!!! It's[n]already RED!!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:38",
    "jp": "いや～、さっき落としちゃった時に[n]やばい音がしたと思ったんだよね～。[n]どうしよっか？",
-   "en": "",
+   "en": "Yeahhh, I did think it made a nasty[n]sound when I dropped it just now.[n]What do we do?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:40",
    "jp": "これって、途中で取り消しとか[n]できないのかな？",
-   "en": "",
+   "en": "You can't, like, cancel it halfway[n]or something?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:42",
    "jp": "おぃ。そんな機能あったか？",
-   "en": "",
+   "en": "Hey. Did it have a feature like that?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:45",
    "jp": "多分、無いと思います。",
-   "en": "",
+   "en": "I don't think so, no.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:3:46",
    "jp": "お、お頭。俺ちょっと用事思い出して[n]しまったんで、失礼します。",
-   "en": "",
+   "en": "B-Boss. I just remembered an errand I[n]gotta run, so if you'll excuse me.",
    "box": "msg",
    "speaker": "盗賊"
   },
   {
    "id": "scn043:3:52",
    "jp": "な、てめぇ。何逃げ出してんだ！[n]待てよ！　おい！！",
-   "en": "",
+   "en": "Wha— You! Don't you run off! Wait! HEY!!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:59",
    "jp": "お、お前らまで！！[n]俺を追いていくんじゃねぇよ！！",
-   "en": "",
+   "en": "N-Not you lot too!! Don't you[n]leave me behind!!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:61",
    "jp": "お前ら！！　覚えとけよ！！[n]今度会ったその時は[n]絶対に許さねぇからな！！",
-   "en": "",
+   "en": "You lot!! I'll remember this!! Next time I see[n]ya, you're gonna pay!!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn043:3:67",
    "jp": "ふっ、口ほどにもない。",
-   "en": "",
+   "en": "Hmph. All talk.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn043:3:69",
    "jp": "かっこつけてる[n]場合じゃないっスよ！！",
-   "en": "",
+   "en": "This ain't the time to be lookin'[n]cool, y'know!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn043:3:71",
    "jp": "早く僕達も逃げないと！",
-   "en": "",
+   "en": "We have to run too, quickly!",
    "box": "shout",
    "speaker": "(hero)"
   }

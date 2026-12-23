@@ -3,77 +3,77 @@
   {
    "id": "scn240:1:5",
    "jp": "不甲斐ない。[n]不甲斐なさすぎるぞ！！",
-   "en": "",
+   "en": "Pathetic. Utterly pathetic!!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:1:7",
    "jp": "あのような盗賊相手に[n]遅れをとるなど。",
-   "en": "",
+   "en": "To be bested by bandits such as those!",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:1:9",
    "jp": "冒険者などに頼ったわしが[n]間違っておったようじゃ。",
-   "en": "",
+   "en": "It seems I was a fool to rely on the likes[n]of adventurers.",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:1:11",
    "jp": "もう、顔も見たくないわ。[n]さっさと消えるがよい！！",
-   "en": "",
+   "en": "I never want to see your faces again.[n]Out of my sight, at once!!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:5",
    "jp": "ない。ない。ないぞ。[n]ないではないか。[n]わしのお宝はどこにあるのだ！！",
-   "en": "",
+   "en": "Gone. Gone. It's gone. It isn't here! Where[n]is my treasure!?",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:7",
    "jp": "おのれ、下賎なる盗賊どもめ。[n]既に宝を移動させた後であったか。",
-   "en": "",
+   "en": "Curse those lowborn bandits. They had[n]already moved the treasure, had they?",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:9",
    "jp": "これでは……[n]大赤字ではないか……。",
-   "en": "",
+   "en": "At this rate... I am deep in the red...",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:11",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn240:2:13",
    "jp": "うるさい！！[n]ただの冒険者が口を挟むで[n]ないわ！！",
-   "en": "",
+   "en": "Silence!! A mere adventurer has no[n]business butting in!!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:14",
    "jp": "貴様らが、さっさと制圧せぬから[n]わしのお宝がどこかに行って[n]しまったではないか！！",
-   "en": "",
+   "en": "You were too slow in seizing the[n]place, and now my treasure has[n]vanished somewhere!!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn240:2:15",
    "jp": "えぇい。もう顔も見たくないわ。[n]報酬は約束通りくれてやる。[n]さっさと消えるがよい！！",
-   "en": "",
+   "en": "Bah! I never want to see your faces[n]again. I shall pay you as promised. Out of[n]my sight, at once!!",
    "box": "shout",
    "speaker": "ヘルマン"
   }

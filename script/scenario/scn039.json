@@ -3,203 +3,203 @@
   {
    "id": "scn039:0:6",
    "jp": "これから、どうしようか。[n]また、ギルドで情報を集める？",
-   "en": "",
+   "en": "What should we do now? Gather[n]information at the Guild again?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:8",
    "jp": "結局、何も見つからなかった訳だし、[n]振り出しに戻ったって感じね。",
-   "en": "",
+   "en": "We didn't find anything after all, so it's[n]back to square one.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:10",
    "jp": "……あっ、そうだ。",
-   "en": "",
+   "en": "...Oh, wait.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:12",
    "jp": "念のために聞いておくけど、[n]アシュナはあいつらの次の目的地とか[n]知らないわよね。",
-   "en": "",
+   "en": "Just to be sure, Ashna. You don't[n]happen to know where that gang is[n]headed next, do you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:14",
    "jp": "う～ん。[n]流石にお姉さんの情報も[n]打ち止めかな。",
-   "en": "",
+   "en": "Mmm, I think your big sis is kinda[n]fresh out of tips.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:16",
    "jp": "それに、盗賊の予定なんて[n]あってないようなものだからね～。",
-   "en": "",
+   "en": "Besides, bandits and plans don't really go[n]together, y'know?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:18",
    "jp": "仕方ないわね。[n]また地道に情報を集めるしか[n]ないってことか…。",
-   "en": "",
+   "en": "Oh, well. So all we can do is keep plodding[n]along, gathering information...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:20",
    "jp": "リアちゃんは、アートの情報を[n]探しているんだよね？",
-   "en": "",
+   "en": "Lia-chan, you're looking for info[n]on Arts, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:21",
    "jp": "だったら、ちょっと危険だけど[n]とっておきの場所、知ってるよ。",
-   "en": "",
+   "en": "Then it's kinda dangerous, but I know a[n]very special place.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:23",
    "jp": "どこ？",
-   "en": "",
+   "en": "Where?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:26",
    "jp": "あたしがいた盗賊団のアジト。",
-   "en": "",
+   "en": "The hideout of the bandit gang I was in.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:27",
    "jp": "あたしの記憶が確かなら、[n]色々とその手の情報集めてた[n]はずだし。",
-   "en": "",
+   "en": "If I remember right, they were gathering[n]all kinds of info on that sort of thing.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:28",
    "jp": "探している情報のヒントとか[n]得られるんじゃないかな？",
-   "en": "",
+   "en": "You might kinda find some hints about[n]what you're looking for, don't you think?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:30",
    "jp": "そっか、その手があったわね。[n]あいつらもレティアートがある場所を[n]知ってるみたいだったし、",
-   "en": "",
+   "en": "Of course! Why didn't I think of that?[n]They seemed to know where the[n]Letiarts are, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:32",
    "jp": "闇雲に情報を集めるよりは、[n]近道かもしれない。",
-   "en": "",
+   "en": "It might be a shortcut, compared to[n]gathering information blindly.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:34",
    "jp": "%s君もそれでいいよね。",
-   "en": "",
+   "en": "You're okay with that too, right,[n]%s-kun?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:36",
    "jp": "もうアジトの場所は[n]わかっているんですよね。",
-   "en": "",
+   "en": "So we already know where their[n]hideout is, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:38",
    "jp": "騎士団に通報とかしちゃ[n]駄目かな？",
-   "en": "",
+   "en": "Couldn't we just report it to the Knights?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:39",
    "jp": "さすがにアジトに[n]忍びこむのは危ないと思う。",
-   "en": "",
+   "en": "I think sneaking into their hideout really[n]is too dangerous.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:41",
    "jp": "却下。",
-   "en": "",
+   "en": "Denied.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:43",
    "jp": "もし、そのアジトが騎士団に[n]制圧されたら、中の物は全て[n]騎士団に没収されるのよ？",
-   "en": "",
+   "en": "If the Knights take that hideout, they'll[n]confiscate every single thing inside it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:44",
    "jp": "そうなったら、そこにあるかも[n]しれない資料をいつ調べれば[n]いいのよ。",
-   "en": "",
+   "en": "And then when am I supposed to[n]go through any documents that[n]might be there?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:46",
    "jp": "お姉さんも、それは[n]ちょっと待って欲しいかな。",
-   "en": "",
+   "en": "Your big sis would kinda like you to hold[n]off on that, too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:47",
    "jp": "一応、あそこにはやり残したことが[n]あるからね～。",
-   "en": "",
+   "en": "I've still got some unfinished[n]business there, see.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:49",
    "jp": "大丈夫大丈夫。[n]秘密の裏口とか知ってるから、[n]楽に入れるよ。",
-   "en": "",
+   "en": "It's fine, it's fine. I know a secret back[n]door, so getting in is a breeze.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn039:0:51",
    "jp": "………わかりました。",
-   "en": "",
+   "en": ".........All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:53",
    "jp": "でも、危ないことはしないって[n]約束してくださいよ？",
-   "en": "",
+   "en": "But promise me you won't do anything[n]dangerous, okay?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn039:0:56",
    "jp": "当然でしょ。",
-   "en": "",
+   "en": "Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn039:0:57",
    "jp": "さっ、準備ができ次第、[n]その盗賊団のアジトヘ行くわよ。",
-   "en": "",
+   "en": "Now, as soon as we're ready, we're going[n]to that bandit hideout.",
    "box": "msg",
    "speaker": "リア"
   }

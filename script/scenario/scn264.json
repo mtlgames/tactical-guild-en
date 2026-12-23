@@ -3,28 +3,28 @@
   {
    "id": "scn264:0:7",
    "jp": "%sさんも、[n]すみませんでした。",
-   "en": "",
+   "en": "I'm so sorry to you too, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn264:0:9",
    "jp": "もう、いいですよ。[n]僕も助けられましたし。",
-   "en": "",
+   "en": "It's all right now. You saved me[n]too, after all.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn264:0:12",
    "jp": "報酬は責任を持って[n]ギルドから出させてもらいました。",
-   "en": "",
+   "en": "The guild has taken responsibility and[n]paid your reward.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn264:0:14",
    "jp": "今回は本当にすみませんでした。",
-   "en": "",
+   "en": "We really are so sorry about all this.",
    "box": "msg",
    "speaker": "受け付け"
   }

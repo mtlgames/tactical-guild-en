@@ -3,77 +3,77 @@
   {
    "id": "scn260:0:6",
    "jp": "あれでよかったんですか？",
-   "en": "",
+   "en": "Are you sure that was all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn260:0:8",
    "jp": "仕方がないのであるよ。[n]ネーネには真っ当な道を進んで[n]欲しくはあるが、",
-   "en": "",
+   "en": "There is nothing for it. I would like Nene[n]to walk an honest path, but...",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:9",
    "jp": "我輩も海賊として[n]その名を轟かせた男である。",
-   "en": "",
+   "en": "I too am a man who made his name[n]resound as a pirate.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:11",
    "jp": "偉そうなことを[n]言える立場ではないのである。",
-   "en": "",
+   "en": "I am in no position to lecture.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:13",
    "jp": "そうですか……。",
-   "en": "",
+   "en": "I see...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn260:0:16",
    "jp": "だが、ネーネが自分の意志で[n]自分のなりたい盗賊を目指すことが[n]できるのなら。",
-   "en": "",
+   "en": "But if Nene can strive, of her own will, to[n]be the bandit she wishes to be...",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:17",
    "jp": "我輩は影ながらそれを応援するのも[n]悪くはないと思うのである。",
-   "en": "",
+   "en": "Then cheering her on from the shadows[n]does not seem such a bad thing to me.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:19",
    "jp": "我輩の娘であるからな。[n]悪い盗賊にはならないであろう。",
-   "en": "",
+   "en": "She is my daughter, after all. She will not[n]make a wicked bandit.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:21",
    "jp": "そうですね。[n]僕もそんな気がします。",
-   "en": "",
+   "en": "You're right. I have that feeling too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn260:0:23",
    "jp": "貴公には世話になったな。[n]では、改めて礼を言おう。",
-   "en": "",
+   "en": "You have done much for me. Allow me to[n]thank you once more.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn260:0:25",
    "jp": "ありがとう。[n]%s殿。",
-   "en": "",
+   "en": "Thank you, %s-dono.",
    "box": "msg",
    "speaker": "デッドラン"
   }

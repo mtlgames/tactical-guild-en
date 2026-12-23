@@ -18,6 +18,7 @@ sys.path.append(str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
 import engine  # noqa: E402
 import gametext  # noqa: E402
+import gfx  # noqa: E402
 import ndsrom  # noqa: E402
 import repack  # noqa: E402
 from unpack import walk  # noqa: E402
@@ -37,6 +38,7 @@ def keyboard():
 def add_english(rom, texts):
     g = gametext.Game(rom)
     pool = gametext.insert_english(g, texts)
+    gfx.apply(g.files, g.arm9)
     for name, fid in walk(rom.filenames):
         rom.files[fid] = g.files[name]
     code = engine.patch(g.arm9, pool)

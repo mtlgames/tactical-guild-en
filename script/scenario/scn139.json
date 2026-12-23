@@ -3,126 +3,126 @@
   {
    "id": "scn139:1:7",
    "jp": "しまった！[n]花が！！",
-   "en": "",
+   "en": "Oh no! The flower!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn139:1:9",
    "jp": "へへっ。[n]どうだ。なんか知らねぇが。[n]大事なものだったみたいだな。",
-   "en": "",
+   "en": "Heh heh. How d'you like that? Dunno[n]what it's for, but looks like it was[n]precious to ya.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn139:1:10",
    "jp": "俺たちを舐めるとどうなるか[n]思い知ったか！！",
-   "en": "",
+   "en": "That'll teach ya what happens when you[n]mess with us!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn139:1:12",
    "jp": "………[n]やってくれるじゃない……。",
-   "en": "",
+   "en": "......Now you've done it...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn139:1:13",
    "jp": "本気でわたしを怒らせたい[n]ようね……。",
-   "en": "",
+   "en": "You really do want to make me[n]angry, don't you...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn139:1:14",
    "jp": "当然、[n]死ぬ覚悟は…出来てるわよね？",
-   "en": "",
+   "en": "Then naturally... you're prepared to[n]die. Aren't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn139:1:17",
    "jp": "ヒィっ！",
-   "en": "",
+   "en": "Eek!",
    "box": "msg",
    "speaker": "ボブ"
   },
   {
    "id": "scn139:1:20",
    "jp": "おっ、落ち着けよ。[n]びびるこたぁねぇって。",
-   "en": "",
+   "en": "C-Calm down. Ain't nothin' to be scared of.",
    "box": "msg",
    "speaker": "アニキ"
   },
   {
    "id": "scn139:1:23",
    "jp": "そそそそ、そうだぜ。[n]おおおおお、俺たちには、[n]アニキがついてるだだだだ、だろ？",
-   "en": "",
+   "en": "Y-Y-Y-Yeah, that's right. W-W-W-We got the[n]Boss with us, d-d-d-don't we?",
    "box": "msg",
    "speaker": "ビル"
   },
   {
    "id": "scn139:1:25",
    "jp": "リ…リア。[n]落ち着いて…。",
-   "en": "",
+   "en": "L... Lia. Calm down...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn139:1:27",
    "jp": "死んで償いなさい！！！",
-   "en": "",
+   "en": "Pay for it with your lives!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn139:1:31",
    "jp": "ぎゃぁぁぁ！！",
-   "en": "",
+   "en": "Gyaaaah!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn139:1:34",
    "jp": "なんで僕まで……。",
-   "en": "",
+   "en": "Why me too...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn139:1:38",
    "jp": "当然よ。",
-   "en": "",
+   "en": "Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn139:2:7",
    "jp": "ちくしょう～[n]覚えてろよ！！！",
-   "en": "",
+   "en": "Damn it! You'll pay for this!",
    "box": "shout",
    "speaker": "アニキ"
   },
   {
    "id": "scn139:2:13",
    "jp": "おととい来なさい。",
-   "en": "",
+   "en": "Come back never.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn139:2:15",
    "jp": "一時はどうなるかと[n]思ったよ。",
-   "en": "",
+   "en": "I really didn't know how that was[n]going to turn out.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn139:2:17",
    "jp": "さ、早く。[n]ロイにこれを届けましょう。",
-   "en": "",
+   "en": "Now, hurry. Let's get this to Roy.",
    "box": "msg",
    "speaker": "リア"
   }

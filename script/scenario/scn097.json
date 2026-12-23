@@ -3,40 +3,40 @@
   {
    "id": "scn097:0:1",
    "jp": "今は、誰かの依頼を引き受けている[n]場合じゃない。",
-   "en": "",
+   "en": "This is no time to be taking on requests[n]for other people.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn097:0:3",
    "jp": "早く、ナツを助けに行こう！！",
-   "en": "",
+   "en": "I have to go and save Natsu, now!!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn097:0:6:0",
    "jp": "もう少し準備をする。",
-   "en": "",
+   "en": "I'll prepare a little more.",
    "box": "choice"
   },
   {
    "id": "scn097:0:6:1",
    "jp": "すぐに助けに行く。",
-   "en": "",
+   "en": "I'll go and save her right away.",
    "box": "choice"
   },
   {
    "id": "scn097:1:1",
    "jp": "焦っちゃ駄目だ。[n]急いでるからこそ、[n]しっかり準備をしないと。",
-   "en": "",
+   "en": "I mustn't rush. It's because we're in a[n]hurry that we need to prepare properly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn097:2:1",
    "jp": "今行くからね。",
-   "en": "",
+   "en": "I'm coming, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   }

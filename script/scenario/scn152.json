@@ -3,182 +3,182 @@
   {
    "id": "scn152:1:4",
    "jp": "ごめんね。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:1:6",
    "jp": "%s…つまらなかったよね。[n]ボクが行こうっていったのに……[n]でも、結局なにも食べられなくて……",
-   "en": "",
+   "en": "%s... That was no fun, was it? I'm[n]the one who said let's go... but we didn't[n]get to eat anything...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:1:8",
    "jp": "そんなことないよ。[n]食べられなかったのは確かに[n]残念だったけど。",
-   "en": "",
+   "en": "That's not true. It's a shame we didn't[n]get to eat, but still.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:1:11",
    "jp": "ありがとう。[n]すごく面白かったよ。",
-   "en": "",
+   "en": "Thank you. It was really fun.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:1:13",
    "jp": "最初は……まぁ……[n]戸惑ったけどね。",
-   "en": "",
+   "en": "At first... well... I was a bit lost, though.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:1:15",
    "jp": "本当！？[n]%sも楽しかった！？",
-   "en": "",
+   "en": "Really!? You had fun too, %s!?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:1:17",
    "jp": "こんなことで、嘘吐かないよ。[n]うん。凄く楽しかった。[n]ありがとう。ナツ。",
-   "en": "",
+   "en": "I wouldn't lie about that. Yeah. I had a[n]great time. Thank you, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:1:19",
    "jp": "ううん。[n]お礼を言うのはボクの方だよ。[n]ボクもすっごく楽しかった。",
-   "en": "",
+   "en": "Nuh-uh. I'm the one who should say thank[n]you. I had super lots of fun too.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:1:21",
    "jp": "ねぇ、%s。[n]また行こうね。",
-   "en": "",
+   "en": "Hey, %s. Let's go again.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:1:23",
    "jp": "うん。[n]また行こう。",
-   "en": "",
+   "en": "Yeah. Let's go again.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:4",
    "jp": "美味しかったね。[n]%s！！",
-   "en": "",
+   "en": "That was yummy, %s!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:6",
    "jp": "そうだね。",
-   "en": "",
+   "en": "It was.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:7",
    "jp": "最初はどうなることかと[n]思ったけど……楽しかったよ。",
-   "en": "",
+   "en": "At first I didn't know what we were in for...[n]but I had fun.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:9",
    "jp": "やったぁ！！[n]やっと%sにお礼ができた。",
-   "en": "",
+   "en": "Yaaay! I finally got to thank you,[n]%s!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:11",
    "jp": "お礼？",
-   "en": "",
+   "en": "Thank me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:13",
    "jp": "うん。[n]%sは、行き場のないボクに[n]ここにいていいよって言ってくれた。",
-   "en": "",
+   "en": "Yep. I had nowhere to go, and you told me[n]I could stay here, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:15",
    "jp": "ボクに一杯優しくしてくれる。",
-   "en": "",
+   "en": "You're nice to me, lots and lots.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:17",
    "jp": "だから、ボク。[n]%sのために[n]なにかしたかったの。",
-   "en": "",
+   "en": "So I wanted to do something for you,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:19",
    "jp": "一杯考えたんだけど…[n]こんなことしか思いうかばなかったん[n]だよ。",
-   "en": "",
+   "en": "I thought about it lots and lots... but this[n]was all I could come up with.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:21",
    "jp": "ありがとう。ナツ。[n]僕のために。",
-   "en": "",
+   "en": "Thank you, Natsu. For doing that for me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:23",
    "jp": "でもね。ナツ。[n]お礼を言うのは僕の方だよ。",
-   "en": "",
+   "en": "But you know, Natsu, I'm the one who[n]should say thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:25",
    "jp": "どうして？",
-   "en": "",
+   "en": "How come?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn152:2:27",
    "jp": "君がいると、僕の部隊は[n]すごく楽しくなるから……かな。",
-   "en": "",
+   "en": "Because when you're here, my party is so[n]much fun... I guess.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:29",
    "jp": "お礼とかそんなことは[n]別に考えなくていいんだよ。",
-   "en": "",
+   "en": "You don't have to think about thanking[n]me or anything like that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:31",
    "jp": "だから、ナツさえよかったら。[n]ずっと、僕たちの所にいて欲しい。",
-   "en": "",
+   "en": "So if it's all right with you, Natsu, I want[n]you to stay with us. For good.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn152:2:33",
    "jp": "%s。[n]ありがとう！！",
-   "en": "",
+   "en": "%s! Thank you!",
    "box": "shout",
    "speaker": "ナツ"
   }

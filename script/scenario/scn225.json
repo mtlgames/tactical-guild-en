@@ -3,42 +3,42 @@
   {
    "id": "scn225:0:7",
    "jp": "おぉ、良くぞ来てくれた。[n]話は後だ。[n]すぐに向かうぞ。",
-   "en": "",
+   "en": "Ohh, I'm glad you've come. We'll talk later.[n]We're leaving at once.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn225:0:9",
    "jp": "クラーラちゃんが誘拐されたって[n]話だけど、どういうこと？",
-   "en": "",
+   "en": "I heard that Clara-chan's been[n]kidnapped. What happened?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn225:0:11",
    "jp": "うむ、親父の奴だ。[n]クラーラを無事返して欲しければ[n]家に帰って来いと言ってな。",
-   "en": "",
+   "en": "Mm. It's my old man's doing. He says[n]that if I want Clara back safe, I have[n]to come home.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn225:0:13",
    "jp": "オイラの不注意だ。[n]狙われるのは、オイラだけだと[n]勝手に信じ込んでいた。",
-   "en": "",
+   "en": "I was careless. I just assumed that I was[n]the only one they'd go after.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn225:0:15",
    "jp": "情けない話ではあるが、[n]助力を頼みたいのだ。",
-   "en": "",
+   "en": "I'm ashamed to say it, but I want to[n]ask for your aid.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn225:0:17",
    "jp": "うん。わかったよ。[n]さ、早くクラーラちゃんを助けて[n]あげよう。",
-   "en": "",
+   "en": "Yeah. All right. Come on, let's hurry and[n]save Clara-chan.",
    "box": "msg",
    "speaker": "(hero)"
   }

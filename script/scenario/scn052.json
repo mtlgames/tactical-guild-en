@@ -3,98 +3,98 @@
   {
    "id": "scn052:1:18",
    "jp": "さすがに、有名なだけあるな。[n]なかなか手ごわいじゃねぇか。",
-   "en": "",
+   "en": "Guess the place earned its reputation.[n]They're puttin' up a real fight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn052:1:20",
    "jp": "後少しだっていうのに、[n]こんな所で……。",
-   "en": "",
+   "en": "We're so close, and we get stuck in a[n]place like this...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn052:1:22",
    "jp": "しょうがねぇ。[n]とっておきの出番だな。",
-   "en": "",
+   "en": "Can't be helped. Time to break out my[n]ace in the hole.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn052:1:24",
    "jp": "お前ら！！[n]伏せろ！！",
-   "en": "",
+   "en": "All of you!! Get down!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn052:1:46",
    "jp": "やったぁ。一網打尽ね。[n]ロイってば、すごいの持ってる[n]じゃない。",
-   "en": "",
+   "en": "Woo-hoo! Got 'em all in one go! Roy, you've[n]been holding out on us!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn052:1:48",
    "jp": "全くね。もっと早く使えば、ここまで[n]追い詰められずにすんだのにね。",
-   "en": "",
+   "en": "He sure has. If he'd used it sooner, we[n]wouldn't have been cornered like this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn052:1:50",
    "jp": "仕方ねぇだろ。[n]高い金だしたってのに1つしか[n]手に入らなかったんだからよ。",
-   "en": "",
+   "en": "Gimme a break. I paid a fortune, and one[n]was all I could get.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn052:1:52",
    "jp": "けど、これで先に進めますね。",
-   "en": "",
+   "en": "But now we can move on, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn052:3:1",
    "jp": "この奥が遺跡の最深部だ。[n]油断するなよ。",
-   "en": "",
+   "en": "The deepest part of the ruins is just[n]ahead. Don't let your guard down.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn052:3:3",
    "jp": "当然よ。",
-   "en": "",
+   "en": "Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn052:3:5",
    "jp": "はい。大丈夫です。",
-   "en": "",
+   "en": "Right. I'm ready.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn052:3:7",
    "jp": "準備万端。",
-   "en": "",
+   "en": "Big sis is all set!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn052:3:9",
    "jp": "後ろは任せて下さい。",
-   "en": "",
+   "en": "Please leave the rear to me.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn052:3:11",
    "jp": "おし。それじゃあ、行くぞ。",
-   "en": "",
+   "en": "All right. Let's move.",
    "box": "msg",
    "speaker": "ロイ"
   }

@@ -3,56 +3,56 @@
   {
    "id": "scn071:1:1",
    "jp": "こんな所で、[n]戦ってる暇はないのに……。[n]どうしたら…。",
-   "en": "",
+   "en": "We don't have time to be fighting here...[n]What should I do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:1:3",
    "jp": "%sさん…[n]あなた達は先に行ってください。",
-   "en": "",
+   "en": "%s-san... Please, go on ahead[n]with the others.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:1:5",
    "jp": "ダールは、私が引き受けます。",
-   "en": "",
+   "en": "I will deal with Dahl.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:1:7",
    "jp": "それじゃあ、お姉さんは、[n]ナツちゃんかな。",
-   "en": "",
+   "en": "Then I guess big sis here[n]gets Natsu-chan.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn071:1:9",
    "jp": "ロゼッタさん。アシュナさん！",
-   "en": "",
+   "en": "Rosetta-san! Ashna-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:1:11",
    "jp": "%sさんが、自分で[n]言った通りです。",
-   "en": "",
+   "en": "It is just as you said yourself,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:1:13",
    "jp": "こうしている暇はないはずですよ。",
-   "en": "",
+   "en": "You do not have time for this.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:1:15",
    "jp": "私達は後から追いつきます。[n]ですから先に。",
-   "en": "",
+   "en": "We will catch up with you later. So please,[n]go on ahead.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -66,56 +66,56 @@
   {
    "id": "scn071:1:19",
    "jp": "すみません。[n]ここはお願いします。",
-   "en": "",
+   "en": "I'm sorry. I'll leave this to you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:2:1",
    "jp": "あはははっ、[n]やっぱり%s達は強いね。",
-   "en": "",
+   "en": "Ahahaha! You guys really are strong,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:2:3",
    "jp": "ナツ。もう勝負はついた。[n]そこを通してくれないかな。",
-   "en": "",
+   "en": "Natsu. The fight's over. Won't you[n]let us through?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:2:5",
    "jp": "そうだね。[n]ボクの力じゃ、%s達に[n]勝つことはできないと思うよ。",
-   "en": "",
+   "en": "Yeah. I don't think I'm strong enough to[n]beat you guys, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:2:7",
    "jp": "でも、もう少しくらいの時間なら[n]稼げるよ。",
-   "en": "",
+   "en": "But I can still buy a little more time.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:2:9",
    "jp": "%s！[n]ボクはまだ動けるよ。",
-   "en": "",
+   "en": "%s! I can still move!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:2:11",
    "jp": "言ったよね。[n]本気で来てって。[n]ボクは本気だよ！",
-   "en": "",
+   "en": "I told you, didn't I? Fight me for[n]real. I mean it!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:2:13",
    "jp": "……わかった。[n]ナツ……これで終わりだよ。",
-   "en": "",
+   "en": "...All right. Natsu... This ends it.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -129,140 +129,140 @@
   {
    "id": "scn071:3:5",
    "jp": "ギブアップっス！！！",
-   "en": "",
+   "en": "I give up!!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:7",
    "jp": "うぅ。",
-   "en": "",
+   "en": "Urgh...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:3:13",
    "jp": "ナツ！！",
-   "en": "",
+   "en": "Natsu!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:3:15",
    "jp": "うん。どうやらボクの、[n]仕事は終わったみたいだね。",
-   "en": "",
+   "en": "Yup. Looks like my job's all done.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:3:17",
    "jp": "どういうこと？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:3:19",
    "jp": "ごめん。[n]ちょっと答えられそうにない。[n]無理しちゃったから……",
-   "en": "",
+   "en": "Sorry. Don't think I can tell you right now.[n]I pushed myself too hard...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:3:21",
    "jp": "ボク…凄く……[n]眠い……おやすみ……。",
-   "en": "",
+   "en": "I'm... really... sleepy... Night-night...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn071:3:25",
    "jp": "理由はわからねぇが[n]これで先にすすめるな。",
-   "en": "",
+   "en": "Dunno what that was about, but at least[n]we can get through now.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn071:3:27",
    "jp": "けど……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:3:30",
    "jp": "行った方がいいっスよ。[n]ナツさんはオレが見ているっスから。",
-   "en": "",
+   "en": "You better get goin'. I'll keep an eye on[n]Natsu-san, no problem.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:32",
    "jp": "ダールさん。[n]これはどういうことですか。",
-   "en": "",
+   "en": "Dahl-san, what is this all about?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn071:3:34",
    "jp": "そう構えなくてもいいっスよ。",
-   "en": "",
+   "en": "No need to be so on guard, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:35",
    "jp": "見ての通りっスよ。[n]オレもナツさんも、もう限界っス。",
-   "en": "",
+   "en": "It's just like it looks. Me and Natsu-san,[n]we're both at our limit.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:37",
    "jp": "%sさん。[n]まだ、間に合うっスよ。[n]行って下さい。",
-   "en": "",
+   "en": "You can still make it,[n]%s-san! Get goin'!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:39",
    "jp": "ダール。[n]あの時……あの村で何があったか[n]教えてくれないのですね……。",
-   "en": "",
+   "en": "Dahl. That time... You will not tell me what[n]happened in that village, will you...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:3:41",
    "jp": "話してもいいっスけど。[n]そんな時間あるんスか？[n]急いでいるんスよね？",
-   "en": "",
+   "en": "Don't mind tellin' you. But you got time for[n]that? You're in a hurry, right?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:42",
    "jp": "まぁ、足止めしていたオレが[n]言うことじゃないと思うっスけど。",
-   "en": "",
+   "en": "Well, guess I shouldn't talk, seein' as I'm[n]the one who was holdin' you up.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn071:3:44",
    "jp": "そうですね。[n]ですが、全てが終わったら[n]必ず話してもらいますよ。",
-   "en": "",
+   "en": "That is true. But when all of this is over,[n]you will tell me. I insist.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:3:45",
    "jp": "%sさん。[n]ここは彼に任せて先へ急ぎましょう。",
-   "en": "",
+   "en": "%s-san, let us leave this to him[n]and hurry on.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn071:3:47",
    "jp": "わかった。[n]……奥へ進もう。",
-   "en": "",
+   "en": "All right. ...Let's go on, further in.",
    "box": "msg",
    "speaker": "(hero)"
   }

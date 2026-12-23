@@ -3,217 +3,217 @@
   {
    "id": "scn156:1:1",
    "jp": "あっ、イングリッド。[n]無事だったんだね。",
-   "en": "",
+   "en": "Oh, Ingrid! You're okay!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:3",
    "jp": "はい。[n]お二人がアドラー様をお守りして[n]下さるようでしたので。",
-   "en": "",
+   "en": "Yes. I saw that the two of you were[n]protecting Adler-sama,",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:4",
    "jp": "私はアートの緊急停止装置を[n]起動しに行っていました。",
-   "en": "",
+   "en": "so I went to activate the emergency[n]shutdown device for the Art.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:6",
    "jp": "そうだったんですか。[n]ありがとうございます。",
-   "en": "",
+   "en": "So that's what happened. Thank[n]you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn156:1:8",
    "jp": "いえ、お二人がアドラー様を[n]お守りしてくださっていたからこそ[n]ですよ。",
-   "en": "",
+   "en": "Not at all. It was only possible[n]because the two of you were[n]protecting Adler-sama.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:10",
    "jp": "お前は……そうか…。[n]全てはお前の差し金か、[n]イングリッド。",
-   "en": "",
+   "en": "You... I see... So this was all your[n]doing, Ingrid.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:12",
    "jp": "はい。[n]お二人は、私が呼びました。",
-   "en": "",
+   "en": "Yes. It was I who called them here.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:13",
    "jp": "ですが、[n]さすがにこんな事になるなんて、[n]予想もつきませんでした。",
-   "en": "",
+   "en": "Although even I could not have foreseen[n]that it would come to this.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:15",
    "jp": "まぁ、いい。とりあえず、[n]一度落ち着ける所に行くぞ。",
-   "en": "",
+   "en": "Well, never mind. Let's go somewhere we[n]can catch our breath first.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:24",
    "jp": "それで、俺に用があるんだったな。[n]なんの用だ。",
-   "en": "",
+   "en": "So, you had some business with[n]me. What is it?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:26",
    "jp": "はい。実は、あなたにアートを売った[n]奴らを追っているのですが。",
-   "en": "",
+   "en": "Yes. The truth is, we're after the people[n]who sold you that Art.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn156:1:28",
    "jp": "ん、あの盗賊達を追っているのか。",
-   "en": "",
+   "en": "Hm, you're after those bandits?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:30",
    "jp": "あなたに、アートを売った奴は[n]もう1つ、別のアートを持っていた[n]はずなんです。",
-   "en": "",
+   "en": "The one who sold you the Art should[n]have had one more, a different one.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn156:1:32",
    "jp": "そうなのか。[n]俺の所に来た時は、あのアート[n]1つしか持っていなかったようだが。",
-   "en": "",
+   "en": "Is that so? When they came to me, that[n]one Art seemed to be all they had.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:34",
    "jp": "じゃあ、前に買った人の話とか[n]聞かなかった？",
-   "en": "",
+   "en": "Then did they say anything about[n]somebody who bought from them before?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:36",
    "jp": "そうだな……。",
-   "en": "",
+   "en": "Let me think...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:37",
    "jp": "普通の商談なら世間話の間に[n]そういう話も出るかも知れないが、[n]何も聞かなかったな。",
-   "en": "",
+   "en": "In a normal deal, that might come up[n]during the small talk, but I didn't[n]hear a thing.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:39",
    "jp": "そうなんだ……。",
-   "en": "",
+   "en": "Oh... Okay...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:41",
    "jp": "悪いな。せっかく、来てくれたのに[n]役に立てなくてよ。",
-   "en": "",
+   "en": "Sorry. You came all this way, and I'm[n]no use to you.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:43",
    "jp": "うぅん。[n]そんなこと無いよ。",
-   "en": "",
+   "en": "Nuh-uh. That's not true.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:44",
    "jp": "アドラーが盗賊と会った時には[n]もう、誰か別の人が僕の大事なもの[n]を買っていたんだよね。",
-   "en": "",
+   "en": "When you met the bandits, Adler,[n]somebody else had already bought my[n]treasure, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:46",
    "jp": "それがわかっただけでも、[n]一歩前進だよ。",
-   "en": "",
+   "en": "Just knowing that much is a[n]step forward!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:49",
    "jp": "よし、わかった。なら、次に[n]会う時までには、何か役に立つ情報を[n]手に入れておいてやるよ。",
-   "en": "",
+   "en": "All right, got it. Then by the next time[n]we meet, I'll get hold of some information[n]you can use.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:51",
    "jp": "いいんですか。",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn156:1:53",
    "jp": "あぁ、お前達には世話になった。[n]それに、俺は腐っても商人だ。",
-   "en": "",
+   "en": "Yeah, I owe you two. And washed-up or[n]not, I'm still a merchant.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:54",
    "jp": "商売の免許は取り上げられてしまった[n]が、情報の売り買いなら、免許なんて[n]関係ないだろうしな。",
-   "en": "",
+   "en": "They took my trade license, but[n]you don't need a license to buy and[n]sell information.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:56",
    "jp": "そうと決まれば話は早い。[n]さっそく、情報を仕入れに行くぞ。",
-   "en": "",
+   "en": "Then that's settled, no time to[n]waste. Let's go stock up on[n]information right away.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:57",
    "jp": "よし、今日から俺は情報屋だ。[n]また、のし上がってやる。行くぞ！[n]イングリッド！",
-   "en": "",
+   "en": "Right, from today I'm an information[n]broker! I'll climb back to the top![n]Come on, Ingrid!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn156:1:59",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn156:1:64",
    "jp": "うわっ、もう行っちゃった。[n]アドラー、元気になったみたいで[n]良かったね。",
-   "en": "",
+   "en": "Wow, he's gone already. I'm glad Adler's[n]feeling better.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn156:1:66",
    "jp": "そうだね。[n]それじゃあ、僕達も行こうか。",
-   "en": "",
+   "en": "Me too. Well then, shall we get going?",
    "box": "msg",
    "speaker": "(hero)"
   }

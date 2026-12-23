@@ -1,0 +1,78 @@
+# English of the drawn labels, read by tools/gfx.py. Columns: set, cells (docs/re/graphics.md), class of drawing, text.
+bg/TitleLogo	-	logo	Tactical Guild
+common	1,2	small	OK
+common	3,4	small	Menu
+common	5,6	small	Back
+common	7,8,9,10	small	Switch
+common	11,12	small	Skip
+common	13,14	small	Enter
+common	15,16	small	Delete
+common	17,18	small	Team
+common	19,20	small	abc
+common	21,22	small	ABC
+common	23,24	yesno	Yes
+common	25,26	yesno	No
+common	167	keys	Case
+common	167	keys	Clear
+common	184,185,186	deploy	Deploy
+SubCommon_Title	1,2	title	Start
+SubCommon_Title	3,4	title	Load
+SubCommon_Title	5,6	title	Continue
+SubCommon_Title	7,8	title	VS Mode
+SubCommon_Title	9,10	title	Easy
+SubCommon_Title	11,12	title	Normal
+SubCommon_Title	13,14	title	Hard
+SubCommon_Title	15,16,17	title	Wireless Battle
+SubCommon_Title	18,19	title	Download Play
+SubCommon_Title	20,21	title	Flag Battle
+SubCommon_Title	22,23	title	Normal Battle
+SubCommon_Title	24,25	title	Co-op Quest
+SubCommon_Battle	21,22	battle	Move
+SubCommon_Battle	23,24	battle	Attack
+SubCommon_Battle	25,26	battle	Special
+SubCommon_Battle	27,28	battle	Items
+SubCommon_Battle	29,30	battle	Wait
+SubCommon_Battle	31,32	battle	Status
+SubCommon_Battle	33,34	battle	Counter
+SubCommon_Battle	35,36	battle	Guard
+SubCommon_Battle	37,38	battle	Evade
+SubCommon_Battle	39,40	battle	End
+SubCommon_Battle	41,42	battle	List
+SubCommon_Battle	43,44	battle	Settings
+SubCommon_Battle	45,46	battle	Suspend
+SubCommon_Battle	47,48	battle	Deploy
+SubCommon_Battle	49,50	battle	Equip
+SubCommon_Battle	51,52	battle	Save
+SubCommon_Battle	53,54	battle	Load
+SubCommon_World	1,2	shop48	Save
+SubCommon_World	3,4	shop48	Load
+SubCommon_World	5,6	shop48	Settings
+SubCommon_World	7,8	shop48	Title
+SubCommon_World	9,10	shop48	Base
+SubCommon_World	11,12	shop48	Guild
+SubCommon_World	13,14	shop48	Weapons
+SubCommon_World	15,16	shop48	Skills
+SubCommon_Shop	1,2	shop48	Base
+SubCommon_Shop	3,4	shop48	Guild
+SubCommon_Shop	5,6	shop48	Weapons
+SubCommon_Shop	7,8	shop48	Skills
+SubCommon_Shop	9,10	shop56	Buy Weapons
+SubCommon_Shop	11,12	shop56	Buy Armor
+SubCommon_Shop	13,14	shop56	Buy Items
+SubCommon_Shop	15,16	shop56	Sell
+SubCommon_Shop	17,18	shop56	Buy Magic
+SubCommon_Shop	19,20	shop56	Buy Skills
+SubCommon_Shop	21,22	shop56	Quests
+SubCommon_Shop	23,24	shop56	Hire
+SubCommon_Shop	25,26	shop56	Info
+SubCommon_Shop	27,28	shop56	Items
+SubCommon_Shop	29,30	shop48	Equip
+SubCommon_Shop	31,32	shop48	New Job
+SubCommon_Shop	33,34	shop48	Dismiss
+BattleSprite	59	banner	Quest Start
+BattleSprite	60	banner	Quest Clear
+BattleSprite	61	banner	Quest Failed
+BattleSprite	62	turn	Opponent's turn...
+BattleSprite	63	turn	Opponent's turn..
+BattleSprite	64	turn	Opponent's turn.
+arm9	1,2	small	Back

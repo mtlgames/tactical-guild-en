@@ -3,189 +3,189 @@
   {
    "id": "scn236:1:4",
    "jp": "ありがとよ、[n]世話になったな。",
-   "en": "",
+   "en": "Thanks. You did a lot for us.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:1:6",
    "jp": "そんな、すみません。[n]村を守れなくて……。",
-   "en": "",
+   "en": "No, I'm sorry. We couldn't protect[n]your village...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:1:8",
    "jp": "俺達の力が足りなかったのが原因だ。[n]村のことで、てめぇらが責任を[n]感じる必要はねぇ。",
-   "en": "",
+   "en": "It's 'cause we weren't strong enough.[n]You lot don't need to feel responsible[n]for the village.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:1:10",
    "jp": "これからどうするんですか？",
-   "en": "",
+   "en": "What are you going to do now?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:1:12",
    "jp": "さぁな。しばらくは、盗賊を[n]続けるしかねぇだろうな。",
-   "en": "",
+   "en": "Who knows? Guess we've got no choice[n]but to stay bandits for a while.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:1:14",
    "jp": "そうなると、てめぇとは[n]また敵ってことになるな。",
-   "en": "",
+   "en": "And that makes you and me[n]enemies again.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:1:16",
    "jp": "じゃあな、仕事の時に会ったら[n]手加減しねぇからな。てめぇらも[n]変な遠慮するんじゃねぇよ。",
-   "en": "",
+   "en": "See you. If we meet on the job, I won't go[n]easy on you. And don't you lot go holding[n]back, either.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:5",
    "jp": "まずは俺達の勝ちって[n]ところだな…。",
-   "en": "",
+   "en": "Well, we've won for starters, I'd say...",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:7",
    "jp": "まずは、ですか。",
-   "en": "",
+   "en": "For starters?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:2:9",
    "jp": "さっきの奴らは、ヘルマンが[n]金で雇った冒険者だ。",
-   "en": "",
+   "en": "That bunch just now were adventurers[n]Hermann hired.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:11",
    "jp": "次は、奴直属の兵士か……[n]騎士団か…。",
-   "en": "",
+   "en": "Next it'll be his own soldiers... or[n]the Knights...",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:13",
    "jp": "まぁ、ヘルマン自身、調べられたら[n]ホコリが出るクチだ。騎士団には[n]まず頼らないと思うがな。",
-   "en": "",
+   "en": "Well, Hermann's got plenty of dirt of his[n]own to hide. I really doubt he'll go running[n]to the Knights.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:15",
    "jp": "……そうですね。[n]それなら、僕達も……。",
-   "en": "",
+   "en": "...That's true. In that case, we'll...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:2:17",
    "jp": "先に言っておくが、てめぇらが[n]これ以上、付き合う必要はねぇ。",
-   "en": "",
+   "en": "Let me say this up front. You lot don't[n]need to stick with us any longer.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:19",
    "jp": "これはあくまでも、村の問題だ。[n]俺が依頼したのも、あの第一波の[n]防衛の手伝いだけだ。",
-   "en": "",
+   "en": "This is the village's problem. All I hired you[n]for was to help hold off that first wave.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:21",
    "jp": "てめぇらには、てめぇらの[n]やることがあるんだろう。",
-   "en": "",
+   "en": "You lot have got your own things to[n]do, don't you?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:23",
    "jp": "俺達にいつまでも[n]付き合う必要はねぇ。",
-   "en": "",
+   "en": "You don't need to stick with us forever.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:25",
    "jp": "でも……それなら、[n]何か対抗手段はあるんですか。",
-   "en": "",
+   "en": "But... then do you have some way[n]to fight back?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:2:27",
    "jp": "あったとして、[n]答える必要があるのか？",
-   "en": "",
+   "en": "If I did, would I have to tell you?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:29",
    "jp": "お前に教えたとして、その情報を[n]敵に売らないと誰が保証する。",
-   "en": "",
+   "en": "Say I told you. Who's gonna guarantee[n]you won't sell it to the enemy?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:31",
    "jp": "勘違いするなよ。[n]俺はお前らを信用してる訳じゃねぇ。[n]所詮は冒険者だからな。",
-   "en": "",
+   "en": "Don't get me wrong. It ain't like I[n]trust you lot. You're only[n]adventurers, after all.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:33",
    "jp": "それは……。",
-   "en": "",
+   "en": "But that's...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn236:2:35",
    "jp": "そういう顔するな。[n]お前らには感謝しているんだ。[n]今回のことだけじゃない。",
-   "en": "",
+   "en": "Don't make that face. I'm grateful to you[n]lot. And not just for this time.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:37",
    "jp": "あの時がなければ、今の俺達はない。[n]そうそう、世話になってばかりも[n]いられないからな。",
-   "en": "",
+   "en": "If it weren't for back then, we wouldn't be[n]here now. We can't go on being in your[n]debt forever.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:39",
    "jp": "次は俺達が、[n]お前らに何かしてやる番だ。",
-   "en": "",
+   "en": "Next time, it's our turn to do[n]something for you lot.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:41",
    "jp": "俺達は俺達で、頑張るからよ。[n]お前らも頑張れよ。",
-   "en": "",
+   "en": "We'll do our best our own way. So you lot[n]do your best too.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn236:2:43",
    "jp": "わかりました。[n]それでは、頑張って下さい。",
-   "en": "",
+   "en": "All right. Then good luck to you.",
    "box": "msg",
    "speaker": "(hero)"
   }

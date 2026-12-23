@@ -3,28 +3,28 @@
   {
    "id": "scn201:0:7",
    "jp": "マルティーニから[n]挑戦状が来てるんだってな。",
-   "en": "",
+   "en": "I hear Martini's sent you a[n]letter of challenge.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn201:0:9",
    "jp": "あっ、バルザックさん。[n]はい。これから行くつもりです。",
-   "en": "",
+   "en": "Oh, Balzac-san. Yes. I'm just about to go.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn201:0:11",
    "jp": "そうか……頑張ってくれよな。[n]応援してるぜ。",
-   "en": "",
+   "en": "I see... Give it all you've got, lad. I'm[n]rooting for you.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn201:0:13",
    "jp": "ありがとうございます。[n]それじゃあ、行って来ます。",
-   "en": "",
+   "en": "Thank you very much. I'll be off, then.",
    "box": "msg",
    "speaker": "(hero)"
   }

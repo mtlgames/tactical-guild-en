@@ -3,140 +3,140 @@
   {
    "id": "scn268:0:7",
    "jp": "助かりました。[n]ありがとうございます。",
-   "en": "",
+   "en": "You saved us. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:9",
    "jp": "うむ。[n]そなたらも無事で、なによりだ。",
-   "en": "",
+   "en": "Mm. I am glad that you are all unharmed.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn268:0:11",
    "jp": "この度の一件、[n]またしてもギルドの不手際。[n]申し訳ない。",
-   "en": "",
+   "en": "This was yet another blunder by the[n]guild. I am sorry.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn268:0:12",
    "jp": "ギルドの責任者に代わって謝罪する。",
-   "en": "",
+   "en": "I apologize on behalf of the one[n]in charge of it.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn268:0:14",
    "jp": "助けられたのは僕達の方ですし、[n]貴方が謝らないで下さいよ。",
-   "en": "",
+   "en": "You're the one who saved us, so please[n]don't apologize.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:16",
    "jp": "こちらこそ、助けていただいて[n]ありがとうございます。",
-   "en": "",
+   "en": "We should be thanking you for your help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:18",
    "jp": "では、余も先に失礼させてもらう。[n]また、会おうぞ。[n]ではな！！",
-   "en": "",
+   "en": "Then I too shall take my leave. We shall[n]meet again. Farewell!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn268:0:23",
    "jp": "行ってしまいましたね。",
-   "en": "",
+   "en": "And there he goes.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:25",
    "jp": "あの……%sさん。[n]今日は、すみませんでした。",
-   "en": "",
+   "en": "Um... %s-san. I'm so sorry[n]about today.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:27",
    "jp": "また、%sさんに[n]迷惑をかけてしまって……。[n]どうお詫びしたらいいか……。",
-   "en": "",
+   "en": "I've caused you trouble again,[n]%s-san... I don't know how to[n]make it up to you...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:29",
    "jp": "お詫びなんて別にいいですよ。",
-   "en": "",
+   "en": "You don't have to make up for anything.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:31",
    "jp": "そう言ってもらえると助かります。",
-   "en": "",
+   "en": "It's a relief to hear you say that.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:33",
    "jp": "しかし……どうやって、討伐隊の[n]中に紛れ込んだのでしょう……。",
-   "en": "",
+   "en": "But... how did they slip into the strike[n]force, I wonder...?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:35",
    "jp": "討伐隊には、ギルド員が[n]直接面接をおこなった方しか[n]加わることができないはずなのに…。",
-   "en": "",
+   "en": "Only people a guild clerk has interviewed[n]in person should be able to join it...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:37",
    "jp": "それって……。",
-   "en": "",
+   "en": "Then that means...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:39",
    "jp": "多分……私達の中に[n]盗賊団と繋がっている人が[n]いるんじゃないかと……。",
-   "en": "",
+   "en": "I think... one of us may have ties to that[n]gang of bandits...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:41",
    "jp": "%sさん。このことは[n]他言無用でお願いします。",
-   "en": "",
+   "en": "%s-san. Please don't tell[n]anyone about this.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:42",
    "jp": "こんなことが噂になったら……[n]ギルドの信用が……。",
-   "en": "",
+   "en": "If a rumor like this got out... no one would[n]trust the guild...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn268:0:44",
    "jp": "うん。わかった。[n]じゃあ、これは僕達だけの秘密だね。",
-   "en": "",
+   "en": "Okay. I understand. Then it'll be our[n]secret, just the two of us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn268:0:46",
    "jp": "はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "Yes. Thank you so much.",
    "box": "msg",
    "speaker": "受け付け"
   }

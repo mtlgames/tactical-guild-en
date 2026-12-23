@@ -3,168 +3,168 @@
   {
    "id": "scn251:1:10",
    "jp": "そこまでだ！！",
-   "en": "",
+   "en": "That is far enough!!",
    "box": "shout",
    "speaker": "？？？"
   },
   {
    "id": "scn251:1:12",
    "jp": "その辺にしておいてもらおうか[n]ゼドギア卿よ。",
-   "en": "",
+   "en": "I must ask you to leave it at[n]that, Lord Zedgia.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:1:14",
    "jp": "貴様は……何者だ。",
-   "en": "",
+   "en": "You... Who are you?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:1:16",
    "jp": "ほぅ、余の顔を知らぬと申すか。",
-   "en": "",
+   "en": "Oh? You claim not to know my face?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:1:17",
    "jp": "では、貴様が手を出した[n]冒険者ギルドの長だと言えば、[n]わかってもらえるかな。",
-   "en": "",
+   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]laid your hands on.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:1:19",
    "jp": "なっ、では、貴様が！！",
-   "en": "",
+   "en": "Wha-- Then you are...!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:1:22",
    "jp": "その通りだ。[n]余こそは、この国の次期国王にして、[n]冒険者ギルドの長を務める者。",
-   "en": "",
+   "en": "Just so. I am the next king of this land,[n]and the master of the Adventurers' Guild.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:1:24",
    "jp": "ルナイ=レティ=ヴァレスロア4世[n]である！！",
-   "en": "",
+   "en": "I am Lunai Leti Valesroa IV!!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn251:1:26",
    "jp": "こ、これはこれは、ルナイ王子様。[n]ですが、少し礼儀がなっていない[n]のではありませんか。",
-   "en": "",
+   "en": "W-Well, well, Prince Lunai. But are you not[n]being a little discourteous?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:1:28",
    "jp": "家人の許可を得ずに、[n]上がりこむなどと。",
-   "en": "",
+   "en": "Entering a man's house without his leave...",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:1:30",
    "jp": "白々しいな。[n]それとも、先程余の言ったことの[n]意味がわかっておらぬのか？",
-   "en": "",
+   "en": "How brazen. Or did you not grasp the[n]meaning of what I just said?",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn251:1:31",
    "jp": "貴様の企みは、[n]すべて掴んでいる。[n]大人しく投降せよ。",
-   "en": "",
+   "en": "I know all about your schemes.[n]Surrender quietly.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn251:1:33",
    "jp": "くっ、相手はひとりだ！[n]神の元へ送ってやれ！",
-   "en": "",
+   "en": "Ngh, he is all alone! Send him to God!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:4",
    "jp": "この私が……[n]こんな所で……。",
-   "en": "",
+   "en": "That I... should end... in such a place...",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:6",
    "jp": "だが、ただでは死なんぞ！！[n]蛮族どもめ、貴様らも道連れに[n]してくれるわ！！",
-   "en": "",
+   "en": "But I will not die alone!! Heathens, I shall[n]take you all with me!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:8",
    "jp": "てめぇ！！　[n]往生際が悪いぞ。[n]何をする気だ！",
-   "en": "",
+   "en": "You bastard!! Don't you know when you're[n]beat? What're you up to!?",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn251:2:11",
    "jp": "この建物は、もしもの場合。[n]このボタン1つで崩壊するように[n]できている。",
-   "en": "",
+   "en": "This building is made so that, should the[n]worst happen, one press of this button[n]brings it down.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:13",
    "jp": "そんなことをすれば、[n]あなただって。",
-   "en": "",
+   "en": "If you do that, you'll be caught in it too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn251:2:15",
    "jp": "ただではすまないだろうな。",
-   "en": "",
+   "en": "I would not come out of it unharmed, no.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:17",
    "jp": "だが、私には貴様ら蛮族と違い[n]神がついている！！",
-   "en": "",
+   "en": "But unlike you heathens, I have[n]God on my side!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:18",
    "jp": "神の加護が、必ずや[n]私をお救いくださるだろう！！",
-   "en": "",
+   "en": "By His divine protection, God will[n]surely save me!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:20",
    "jp": "何を、言っているんですか…。",
-   "en": "",
+   "en": "What are you saying...?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn251:2:22",
    "jp": "死ね。蛮族どもめ！！",
-   "en": "",
+   "en": "Die, heathens!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:35",
    "jp": "な、何故だ。[n]何故作動しない。",
-   "en": "",
+   "en": "W-Why? Why does it not work?",
    "box": "msg",
    "speaker": "ゼドギア",
    "closes": 60
@@ -172,98 +172,98 @@
   {
    "id": "scn251:2:39",
    "jp": "貴様の言う物騒な仕掛けは、[n]外させてもらったぞ。",
-   "en": "",
+   "en": "That nasty contraption of yours? I have[n]had it removed.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:2:41",
    "jp": "貴様は……何者だ。",
-   "en": "",
+   "en": "You... Who are you?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:43",
    "jp": "ほぅ、余の顔を知らぬと申すか。",
-   "en": "",
+   "en": "Oh? You claim not to know my face?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:2:44",
    "jp": "では、貴様が手を出した[n]冒険者ギルドの長だと言えば、[n]わかってもらえるかな。",
-   "en": "",
+   "en": "Then perhaps this will help: I am[n]master of the Adventurers' Guild you[n]laid your hands on.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn251:2:46",
    "jp": "なっ、では、貴様が！！",
-   "en": "",
+   "en": "Wha-- Then you are...!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:2:49",
    "jp": "その通りだ。[n]余こそは、この国の次期国王にして、[n]冒険者ギルドの長を務める者。",
-   "en": "",
+   "en": "Just so. I am the next king of this land,[n]and the master of the Adventurers' Guild.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn251:2:51",
    "jp": "ルナイ=レティ=ヴァレスロア4世[n]である！！",
-   "en": "",
+   "en": "I am Lunai Leti Valesroa IV!!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn251:2:53",
    "jp": "くっ、この忙しい時に……。",
-   "en": "",
+   "en": "Ngh, at a busy time like this...",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:3:2",
    "jp": "隙ありだぜ！！",
-   "en": "",
+   "en": "You're wide open!!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn251:3:8",
    "jp": "ぐあっ！！",
-   "en": "",
+   "en": "Gwah!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:3:10",
    "jp": "気が早いんじゃねぇか？[n]まだ俺達との決着がついてねぇだろ。",
-   "en": "",
+   "en": "Ain't you getting ahead of yourself? We[n]still haven't settled things with you.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn251:3:12",
    "jp": "ぐっ、き、貴様……。",
-   "en": "",
+   "en": "Ngh, y-you...",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn251:3:14",
    "jp": "うぜぇんだよ！！[n]とっとと、お寝んねしちまえよ！！",
-   "en": "",
+   "en": "You're a pain in the neck!! Hurry up and[n]go night-night!!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn251:3:19",
    "jp": "がはっ……。",
-   "en": "",
+   "en": "Gahah...",
    "box": "msg",
    "speaker": "ゼドギア"
   }

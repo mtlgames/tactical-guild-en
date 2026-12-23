@@ -3,77 +3,77 @@
   {
    "id": "scn242:3:8",
    "jp": "ん、あれは……。",
-   "en": "",
+   "en": "Hm? Is that...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn242:3:12",
    "jp": "くそっ、てこずらせやがって。",
-   "en": "",
+   "en": "Damn, this one gave us a hard time.",
    "box": "msg",
    "speaker": "密猟者"
   },
   {
    "id": "scn242:3:14",
    "jp": "だけど、それもこれで終わりだ。[n]おぃ、早くすませてしまおうぜ。",
-   "en": "",
+   "en": "But this is the end of it. Oi, let's get this[n]over with quick.",
    "box": "msg",
    "speaker": "密猟者"
   },
   {
    "id": "scn242:3:17",
    "jp": "[n]ぐるぅぅぅぅ",
-   "en": "",
+   "en": "Grrrrrrrr...",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn242:3:20",
    "jp": "狩猟……にしては、[n]様子がおかしいような……。",
-   "en": "",
+   "en": "Are they hunting...? But something[n]doesn't look right...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn242:3:23",
    "jp": "お母さん！！",
-   "en": "",
+   "en": "Mom!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn242:3:25",
    "jp": "誰だ！！",
-   "en": "",
+   "en": "Who's there!?",
    "box": "shout",
    "speaker": "密猟者"
   },
   {
    "id": "scn242:3:27",
    "jp": "くそっ、見られちまったか。[n]可哀想だが、見られたからには[n]生かしちゃおけねぇぜ。",
-   "en": "",
+   "en": "Damn, they saw us. Too bad for you,[n]but now that you've seen us, we[n]can't let you live.",
    "box": "msg",
    "speaker": "密猟者"
   },
   {
    "id": "scn242:3:29",
    "jp": "あいつらは、密猟者です。[n]ここら辺一体は長老の物だから[n]人が勝手に入っちゃだめなのに…。",
-   "en": "",
+   "en": "They're poachers. This whole area[n]belongs to the Elder, and people aren't[n]allowed in, but...",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn242:3:30",
    "jp": "お願いします。[n]お母さんを助けて下さい。",
-   "en": "",
+   "en": "Please. Please save my mom.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn242:3:32",
    "jp": "うん。わかったよ。[n]お母さんと会わせてあげるって[n]約束だしね。",
-   "en": "",
+   "en": "Yeah. All right. I did promise I'd let you[n]see your mom.",
    "box": "msg",
    "speaker": "(hero)"
   }

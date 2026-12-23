@@ -3,14 +3,14 @@
   {
    "id": "scn118:0:8",
    "jp": "どういうことよ！！！[n]なんで…なんであの2人だけなの！！",
-   "en": "",
+   "en": "What do you mean!? Why... Why is it[n]only those two!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:9",
    "jp": "どうして、あなたがいて[n]ノーラを連れて来れなかったのよ！！",
-   "en": "",
+   "en": "You were there! So why couldn't you[n]bring Nora back!?",
    "box": "shout",
    "speaker": "リア"
   },
@@ -24,532 +24,532 @@
   {
    "id": "scn118:0:13",
    "jp": "なんとか言いなさいよ！！[n]ロイ！！",
-   "en": "",
+   "en": "Say something!! Roy!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:29",
    "jp": "………ここは……。[n]隊長………それに…リア？",
-   "en": "",
+   "en": "...Where am I...? Captain... and... Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:31",
    "jp": "おう。坊主。[n]起きたみたいだな。",
-   "en": "",
+   "en": "Hey, kid. Looks like you're awake.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:33",
    "jp": "隊長……ここは。",
-   "en": "",
+   "en": "Captain... where are we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:35",
    "jp": "そうだ。ロゼッタさんは！！[n]ノーラさんは無事ですか！！",
-   "en": "",
+   "en": "Wait, what about Rosetta-san!? And[n]Nora-san! Are they safe!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:37",
    "jp": "起きたの。……ロゼッタなら、[n]さっき起きてどこかに行ったわ…。",
-   "en": "",
+   "en": "You're up. ...Rosetta woke a while ago and[n]went off somewhere...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:40",
    "jp": "だけど…ノーラは……[n]まだ、あの遺跡の中よ。",
-   "en": "",
+   "en": "But Nora... Nora's still inside those ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:42",
    "jp": "そんな……。",
-   "en": "",
+   "en": "No...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:44",
    "jp": "何があったのか。[n]教えてくれるわよね？",
-   "en": "",
+   "en": "You're going to tell me what[n]happened. Aren't you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:46",
    "jp": "うん……。",
-   "en": "",
+   "en": "Yeah...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:53",
    "jp": "何よそれ！！",
-   "en": "",
+   "en": "You can't be serious!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:54",
    "jp": "それじゃあ、全部！！[n]ロゼッタのせいじゃない！！！",
-   "en": "",
+   "en": "Then it's all... ALL of it is Rosetta's fault!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:56",
    "jp": "そんなことは…。",
-   "en": "",
+   "en": "That's not...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:58",
    "jp": "だってそうじゃない。[n]ロゼッタが、そのフロイを説得しよう[n]とか言い出さなかったら、",
-   "en": "",
+   "en": "Well, it is. If Rosetta hadn't started[n]talking about persuading that Floy...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:59",
    "jp": "こんなことには[n]ならなかったんでしょ？",
-   "en": "",
+   "en": "...then none of this would have[n]happened. Would it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:61",
    "jp": "それは……。",
-   "en": "",
+   "en": "That's...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:63",
    "jp": "最低……本当に最低だわ。",
-   "en": "",
+   "en": "Despicable... She's absolutely despicable.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:65",
    "jp": "お嬢。それくらいにしておけ。",
-   "en": "",
+   "en": "Missy. That's about enough.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:67",
    "jp": "何よ！！[n]ノーラを助けられなかったくせに！[n]あなたも、こいつらと一緒よ！！",
-   "en": "",
+   "en": "What!? You couldn't save Nora either![n]You're no better than they are!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:69",
    "jp": "そうだな。",
-   "en": "",
+   "en": "Yeah. You're right.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:71",
    "jp": "だけどな、騎士の嬢ちゃんを[n]かばったのも、遺跡に残ったのも[n]全て、ノーラが決めたことだ。",
-   "en": "",
+   "en": "But shielding Miss Knight, staying[n]behind in the ruins... Nora decided all[n]that herself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:73",
    "jp": "それにな、ノーラが逃げなかったのは[n]外にお嬢がいたからだ。",
-   "en": "",
+   "en": "And the reason Nora didn't run is 'cause[n]you were outside, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:75",
    "jp": "お嬢が、もし傷ついたノーラを[n]見たら……使っちまうだろ。",
-   "en": "",
+   "en": "If you'd seen Nora hurt like that... you'd[n]have gone and used it. Right?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:77",
    "jp": "それくらい……[n]言われなくてもわかってるわよ！！[n]わかったからってどうしろってのよ！",
-   "en": "",
+   "en": "I know that much... without being[n]told!! So I know! What am I supposed[n]to do about it!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:80",
    "jp": "……わたしは……[n]…使いたかったのに…。",
-   "en": "",
+   "en": "...I... I wanted to use it...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:82",
    "jp": "リア……。",
-   "en": "",
+   "en": "Lia...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:84",
    "jp": "…坊主。",
-   "en": "",
+   "en": "...Kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:85",
    "jp": "外の空気吸ってこい。[n]ここは空気が悪いからな。",
-   "en": "",
+   "en": "Go get some fresh air. The[n]air's bad in here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn118:0:87",
    "jp": "………はい。",
-   "en": "",
+   "en": "...Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:96",
    "jp": "……私は……[n]何をやっているのでしょう…。",
-   "en": "",
+   "en": "...What... am I doing...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:98",
    "jp": "何故…私はあの時…[n]…止めてしまったのでしょうか…。",
-   "en": "",
+   "en": "Why... did I stop her... back then...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:100",
    "jp": "ロゼッタさん……[n]こんな所にいたんだね。",
-   "en": "",
+   "en": "Rosetta-san... So this is where you were.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:102",
    "jp": "%sさん！？[n]もう大丈夫なのですか？",
-   "en": "",
+   "en": "%s-san!? Are you all right now?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:104",
    "jp": "うん。別に怪我とかしていた[n]わけじゃないからね。",
-   "en": "",
+   "en": "Yeah. It's not like I was hurt or anything.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:106",
    "jp": "僕よりも、ロゼッタさんの方こそ[n]大丈夫なんですか？",
-   "en": "",
+   "en": "Never mind me. Are you all right,[n]Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:108",
    "jp": "はい。あの方が、ノーラ様が、[n]私をかばってくださいましたから。",
-   "en": "",
+   "en": "Yes. Because she... because[n]Nora-sama shielded me.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:110",
    "jp": "ですが……そのせいで…。",
-   "en": "",
+   "en": "But... because of that...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:112",
    "jp": "………こんな時、どう言ったら[n]いいのかわからないけど…。",
-   "en": "",
+   "en": "...I don't really know what to say at a time[n]like this, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:114",
    "jp": "その……元気出してよ。",
-   "en": "",
+   "en": "Um... please cheer up.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:116",
    "jp": "気持ちは嬉しいのですが……[n]…すみません……少し…[n]一人にしてもらえますか？",
-   "en": "",
+   "en": "I am grateful for the thought, but...[n]I am sorry... Could you leave me[n]alone... for a while?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:119",
    "jp": "…何……甘えたこと言ってるのよ。",
-   "en": "",
+   "en": "...Listen to you... feeling[n]sorry for yourself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:121",
    "jp": "……リアさん。",
-   "en": "",
+   "en": "...Lia-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:123",
    "jp": "%sやみんなは甘いからね。[n]わたしが、はっきり言ってあげる。",
-   "en": "",
+   "en": "%s and the others are too soft.[n]So I'll say it to your face.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:125",
    "jp": "全部、あなたが悪い！！",
-   "en": "",
+   "en": "It's all your fault!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:126",
    "jp": "あなたがフロイって奴に妙な情けを[n]かけるからノーラは死んだの！！[n]あなたがノーラを殺したのよ！！",
-   "en": "",
+   "en": "Nora died because you took pity on that[n]Floy!! You killed Nora!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:128",
    "jp": "自分が悪いくせに、悲劇の[n]ヒロインぶってんじゃないわよ！！",
-   "en": "",
+   "en": "You're the one to blame, so don't you[n]play the tragic heroine!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:130",
    "jp": "リア。[n]そんな言い方は……。",
-   "en": "",
+   "en": "Lia. You don't have to put it like...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:132",
    "jp": "黙りなさい！！　%s！[n]わたしは、彼女と話しているの。[n]余計な口を挟まないで。",
-   "en": "",
+   "en": "Be quiet, %s!! I'm talking to her.[n]Keep out of this.",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:134",
    "jp": "あなた…人が[n]死ぬところを見たことはある？",
-   "en": "",
+   "en": "You... Have you ever seen a person die?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:136",
    "jp": "それは……あります。",
-   "en": "",
+   "en": "I... I have.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:138",
    "jp": "そう。[n]なら、人を殺したことは？",
-   "en": "",
+   "en": "I see. Then have you ever[n]killed a person?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:140",
    "jp": "それは……。",
-   "en": "",
+   "en": "I...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:142",
    "jp": "やっぱり……ね。",
-   "en": "",
+   "en": "I thought... as much.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:144",
    "jp": "人を殺す覚悟もないから、[n]いざとなるとしり込みして、[n]妙な情け心を出すのよ！！",
-   "en": "",
+   "en": "You don't have the resolve to kill, so[n]when it counts, you flinch and start[n]showing mercy!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:147",
    "jp": "これ以上……[n]あなたに言うことはないわ。",
-   "en": "",
+   "en": "I have nothing more... to say to you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:149",
    "jp": "でも、この件にはもう関わらないで、[n]騎士団のことはわたし達で処理する。",
-   "en": "",
+   "en": "But stay out of this from now on. We'll deal[n]with the Knights ourselves.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:151",
    "jp": "わたしは、あなたに足を引っ張られて[n]死にたくない。",
-   "en": "",
+   "en": "I don't want to die because you[n]dragged us down.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:153",
    "jp": "それだけよ……さようなら。",
-   "en": "",
+   "en": "That's all... Goodbye.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn118:0:158",
    "jp": "ロゼッタさん……。",
-   "en": "",
+   "en": "Rosetta-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:160",
    "jp": "…リアさんの言うとおりですね。",
-   "en": "",
+   "en": "...Lia-san is right.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:162",
    "jp": "私は人を殺したことがありません。",
-   "en": "",
+   "en": "I have never killed a person.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:163",
    "jp": "その覚悟もないと思います。",
-   "en": "",
+   "en": "Nor do I think that I have the[n]resolve to do so.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:165",
    "jp": "騎士失格……ですね。",
-   "en": "",
+   "en": "I am a failure... as a knight.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:167",
    "jp": "そんなことないよ。[n]平気で……人を殺せる方がどうか[n]している。",
-   "en": "",
+   "en": "That's not true. It's people who can kill...[n]and not care... who are wrong in the head.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:168",
    "jp": "僕は、人を憎んだことはあっても…[n]…許せないと思ったことはあっても[n]……その人を殺したいとは思えない。",
-   "en": "",
+   "en": "I've hated people... I've felt I couldn't[n]forgive them... But I can't bring myself to[n]want to kill them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:170",
    "jp": "だから…。",
-   "en": "",
+   "en": "So...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:172",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:174",
    "jp": "ですが、私は貴族であり、[n]騎士なのです。",
-   "en": "",
+   "en": "But I am a noble, and I am a knight.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:176",
    "jp": "誰かを守るための剣。[n]力なき人のため、敵を倒す。",
-   "en": "",
+   "en": "A sword to protect others. To[n]strike down the enemy for those[n]who have no power.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:178",
    "jp": "それが……私に課せられた義務……。[n]切れない剣になんの意味があるという[n]ですか……。",
-   "en": "",
+   "en": "That is... the duty laid upon me... What[n]meaning is there in a sword that[n]cannot cut...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:180",
    "jp": "ロゼッタさん……。",
-   "en": "",
+   "en": "Rosetta-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:183",
    "jp": "リアの言う通り、もう騎士団に[n]関わるのはやめよう。",
-   "en": "",
+   "en": "Let's do as Lia says. Let's stay away[n]from the Knights from now on.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:184",
    "jp": "僕達には、荷が重すぎたんだ。[n]僕達には、人は殺せない。[n]そんな覚悟はいらない。",
-   "en": "",
+   "en": "It was too heavy a load for us. We[n]can't kill people. We don't need that[n]kind of resolve.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:186",
    "jp": "甘い考えかも知れないけど。[n]僕は……敵だからとか…そんな理由[n]だけじゃ…人を殺せない。",
-   "en": "",
+   "en": "Maybe I'm being naive. But... just[n]because someone's an enemy... I can't[n]kill them for that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn118:0:188",
    "jp": "すみません。[n]少し……考えさせて下さい。",
-   "en": "",
+   "en": "I am sorry. Please let me think...[n]for a little while.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn118:0:190",
    "jp": "ですが……そうですね。[n]しばらくは……大人しくしていた[n]方がいいのかもしれませんね。",
-   "en": "",
+   "en": "But... you may be right. Perhaps we had[n]better lie low... for the time being.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

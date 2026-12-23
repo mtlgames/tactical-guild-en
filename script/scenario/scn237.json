@@ -3,35 +3,35 @@
   {
    "id": "scn237:0:7",
    "jp": "勇敢なる冒険者よ。[n]よくぞ。わしの元へ集まってくれた！",
-   "en": "",
+   "en": "Brave adventurers! You have done well[n]to gather here before me!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn237:0:9",
    "jp": "これより、わしの領地に潜む[n]凶悪な盗賊団の討伐を行う。",
-   "en": "",
+   "en": "We shall now set out to crush the vicious[n]bandit gang that lurks in my domain.",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn237:0:11",
    "jp": "危険な任務になるであろうが[n]よろしく頼むぞ。",
-   "en": "",
+   "en": "It will no doubt be a dangerous mission,[n]but I am counting on you.",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn237:0:13",
    "jp": "目的は、盗賊団のアジトである。[n]村の制圧である。",
-   "en": "",
+   "en": "Our objective is the bandits' hideout: a[n]village. We shall seize it!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn237:0:15",
    "jp": "それでは、出撃じゃ！！！",
-   "en": "",
+   "en": "And now, move out!!!",
    "box": "msg",
    "speaker": "ヘルマン"
   }

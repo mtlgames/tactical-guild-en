@@ -3,259 +3,259 @@
   {
    "id": "scn088:3:9",
    "jp": "失礼します。",
-   "en": "",
+   "en": "Excuse us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:3:11",
    "jp": "まったく、待ちくたびれちまったぜ。[n]このまま来ないのかとも思ったが。",
-   "en": "",
+   "en": "Man, I got sick of waiting. Was starting to[n]think you'd never show.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:3:13",
    "jp": "久しぶり～。",
-   "en": "",
+   "en": "Long time no seeee!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:3:15",
    "jp": "こうやってちゃんと会うのって[n]あの遺跡以来かな？",
-   "en": "",
+   "en": "We haven't had a proper get-together[n]since those ruins, have we?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:3:17",
    "jp": "そうですね。[n]まさか、こんな形で再会するとは[n]思わなかったですが。",
-   "en": "",
+   "en": "Indeed. Though I did not expect that we[n]would meet again like this.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:3:19",
    "jp": "本当に戦わないと[n]いけないんですか？",
-   "en": "",
+   "en": "Do we really have to fight?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:3:21",
    "jp": "俺も気がすすまねぇんだが、[n]これも雇い主の意向でな。",
-   "en": "",
+   "en": "Ain't thrilled about it either, but it's what[n]our employer wants.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:3:24",
    "jp": "まっ、やるからには、坊主の[n]成長の成果を見せて貰うぜ。",
-   "en": "",
+   "en": "Well, if we're doing this, show me how much[n]you've grown, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:3:26",
    "jp": "ボク達から取った[n]アートはどこ！！",
-   "en": "",
+   "en": "Where's the Art you took from us!?",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn088:3:28",
    "jp": "私達の後ろですよ。",
-   "en": "",
+   "en": "It is right behind us.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:3:30",
    "jp": "欲しければ、[n]俺達を倒して奪ってみな。",
-   "en": "",
+   "en": "You want it? Beat us and take it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:3:32",
    "jp": "それじゃあ。[n]久しぶりに稽古をつけてやるぜ！！",
-   "en": "",
+   "en": "All right. Been a while, so let's get you[n]some training!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:8:9",
    "jp": "隊長……。",
-   "en": "",
+   "en": "Captain...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:8:11",
    "jp": "どうした坊主。[n]やらねぇなら、こっちから行くぞ。",
-   "en": "",
+   "en": "What's wrong, kid? If you won't come at[n]me, I'm coming at you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:8:13",
    "jp": "何故こんなことをしたんですか？",
-   "en": "",
+   "en": "Why did you do this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:8:15",
    "jp": "聞けば、答えが返ってくると[n]思ってるのか？",
-   "en": "",
+   "en": "You think you'll get an answer just[n]'cause you asked?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:8:16",
    "jp": "それとも坊主は、俺にやむにやまれぬ[n]事情って奴があったら、あのアートを[n]譲ってくれるのか？",
-   "en": "",
+   "en": "Or what, if I had some reason I[n]couldn't get around, you'd just hand[n]me that Art, kid?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:8:18",
    "jp": "それは………。",
-   "en": "",
+   "en": "Well...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:8:20",
    "jp": "来いよ。坊主。[n]ここは男同士、拳で語りあおうぜ。",
-   "en": "",
+   "en": "Come on, kid. Let's talk this out man to[n]man, with our fists.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:8:22",
    "jp": "行きますよ！[n]隊長！！",
-   "en": "",
+   "en": "Here I come, Captain!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn088:9:9",
    "jp": "よぉ、ちっこいの。[n]元気そうだな。",
-   "en": "",
+   "en": "Yo, short stuff. Looking lively.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:9:11",
    "jp": "む、そっちが大きいだけだよ。[n]ボクは小さくなんかないよ。",
-   "en": "",
+   "en": "Hmph, you're just too big! I'm[n]not short at all!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn088:9:13",
    "jp": "そうか？　女として大事な所が[n]色々と、足りねぇんじゃねぇかと[n]思うんだが？",
-   "en": "",
+   "en": "That so? For a lady, looks to me like[n]you're missing a few things.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:9:15",
    "jp": "そ、そんなことないよ！！[n]足りなくなんてない！",
-   "en": "",
+   "en": "Th-That's not true!! I'm not[n]missing anything!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn088:9:17",
    "jp": "そういや、この前坊主が、[n]女の胸はやっぱり、大きくなきゃ[n]いけないって力説してたな。",
-   "en": "",
+   "en": "Come to think of it, the kid was preaching[n]the other day about how a real woman's[n]gotta be BIG up top.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:9:19",
    "jp": "そんなぁ～。",
-   "en": "",
+   "en": "Nooo, he really said that...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn088:9:21",
    "jp": "まぁ嘘だけどな。",
-   "en": "",
+   "en": "Well, that was a lie.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn088:9:23",
    "jp": "ボク本気で怒ったよ！！[n]もう、絶対に許さない！！",
-   "en": "",
+   "en": "Now I'm really mad!! I'm never, ever[n]forgiving you!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn088:10:9",
    "jp": "今日こそあたしは、[n]姉御を超えてナンバーワンに[n]なってみせる。",
-   "en": "",
+   "en": "Today is the day I surpass you, Sis, and[n]become number one!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:10:11",
    "jp": "超える？",
-   "en": "",
+   "en": "Surpass me?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:10:13",
    "jp": "今日のために、あたしは……[n]あの辛い…地獄の特訓の日々に[n]耐えてきた……。",
-   "en": "",
+   "en": "For this day, I have endured it all... Those[n]cruel... those hellish days of training...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:10:15",
    "jp": "なんの話をしているのですか？",
-   "en": "",
+   "en": "What are you talking about?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:10:17",
    "jp": "あたしなりに、緊張感を演出[n]してみようかな～と思いまして。",
-   "en": "",
+   "en": "I just thought I'd try and add a little[n]dramatic tension, y'know?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:10:19",
    "jp": "むしろ、逆効果ですよ。",
-   "en": "",
+   "en": "If anything, it had the opposite effect.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:10:21",
    "jp": "しょうがない。[n]それじゃあ、真面目に行くよ。[n]覚悟はいい？　姉御。",
-   "en": "",
+   "en": "Oh, fine. Then I'll get serious. Ready, Sis?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn088:10:23",
    "jp": "どこからでも、[n]好きなタイミングでいいですよ。",
-   "en": "",
+   "en": "From any direction, at any time you like.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn088:10:25",
    "jp": "お言葉に甘えて、早速！！",
-   "en": "",
+   "en": "Don't mind if I do! Here goes!!",
    "box": "shout",
    "speaker": "アシュナ"
   }

@@ -3,133 +3,133 @@
   {
    "id": "scn228:1:4",
    "jp": "すみません。[n]僕達の力が足りないばかりに。",
-   "en": "",
+   "en": "I'm sorry. We just weren't strong enough.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:1:6",
    "jp": "どうして、お兄ちゃんを[n]守ってくれなかったんですか！！",
-   "en": "",
+   "en": "Why didn't you protect my brother!?",
    "box": "shout",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:1:8",
    "jp": "ごめん。リカルド君からは、[n]クラーラちゃんを助けるのを[n]優先したいと頼まれていたから……。",
-   "en": "",
+   "en": "I'm sorry. Ricardo-kun asked us to put[n]saving you first, Clara-chan...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:1:10",
    "jp": "すみません。[n]私が……あの人達に捕まったのが[n]原因なのに……。",
-   "en": "",
+   "en": "I'm sorry. It's all because... I let those[n]people catch me...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:1:11",
    "jp": "%sさんは…ちゃんと[n]自分の仕事をしてくれたのに…[n]私……。",
-   "en": "",
+   "en": "You did your job properly,[n]%s-san... and yet I...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:1:13",
    "jp": "ごめん。[n]……力になれなくて。",
-   "en": "",
+   "en": "I'm sorry... that I couldn't help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:1:15",
    "jp": "今日はありがとうございました。[n]私……諦めませんから。",
-   "en": "",
+   "en": "Thank you very much for today. I'm... not[n]going to give up.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:2:4",
    "jp": "また助けられたな。",
-   "en": "",
+   "en": "You've saved me again.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:6",
    "jp": "お兄ちゃん……。[n]それに、%sさん。[n]ありがとうございました。",
-   "en": "",
+   "en": "Brother... And %s-san. Thank[n]you very much.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:2:8",
    "jp": "うん。[n]けど、いきなり誘拐するなんて…[n]手段が許せないよ。",
-   "en": "",
+   "en": "Yeah. But kidnapping somebody out[n]of the blue... I can't forgive the way[n]they do things.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:2:10",
    "jp": "うむ。オイラも親父のことを[n]少し甘く見ていたようだ。",
-   "en": "",
+   "en": "Mm. It seems I underestimated my old[n]man a little, too.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:12",
    "jp": "まさか……家族に手を出すなんて…。",
-   "en": "",
+   "en": "I never thought... he'd lay a hand on[n]his own family...",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:14",
    "jp": "お兄ちゃん……。",
-   "en": "",
+   "en": "Brother...",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn228:2:17",
    "jp": "親父から逃げているだけじゃダメだ。[n]オイラは、親父と戦って[n]勝たないといけない。",
-   "en": "",
+   "en": "It's no good just running from my old man.[n]I have to fight him, and I have to win.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:18",
    "jp": "今すぐというわけじゃないけど、[n]その時は%sさんの[n]力をオイラに貸して欲しい。",
-   "en": "",
+   "en": "Not right this minute, but when that time[n]comes, I want you to lend me your[n]strength, %s-san.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:21",
    "jp": "うん。いいよ。",
-   "en": "",
+   "en": "Yeah. Sure.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:2:23",
    "jp": "本当にいいのか。[n]前に、オイラはあんな生意気な[n]ことを言ったのに。",
-   "en": "",
+   "en": "Are you really sure? Even after I was so[n]cheeky to you before?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn228:2:25",
    "jp": "気にしてないよ。[n]僕の力でよかったら、[n]いつでも協力する。",
-   "en": "",
+   "en": "I don't mind. If my strength is any use to[n]you, I'll help you anytime.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn228:2:27",
    "jp": "%sさん。[n]ありがとうございます。",
-   "en": "",
+   "en": "%s-san, thank you very much.",
    "box": "msg",
    "speaker": "クラーラ"
   }

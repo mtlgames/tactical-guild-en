@@ -3,196 +3,196 @@
   {
    "id": "scn257:0:7",
    "jp": "貴公が、我輩の願いを[n]聞いてくれるという冒険者殿か。",
-   "en": "",
+   "en": "Are you the good adventurer who will[n]grant my wish?",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:9",
    "jp": "はい。[n]%sと言います。",
-   "en": "",
+   "en": "Yes. My name is %s.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:10",
    "jp": "あなたが……[n]あの、デッドランさんなんですか？",
-   "en": "",
+   "en": "Are you... um, Deadran-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:12",
    "jp": "ほう、我輩の名を知っておるのかね。",
-   "en": "",
+   "en": "Oh? You know my name, do you?",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:14",
    "jp": "いかにも、我輩こそが[n]無謀の2つ名で恐れられる[n]海賊デッドランである！！",
-   "en": "",
+   "en": "Indeed, I am the pirate Deadran, feared[n]by the name of 'the Reckless'!!",
    "box": "shout",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:16",
    "jp": "このような場所にまで名が届いておる[n]とは我輩の名も有名になったものだ。",
-   "en": "",
+   "en": "To think it has reached even a place like[n]this. My name has grown famous indeed.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:18",
    "jp": "あっ、すみません。[n]じつは僕は、外から来たので[n]それでその名前も。",
-   "en": "",
+   "en": "Oh, I'm sorry. Actually, I come from[n]outside, so that's how I know the name.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:20",
    "jp": "なるほどなるほど。",
-   "en": "",
+   "en": "I see, I see.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:21",
    "jp": "確かに、この地で我輩のことを[n]知ってる者がいるはずもないからな。",
-   "en": "",
+   "en": "True, there is no reason for anyone in[n]this land to know of me.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:23",
    "jp": "しかし、我輩のことを知っていると[n]言うわりには驚いておらぬようだが？",
-   "en": "",
+   "en": "Yet for someone who knows of me, you do[n]not seem surprised.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:24",
    "jp": "知っておるのであろう？[n]我輩が既に、軍に捕まり[n]処刑されているということを。",
-   "en": "",
+   "en": "You do know, I trust, that I was[n]caught by the navy and have already[n]been executed?",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:26",
    "jp": "前にも一度似たような[n]ことがあったので。",
-   "en": "",
+   "en": "Something like this happened to me[n]once before.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:28",
    "jp": "おぉ、我輩以外にも死してもなお、[n]この世をさ迷う者がいたのか。",
-   "en": "",
+   "en": "Oh! So I am not the only one who wanders[n]this world even in death.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:30",
    "jp": "いや、我輩だけが、特別と思うのは[n]少し自惚れであったか。",
-   "en": "",
+   "en": "Well, perhaps it was a little vain to think[n]myself special.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:32",
    "jp": "ふむ、しかし好都合であるな。[n]経験済みであるならば話が早い。",
-   "en": "",
+   "en": "Hm, but how convenient. If you have done[n]this before, it will save us time.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:34",
    "jp": "貴公には、我輩の未練を[n]断ち切るため少し手伝っていただく。",
-   "en": "",
+   "en": "You shall lend me a little help, so[n]that I may be free of the regret[n]that ties me here.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:43",
    "jp": "ところで……[n]聞いてもいいですか？[n]その未練というものを。",
-   "en": "",
+   "en": "By the way... may I ask what it is, this[n]regret of yours?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:45",
    "jp": "よかろう。[n]謎があれば知りたくなる。[n]それが人というものだ。",
-   "en": "",
+   "en": "Very well. Where there is a mystery, one[n]wants to know. Such is man.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:46",
    "jp": "我輩にも、家族と呼べる者がいた。[n]我輩が最後の航海に挑む前、[n]虫の知らせとでも言うのであろうな。",
-   "en": "",
+   "en": "Even I had those I could call family.[n]Before my final voyage, call it a[n]premonition, if you will...",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:47",
    "jp": "嫌な予感がし、万が一のため[n]妻と娘をこの地、新大陸へと[n]旅立たせた。",
-   "en": "",
+   "en": "I had an ill feeling, and to be safe I[n]sent my wife and daughter here, to the[n]new continent.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:48",
    "jp": "アレは我輩の海賊行為を危険だと[n]いつも心配しておったからな。",
-   "en": "",
+   "en": "My wife always did worry that my piracy[n]was dangerous, you see.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:49",
    "jp": "次の航海が終われば、引退し[n]新大陸で平凡に暮らそうと言うと[n]何も言わずに行ってくれたよ。",
-   "en": "",
+   "en": "One more voyage, I said, then I retire[n]and we live a plain life there. She left[n]without a word.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:50",
    "jp": "最後の航海の結果は[n]貴公も知っての通りである。",
-   "en": "",
+   "en": "How that final voyage ended, you[n]already know.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:52",
    "jp": "嫌な予感がしていたんですよね。[n]どうして一緒に行かなかったん[n]ですか？",
-   "en": "",
+   "en": "You had a bad feeling about it, right? Why[n]didn't you go with them?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn257:0:54",
    "jp": "我輩は海賊である。[n]海賊が船を降りるというのは、[n]死ぬ時だけである。",
-   "en": "",
+   "en": "I am a pirate. A pirate leaves his ship only[n]when he dies.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:56",
    "jp": "我輩はそういう生き方を選び、[n]それを変えることができなかった。",
-   "en": "",
+   "en": "That is the life I chose, and I could[n]not change it.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:57",
    "jp": "本来なら、我輩が処刑され、[n]デッドラン海賊団は終わるはず[n]だったのだがな。",
-   "en": "",
+   "en": "With my execution, the Deadran Pirates[n]should have come to an end. And yet...",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn257:0:59",
    "jp": "おっと、着いてしまったようだな。[n]では貴公、参ろうか。海賊退治へ。",
-   "en": "",
+   "en": "Oh, it seems we have arrived. Shall we, my[n]good sir? There are pirates to put down.",
    "box": "msg",
    "speaker": "デッドラン"
   }

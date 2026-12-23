@@ -3,98 +3,98 @@
   {
    "id": "scn203:1:4",
    "jp": "これで、俺様の勝ちだ！！",
-   "en": "",
+   "en": "And that makes me the winner!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:1:5",
    "jp": "本来なら、身包みを剥いでやるところ[n]だが、逃げずにここまで来た[n]その勇気に免じて見逃してやるぜ。",
-   "en": "",
+   "en": "By rights I'd strip you bare, but you had[n]the guts to come here and not run, so[n]I'll let you off.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:1:6",
    "jp": "それじゃあな。",
-   "en": "",
+   "en": "See you around.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:6",
    "jp": "くそっ、何しやがるてめぇ！！[n]俺様を誰だと思ってんだ。[n]マルティーニ様だぞ。",
-   "en": "",
+   "en": "Damn it, get your hands off me!! Who do[n]you think I am? I'm the great Martini!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:7",
    "jp": "さっさと俺様を解放しろ！！",
-   "en": "",
+   "en": "Let me go right now!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:9",
    "jp": "駄目だよ。悪いけど、[n]騎士団に逮捕してもらうよ。",
-   "en": "",
+   "en": "No. I'm sorry, but I'm handing you over[n]to the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn203:2:11",
    "jp": "くっそ～。[n]俺様の野望がこんなところで[n]終わるなんて…。",
-   "en": "",
+   "en": "Damn iiit! To think the great Martini's[n]ambition ends in a place like this...",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:15",
    "jp": "くそっ、負けちまったか……。",
-   "en": "",
+   "en": "Damn, I lost, huh...?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:17",
    "jp": "同じ相手に、2度も負けるようじゃ、[n]俺様もその程度だってことか。",
-   "en": "",
+   "en": "Losing to the same guy twice... Guess[n]that's all the great Martini amounts to.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:19",
    "jp": "……盗賊を辞める気は[n]ないんだよね。",
-   "en": "",
+   "en": "...You're not going to quit being a[n]bandit, are you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn203:2:21",
    "jp": "ねぇな。[n]さぁ、俺を騎士団に連れて行け。",
-   "en": "",
+   "en": "Nope. Go on, take me to the Knights.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:23",
    "jp": "一度、脱走しちまったんだ。[n]そう簡単に、外には出られない[n]だろうが。",
-   "en": "",
+   "en": "I've broken out once already, so I doubt[n]I'll be getting out again so easy.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:25",
    "jp": "その程度の覚悟がなくて、[n]盗賊ができるわけねぇだろ！！[n]さぁ、早くしろ！！",
-   "en": "",
+   "en": "You can't be a bandit if you ain't ready[n]for that much!! Come on, get on with it!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn203:2:27",
    "jp": "わかった。[n]騎士団まで一緒に来てもらうよ。",
-   "en": "",
+   "en": "All right. You're coming with me[n]to the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,119 +3,119 @@
   {
    "id": "scn253:0:7",
    "jp": "すまぬ。[n]だが、時は一刻を争う。",
-   "en": "",
+   "en": "I am sorry. But there is not a[n]moment to lose.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn253:0:9",
    "jp": "クシュナさんが見つかったん[n]ですよね。[n]一刻を争うって何があったんですか。",
-   "en": "",
+   "en": "You've found Kushna-san, right? Not a[n]moment to lose? What happened?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn253:0:11",
    "jp": "クシュナ様は……敵の手により、[n]処刑されようとしている。",
-   "en": "",
+   "en": "Kushna-sama is... about to be executed[n]by the enemy.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn253:0:13",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn253:0:15",
    "jp": "詳しい説明は後だ。[n]今は一刻も早くクシュナ様の元へ。",
-   "en": "",
+   "en": "I will explain later. We must get to[n]Kushna-sama at once.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn253:0:17",
    "jp": "………わかりました。[n]急ぎましょう。",
-   "en": "",
+   "en": "...All right. Let's hurry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn253:0:26",
    "jp": "私を殺したところで、[n]何も変わりませんよ。",
-   "en": "",
+   "en": "Killing me will not change anything.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:28",
    "jp": "安っぽい命乞いの言葉だな。[n]それを決めるのは、貴様ではない[n]神の代理人であるこの私だ。",
-   "en": "",
+   "en": "What a cheap way to beg for your life.[n]That is for me to decide, as the agent of[n]God, not you.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:30",
    "jp": "………………。[n]私たちには神を汚すなと言いながら[n]自分は神を語るのですか？",
-   "en": "",
+   "en": "... You tell us not to defile God, yet you[n]speak in God's name yourself?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:32",
    "jp": "私は、本国よりこの国に神の名を[n]伝えるために遣わせられたのだ。[n]神の代理人としてな。",
-   "en": "",
+   "en": "I was sent here from the home country[n]to spread the name of God. As the[n]agent of God.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:34",
    "jp": "全てに神が宿るなどと語り、[n]神を貶める貴様らと一緒にするな。",
-   "en": "",
+   "en": "You say a god dwells in everything[n]and so demean God. Do not compare[n]me to your kind.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:36",
    "jp": "唯一絶対にして、[n]無二の存在でしたか？",
-   "en": "",
+   "en": "The one and only, absolute, without[n]equal. Was that it?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:38",
    "jp": "そんなものが、本当に存在[n]すると思っているのですか？",
-   "en": "",
+   "en": "Do you believe that such a thing[n]really exists?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:40",
    "jp": "そう、この世は不完全であるため[n]完全である神は存在できない。",
-   "en": "",
+   "en": "Indeed, this world is imperfect, and so[n]God, who is perfect, cannot exist in it.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:42",
    "jp": "だからこそ、私のように神の教えを[n]広める代理人が必要となるわけだ。",
-   "en": "",
+   "en": "That is exactly why an agent such as I is[n]needed to spread the teachings of God.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:44",
    "jp": "何か言い残すことはあるか？[n]神の使いを詐称する魔女よ。",
-   "en": "",
+   "en": "Have you any last words, witch who[n]poses as a messenger of the gods?",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:45",
    "jp": "我が神は慈悲深い存在だ。[n]遺言くらいは聞いてやろう。",
-   "en": "",
+   "en": "My God is a merciful one. I shall at least[n]hear your last wishes.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
@@ -129,70 +129,70 @@
   {
    "id": "scn253:0:49",
    "jp": "私を処刑したら、[n]彼を……アトラを開放して下さい。",
-   "en": "",
+   "en": "Once you have executed me, please set[n]him... set Atra free.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:51",
    "jp": "それはできんな。",
-   "en": "",
+   "en": "That I cannot do.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:53",
    "jp": "あの者は、魂を魔に犯されている。[n]神に奉仕することにより、魔に[n]犯された魂を浄化しているところだ。",
-   "en": "",
+   "en": "Evil has tainted that man's soul. By[n]serving God, he is having it cleansed.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:55",
    "jp": "そうしたのは、[n]あなた達ではないですか！！",
-   "en": "",
+   "en": "Was it not you people who[n]did that to him!?",
    "box": "shout",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:57",
    "jp": "どうやら、[n]言い残す言葉はないようだな。",
-   "en": "",
+   "en": "It seems you have no last words, then.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:59",
    "jp": "では、これより、[n]邪教を崇める魔女の処刑を行う！",
-   "en": "",
+   "en": "We shall now execute this witch, a[n]worshipper of a false faith!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:61",
    "jp": "アトラ……。[n]愚かな私を許してください……。",
-   "en": "",
+   "en": "Atra... Please forgive me for[n]being so foolish...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:62",
    "jp": "ですが、あなただけは……[n]私の命に代えても……。",
-   "en": "",
+   "en": "But you, at least... even if it[n]costs me my life...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn253:0:64",
    "jp": "やれ！！",
-   "en": "",
+   "en": "Do it!!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn253:0:67",
    "jp": "待て！！！",
-   "en": "",
+   "en": "Stop!!!",
    "box": "shout",
    "speaker": "(hero)"
   }

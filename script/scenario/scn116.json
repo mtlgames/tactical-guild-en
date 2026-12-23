@@ -3,504 +3,504 @@
   {
    "id": "scn116:3:10",
    "jp": "よく来ましたね。[n]%sさん。[n]私達は歓迎します。",
-   "en": "",
+   "en": "So good of you to come, %s-san.[n]We welcome you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:12",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:3:14",
    "jp": "ですが、危険ですので、[n]壁の方に寄っていただけますか？",
-   "en": "",
+   "en": "It is dangerous there, though. Would you[n]mind moving over to the wall?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:16",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:3:23",
    "jp": "『ラフェルト』！！",
-   "en": "",
+   "en": "'Rafelt'!!",
    "box": "shout",
    "speaker": "？？？"
   },
   {
    "id": "scn116:3:25",
    "jp": "『トルネードダンス』！！",
-   "en": "",
+   "en": "'Tornado Dance'!!",
    "box": "shout",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:34",
    "jp": "へぇ、よく気付いたね。",
-   "en": "",
+   "en": "Oh? Well spotted.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:36",
    "jp": "そんな。[n]どうしてここが。",
-   "en": "",
+   "en": "No... How did you find this place?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:3:38",
    "jp": "馬鹿じゃないのお前ら？[n]街中で、あんなに堂々と聞き込み[n]なんてしてさ。",
-   "en": "",
+   "en": "What are you lot, stupid? Asking[n]around in the middle of town, right[n]out in the open.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:40",
    "jp": "まぁ、ヴァーラは気にしてないみたい[n]だったけど、念のために見張りを[n]付けておいてよかったよ。",
-   "en": "",
+   "en": "Vaara didn't seem to care, but I'm glad I[n]had you watched just in case.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:41",
    "jp": "探していた、敵のアジトを[n]見つけてくれたんだからさ。",
-   "en": "",
+   "en": "After all, you found the enemy hideout we[n]were looking for.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:43",
    "jp": "……後をつけられていたなんて…[n]私達のせいで。",
-   "en": "",
+   "en": "...To think that we were followed...[n]This is our fault.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:3:45",
    "jp": "あら、そのことでしたら、[n]気になさらなくても構わないですよ。[n]こうなることは予測済みでしたから。",
-   "en": "",
+   "en": "Oh, if that's what troubles you, please[n]don't mind it. I had foreseen that this[n]would happen.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:53",
    "jp": "ようこそいらっしゃいました。[n]フロイさん。",
-   "en": "",
+   "en": "Welcome, Floy-san. How nice[n]of you to come.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:55",
    "jp": "それでは、[n]神の怒りを渡して下さいますか？",
-   "en": "",
+   "en": "Now, would you be so kind as to hand[n]over the Wrath of God?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:57",
    "jp": "僕達が来ることを読んでいたって[n]言うんだ。やるじゃない。でもさ…[n]でもさ…",
-   "en": "",
+   "en": "So you saw us coming, you say. Not bad.[n]But you know... you know...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:59",
    "jp": "その程度で勝った気に[n]なってんじゃねぇよ！！！[n]死ね！！！　",
-   "en": "",
+   "en": "Don't go thinking you've won with[n]just that!!! Die!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:60",
    "jp": "『ラフェルト』！！",
-   "en": "",
+   "en": "'Rafelt'!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:69",
    "jp": "な、なんだ！？",
-   "en": "",
+   "en": "Wh-What's this!?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:71",
    "jp": "生き埋めになりたくなければ、[n]それ以上使わない方がいいですよ。",
-   "en": "",
+   "en": "I wouldn't use that any more, unless you[n]wish to be buried alive.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:72",
    "jp": "この遺跡は、崩れやすいですから、[n]あと一度でも使えば、崩れてしまう[n]かもしれませんね。",
-   "en": "",
+   "en": "These ruins crumble so easily. Use it[n]even once more, and they may well[n]collapse, I'm afraid.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:3:74",
    "jp": "ちっ、舐めた真似を…。[n]そのくらいで勝った気になるなよ。[n]お前たち、やれ！！",
-   "en": "",
+   "en": "Tch, making a fool of me... Don't think that[n]means you've won. Get them, you lot!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:3:76",
    "jp": "おぉぉ！！",
-   "en": "",
+   "en": "Yeaaah!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn116:3:78",
    "jp": "ノーラさん、僕達も戦います。",
-   "en": "",
+   "en": "Nora-san, we'll fight too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:3:80",
    "jp": "はい。[n]それでは、お願いします。",
-   "en": "",
+   "en": "Yes. Then I shall count on you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:8:9",
    "jp": "%sさん。[n]今からでも遅くありません。[n]あなた達は……。",
-   "en": "",
+   "en": "%s-san. It is still not too late. All[n]of you should...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:8:11",
    "jp": "だめだよ。ロゼッタさん。[n]僕の気持ちは変わらない。",
-   "en": "",
+   "en": "No, Rosetta-san. My feelings[n]haven't changed.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:8:13",
    "jp": "それに、騎士団に後を[n]つけられたのは僕達の責任です。",
-   "en": "",
+   "en": "Besides, it's our responsibility that the[n]Knights followed us here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:8:15",
    "jp": "それなのに、[n]黙って見ているなんてできません。",
-   "en": "",
+   "en": "I can't just stand by and[n]watch after that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:8:17",
    "jp": "……わかりました。[n]ですが、危険なことはしないで[n]くださいね。",
-   "en": "",
+   "en": "...Very well. But please, do not do[n]anything dangerous.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:8:19",
    "jp": "そういう、ロゼッタさんこそ、[n]無茶はしないで下さいよ。",
-   "en": "",
+   "en": "You're one to talk, Rosetta-san. Please[n]don't do anything reckless yourself.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:9:9",
    "jp": "すみません。[n]僕達のせいでこの場所が騎士団に…",
-   "en": "",
+   "en": "I'm sorry. It's our fault the Knights[n]found this place...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:9:11",
    "jp": "気になさらないで下さい。[n]こちらの方が申しわけなくなります。",
-   "en": "",
+   "en": "Please don't let it trouble you. You'll make[n]me feel quite guilty.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:9:13",
    "jp": "私達が貴方達を騎士団を引き寄せる[n]ための餌として、利用したのですよ。",
-   "en": "",
+   "en": "You see, we used you as bait to draw the[n]Knights here.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:9:15",
    "jp": "餌……ですか。",
-   "en": "",
+   "en": "As... bait?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:9:17",
    "jp": "ですから、戦いは私達に任せて、[n]%sさん達は安全な場所へ。",
-   "en": "",
+   "en": "So please leave the fighting to us,[n]%s-san, and go somewhere[n]safe, all of you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:9:19",
    "jp": "そういうわけにもいきませんよ。[n]僕達にも、騎士団と戦う理由が[n]ありますから。",
-   "en": "",
+   "en": "We can't do that. We have our own[n]reasons to fight the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:9:21",
    "jp": "そうですか……",
-   "en": "",
+   "en": "I see...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:9:23",
    "jp": "わかりました。[n]それでは、協力をお願い致します。",
-   "en": "",
+   "en": "Very well. Then I would be[n]glad of your help.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:9:25",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:10:9",
    "jp": "あなた方は、どうして[n]騎士団と戦っているのですか？",
-   "en": "",
+   "en": "Why is it that you people fight[n]the Knights?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:10:11",
    "jp": "どうして、ですか……。",
-   "en": "",
+   "en": "Why, you ask...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:13",
    "jp": "理由は人それぞれありますが、[n]大半は、聞いて楽しいものでは[n]ありませんよ。",
-   "en": "",
+   "en": "Each of us has a reason of our own,[n]but most of them don't make for[n]pleasant listening.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:15",
    "jp": "………恨み…ですか。",
-   "en": "",
+   "en": "...Is it... hatred?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:10:17",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yes.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:19",
    "jp": "ですが……そうですね。[n]私に限って言えば違いますね。",
-   "en": "",
+   "en": "Although... let me see. In my own case, it's[n]something else.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:21",
    "jp": "私にとって騎士団は[n]目的ではありません。[n]ただの障害です。",
-   "en": "",
+   "en": "To me, the Knights are not the goal. They[n]are merely an obstacle.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:23",
    "jp": "障害ですか？",
-   "en": "",
+   "en": "An obstacle?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:10:25",
    "jp": "私には、やらなければ[n]いけないことがありますから。",
-   "en": "",
+   "en": "There is something I must do, you see.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:27",
    "jp": "さぁ、つまらない話は[n]これでおしまいです。",
-   "en": "",
+   "en": "Now, now, that's enough dull talk.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:29",
    "jp": "今は、目の前の[n]騎士団の方々をどうにかしましょう。",
-   "en": "",
+   "en": "For the moment, let's do something about[n]these gentlemen of the Knights.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn116:10:31",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:11:9",
    "jp": "ん、君は……。",
-   "en": "",
+   "en": "Hm? You're...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:11:11",
    "jp": "そうだ。思い出した。[n]君って、あの時村にいた奴だろ。",
-   "en": "",
+   "en": "Oh, right. Now I remember. You were there[n]in the village that time.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:11:13",
    "jp": "久しぶりですね。",
-   "en": "",
+   "en": "It's been a while.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:11:15",
    "jp": "馬鹿だね～キミは。[n]ロゼッタなんて疫病神にとりつかれる[n]なんてさ。",
-   "en": "",
+   "en": "You really are a fool, you know? Letting a[n]jinx like Rosetta latch on to you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:11:17",
    "jp": "疫病神？",
-   "en": "",
+   "en": "A jinx?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn116:11:19",
    "jp": "そう。君がここで死ぬのは[n]全てロゼッタのせいさ。[n]みんな、あの女が悪いのさ。",
-   "en": "",
+   "en": "That's right. It's all Rosetta's fault you're[n]going to die here. That woman's to blame[n]for everything.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:11:21",
    "jp": "じゃあね。[n]お、ば、か、さ、ん！！",
-   "en": "",
+   "en": "Bye-bye, you lit-tle fool!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:9",
    "jp": "…フロイ…。",
-   "en": "",
+   "en": "...Floy...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:12:11",
    "jp": "やぁ、ロゼッタ。[n]君は本当に役に立つよ。",
-   "en": "",
+   "en": "Hey, Rosetta. You really are[n]useful, you know.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:12",
    "jp": "君のお陰でこの遺跡にいる奴らを[n]みな殺しにできるよ。",
-   "en": "",
+   "en": "Thanks to you, I get to slaughter every[n]last one of them in these ruins.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:14",
    "jp": "何故こんなことを、[n]するのですか？",
-   "en": "",
+   "en": "Why are you doing this?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn116:12:16",
    "jp": "何故って何を言ってるのさ。",
-   "en": "",
+   "en": "Why? What are you talking about?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:18",
    "jp": "チェルシー村を壊滅させた[n]凶悪な盗賊団を討伐するのは、[n]騎士団の本分って奴だよ。",
-   "en": "",
+   "en": "Hunting down the vicious bandits who[n]wiped out Chelsea Village is what the[n]Knights are for.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:20",
    "jp": "お前こそ、どうして[n]そっちにいるんだよ！！[n]お前の居場所はこっちだろ！！！",
-   "en": "",
+   "en": "Why are YOU over there!? Your place is[n]over here, isn't it!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:12:22",
    "jp": "いつも、いつも！！[n]どうして、お前のわがままは！[n]見逃されるんだよ！！",
-   "en": "",
+   "en": "Always, always!! Why do they always let[n]you get away with being so selfish!?",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:13:9",
    "jp": "ようやく、見つけたっスよ。",
-   "en": "",
+   "en": "Finally found you!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn116:13:11",
    "jp": "何？　まだ生きてたのキミ。[n]本当にしぶといね。",
-   "en": "",
+   "en": "What? You're still alive? You really don't[n]know when to quit.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:13:13",
    "jp": "オレは、絶対に[n]お前達を許さないっスよ。",
-   "en": "",
+   "en": "I'm never gonna forgive you[n]people. Never!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn116:13:15",
    "jp": "ほんと、キミってさ。[n]無駄に汗臭い奴だよね。",
-   "en": "",
+   "en": "Honestly, you're such a pointlessly[n]sweaty guy, you know that?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn116:13:17",
    "jp": "そういう所がうざいって言うんだよ！[n]さっさと、消えろよ！！！　",
-   "en": "",
+   "en": "That's what makes you such a pest! Just[n]get lost already!!!",
    "box": "shout",
    "speaker": "フロイ"
   }

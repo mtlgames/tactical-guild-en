@@ -3,147 +3,147 @@
   {
    "id": "scn267:1:3",
    "jp": "なかなかやるではないか、[n]仕方がない。切り札を使わせて[n]もらうぞ。",
-   "en": "",
+   "en": "Not bad at all. I have no choice, then. I[n]shall play my trump card.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:1:5",
    "jp": "何をするのか知らないけどね。[n]無駄なんだよ！！　死にな！！",
-   "en": "",
+   "en": "I don't know what you're up to, but[n]it's no use!! Die!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:1:8",
    "jp": "来い！！[n]謎の男、2号！！　3号！！",
-   "en": "",
+   "en": "Come forth!! Mystery Man No. 2!! No. 3!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:1:22",
    "jp": "殿下は、やらせはしない！！",
-   "en": "",
+   "en": "You shall not touch His Highness!!",
    "box": "shout",
    "speaker": "？？？"
   },
   {
    "id": "scn267:1:36",
    "jp": "この…命にかけても……。",
-   "en": "",
+   "en": "I swear it... on my very life...",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn267:1:38",
    "jp": "なっ、何者だい。あんた達は！！",
-   "en": "",
+   "en": "Wha-- Who are you people!?",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:1:41",
    "jp": "王国、近衛……[n]もとい、謎の男2号だ。",
-   "en": "",
+   "en": "Royal Gua-- I mean, Mystery Man No. 2.",
    "box": "msg",
    "speaker": "謎の男2号"
   },
   {
    "id": "scn267:1:43",
    "jp": "同じく…謎の男3号…。",
-   "en": "",
+   "en": "Likewise... Mystery Man No. 3...",
    "box": "msg",
    "speaker": "謎の男3号"
   },
   {
    "id": "scn267:1:46",
    "jp": "ふっ、見たか。[n]余と心を交わした友、言わば兄弟。[n]謎の男2号と3号の実力を！！",
-   "en": "",
+   "en": "Ha, did you see? Friends of my heart,[n]nay, brothers! Such is the might of[n]Mystery Man No. 2 and No. 3!!",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:1:50",
    "jp": "あの……殿下……。[n]この名前どうにかなりませんか？",
-   "en": "",
+   "en": "Um... Your Highness, about that name...[n]Couldn't we do something about it?",
    "box": "msg",
    "speaker": "謎の男2号"
   },
   {
    "id": "scn267:1:52",
    "jp": "ならん。",
-   "en": "",
+   "en": "We could not.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:1:55",
    "jp": "我が魂の主。謎の男様を[n]傷つけた罪。万死に値する。[n]さぁ、覚悟するがいい。",
-   "en": "",
+   "en": "You harmed Mystery Man-sama, the lord[n]of my soul. For that, ten thousand[n]deaths! Prepare yourself.",
    "box": "msg",
    "speaker": "謎の男3号"
   },
   {
    "id": "scn267:1:58",
    "jp": "ノリノリだな。お前。",
-   "en": "",
+   "en": "You're loving this.",
    "box": "msg",
    "speaker": "謎の男2号"
   },
   {
    "id": "scn267:1:61",
    "jp": "ちぃ、一匹でもうっとうしいって[n]いうのに……。",
-   "en": "",
+   "en": "Tch, one of those pests was[n]bad enough...",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:2:3",
    "jp": "ちぃ、ただの馬鹿の癖に、[n]以外にやるじゃない。",
-   "en": "",
+   "en": "Tch, not half bad for a plain idiot.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:3:1",
    "jp": "邪魔が入った。引き上げるよ！！",
-   "en": "",
+   "en": "We've got company. Pull out!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:3:9",
    "jp": "なっ、待つのである。[n]貴様ら、敵に背を向けるか！！",
-   "en": "",
+   "en": "Wha-- Wait! Do you turn your backs[n]on your foe!?",
    "box": "shout",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:3:11",
    "jp": "くっ、逃したか。",
-   "en": "",
+   "en": "Ngh, they got away.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:3:14",
    "jp": "あっ、殿下。[n]それでは、私達は先に失礼[n]させてもらいます。",
-   "en": "",
+   "en": "Oh, Your Highness. We'll be taking our[n]leave now, if you'll excuse us.",
    "box": "msg",
    "speaker": "謎の男2号"
   },
   {
    "id": "scn267:3:16",
    "jp": "うむ。ご苦労であった。",
-   "en": "",
+   "en": "Mm. Well done.",
    "box": "msg",
    "speaker": "謎の男"
   },
   {
    "id": "scn267:3:19",
    "jp": "はっ、労いの言葉。[n]感激の極みで御座います。[n]それでは。",
-   "en": "",
+   "en": "Sir! Your praise overwhelms me! And[n]now, farewell.",
    "box": "msg",
    "speaker": "謎の男3号"
   }

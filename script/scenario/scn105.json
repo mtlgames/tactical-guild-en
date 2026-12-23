@@ -3,175 +3,175 @@
   {
    "id": "scn105:0:2",
    "jp": "僕はロゼッタさんと一緒に行くよ。[n]村が襲われているなら、[n]それを見過ごすことはできない。",
-   "en": "",
+   "en": "I'm going with Rosetta-san. If a[n]village is under attack, I can't just[n]look the other way.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:4",
    "jp": "すみません。[n]%sさん。",
-   "en": "",
+   "en": "I am sorry, %s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn105:0:6",
    "jp": "ごめん、リア。",
-   "en": "",
+   "en": "I'm sorry, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:8",
    "jp": "別にいいわよ。[n]なんとなくそうなるかなって気も[n]してたから。",
-   "en": "",
+   "en": "It's fine. I had a feeling it would turn[n]out this way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn105:0:10",
    "jp": "行くからには、[n]絶対に村を救いなさいよ。",
-   "en": "",
+   "en": "If you're going, then you'd better save[n]that village. No excuses.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn105:0:12",
    "jp": "それじゃ、%s。[n]またね。",
-   "en": "",
+   "en": "Well then, %s. See you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn105:0:16",
    "jp": "ごめんね、ナツ。",
-   "en": "",
+   "en": "I'm sorry, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:18",
    "jp": "気にしないで%s。[n]ボクがわがまま言ってるんだから。",
-   "en": "",
+   "en": "Don't worry about it, %s. I'm the[n]one being selfish.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn105:0:20",
    "jp": "大丈夫だよ。[n]ボクのことは心配しないで。",
-   "en": "",
+   "en": "I'll be fine! You don't have to[n]worry about me.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn105:0:22",
    "jp": "それじゃあ、%s！[n]またね～！！",
-   "en": "",
+   "en": "Okay, %s! See ya!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn105:0:26",
    "jp": "行ってしまいましたね。[n]すみません。気を使わせてしまって。",
-   "en": "",
+   "en": "They have gone. I am sorry. They were[n]being considerate for my sake.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn105:0:28",
    "jp": "僕が決めたことだから[n]ロゼッタさんは気にしないで下さい。",
-   "en": "",
+   "en": "It was my decision, so please don't let it[n]trouble you, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:30",
    "jp": "あれ？[n]そういえば…ダールさんは？",
-   "en": "",
+   "en": "Huh? Come to think of it...[n]where's Dahl-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:32",
    "jp": "そう言えば……[n]今日はまだ会っていませんね？",
-   "en": "",
+   "en": "Now that you mention it... I have not seen[n]him yet today.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn105:0:35",
    "jp": "あっ、%s君。",
-   "en": "",
+   "en": "Ah, %s-kun!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn105:0:37",
    "jp": "大変、ダール君が部屋にいないのよ。[n]しかも、こんなのが残されてて。",
-   "en": "",
+   "en": "Trouble! Dahl-kun's not in his room. And[n]look what he left behind.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn105:0:39",
    "jp": "これは、ダールの字ですね。[n]書置きですか…読みます。",
-   "en": "",
+   "en": "This is Dahl's handwriting. A[n]note... I will read it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn105:0:41",
    "jp": "「%sさん。ロゼッタさん。[n]　すみません。",
-   "en": "",
+   "en": "\"%s-san, Rosetta-san.[n]Sorry about this.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn105:0:43",
    "jp": "「さっき、騎士団から連絡が[n]　あったんスけど、村が…。",
-   "en": "",
+   "en": "\"Just got word from the Knights, y'know,[n]and it's my village...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn105:0:45",
    "jp": "「オレの生まれた村が[n]　襲われているらしいんスよ。",
-   "en": "",
+   "en": "\"Sounds like the village I was born in is[n]under attack.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn105:0:47",
    "jp": "「勝手なことしているのはわかって[n]　いるっス。",
-   "en": "",
+   "en": "\"I know I got no right to go running[n]off on my own.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn105:0:49",
    "jp": "「けど、じっとしていられないっス。[n]　オレは一足先に行かせて[n]　もらうっスよ。",
-   "en": "",
+   "en": "\"But I just can't sit still. Gotta go on[n]ahead of you. Sorry!\"",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn105:0:53",
    "jp": "勝手なことを……。",
-   "en": "",
+   "en": "Acting on his own like this...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn105:0:55",
    "jp": "早く、ダールさんを[n]追いかけた方が良さそうですね。",
-   "en": "",
+   "en": "I think we'd better go after[n]Dahl-san, and quickly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn105:0:57",
    "jp": "はい。ですが…[n]何もなければいいのですが……。",
-   "en": "",
+   "en": "Yes. Still... I only hope that nothing[n]has happened...",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

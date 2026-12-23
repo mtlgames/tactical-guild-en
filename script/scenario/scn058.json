@@ -3,77 +3,77 @@
   {
    "id": "scn058:0:8",
    "jp": "懐かしい…。[n]そういえば、学士になってから、[n]一度も帰ってなかったっけ。",
-   "en": "",
+   "en": "This takes me back... Come to think of it,[n]I haven't been home once since I[n]became a Scholar.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:10",
    "jp": "リアは、この街に住んでいたの？",
-   "en": "",
+   "en": "Did you live in this city, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn058:0:12",
    "jp": "そうよ。[n]学士になる直前までだから……[n]10年くらいになるわね。",
-   "en": "",
+   "en": "Yes. Until just before I became a Scholar,[n]so... about ten years.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:13",
    "jp": "でも、この国で他に勉強できる街[n]なんてないし、学士っていったら、[n]この街出身の人ばかりよ。",
-   "en": "",
+   "en": "But there's nowhere else in this[n]country to study. Nearly every Scholar[n]comes from here.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:15",
    "jp": "ねぇねぇリアちゃん。[n]一つ質問なんだけど。",
-   "en": "",
+   "en": "Hey, hey, Lia-chan. Big sis has a question.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn058:0:18",
    "jp": "この街っていつもこんなに[n]騒がしいのかな？",
-   "en": "",
+   "en": "Is this city always this noisy?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn058:0:20",
    "jp": "時々、魔道実験中の[n]魔物が逃げ出すって事件が[n]あったけど…",
-   "en": "",
+   "en": "Now and then, a monster they were using[n]in a magical experiment would escape...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:21",
    "jp": "ここまで、溢れ返ることなんて[n]なかったわね。",
-   "en": "",
+   "en": "but the place was never[n]overrun like this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:24",
    "jp": "ぐるるるるる",
-   "en": "",
+   "en": "Grrrrrrrr!",
    "box": "msg",
    "speaker": "魔物"
   },
   {
    "id": "scn058:0:26",
    "jp": "逃げるわよ！！[n]ついてきて！",
-   "en": "",
+   "en": "Run for it!! Follow me!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn058:0:28",
    "jp": "うん。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   }

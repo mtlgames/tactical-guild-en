@@ -3,91 +3,91 @@
   {
    "id": "scn294:3:1",
    "jp": "さぁさぁ、本日も開かれました[n]コロシアム。",
-   "en": "",
+   "en": "Step right up, step right up! The[n]colosseum is open for another day!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:3",
    "jp": "今日の勝負は一味違う。[n]伊達じゃない！",
-   "en": "",
+   "en": "Today's battle is something else![n]And I mean it!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:5",
    "jp": "技に魔法、特殊禁止の禁則事項！[n]8対8の制限バトルだ！！",
-   "en": "",
+   "en": "Skills, magic, Specials: all against the[n]rules! It's an eight-on-eight[n]restricted battle!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:6",
    "jp": "挑戦者が封印を受けた状態から[n]どう状況を挽回させるかが[n]今回の勝負の鍵だ。",
-   "en": "",
+   "en": "The challengers start out sealed! How[n]will they turn it around? That's the key[n]to this battle!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:8",
    "jp": "それでは、早速今日の特別バトルの[n]挑戦者の紹介だ。",
-   "en": "",
+   "en": "Without further ado, let's meet the[n]challengers in today's special battle!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:10",
    "jp": "本日の敵は、[n]空に向かって吼えていた所を[n]捕獲した、謎の生命体。",
-   "en": "",
+   "en": "Today's foe is a mystery life-form,[n]captured while it was howling at the sky!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:12",
    "jp": "食事の時は上の口と下の口[n]一体どっちで食べるんだ？",
-   "en": "",
+   "en": "At mealtimes, which mouth does it eat[n]with, the top one or the bottom one?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:14",
    "jp": "[n]『ダブルフェイス！！[n]　　　　　　　通称ダブルン！』",
-   "en": "",
+   "en": "'Double Face!! Also known as Dubbles!'",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:16",
    "jp": "それに挑戦するは、[n]愛の前には騎士団なんて怖くない、",
-   "en": "",
+   "en": "And the challenger! In the face of love,[n]not even the Knights are scary!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:18",
    "jp": "人の恋路を邪魔する奴は[n]馬に蹴られて死んじまえ。",
-   "en": "",
+   "en": "Get in the way of true love, and may a[n]horse kick you to death!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:20",
    "jp": "[n]『ラブウォーリア！　%s』[n]　　　　　　　　　",
-   "en": "",
+   "en": "'Love Warrior! %s'",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:22",
    "jp": "なお、チーム名は私の独断で[n]つけさせていただきましたが[n]苦情などは受け付けません。",
-   "en": "",
+   "en": "By the way, the team names are all my own[n]doing, and I'm not taking any complaints!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn294:3:24",
    "jp": "それでは、[n]バトル・スタート！！！",
-   "en": "",
+   "en": "And now, let the battle begin!!!",
    "box": "shout",
    "speaker": "実況"
   }

@@ -3,189 +3,189 @@
   {
    "id": "scn168:1:1",
    "jp": "なるほどね。[n]事情はわかったよ。",
-   "en": "",
+   "en": "I see. Now I understand the situation.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:2",
    "jp": "この場は私に任せて、[n]君達は先に行きなさい。",
-   "en": "",
+   "en": "Leave this to me, and go on[n]ahead, all of you.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:4",
    "jp": "なっ、インナ様。[n]正気ですか！！",
-   "en": "",
+   "en": "Wha... Inna-sama! Have you[n]lost your mind!?",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn168:1:6",
    "jp": "君は……誰に向かって[n]正気かと、聞いているのかな？",
-   "en": "",
+   "en": "Have I lost my mind, you ask? And[n]to whom... do you suppose you[n]are speaking?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:8",
    "jp": "申し訳ありません。[n]失礼しました。",
-   "en": "",
+   "en": "My deepest apologies. That[n]was out of line.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn168:1:10",
    "jp": "わかったなら、早く行きなさい。[n]それとも、副団長である私の[n]命令が聞けないのかな？",
-   "en": "",
+   "en": "If you understand, then off you go. Or[n]can't you follow an order from me, your[n]Vice-Commander?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:12",
    "jp": "わかりました……[n]インナ様。どうか用心だけは[n]忘れないで下さい。",
-   "en": "",
+   "en": "Understood... Inna-sama. Please, at least[n]stay on your guard.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn168:1:17",
    "jp": "どうして、騎士団には頭の[n]硬い奴が多いんだろうね。",
-   "en": "",
+   "en": "Why are there so many hard heads in the[n]Knights, I wonder?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:19",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn168:1:21",
    "jp": "いや、礼を言うのはこちらの方だよ。[n]任務でもないのに、私を助けに[n]来てくれてありがとう。",
-   "en": "",
+   "en": "No, I'm the one who should be thanking[n]you. It wasn't even your mission, and yet[n]you came to save me.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:23",
    "jp": "しかし、その様子だと、[n]君達は知ってしまったようだね。[n]騎士団の闇を。",
-   "en": "",
+   "en": "But from the look of you, I'd say[n]you've found out. About the dark side[n]of the Knights.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:25",
    "jp": "ということは、[n]インナ様も知っていたんですね。",
-   "en": "",
+   "en": "Then you knew of it as well, Inna-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn168:1:28",
    "jp": "知っていたよ。[n]それに、本来は見せしめの任務は[n]私の仕事だからね。",
-   "en": "",
+   "en": "I did. What's more, making an example of[n]people is properly my job, you see.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:30",
    "jp": "そんな！！[n]どういうことっスか！！",
-   "en": "",
+   "en": "No way!! What's that supposed to mean!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn168:1:31",
    "jp": "知っていたなら、どうしてこんな[n]酷いこと止めないんですか！！",
-   "en": "",
+   "en": "If you knew, why didn't you stop[n]something this awful!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn168:1:33",
    "jp": "わかってくれとは言わないが、[n]必要なことなんだよ。",
-   "en": "",
+   "en": "I won't ask you to understand, but it[n]is necessary.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:35",
    "jp": "騎士団は、民の守りの象徴であると[n]同時に、畏怖の対象、抑止の象徴で[n]なければいけないと私は思っている。",
-   "en": "",
+   "en": "The Knights are a symbol of protection[n]for the people, but I believe they must be[n]feared as well, as a deterrent.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:36",
    "jp": "そのためなら、私は、村の1つや2つ[n]犠牲にすることにためらいはないよ。",
-   "en": "",
+   "en": "For that, I won't hesitate to sacrifice a[n]village or two.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:37",
    "jp": "その結果、[n]より多くの村が守れるならね。",
-   "en": "",
+   "en": "Not if it means that more villages can[n]be protected.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:39",
    "jp": "騎士団は、昔からそうやって、[n]国に逆らう数多くの村を焼き、[n]見せしめとしてきたんだ。",
-   "en": "",
+   "en": "The Knights have always done this:[n]burned many a village that defied the[n]kingdom, to make an example of it.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:40",
    "jp": "チェルシー村のことは残念だけど、[n]これが騎士団のやり方なんだよ。",
-   "en": "",
+   "en": "I'm sorry about Chelsea Village, but this[n]is how the Knights do things.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:42",
    "jp": "インナ様……。",
-   "en": "",
+   "en": "Inna-sama...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn168:1:44",
    "jp": "今回は、私を助けに来てくれた[n]恩があるからね。[n]見逃してあげよう。",
-   "en": "",
+   "en": "This time, I owe you for coming to my[n]rescue. I'll let you go.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:46",
    "jp": "けれど、次、戦場で合ったなら、[n]敵同士だ。容赦はしないよ。",
-   "en": "",
+   "en": "But if we meet next on a battlefield, we'll[n]be enemies. I will show you no mercy.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:48",
    "jp": "それじゃあね。",
-   "en": "",
+   "en": "Farewell, then.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn168:1:52",
    "jp": "くっそぉ！！[n]どうしてっスか！！[n]どうしてなんですか！！",
-   "en": "",
+   "en": "Damn it all!! Why!? Why does it have[n]to be like this!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn168:1:53",
    "jp": "どうして、インナ様まで！！[n]くっそぉ！！！",
-   "en": "",
+   "en": "Why you too, Inna-sama!? Damn it aaall!!!",
    "box": "shout",
    "speaker": "ダール"
   }

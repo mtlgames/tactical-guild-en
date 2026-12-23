@@ -9,7 +9,7 @@
   {
    "id": "protector:0:desc",
    "jp": "何も装備[n]していない",
-   "en": "",
+   "en": "Nothing equipped.",
    "box": "protector_desc"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "protector:1:desc",
    "jp": "戦う意思を[n]心に秘め[n]闘志を燃やす",
-   "en": "",
+   "en": "The will to fight, kept[n]in the heart, fires[n]the spirit.",
    "box": "protector_desc"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "protector:2:desc",
    "jp": "野性的に[n]伸ばされた髪型",
-   "en": "",
+   "en": "A hairstyle grown[n]out wild.",
    "box": "protector_desc"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "protector:3:desc",
    "jp": "素顔を隠す[n]狐の形をしたお面",
-   "en": "",
+   "en": "A mask in the shape[n]of a fox that hides[n]the face.",
    "box": "protector_desc"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "protector:4:desc",
    "jp": "自然と[n]好まれる髪型",
-   "en": "",
+   "en": "A hairstyle with[n]natural appeal.",
    "box": "protector_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "protector:5:desc",
    "jp": "ハンターが好んで[n]使用する帽子",
-   "en": "",
+   "en": "A hat favored by[n]hunters.",
    "box": "protector_desc"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "protector:6:desc",
    "jp": "硬い金属を[n]鍛え作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm forged[n]from hard metal.",
    "box": "protector_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "protector:7:desc",
    "jp": "一般のプリーストが[n]使用する四角形の[n]帽子",
-   "en": "",
+   "en": "A square hat worn by[n]ordinary priests.",
    "box": "protector_desc"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "protector:8:desc",
    "jp": "魔物の骨を[n]使って作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm made from[n]monster bones.",
    "box": "protector_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "protector:9:desc",
    "jp": "白い髭が[n]知性を漂わせる",
-   "en": "",
+   "en": "A white beard with an[n]air of intellect.",
    "box": "protector_desc"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "protector:10:desc",
    "jp": "魔物の顔を[n]使って作られた[n]重量のある帽子",
-   "en": "",
+   "en": "A heavy hat made from[n]a monster's face.",
    "box": "protector_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "protector:11:desc",
    "jp": "ウィッチが好んで[n]使用する三角形の[n]帽子",
-   "en": "",
+   "en": "A pointed hat favored[n]by witches.",
    "box": "protector_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "protector:12:desc",
    "jp": "乱暴に[n]伸ばされた髪型",
-   "en": "",
+   "en": "A hairstyle grown[n]out rough.",
    "box": "protector_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "protector:13:desc",
    "jp": "暗闇に同化する[n]闇色のお面",
-   "en": "",
+   "en": "A dark mask that[n]blends into the[n]darkness.",
    "box": "protector_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "protector:14:desc",
    "jp": "船長のみが被る[n]ことのできる帽子",
-   "en": "",
+   "en": "A hat that only a[n]captain may wear.",
    "box": "protector_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "protector:15:desc",
    "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーンヘルム",
-   "en": "",
+   "en": "Flame iron reinforces[n]the monster bones of[n]this Bone Helm.",
    "box": "protector_desc"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "protector:16:desc",
    "jp": "魔物を模して[n]作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm modeled on[n]a monster.",
    "box": "protector_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "protector:17:desc",
    "jp": "神子が霊と[n]心を通わす際に被る[n]正装",
-   "en": "",
+   "en": "Formal headwear for[n]shamans communing[n]with spirits.",
    "box": "protector_desc"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "protector:18:desc",
    "jp": "不思議な宝石が[n]埋め込まれた冠",
-   "en": "",
+   "en": "A crown set with[n]mysterious jewels.",
    "box": "protector_desc"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "protector:19:desc",
    "jp": "羽飾りがついた[n]ヘアバンド",
-   "en": "",
+   "en": "A headband with[n]feather trim.",
    "box": "protector_desc"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "protector:20:desc",
    "jp": "魔物の顔を炎鉄で[n]強化した[n]ボーンキャップ",
-   "en": "",
+   "en": "Flame iron reinforces[n]the monster face of[n]this Bone Cap.",
    "box": "protector_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "protector:21:desc",
    "jp": "巫女が霊と[n]心を通わす際に被る[n]正装",
-   "en": "",
+   "en": "Formal headwear for[n]maidens communing[n]with spirits.",
    "box": "protector_desc"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "protector:22:desc",
    "jp": "王者の気迫を[n]心に秘め[n]闘志を燃やす",
-   "en": "",
+   "en": "A champion's vigor,[n]kept in the heart, fires[n]the spirit.",
    "box": "protector_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "protector:23:desc",
    "jp": "貴族に[n]好まれる髪型",
-   "en": "",
+   "en": "A hairstyle favored[n]by nobles.",
    "box": "protector_desc"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "protector:24:desc",
    "jp": "スナイパーが好んで[n]使用する帽子",
-   "en": "",
+   "en": "A hat favored by[n]snipers.",
    "box": "protector_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "protector:25:desc",
    "jp": "海賊が好んで[n]利用する帽子",
-   "en": "",
+   "en": "A hat favored by[n]pirates.",
    "box": "protector_desc"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "protector:26:desc",
    "jp": "祝福された金属を[n]鍛え作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm forged[n]from blessed metal.",
    "box": "protector_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "protector:27:desc",
    "jp": "司祭のために[n]祝福が授けられた[n]ビレタ",
-   "en": "",
+   "en": "A biretta blessed for a[n]high priest.",
    "box": "protector_desc"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "protector:28:desc",
    "jp": "金色の髭が[n]理性を漂わせる",
-   "en": "",
+   "en": "A blond beard with an[n]air of reason.",
    "box": "protector_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "protector:29:desc",
    "jp": "水の精霊の加護を[n]受けた神聖な[n]神子帽子",
-   "en": "",
+   "en": "A sacred Shaman Hat[n]blessed by the spirits[n]of water.",
    "box": "protector_desc"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "protector:30:desc",
    "jp": "装飾にルビーが[n]使われている[n]クラウン",
-   "en": "",
+   "en": "A crown decorated[n]with rubies.",
    "box": "protector_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "protector:31:desc",
    "jp": "タート木のエキスで[n]茶色く染め上げた[n]ウィッチハット",
-   "en": "",
+   "en": "A Witch Hat dyed brown[n]with taat tree extract.",
    "box": "protector_desc"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "protector:32:desc",
    "jp": "土の精霊の加護を[n]受けた神聖な[n]ティアラ",
-   "en": "",
+   "en": "A sacred tiara blessed[n]by the spirits of earth.",
    "box": "protector_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "protector:33:desc",
    "jp": "自由に[n]伸ばされた髪型",
-   "en": "",
+   "en": "A hairstyle grown[n]out free.",
    "box": "protector_desc"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "protector:34:desc",
    "jp": "王族に[n]好まれる髪型",
-   "en": "",
+   "en": "A hairstyle favored by[n]royalty.",
    "box": "protector_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "protector:35:desc",
    "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われる帽子",
-   "en": "",
+   "en": "A hat said to be a[n]favorite of Blue, the[n]legendary sniper.",
    "box": "protector_desc"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "protector:36:desc",
    "jp": "法王のために[n]作られた特別な[n]ビレタ",
-   "en": "",
+   "en": "A special biretta made[n]for the Pontiff.",
    "box": "protector_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "protector:37:desc",
    "jp": "炎の悪魔を模して[n]作られた[n]重量のあるヘルム",
-   "en": "",
+   "en": "A heavy helm modeled on[n]a demon of fire.",
    "box": "protector_desc"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "protector:38:desc",
    "jp": "父神と心を通わせる[n]際に使用する神聖な[n]神子帽子",
-   "en": "",
+   "en": "A sacred Shaman Hat[n]used to commune with[n]the Father God.",
    "box": "protector_desc"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "protector:39:desc",
    "jp": "装飾にアメジストが[n]使われている[n]クラウン",
-   "en": "",
+   "en": "A crown decorated with[n]amethysts.",
    "box": "protector_desc"
   },
   {
@@ -489,7 +489,7 @@
   {
    "id": "protector:40:desc",
    "jp": "特殊な染料で[n]紫に染まった[n]ヘアバンド",
-   "en": "",
+   "en": "A headband dyed purple[n]with a special dye.",
    "box": "protector_desc"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "protector:41:desc",
    "jp": "女神の心を通わせる[n]際に使用する神聖な[n]ティアラ",
-   "en": "",
+   "en": "A sacred tiara used to[n]commune with the[n]Goddess.",
    "box": "protector_desc"
   },
   {
@@ -513,7 +513,7 @@
   {
    "id": "protector:42:desc",
    "jp": "修羅の狂気を[n]心に秘め[n]闘志を燃やす",
-   "en": "",
+   "en": "An asura's madness,[n]kept in the heart, fires[n]the spirit.",
    "box": "protector_desc"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "protector:43:desc",
    "jp": "仮面の奥に隠された[n]正体を知る者は[n]誰もいない",
-   "en": "",
+   "en": "No one knows who hides[n]behind this mask.",
    "box": "protector_desc"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "protector:44:desc",
    "jp": "自由を愛し、自らの[n]心のままに生きた[n]者の証",
-   "en": "",
+   "en": "Proof of one who loved[n]freedom and lived as[n]the heart desired.",
    "box": "protector_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "protector:45:desc",
    "jp": "祝福された純金を[n]鍛え作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm forged[n]from blessed pure gold.",
    "box": "protector_desc"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "protector:46:desc",
    "jp": "山の主の骨を[n]作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm made from[n]the bones of a[n]mountain king.",
    "box": "protector_desc"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "protector:47:desc",
    "jp": "伝説の獣王を模して[n]作られた[n]重量のある兜",
-   "en": "",
+   "en": "A heavy helm modeled[n]on the legendary[n]Beast King.",
    "box": "protector_desc"
   },
   {
@@ -585,7 +585,7 @@
   {
    "id": "protector:48:desc",
    "jp": "白く長い髭が[n]英知を漂わせる",
-   "en": "",
+   "en": "A long white beard with[n]an air of wisdom.",
    "box": "protector_desc"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "protector:49:desc",
    "jp": "フランケンが実験の[n]ため作成した特製の[n]ヘアバンド",
-   "en": "",
+   "en": "A special headband[n]Franken made for an[n]experiment.",
    "box": "protector_desc"
   },
   {
@@ -609,7 +609,7 @@
   {
    "id": "protector:50:desc",
    "jp": "山の主を真似て[n]作られた[n]重量のある帽子",
-   "en": "",
+   "en": "A heavy hat modeled on[n]a mountain king.",
    "box": "protector_desc"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "protector:51:desc",
    "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿る帽子",
-   "en": "",
+   "en": "A hat of great magic[n]that bears the mark of[n]an ancient god.",
    "box": "protector_desc"
   },
   {
@@ -633,7 +633,7 @@
   {
    "id": "protector:52:desc",
    "jp": "何も装備[n]していない",
-   "en": "",
+   "en": "Nothing equipped.",
    "box": "protector_desc"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "protector:53:desc",
    "jp": "ハンターが好んで[n]利用する上着",
-   "en": "",
+   "en": "A vest favored by[n]hunters.",
    "box": "protector_desc"
   },
   {
@@ -657,7 +657,7 @@
   {
    "id": "protector:54:desc",
    "jp": "硬い金属を[n]鍛え作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor forged[n]from hard metal.",
    "box": "protector_desc"
   },
   {
@@ -669,7 +669,7 @@
   {
    "id": "protector:55:desc",
    "jp": "魔物の骨を[n]使って作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor made from[n]monster bones.",
    "box": "protector_desc"
   },
   {
@@ -681,7 +681,7 @@
   {
    "id": "protector:56:desc",
    "jp": "シャーマンが霊と[n]心を通わす際に着る[n]正装",
-   "en": "",
+   "en": "Formal wear for[n]shamans communing[n]with spirits.",
    "box": "protector_desc"
   },
   {
@@ -693,7 +693,7 @@
   {
    "id": "protector:57:desc",
    "jp": "特に変わった[n]ところのない普通の[n]ジャケット",
-   "en": "",
+   "en": "An ordinary jacket with[n]nothing special about it.",
    "box": "protector_desc"
   },
   {
@@ -705,7 +705,7 @@
   {
    "id": "protector:58:desc",
    "jp": "騎士が好んで[n]利用するマント",
-   "en": "",
+   "en": "A cape favored by[n]knights.",
    "box": "protector_desc"
   },
   {
@@ -717,7 +717,7 @@
   {
    "id": "protector:59:desc",
    "jp": "騎士が好んで[n]利用するブラウス",
-   "en": "",
+   "en": "A blouse favored by[n]knights.",
    "box": "protector_desc"
   },
   {
@@ -729,7 +729,7 @@
   {
    "id": "protector:60:desc",
    "jp": "魔女が愛用する[n]特製ドレス",
-   "en": "",
+   "en": "A special dress beloved[n]by witches.",
    "box": "protector_desc"
   },
   {
@@ -741,7 +741,7 @@
   {
    "id": "protector:61:desc",
    "jp": "アサシンが仕事を[n]行う時に着ると[n]言われる装束",
-   "en": "",
+   "en": "An outfit said to be[n]worn by assassins on[n]the job.",
    "box": "protector_desc"
   },
   {
@@ -753,7 +753,7 @@
   {
    "id": "protector:62:desc",
    "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーンアーマー",
-   "en": "",
+   "en": "Flame iron reinforces[n]the monster bones of[n]this Bone Armor.",
    "box": "protector_desc"
   },
   {
@@ -765,7 +765,7 @@
   {
    "id": "protector:63:desc",
    "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンローブ",
-   "en": "",
+   "en": "A Shaman Robe with the[n]mysterious power of[n]ancestral spirits.",
    "box": "protector_desc"
   },
   {
@@ -777,7 +777,7 @@
   {
    "id": "protector:64:desc",
    "jp": "土の精霊の加護を[n]受けた神聖な[n]ジャケット",
-   "en": "",
+   "en": "A sacred jacket[n]blessed by the spirits[n]of earth.",
    "box": "protector_desc"
   },
   {
@@ -789,7 +789,7 @@
   {
    "id": "protector:65:desc",
    "jp": "船長のみが付ける[n]ことのできるマント",
-   "en": "",
+   "en": "A cape that only a[n]captain may wear.",
    "box": "protector_desc"
   },
   {
@@ -801,7 +801,7 @@
   {
    "id": "protector:66:desc",
    "jp": "魔物を模して[n]作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor modeled on[n]a monster.",
    "box": "protector_desc"
   },
   {
@@ -813,7 +813,7 @@
   {
    "id": "protector:67:desc",
    "jp": "船長のみが付ける[n]ことのできるベスト",
-   "en": "",
+   "en": "A vest that only a[n]captain may wear.",
    "box": "protector_desc"
   },
   {
@@ -825,7 +825,7 @@
   {
    "id": "protector:68:desc",
    "jp": "風の力が宿る[n]不思議な翼",
-   "en": "",
+   "en": "Mysterious wings with[n]the power of wind.",
    "box": "protector_desc"
   },
   {
@@ -837,7 +837,7 @@
   {
    "id": "protector:69:desc",
    "jp": "暗闇に同化する[n]闇色の装束",
-   "en": "",
+   "en": "A dark outfit that[n]blends into the[n]darkness.",
    "box": "protector_desc"
   },
   {
@@ -849,7 +849,7 @@
   {
    "id": "protector:70:desc",
    "jp": "スナイパーが好んで[n]利用する上着",
-   "en": "",
+   "en": "A vest favored by[n]snipers.",
    "box": "protector_desc"
   },
   {
@@ -861,7 +861,7 @@
   {
    "id": "protector:71:desc",
    "jp": "祝福された金属を[n]鍛え作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor forged[n]from blessed metal.",
    "box": "protector_desc"
   },
   {
@@ -873,7 +873,7 @@
   {
    "id": "protector:72:desc",
    "jp": "貴族が好んで[n]利用するマント",
-   "en": "",
+   "en": "A cape favored[n]by nobles.",
    "box": "protector_desc"
   },
   {
@@ -885,7 +885,7 @@
   {
    "id": "protector:73:desc",
    "jp": "炎の悪魔を模して[n]作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor modeled on[n]a demon of fire.",
    "box": "protector_desc"
   },
   {
@@ -897,7 +897,7 @@
   {
    "id": "protector:74:desc",
    "jp": "貴族が好んで[n]利用するブラウス",
-   "en": "",
+   "en": "A blouse favored[n]by nobles.",
    "box": "protector_desc"
   },
   {
@@ -909,7 +909,7 @@
   {
    "id": "protector:75:desc",
    "jp": "海賊が好んで[n]利用するベスト",
-   "en": "",
+   "en": "A vest favored by[n]pirates.",
    "box": "protector_desc"
   },
   {
@@ -921,7 +921,7 @@
   {
    "id": "protector:76:desc",
    "jp": "タート木のエキスで[n]茶色く染まった[n]ウィッチドレス",
-   "en": "",
+   "en": "A Witch Dress dyed[n]brown with taat tree[n]extract.",
    "box": "protector_desc"
   },
   {
@@ -933,7 +933,7 @@
   {
    "id": "protector:77:desc",
    "jp": "東洋の島国に生きる[n]特殊な種族が使うと[n]言われる装束",
-   "en": "",
+   "en": "An outfit said to be[n]worn by a strange tribe[n]of an eastern island.",
    "box": "protector_desc"
   },
   {
@@ -945,7 +945,7 @@
   {
    "id": "protector:78:desc",
    "jp": "山の主の骨を[n]作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor made from[n]the bones of a[n]mountain king.",
    "box": "protector_desc"
   },
   {
@@ -957,7 +957,7 @@
   {
    "id": "protector:79:desc",
    "jp": "風の精霊の加護を[n]受けた神聖な[n]ジャケット",
-   "en": "",
+   "en": "A sacred jacket[n]blessed by the[n]spirits of wind.",
    "box": "protector_desc"
   },
   {
@@ -969,7 +969,7 @@
   {
    "id": "protector:80:desc",
    "jp": "王族が好んで[n]利用するマント",
-   "en": "",
+   "en": "A cape favored by[n]royalty.",
    "box": "protector_desc"
   },
   {
@@ -981,7 +981,7 @@
   {
    "id": "protector:81:desc",
    "jp": "海賊が好んで[n]利用するマント",
-   "en": "",
+   "en": "A cape favored by[n]pirates.",
    "box": "protector_desc"
   },
   {
@@ -993,7 +993,7 @@
   {
    "id": "protector:82:desc",
    "jp": "王族が好んで[n]利用するブラウス",
-   "en": "",
+   "en": "A blouse favored by[n]royalty.",
    "box": "protector_desc"
   },
   {
@@ -1005,7 +1005,7 @@
   {
    "id": "protector:83:desc",
    "jp": "特殊な染料で[n]紫に染まった[n]ウィングマント",
-   "en": "",
+   "en": "A Wing Cape dyed purple[n]with a special dye.",
    "box": "protector_desc"
   },
   {
@@ -1017,7 +1017,7 @@
   {
    "id": "protector:84:desc",
    "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われる上着",
-   "en": "",
+   "en": "A vest said to be a[n]favorite of Blue, the[n]legendary sniper.",
    "box": "protector_desc"
   },
   {
@@ -1029,7 +1029,7 @@
   {
    "id": "protector:85:desc",
    "jp": "祝福された純金を[n]鍛え作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor forged[n]from blessed pure gold.",
    "box": "protector_desc"
   },
   {
@@ -1041,7 +1041,7 @@
   {
    "id": "protector:86:desc",
    "jp": "4精霊の加護を[n]受けた神聖な衣",
-   "en": "",
+   "en": "Sacred garb blessed by[n]the four spirits.",
    "box": "protector_desc"
   },
   {
@@ -1053,7 +1053,7 @@
   {
    "id": "protector:87:desc",
    "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンマント",
-   "en": "",
+   "en": "A Captain Cape blessed[n]by the sea god that[n]sailors worship.",
    "box": "protector_desc"
   },
   {
@@ -1065,7 +1065,7 @@
   {
    "id": "protector:88:desc",
    "jp": "伝説の獣王を模して[n]作られた[n]重量のある鎧",
-   "en": "",
+   "en": "Heavy armor modeled[n]on the legendary[n]Beast King.",
    "box": "protector_desc"
   },
   {
@@ -1077,7 +1077,7 @@
   {
    "id": "protector:89:desc",
    "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンベスト",
-   "en": "",
+   "en": "A Captain Vest blessed[n]by the sea god that[n]sailors worship.",
    "box": "protector_desc"
   },
   {
@@ -1089,7 +1089,7 @@
   {
    "id": "protector:90:desc",
    "jp": "フランケンが実験の[n]ため作成した特製の[n]ウィングマント",
-   "en": "",
+   "en": "A special Wing Cape[n]Franken made for an[n]experiment.",
    "box": "protector_desc"
   },
   {
@@ -1101,7 +1101,7 @@
   {
    "id": "protector:91:desc",
    "jp": "古の神々の印が[n]刻まれた高い魔力の[n]宿るドレス",
-   "en": "",
+   "en": "A dress of great magic[n]that bears the marks[n]of ancient gods.",
    "box": "protector_desc"
   },
   {
@@ -1113,7 +1113,7 @@
   {
    "id": "protector:92:desc",
    "jp": "何も装備[n]していない",
-   "en": "",
+   "en": "Nothing equipped.",
    "box": "protector_desc"
   },
   {
@@ -1125,7 +1125,7 @@
   {
    "id": "protector:93:desc",
    "jp": "ハンターが好んで[n]利用するズボン",
-   "en": "",
+   "en": "Trousers favored by[n]hunters.",
    "box": "protector_desc"
   },
   {
@@ -1137,7 +1137,7 @@
   {
    "id": "protector:94:desc",
    "jp": "硬い金属を[n]鍛え作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves forged[n]from hard metal.",
    "box": "protector_desc"
   },
   {
@@ -1149,7 +1149,7 @@
   {
    "id": "protector:95:desc",
    "jp": "特に変わった[n]ところのない普通の[n]ブーツ",
-   "en": "",
+   "en": "Ordinary boots with[n]nothing special[n]about them.",
    "box": "protector_desc"
   },
   {
@@ -1161,7 +1161,7 @@
   {
    "id": "protector:96:desc",
    "jp": "騎士が好んで[n]利用するブーツ",
-   "en": "",
+   "en": "Boots favored by[n]knights.",
    "box": "protector_desc"
   },
   {
@@ -1173,7 +1173,7 @@
   {
    "id": "protector:97:desc",
    "jp": "船長のみが履く[n]ことのできるブーツ",
-   "en": "",
+   "en": "Boots that only a[n]captain may wear.",
    "box": "protector_desc"
   },
   {
@@ -1185,7 +1185,7 @@
   {
    "id": "protector:98:desc",
    "jp": "騎士が好んで[n]利用するスカート",
-   "en": "",
+   "en": "A skirt favored by[n]knights.",
    "box": "protector_desc"
   },
   {
@@ -1197,7 +1197,7 @@
   {
    "id": "protector:99:desc",
    "jp": "船長のみが履く[n]ことのできるパンツ",
-   "en": "",
+   "en": "Pants that only a[n]captain may wear.",
    "box": "protector_desc"
   },
   {
@@ -1209,7 +1209,7 @@
   {
    "id": "protector:100:desc",
    "jp": "魔女が愛用する[n]花のような形をした[n]プリーツスカート",
-   "en": "",
+   "en": "A pleated skirt shaped[n]like a flower, beloved by[n]witches.",
    "box": "protector_desc"
   },
   {
@@ -1221,7 +1221,7 @@
   {
    "id": "protector:101:desc",
    "jp": "アサシンが仕事を[n]行う時に履くと[n]言われるブーツ",
-   "en": "",
+   "en": "Boots said to be[n]worn by assassins on[n]the job.",
    "box": "protector_desc"
   },
   {
@@ -1233,7 +1233,7 @@
   {
    "id": "protector:102:desc",
    "jp": "魔物の骨を[n]使って作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves made[n]from monster bones.",
    "box": "protector_desc"
   },
   {
@@ -1245,7 +1245,7 @@
   {
    "id": "protector:103:desc",
    "jp": "海賊が好んで[n]利用するブーツ",
-   "en": "",
+   "en": "Boots favored by[n]pirates.",
    "box": "protector_desc"
   },
   {
@@ -1257,7 +1257,7 @@
   {
    "id": "protector:104:desc",
    "jp": "魔物を模して[n]作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves modeled[n]on a monster.",
    "box": "protector_desc"
   },
   {
@@ -1269,7 +1269,7 @@
   {
    "id": "protector:105:desc",
    "jp": "神子が霊と[n]心を通わす際に履く[n]正装",
-   "en": "",
+   "en": "Formal legwear for[n]shamans communing[n]with spirits.",
    "box": "protector_desc"
   },
   {
@@ -1281,7 +1281,7 @@
   {
    "id": "protector:106:desc",
    "jp": "海賊が好んで[n]利用するパンツ",
-   "en": "",
+   "en": "Pants favored by[n]pirates.",
    "box": "protector_desc"
   },
   {
@@ -1293,7 +1293,7 @@
   {
    "id": "protector:107:desc",
    "jp": "羽飾りがついた[n]腰巻スカート",
-   "en": "",
+   "en": "A wraparound skirt with[n]feather trim.",
    "box": "protector_desc"
   },
   {
@@ -1305,7 +1305,7 @@
   {
    "id": "protector:108:desc",
    "jp": "巫女が霊と[n]心を通わす際に履く[n]正装",
-   "en": "",
+   "en": "Formal legwear for[n]maidens communing[n]with spirits.",
    "box": "protector_desc"
   },
   {
@@ -1317,7 +1317,7 @@
   {
    "id": "protector:109:desc",
    "jp": "暗闇に同化する[n]闇色のブーツ",
-   "en": "",
+   "en": "Dark boots that blend[n]into the darkness.",
    "box": "protector_desc"
   },
   {
@@ -1329,7 +1329,7 @@
   {
    "id": "protector:110:desc",
    "jp": "スナイパーが好んで[n]利用するズボン",
-   "en": "",
+   "en": "Trousers favored by[n]snipers.",
    "box": "protector_desc"
   },
   {
@@ -1341,7 +1341,7 @@
   {
    "id": "protector:111:desc",
    "jp": "祝福された金属を[n]鍛え作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves forged[n]from blessed metal.",
    "box": "protector_desc"
   },
   {
@@ -1353,7 +1353,7 @@
   {
    "id": "protector:112:desc",
    "jp": "魔物の骨を炎鉄で[n]強化した[n]ボーングリーブ",
-   "en": "",
+   "en": "Flame iron reinforces[n]the monster bones of[n]these Bone Greaves.",
    "box": "protector_desc"
   },
   {
@@ -1365,7 +1365,7 @@
   {
    "id": "protector:113:desc",
    "jp": "貴族が好んで[n]利用するブーツ",
-   "en": "",
+   "en": "Boots favored[n]by nobles.",
    "box": "protector_desc"
   },
   {
@@ -1377,7 +1377,7 @@
   {
    "id": "protector:114:desc",
    "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンパンツ",
-   "en": "",
+   "en": "Shaman Pants with the[n]mysterious power of[n]ancestral spirits.",
    "box": "protector_desc"
   },
   {
@@ -1389,7 +1389,7 @@
   {
    "id": "protector:115:desc",
    "jp": "貴族が好んで[n]利用するスカート",
-   "en": "",
+   "en": "A skirt favored[n]by nobles.",
    "box": "protector_desc"
   },
   {
@@ -1401,7 +1401,7 @@
   {
    "id": "protector:116:desc",
    "jp": "特殊な染料で[n]紫に染まった[n]ウィングスカート",
-   "en": "",
+   "en": "A Wing Skirt dyed purple[n]with a special dye.",
    "box": "protector_desc"
   },
   {
@@ -1413,7 +1413,7 @@
   {
    "id": "protector:117:desc",
    "jp": "タート木のエキスで[n]茶色く染まった[n]ウィッチスカート",
-   "en": "",
+   "en": "A Witch Skirt dyed[n]brown with taat tree[n]extract.",
    "box": "protector_desc"
   },
   {
@@ -1425,7 +1425,7 @@
   {
    "id": "protector:118:desc",
    "jp": "祖先の霊の力が宿る[n]不思議な[n]シャーマンズボン",
-   "en": "",
+   "en": "Shaman Trousers with[n]the mysterious power[n]of ancestral spirits.",
    "box": "protector_desc"
   },
   {
@@ -1437,7 +1437,7 @@
   {
    "id": "protector:119:desc",
    "jp": "山の主の骨を[n]作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves made[n]from the bones of a[n]mountain king.",
    "box": "protector_desc"
   },
   {
@@ -1449,7 +1449,7 @@
   {
    "id": "protector:120:desc",
    "jp": "土の精霊の加護を[n]受けた神聖なブーツ",
-   "en": "",
+   "en": "Sacred boots blessed[n]by the spirits of earth.",
    "box": "protector_desc"
   },
   {
@@ -1461,7 +1461,7 @@
   {
    "id": "protector:121:desc",
    "jp": "王族が好んで[n]利用するブーツ",
-   "en": "",
+   "en": "Boots favored by[n]royalty.",
    "box": "protector_desc"
   },
   {
@@ -1473,7 +1473,7 @@
   {
    "id": "protector:122:desc",
    "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンブーツ",
-   "en": "",
+   "en": "Captain Boots blessed[n]by the sea god that[n]sailors worship.",
    "box": "protector_desc"
   },
   {
@@ -1485,7 +1485,7 @@
   {
    "id": "protector:123:desc",
    "jp": "炎の悪魔を模して[n]作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves modeled[n]on a demon of fire.",
    "box": "protector_desc"
   },
   {
@@ -1497,7 +1497,7 @@
   {
    "id": "protector:124:desc",
    "jp": "王族が好んで[n]利用するスカート",
-   "en": "",
+   "en": "A skirt favored by[n]royalty.",
    "box": "protector_desc"
   },
   {
@@ -1509,7 +1509,7 @@
   {
    "id": "protector:125:desc",
    "jp": "船乗りが信仰する[n]海神の加護を受けた[n]キャプテンパンツ",
-   "en": "",
+   "en": "Captain Pants blessed[n]by the sea god that[n]sailors worship.",
    "box": "protector_desc"
   },
   {
@@ -1521,7 +1521,7 @@
   {
    "id": "protector:126:desc",
    "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿るスカート",
-   "en": "",
+   "en": "A skirt of great magic[n]that bears the mark of[n]an ancient god.",
    "box": "protector_desc"
   },
   {
@@ -1533,7 +1533,7 @@
   {
    "id": "protector:127:desc",
    "jp": "東洋の島国に生きる[n]特殊な種族が使うと[n]言われるブーツ",
-   "en": "",
+   "en": "Boots said to be worn[n]by a strange tribe of[n]an eastern island.",
    "box": "protector_desc"
   },
   {
@@ -1545,7 +1545,7 @@
   {
    "id": "protector:128:desc",
    "jp": "伝説のスナイパー[n]ブルーが愛用したと[n]言われるズボン",
-   "en": "",
+   "en": "Trousers said to be a[n]favorite of Blue, the[n]legendary sniper.",
    "box": "protector_desc"
   },
   {
@@ -1557,7 +1557,7 @@
   {
    "id": "protector:129:desc",
    "jp": "祝福された純金を[n]鍛え作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves forged[n]from blessed pure gold.",
    "box": "protector_desc"
   },
   {
@@ -1569,7 +1569,7 @@
   {
    "id": "protector:130:desc",
    "jp": "風の精霊の加護を[n]受けた神聖なブーツ",
-   "en": "",
+   "en": "Sacred boots blessed[n]by the spirits of wind.",
    "box": "protector_desc"
   },
   {
@@ -1581,7 +1581,7 @@
   {
    "id": "protector:131:desc",
    "jp": "伝説の獣王を模して[n]作られた[n]重量のある脛当て",
-   "en": "",
+   "en": "Heavy greaves[n]modeled on the[n]legendary Beast King.",
    "box": "protector_desc"
   },
   {
@@ -1593,7 +1593,7 @@
   {
    "id": "protector:132:desc",
    "jp": "4精霊の加護を[n]受けた神聖な[n]シャーマンパンツ",
-   "en": "",
+   "en": "Sacred Shaman[n]Pants blessed by[n]the four spirits.",
    "box": "protector_desc"
   },
   {
@@ -1605,7 +1605,7 @@
   {
    "id": "protector:133:desc",
    "jp": "フランケンが実験の[n]ため作成した特製の[n]ウィングスカート",
-   "en": "",
+   "en": "A special Wing Skirt[n]Franken made for an[n]experiment.",
    "box": "protector_desc"
   },
   {
@@ -1617,7 +1617,7 @@
   {
    "id": "protector:134:desc",
    "jp": "4精霊の加護を[n]受けた神聖な[n]シャーマンズボン",
-   "en": "",
+   "en": "Sacred Shaman[n]Trousers blessed by[n]the four spirits.",
    "box": "protector_desc"
   },
   {
@@ -1629,7 +1629,7 @@
   {
    "id": "protector:135:desc",
    "jp": "動きやすく戦いに[n]適した服",
-   "en": "",
+   "en": "Clothes that are easy[n]to move in and suited[n]to battle.",
    "box": "protector_desc"
   },
   {
@@ -1641,7 +1641,7 @@
   {
    "id": "protector:136:desc",
    "jp": "魔術師が好んで[n]利用するローブ",
-   "en": "",
+   "en": "A robe favored by[n]wizards.",
    "box": "protector_desc"
   },
   {
@@ -1653,7 +1653,7 @@
   {
    "id": "protector:137:desc",
    "jp": "ふわふわもこもこの[n]長いストール",
-   "en": "",
+   "en": "A long stole, all soft[n]and fluffy.",
    "box": "protector_desc"
   },
   {
@@ -1665,7 +1665,7 @@
   {
    "id": "protector:138:desc",
    "jp": "一般のプリーストが[n]使用する衣",
-   "en": "",
+   "en": "A robe worn by ordinary[n]priests.",
    "box": "protector_desc"
   },
   {
@@ -1677,7 +1677,7 @@
   {
    "id": "protector:139:desc",
    "jp": "見る者を惹きつける[n]魅力的な装束",
-   "en": "",
+   "en": "An alluring outfit that[n]draws every eye.",
    "box": "protector_desc"
   },
   {
@@ -1689,7 +1689,7 @@
   {
    "id": "protector:140:desc",
    "jp": "司祭のために[n]祝福が授けられた[n]ホーリーローブ",
-   "en": "",
+   "en": "A Holy Robe blessed for[n]a high priest.",
    "box": "protector_desc"
   },
   {
@@ -1701,7 +1701,7 @@
   {
    "id": "protector:141:desc",
    "jp": "セージが好んで[n]利用するローブ",
-   "en": "",
+   "en": "A robe favored[n]by sages.",
    "box": "protector_desc"
   },
   {
@@ -1713,7 +1713,7 @@
   {
    "id": "protector:142:desc",
    "jp": "水の精霊の加護を[n]受けた神聖な[n]ウールストール",
-   "en": "",
+   "en": "A sacred Wool Stole[n]blessed by the spirits[n]of water.",
    "box": "protector_desc"
   },
   {
@@ -1725,7 +1725,7 @@
   {
    "id": "protector:143:desc",
    "jp": "王者の威厳を[n]感じさせる服",
-   "en": "",
+   "en": "Clothes that convey a[n]champion's dignity.",
    "box": "protector_desc"
   },
   {
@@ -1737,7 +1737,7 @@
   {
    "id": "protector:144:desc",
    "jp": "法王のために[n]作られた特別な[n]ホーリーローブ",
-   "en": "",
+   "en": "A special Holy Robe[n]made for the Pontiff.",
    "box": "protector_desc"
   },
   {
@@ -1749,7 +1749,7 @@
   {
    "id": "protector:145:desc",
    "jp": "見る者を魅了する[n]魅力的な装束",
-   "en": "",
+   "en": "An alluring outfit that[n]captivates every eye.",
    "box": "protector_desc"
   },
   {
@@ -1761,7 +1761,7 @@
   {
    "id": "protector:146:desc",
    "jp": "火の精霊の加護を[n]受けた神聖な[n]ウールストール",
-   "en": "",
+   "en": "A sacred Wool Stole[n]blessed by the[n]spirits of fire.",
    "box": "protector_desc"
   },
   {
@@ -1773,7 +1773,7 @@
   {
    "id": "protector:147:desc",
    "jp": "修羅の気迫を[n]感じさせる服",
-   "en": "",
+   "en": "Clothes that convey an[n]asura's vigor.",
    "box": "protector_desc"
   },
   {
@@ -1785,7 +1785,7 @@
   {
    "id": "protector:148:desc",
    "jp": "古の神の印が[n]刻まれた高い魔力の[n]宿るローブ",
-   "en": "",
+   "en": "A robe of great magic[n]that bears the mark of[n]an ancient god.",
    "box": "protector_desc"
   },
   {
@@ -1797,7 +1797,7 @@
   {
    "id": "protector:149:desc",
    "jp": "スターダンサー以外[n]着ることの許されな[n]い魅力的な装束",
-   "en": "",
+   "en": "An alluring outfit that[n]only a Star Dancer[n]may wear.",
    "box": "protector_desc"
   },
   {

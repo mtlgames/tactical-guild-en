@@ -46,6 +46,11 @@ takes them from there and checks them like the rows below.
 | ゼバラット / ゼバラッド | Zebarat | | man, boss of the Art-using gang | |
 | ジャンゴ | Django | | man, bandit chief | |
 | マルティーニ | Martini | | man, bandit | |
+| マルティーニ様 | the great Martini / Martini-sama | | the first when he boasts, the second from others; so too the next four | |
+| ヴィクター様 | the great Victor / Victor-sama | | | |
+| アルフォンソ様 | the great Alfonso / Alfonso-sama | | | |
+| ネーネ様 | the great Nene / Nene-sama | | | |
+| アドラー様 | the great Adler / great merchant Adler / Adler-sama | | | |
 | ボブ | Bob | | | |
 | ビル | Bill | | | |
 | アドラー | Adler | | man, merchant | |

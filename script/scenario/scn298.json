@@ -3,91 +3,91 @@
   {
    "id": "scn298:3:1",
    "jp": "さぁさぁ、本日も開かれました[n]コロシアム。",
-   "en": "",
+   "en": "Step right up, step right up! The[n]colosseum is open for another day!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:3",
    "jp": "今日の勝負は一味違う。[n]伊達じゃない！[n]本当に伊達じゃない！！",
-   "en": "",
+   "en": "Today's battle is something else! And I[n]mean it! I really mean it!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:5",
    "jp": "何しろ、取り押さえようとした[n]コロシアムの担当者すら[n]半殺しにされた程だ！",
-   "en": "",
+   "en": "Why, even the colosseum staff who[n]tried to hold them down got beaten[n]half to death!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:7",
    "jp": "ルールは、小細工なしの[n]真っ向勝負！！",
-   "en": "",
+   "en": "The rules: no tricks, just a head-on fight!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:9",
    "jp": "それでは、早速今日の特別バトルの[n]挑戦者の紹介だ。",
-   "en": "",
+   "en": "Without further ado, let's meet the[n]challengers in today's special battle!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:11",
    "jp": "本日の敵は、[n]神に、化け物に、謎の生命体。[n]誰だこいつら集めたの。",
-   "en": "",
+   "en": "Today's foes are a god, a monster[n]and a mystery life-form! Who rounded[n]these things up!?",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:13",
    "jp": "頼むからこいつら[n]早く始末してくれ！",
-   "en": "",
+   "en": "I'm begging you, get rid of them, quick!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:15",
    "jp": "[n]『ラストモンスターズ！！』",
-   "en": "",
+   "en": "'Last Monsters!!'",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:17",
    "jp": "それに挑戦するは、[n]既に数多の世界を救ったとか[n]救えなかったとか。",
-   "en": "",
+   "en": "And the challenger! They say he's[n]already saved countless worlds, or[n]maybe he didn't!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:19",
    "jp": "戦う理由は常に、愛の為。[n]流され、振り回されるのが人生だ。",
-   "en": "",
+   "en": "He always fights for love! Swept along,[n]pushed around: that's life!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:21",
    "jp": "[n]『%s！！』",
-   "en": "",
+   "en": "'%s!!'",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:23",
    "jp": "コロシアムと私の運命が[n]掛かっているぞ！！",
-   "en": "",
+   "en": "The fate of the colosseum, and mine, is[n]riding on this!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn298:3:25",
    "jp": "それでは[n]バトル・スタート！！！",
-   "en": "",
+   "en": "And now, let the battle begin!!!",
    "box": "shout",
    "speaker": "実況"
   }

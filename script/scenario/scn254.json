@@ -3,70 +3,70 @@
   {
    "id": "scn254:3:6",
    "jp": "クシュナさん。[n]助けに来ました。",
-   "en": "",
+   "en": "Kushna-san, we've come to save you!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn254:3:8",
    "jp": "くっ、邪魔が入ったか。[n]構うな、絶対に処刑は実行しろ！",
-   "en": "",
+   "en": "Ngh, intruders! Pay them no heed. The[n]execution must be carried out!",
    "box": "shout",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn254:3:12",
    "jp": "……了……解……。",
-   "en": "",
+   "en": "...Un...der...stood...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn254:3:15",
    "jp": "よし、この場は任せたぞ。",
-   "en": "",
+   "en": "Good. I leave this to you.",
    "box": "msg",
    "speaker": "ゼドギア"
   },
   {
    "id": "scn254:3:20",
    "jp": "待て！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn254:3:22",
    "jp": "%s殿。[n]今は、クシュナ様の救出を。",
-   "en": "",
+   "en": "%s-dono. For now, we must[n]rescue Kushna-sama.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn254:3:24",
    "jp": "くっ、そうでしたね。",
-   "en": "",
+   "en": "Ngh, you're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn254:3:26",
    "jp": "%s殿は知っていると思うが[n]アトラには不死の呪いが[n]かかっている。",
-   "en": "",
+   "en": "As you know, %s-dono, Atra is[n]under the curse of undeath.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn254:3:28",
    "jp": "倒しても……復活する…でしたよね。",
-   "en": "",
+   "en": "Even if we beat him... he comes[n]back... right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn254:3:30",
    "jp": "その通りだ。[n]では、参ろう。",
-   "en": "",
+   "en": "Just so. Now, let us go.",
    "box": "msg",
    "speaker": "セルビオ"
   }

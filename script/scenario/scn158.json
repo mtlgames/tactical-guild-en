@@ -3,469 +3,469 @@
   {
    "id": "scn158:3:11",
    "jp": "逃げ出さずによく来たな。[n]アドラー！！！",
-   "en": "",
+   "en": "So you came without running away, Adler!!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:13",
    "jp": "シュタイナー！！[n]イングリッドを開放してくれ！！",
-   "en": "",
+   "en": "Steiner!! Let Ingrid go!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:15",
    "jp": "そうはいかないな。[n]開放した途端、そいつらに[n]襲わせようって魂胆だろうが、",
-   "en": "",
+   "en": "No can do. You plan to have that lot jump[n]me the moment I release her,",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:16",
    "jp": "そう、都合よくいくと思うなよ。",
-   "en": "",
+   "en": "but don't think it'll go that smoothly.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:17",
    "jp": "だが、安心しろよ。[n]イングリッドならそこに[n]閉じ込めているからよ。",
-   "en": "",
+   "en": "Relax, though. Ingrid's locked up[n]right over there.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:22",
    "jp": "簡単に助けられると思うなよ。[n]この遺跡にあった仕掛けを使わせて[n]もらった。",
-   "en": "",
+   "en": "Don't think you can save her that[n]easily. I made use of a device I found[n]in these ruins.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:27",
    "jp": "シュタイナー、[n]俺が……悪かった。[n]許してくれ……。",
-   "en": "",
+   "en": "Steiner, I was... wrong. Forgive me...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:29",
    "jp": "ふざけるな！！！[n]今さらそんな寝言は聞きたくない！！",
-   "en": "",
+   "en": "Don't give me that!!! It's too late for that[n]kind of drivel!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:31",
    "jp": "なぁ、俺はあの時、最初から[n]やり直そうって言ったよな。",
-   "en": "",
+   "en": "Hey, I told you back then, didn't I? Let's[n]start over from scratch.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:32",
    "jp": "長年、長年一緒にやってきた[n]俺達を捨てて、一人逃げ出した[n]お前が、許せだと？",
-   "en": "",
+   "en": "You dumped us after all those years, all[n]those long years, and ran off alone. And[n]you want forgiveness?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:34",
    "jp": "いい加減にしろ！！",
-   "en": "",
+   "en": "That's enough out of you!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:36",
    "jp": "すまない。[n]俺が……間違っていた。",
-   "en": "",
+   "en": "I'm sorry. I was... in the wrong.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:38",
    "jp": "聞いてるぜ。[n]今は情報屋をやってるんだってな。",
-   "en": "",
+   "en": "I've heard about you. You're an[n]information broker now, right?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:40",
    "jp": "生まれ変わったとか言って、[n]成功してるんだってな。",
-   "en": "",
+   "en": "Claim you're a new man, and you're making[n]a success of it, I hear.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:42",
    "jp": "反面、俺はその日の食うものにすら[n]苦労する放浪者だ。",
-   "en": "",
+   "en": "Me, on the other hand, I'm a drifter who[n]can barely find his next meal.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:43",
    "jp": "あの事件は有名だからな。[n]元、あんたの護衛ってだけで[n]俺を雇おうなんて奴はいやしねぇ。",
-   "en": "",
+   "en": "Everyone knows about that incident.[n]Nobody'll hire me, just because I used to[n]be your guard.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:44",
    "jp": "なぁ、少し不公平なんじゃねぇか？",
-   "en": "",
+   "en": "Hey, isn't that a little unfair?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:46",
    "jp": "シュタイナー……今さらこんなことを[n]言えた義理じゃないが…もう一度[n]俺とやり直してくれないか。",
-   "en": "",
+   "en": "Steiner... I've got no right to say this[n]now, but... won't you start over with me,[n]one more time?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:48",
    "jp": "そいつは無理な話だな。[n]ちょうど今、仕事を受けていてな。",
-   "en": "",
+   "en": "No chance of that. As it happens, I've[n]just taken on a job.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:49",
    "jp": "最近、売り出し中の目障りな[n]情報屋を始末してくれって仕事だ。",
-   "en": "",
+   "en": "They want me to get rid of an annoying[n]information broker who's been making a[n]name for himself.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:50",
    "jp": "なんでも、その情報屋っていうのは[n]アドラーって名前らしいぜ。",
-   "en": "",
+   "en": "And the name of that information broker,[n]they tell me, is Adler.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:52",
    "jp": "シュタイナー……。",
-   "en": "",
+   "en": "Steiner...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:55",
    "jp": "出番だぞ。お前ら！！[n]アドラーの奴をぶっ殺せ！！",
-   "en": "",
+   "en": "You're up, men!! Kill that bastard Adler!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:3:57",
    "jp": "アドラーさん。逃げて下さい。[n]ここは僕達が食い止めます。",
-   "en": "",
+   "en": "Adler-san, please run. We'll hold[n]them off here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:3:59",
    "jp": "いや、俺のことはいい。[n]それよりも、イングリッドを助けて[n]くれ。俺はどうなってもいいんだ。",
-   "en": "",
+   "en": "No, never mind me. Save Ingrid instead. I[n]don't care what happens to me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:3:61",
    "jp": "わかりました。[n]イングリッドさんは助けます。",
-   "en": "",
+   "en": "All right. We'll save Ingrid-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:3:63",
    "jp": "でも、アドラーさんも守ります。[n]絶対にこのままじゃいけないと[n]思うから。",
-   "en": "",
+   "en": "But we'll protect you too, Adler-san.[n]Because I'm sure it would be wrong to let[n]things end like this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:9",
    "jp": "すまない。[n]結局、こんなことになってしまって。",
-   "en": "",
+   "en": "I'm sorry. It came to this after all.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:9:11",
    "jp": "今は、とにかくイングリッドさんを[n]助けましょう。",
-   "en": "",
+   "en": "For now, let's just save Ingrid-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:13",
    "jp": "……こんなはずじゃなかったのにな。[n]あの時の俺は、どうしてアートなんて[n]馬鹿なものに手を出したんだ。",
-   "en": "",
+   "en": "...It wasn't supposed to be like this. Why[n]did I ever lay hands on something as[n]stupid as an Art?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:9:15",
    "jp": "どうして………シュタイナー達と[n]やり直そうとできなかったんだ。",
-   "en": "",
+   "en": "Why... couldn't I try to start over with[n]Steiner and the others?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:9:16",
    "jp": "過去の過ちを償う方法は、[n]もう……あいつに殺されてやるしか[n]ないのか……。",
-   "en": "",
+   "en": "Is the only way left to pay for my[n]mistakes... to let him kill me...?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:9:19",
    "jp": "本気で……[n]言っているんですか。",
-   "en": "",
+   "en": "Do you... really mean that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:20",
    "jp": "そうやって……[n]……諦めるんですか。",
-   "en": "",
+   "en": "Is that how... you're going to give up?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:22",
    "jp": "こんなことになってしまって、[n]辛いのはわかります。",
-   "en": "",
+   "en": "I know it's hard on you that things[n]turned out like this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:24",
    "jp": "けど、殺されるしか、償う方法が[n]ないなんて……悲しいことを[n]言わないで下さい。",
-   "en": "",
+   "en": "But please don't say something so[n]sad... that dying is the only way you[n]can make up for it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:26",
    "jp": "知っている人と……[n]仲間だった人と戦うのは……[n]辛いことです。",
-   "en": "",
+   "en": "Fighting someone you know... someone who[n]was your comrade... is painful.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:27",
    "jp": "けど、ここでアドラーさんが死んだら[n]悲しむ人がいるんですよ。",
-   "en": "",
+   "en": "But if you die here, Adler-san, there are[n]people who will grieve.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:29",
    "jp": "あの人だって、口ではああ言っている[n]けれど、本当にアドラーさんを[n]殺したらきっと後悔するはずです。",
-   "en": "",
+   "en": "He may talk like that, but if he really[n]killed you, Adler-san, I'm sure he[n]would regret it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:30",
    "jp": "だから、諦めないで下さい。[n]まずは、イングリッドさんを[n]助けましょう。",
-   "en": "",
+   "en": "So please don't give up. First, let's[n]save Ingrid-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:9:32",
    "jp": "そうだな……。[n]まずは、そこからだっだな。",
-   "en": "",
+   "en": "You're right... That comes first.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:9",
    "jp": "くそっ、いつも俺は[n]どうして大切なことを、[n]間違えて…後から……",
-   "en": "",
+   "en": "Damn it, why do I always get the[n]important things wrong... and only later...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:10",
    "jp": "どうして俺は……。",
-   "en": "",
+   "en": "Why do I...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:12",
    "jp": "アドラーの馬鹿！！[n]少しくらい上手くいかないだけで[n]落ち込んで！！",
-   "en": "",
+   "en": "Adler, you dummy!! Moping just 'cause[n]things went a little bit wrong!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn158:10:13",
    "jp": "1回目がダメでも、2回目は[n]どうなるかわからないんだよ。",
-   "en": "",
+   "en": "Even if the first try's no good, you don't[n]know how the second one's gonna go!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn158:10:15",
    "jp": "けどよ……[n]その2回目でも…",
-   "en": "",
+   "en": "But... if the second one's no good either...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:17",
    "jp": "ボクは絶対に諦めないよ。[n]ちゃんと理由を聞くまで、[n]ボクは絶対に諦めないんだから。",
-   "en": "",
+   "en": "I'm never gonna give up. Not till I hear[n]the real reason. I'm never, ever[n]gonna give up!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn158:10:19",
    "jp": "………。[n]…そうだな。",
-   "en": "",
+   "en": "......You're right.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:21",
    "jp": "俺は、お前らみたいになろうと[n]決めたんだったな。",
-   "en": "",
+   "en": "I decided I was going to be like you[n]two, didn't I?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:22",
    "jp": "なら、お前らが諦めてないのに[n]俺が諦める訳にはいかないな。",
-   "en": "",
+   "en": "Then I can't go giving up[n]when you haven't.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:10:24",
    "jp": "そうだよ。[n]諦めたらダメなんだよ。",
-   "en": "",
+   "en": "That's right. You can't give up!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn158:10:26",
    "jp": "あぁ、ありがとよ。",
-   "en": "",
+   "en": "Yeah. Thanks.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:11:9",
    "jp": "お前達は……あの時の…。",
-   "en": "",
+   "en": "You two... from back then...",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:11:11",
    "jp": "やめて下さい。[n]あなたはアドラーさんの仲間だった[n]じゃあないですか。",
-   "en": "",
+   "en": "Please stop this. You were Adler-san's[n]comrade, weren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:11:12",
    "jp": "こんなこと、本当は……。",
-   "en": "",
+   "en": "You don't really want to do this...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:11:14",
    "jp": "うるさい！！",
-   "en": "",
+   "en": "Shut up!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:11:15",
    "jp": "いくらで雇われたかは知らないが、[n]下らないことは聞きたくない。",
-   "en": "",
+   "en": "I don't know how much he's paying you,[n]but I don't want to hear your drivel.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:11:16",
    "jp": "俺は絶対にアドラーの奴を[n]許さない。",
-   "en": "",
+   "en": "I will never forgive Adler.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:11:18",
    "jp": "そんな……。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn158:11:20",
    "jp": "アドラーの前にまずは[n]お前から片付けてやるよ！！",
-   "en": "",
+   "en": "Before Adler, I'll finish you off first!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:12:9",
    "jp": "もう、やめてよ！！[n]君はアドラーの大切な仲間なのに[n]どうしてこんなことするの。",
-   "en": "",
+   "en": "Stop it already!! You're Adler's precious[n]comrade, so why are you doing this?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn158:12:11",
    "jp": "大切な……仲間か。",
-   "en": "",
+   "en": "Precious... comrade, huh?",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:12:13",
    "jp": "笑わせるな。[n]どの口が今さら、そんなことを[n]ほざきやがる。",
-   "en": "",
+   "en": "Don't make me laugh. He's got some nerve,[n]spouting that now.",
    "box": "msg",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:12:14",
    "jp": "大切な仲間だったら、[n]どうして俺を捨てて行ったんだよ！！",
-   "en": "",
+   "en": "If I was so precious, then why did he[n]dump me and leave!?",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:12:15",
    "jp": "どうして、俺と一緒に！！[n]くそぉ！！！",
-   "en": "",
+   "en": "Why didn't he... together with[n]me...!! Damn it!!!",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn158:13:9",
    "jp": "…シュタイナー……。",
-   "en": "",
+   "en": "...Steiner...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn158:13:11",
    "jp": "気安く俺の名前を呼ぶな！！[n]死ねぇ！！！",
-   "en": "",
+   "en": "Don't you dare say my name!! DIE!!!",
    "box": "shout",
    "speaker": "シュタイナー"
   }

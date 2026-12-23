@@ -3,399 +3,399 @@
   {
    "id": "scn113:0:7",
    "jp": "すみません。[n]騎士団に対抗している組織が[n]あると聞いたのですが…。",
-   "en": "",
+   "en": "Excuse me. I heard there's an[n]organization that opposes the Knights...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:9",
    "jp": "おいおい。[n]滅多なことを言うもんじゃねぇぞ。",
-   "en": "",
+   "en": "Whoa, whoa. Watch what you go[n]saying out loud.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn113:0:11",
    "jp": "騎士団のやり方にはむかつくが、[n]そんなものを探しているってことが[n]バレただけでとっ捕まるぞ。",
-   "en": "",
+   "en": "I can't stand how the Knights do things[n]either, but they'll nab you just for[n]looking for that lot.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn113:0:13",
    "jp": "悪いことは言わねぇ。止めときな。",
-   "en": "",
+   "en": "Take my advice. Drop it.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn113:0:15",
    "jp": "すみません。[n]ありがとうございました。",
-   "en": "",
+   "en": "I'm sorry. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:17",
    "jp": "どうですか。そちらは？",
-   "en": "",
+   "en": "How did it go on your side?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:19",
    "jp": "すみません。[n]手がかりなしです。",
-   "en": "",
+   "en": "I'm sorry. Not a single lead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:21",
    "jp": "成果無しっスね。[n]本当にあるんスかね。[n]そんな組織？",
-   "en": "",
+   "en": "Nothing here either, y'know. Is there[n]really any such organization?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn113:0:23",
    "jp": "な～に。ダール君は、[n]ロゼッタちゃんの情報が[n]信じられないっての？",
-   "en": "",
+   "en": "Whaaat? You saying you don't trust[n]Rosetta-chan's information, Dahl-kun?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn113:0:25",
    "jp": "そういうわけじゃないっスけど……。[n]こうも手かがりがないと[n]疑ってしまうっスよ。",
-   "en": "",
+   "en": "It's not that... But with no leads at all,[n]you gotta start wondering, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn113:0:27",
    "jp": "そうですか？　[n]人を疑うのはよくないことですよ。",
-   "en": "",
+   "en": "Oh? It isn't nice to doubt[n]people, you know.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn113:0:29",
    "jp": "あなたは？",
-   "en": "",
+   "en": "And you are...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:31",
    "jp": "私達を探していると聞いて来たの[n]ですが、人違いでしたでしょうか？",
-   "en": "",
+   "en": "I came because I heard you were looking[n]for us. Might I have the wrong people?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn113:0:33",
    "jp": "私達が探しているのは、[n]騎士団に対する抵抗組織の方で…。",
-   "en": "",
+   "en": "We are looking for someone from the[n]resistance against the Knights...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:35",
    "jp": "よかった。[n]なら、私達のことで合っていますね。",
-   "en": "",
+   "en": "I'm so glad. Then it is indeed us you want.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn113:0:37",
    "jp": "はじめまして。[n]私はノーラ=ウィスタナ。",
-   "en": "",
+   "en": "How do you do? I am Nora Wistana.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:38",
    "jp": "世間では、騎士団に対抗する[n]組織の一番偉い人ということに[n]なっています。",
-   "en": "",
+   "en": "I'm supposedly the most important[n]person in an organization that[n]opposes the Knights.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:40",
    "jp": "名前もない組織なのですけどね。",
-   "en": "",
+   "en": "Not that our organization[n]even has a name.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:42",
    "jp": "ここで話すのもなんですから[n]一度、私達のアジトに遊びに[n]来てください。",
-   "en": "",
+   "en": "This is hardly the place to talk, so[n]do come and visit us at our[n]hideout sometime.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:43",
    "jp": "魔法都市ヴァイスから西に広がる森。[n]その奥にあるカーネバンク遺跡が[n]私達のアジトになっています。",
-   "en": "",
+   "en": "It's in the Carnebank Ruins, deep in the[n]forest that stretches west from Weiss,[n]the City of Magic.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:44",
    "jp": "それでは、また。",
-   "en": "",
+   "en": "Well then, until we meet again.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn113:0:48",
    "jp": "本当にあったんスね。[n]……抵抗組織。",
-   "en": "",
+   "en": "So it's real after all... The resistance.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn113:0:50",
    "jp": "%sさん……[n]少し話したいことがあります。[n]一緒に来てもらえますか？",
-   "en": "",
+   "en": "%s-san... There is something I[n]wish to discuss. Will you come with me?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:58",
    "jp": "それで話って？",
-   "en": "",
+   "en": "So, what did you want to talk about?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:60",
    "jp": "単刀直入に言います。",
-   "en": "",
+   "en": "I will be direct.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:61",
    "jp": "%sさんは、[n]これ以上関わらないで下さい。",
-   "en": "",
+   "en": "%s-san, please do not involve[n]yourself any further.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:63",
    "jp": "疑問に感じませんでしたか？[n]何故、騎士団が私達に何も[n]してこないのかを。",
-   "en": "",
+   "en": "Did you not find it strange? That the[n]Knights have done nothing to us?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:65",
    "jp": "騎士団は、僕達を障害だとは、[n]思っていないってこと？",
-   "en": "",
+   "en": "You mean the Knights don't think of us as[n]an obstacle?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:67",
    "jp": "はい。[n]騎士団には、いくつもの黒い噂が[n]付きまとっています。",
-   "en": "",
+   "en": "Yes. Many dark rumors follow the Knights.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:69",
    "jp": "その中には、騎士団が罪のない[n]村を襲撃し滅ぼしたというものも[n]含まれています。",
-   "en": "",
+   "en": "Among them, that the Knights[n]have attacked and destroyed[n]innocent villages.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:71",
    "jp": "……それって……。",
-   "en": "",
+   "en": "...You mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:73",
    "jp": "もし、私達がチェルシー村の真実を[n]誰かに話したとしても、良くある噂話[n]程度にしか捉えられないでしょう。",
-   "en": "",
+   "en": "If we told anyone the truth about[n]Chelsea Village, they would take it for[n]just another rumor.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:75",
    "jp": "恐らく、騎士団もそれを知っている[n]ため、あえて私達を放っておいている[n]のではないかと思います。",
-   "en": "",
+   "en": "The Knights most likely know this as well,[n]and so they deliberately leave us be.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:77",
    "jp": "ですが、もし私達が、[n]抵抗組織と接触すれば[n]話は変わります。",
-   "en": "",
+   "en": "But if we make contact with the[n]resistance, that will change.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:79",
    "jp": "騎士団から……直接狙われることに[n]なるってことかな？",
-   "en": "",
+   "en": "You mean... the Knights will come[n]after us directly?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:81",
    "jp": "後は、私に任せてください。[n]%sさん達がこれ以上危険を[n]冒す必要はありません。",
-   "en": "",
+   "en": "Please leave the rest to me. You need[n]not put yourselves in any more danger,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:83",
    "jp": "それは、ロゼッタさんだって[n]同じことじゃないか。",
-   "en": "",
+   "en": "But that goes for you too, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:86",
    "jp": "私は……違います。",
-   "en": "",
+   "en": "I am... different.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:88",
    "jp": "私は貴族です。[n]この身を犠牲にしてでも、[n]人々を守る義務がある。",
-   "en": "",
+   "en": "I am a noble. I have a duty to protect the[n]people, even at the cost of my own life.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:89",
    "jp": "ですが、あなたは違います。[n]あなたがそこまでする理由なんて[n]ありません。",
-   "en": "",
+   "en": "But you are different. You have no[n]reason to go so far.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:91",
    "jp": "あなたは……私達に同情して[n]冷静な判断ができていないだけです。",
-   "en": "",
+   "en": "You merely... pity us, and it keeps you[n]from judging this calmly.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:93",
    "jp": "一時の感情に身を任せれば……[n]その後には後悔しか残りません。",
-   "en": "",
+   "en": "If you give yourself up to a[n]passing emotion... only regret will[n]remain afterward.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:95",
    "jp": "%sさんには、[n]未来があります。[n]冷静になって下さい。",
-   "en": "",
+   "en": "You have a future, %s-san.[n]Please, be calm and think.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:98",
    "jp": "…ロゼッタさん。それ以上言うなら…[n]僕は……相手が君であろうと怒るよ。",
-   "en": "",
+   "en": "...Rosetta-san. If you say any more... I'll[n]get angry. Even if it's you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:100",
    "jp": "確かに……[n]僕はただの平民で、貴族じゃない。",
-   "en": "",
+   "en": "It's true... I'm just a commoner.[n]I'm not a noble.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:102",
    "jp": "だから、僕には人を助ける資格が[n]ないって言うんですか？",
-   "en": "",
+   "en": "So are you saying I don't have the right[n]to help people?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:104",
    "jp": "僕はいつも、[n]進むべき道は自分で選んで来ました。",
-   "en": "",
+   "en": "I've always chosen my own road.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:105",
    "jp": "僕にとって何かを決める時に[n]基準となるのは、僕のこの感情です。",
-   "en": "",
+   "en": "And when I have to decide something,[n]what I go by is this feeling of mine.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:107",
    "jp": "それは、確かに一時的なものだったり[n]不確かなものかもしれません。",
-   "en": "",
+   "en": "Maybe it IS just a passing thing, or[n]something uncertain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:109",
    "jp": "だけど、僕はこの感情を否定する[n]つもりはないし、誰にもこの感情を[n]否定されたくない。",
-   "en": "",
+   "en": "But I'm not going to deny this feeling, and[n]I don't want anyone else to deny it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:110",
    "jp": "選んだ結果が、どんなことになって[n]しまっても僕は後悔なんてしない。",
-   "en": "",
+   "en": "Whatever comes of the road I choose, I[n]won't regret it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:113",
    "jp": "すみません。[n]言い過ぎました。[n]ですが……。",
-   "en": "",
+   "en": "I am sorry. I said too much. But...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn113:0:115",
    "jp": "ロゼッタさんが、僕達を[n]心配してくれているのはわかるし、[n]嬉しいと思う。",
-   "en": "",
+   "en": "I know you're worried about us,[n]Rosetta-san, and I'm glad you are.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:117",
    "jp": "けど、僕達は、[n]ただ危険だからという理由でやめる[n]つもりはありません。",
-   "en": "",
+   "en": "But we're not going to quit just because[n]it's dangerous.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:118",
    "jp": "騎士団と戦うことが危険だってことは[n]最初からみんな理解しています。",
-   "en": "",
+   "en": "Everyone's understood from the start[n]that fighting the Knights is dangerous.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:120",
    "jp": "話はこれだけだよね。[n]だったら、僕はもうこれで行くね。[n]それじゃあ、また後で。",
-   "en": "",
+   "en": "That's all you wanted to say, right? Then[n]I'll be going now. See you later.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn113:0:124",
    "jp": "どうしてですか…%sさん。[n]……あなた達は……馬鹿です。",
-   "en": "",
+   "en": "Why, %s-san...? ...All of you...[n]are such fools.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

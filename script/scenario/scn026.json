@@ -3,35 +3,35 @@
   {
    "id": "scn026:0:7",
    "jp": "また、手がかりなし…か。",
-   "en": "",
+   "en": "No leads again... huh.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn026:0:9",
    "jp": "そうだね。",
-   "en": "",
+   "en": "I'm afraid so.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn026:0:11",
    "jp": "そういえば、アシュナ？[n]あなた、盗賊団にいたんなら、[n]次に狙う遺跡とかって聞いてないの？",
-   "en": "",
+   "en": "By the way, Ashna. You were in that[n]gang, so didn't you hear which ruins[n]they're after next?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn026:0:13",
    "jp": "う～ん。聞いてるよ～。[n]次の遺跡にもレティアートが[n]あるんだって。",
-   "en": "",
+   "en": "Mmm, sure I did. They say there's a[n]Letiart in the next ruins, too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn026:0:15",
    "jp": "そうなの……レティアートが……。",
-   "en": "",
+   "en": "I see... A Letiart...",
    "box": "msg",
    "speaker": "リア",
    "closes": 60
@@ -39,49 +39,49 @@
   {
    "id": "scn026:0:18",
    "jp": "て！！！[n]あなたね！！　",
-   "en": "",
+   "en": "WHAT!!! Why, you!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn026:0:19",
    "jp": "知ってるなら、[n]なんでもっと早く言わないのよ！！",
-   "en": "",
+   "en": "If you knew that, why didn't you[n]say so sooner!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn026:0:21",
    "jp": "聞かれなかったから。",
-   "en": "",
+   "en": "You didn't ask.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn026:0:23",
    "jp": "こっ！　……まぁいいわ。[n]それで、その遺跡にある[n]レティアートが何かわかる？",
-   "en": "",
+   "en": "Wh—! ...Oh, never mind. So, do you know[n]which Letiart is in those ruins?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn026:0:25",
    "jp": "そこまでは流石にわからないけど。[n]あっ、でも遺跡の場所はバッチリ[n]覚えてるよ。",
-   "en": "",
+   "en": "Can't help you there. Oh, but I remember[n]exactly where the ruins are!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn026:0:27",
    "jp": "ベルベラードから東の街道を進むと[n]王都があるでしょ、その北の森にある[n]『ラッセル遺跡』だよ。",
-   "en": "",
+   "en": "Take the road east from Belberard and[n]you get to the capital, right? Russell[n]Ruins is in the forest north of it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn026:0:29",
    "jp": "それじゃあ、さっそくその遺跡に[n]行ってみよう。",
-   "en": "",
+   "en": "Then let's head to those[n]ruins right away.",
    "box": "msg",
    "speaker": "(hero)"
   }

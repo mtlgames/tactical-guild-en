@@ -3,588 +3,588 @@
   {
    "id": "scn044:0:8",
    "jp": "ふぅ～間一髪って感じだね。[n]いや～危ない危ない。",
-   "en": "",
+   "en": "Phewww, that was kinda a close shave.[n]Man, that was scary.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:0:10",
    "jp": "誰のせいでこうなったと[n]思ってるのよ！！",
-   "en": "",
+   "en": "And whose fault do you think that was!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:12",
    "jp": "リアさん。落ち着いてください。[n]一応は、アシュナさんのお陰で[n]助かったわけですし。",
-   "en": "",
+   "en": "Lia-san, please calm down. It was[n]thanks to Ashna-san that we were[n]saved, after a fashion.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn044:0:14",
    "jp": "そうだよ。[n]みんな無事に脱出できたんだから[n]喜ばないとダメだよ。",
-   "en": "",
+   "en": "Yeah. Everybody got out okay, so you[n]gotta be happy!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:0:16",
    "jp": "そうそう、結果よければ[n]全てよしって言うじゃない。",
-   "en": "",
+   "en": "Exactly. All's well that ends well,[n]like they say.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:0:18",
    "jp": "だから！[n]それはあなたが言うセリフ[n]じゃないでしょう！！",
-   "en": "",
+   "en": "Listen! You're the LAST person who[n]gets to say that!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:23",
    "jp": "すみません。[n]逆に迷惑をかけてしまったみたいで。",
-   "en": "",
+   "en": "I'm sorry. It seems we only made things[n]worse for you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:0:25",
    "jp": "いや、そんなことはない。[n]助かった。",
-   "en": "",
+   "en": "No, that is not so. You were a help to me.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:26",
    "jp": "だが、何故、我を助けた？",
-   "en": "",
+   "en": "But why did you help me?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:28",
    "jp": "遺跡で、我がしたことを[n]覚えているだろう？",
-   "en": "",
+   "en": "You remember what I did at the[n]ruins, do you not?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:31",
    "jp": "我とお前達は何の関係も[n]ないはずだが？",
-   "en": "",
+   "en": "You and I should have nothing to do[n]with each other.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:35",
    "jp": "誰かを助けるのに[n]理由がいるんですか？",
-   "en": "",
+   "en": "Do you need a reason to help someone?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:0:36",
    "jp": "あっ、でも、僕達もあのままだと[n]見つかってたと思いますし、助けた[n]というのとは、また違うのかな。",
-   "en": "",
+   "en": "Oh, but they would have found us too if[n]we'd stayed there, so maybe it wasn't[n]really helping you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:0:38",
    "jp": "なるほど……汝はいい人間だな。",
-   "en": "",
+   "en": "I see... You are a good person.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:40",
    "jp": "そう言えば、シキさんは、[n]不思議な言葉使いをしてますね。",
-   "en": "",
+   "en": "By the way, Shiki-san, you have an[n]unusual way of speaking.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:0:42",
    "jp": "すまぬな。[n]意味があっての物言いではないが、[n]昔から染み付いたものなのでな。",
-   "en": "",
+   "en": "Forgive me. I mean nothing by it. It is a[n]habit that has clung to me for a long time.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:44",
    "jp": "あっ、こんな所にいた。",
-   "en": "",
+   "en": "Ah, so this is where you are.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:47",
    "jp": "シキ。あなた何者なのよ。[n]レティアートのこと随分と詳しい[n]みたいだけど、どこまで知ってるの。",
-   "en": "",
+   "en": "Shiki. Who are you? You seem to[n]know a lot about the Letiarts. How[n]much do you know?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:49",
    "jp": "それには答えれぬな。",
-   "en": "",
+   "en": "That I cannot answer.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:51",
    "jp": "ん？　[n]汝は……リア=マティウスか。",
-   "en": "",
+   "en": "Hm? You are... Lia Matius?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:53",
    "jp": "えっ、まぁ、そうだけど…[n]それがどうかしたの？",
-   "en": "",
+   "en": "Huh? Well, yes, I am... What about it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:55",
    "jp": "世界というのは存外に[n]狭いものだと思っただけだ。",
-   "en": "",
+   "en": "I merely thought that the world is smaller[n]than one would expect.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:57",
    "jp": "いずれ、また会おう。[n]ではな。",
-   "en": "",
+   "en": "We shall meet again someday. Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn044:0:61",
    "jp": "あっ、ちょっと待ちなさい！！",
-   "en": "",
+   "en": "Ah, wait right there!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:63",
    "jp": "逃げられたか…[n]結局何も、聞けなかった。",
-   "en": "",
+   "en": "Got away... So I didn't learn a single thing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:0:65",
    "jp": "それじゃあ、[n]そろそろ僕達も帰ろう。",
-   "en": "",
+   "en": "Well then, let's head home too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:6",
    "jp": "うぅ～疲れた～。[n]また見つからなかった～。",
-   "en": "",
+   "en": "Uuugh, I'm tired. And we[n]didn't find it again.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:1:8",
    "jp": "大丈夫ですよ。ナツさん。[n]少しですが手がかりが見つかった[n]ではありませんか。",
-   "en": "",
+   "en": "Do not worry, Natsu-san. We did find a[n]lead, even if it is a small one.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn044:1:10",
    "jp": "そうなの？",
-   "en": "",
+   "en": "We did?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:1:12",
    "jp": "あいつらが言っていたでしょ。[n]アートは誰かに売ったってね。",
-   "en": "",
+   "en": "They said so themselves, didn't they?[n]They sold the Arts to someone.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:13",
    "jp": "最近、大金を出してアートを[n]購入した人物。",
-   "en": "",
+   "en": "Someone who recently paid a[n]fortune for an Art.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:14",
    "jp": "これだけでもかなり条件が[n]絞れるはずよ？",
-   "en": "",
+   "en": "That alone should narrow it down[n]quite a bit, see?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:16",
    "jp": "そっか。うん、そうだよね。[n]ありがとう。リア。ロゼッタ。",
-   "en": "",
+   "en": "Oh. Yeah, you're right! Thank you, Lia.[n]Thank you, Rosetta.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:1:18",
    "jp": "そう言えばリアも何か[n]探していたんだよね。",
-   "en": "",
+   "en": "Hey, Lia, you were looking for something[n]too, weren't you?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:1:19",
    "jp": "そっちは見つかったの？",
-   "en": "",
+   "en": "Did you find it?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn044:1:21",
    "jp": "まだ、確証はないけどね。[n]けど、それらしい資料は[n]全て頂いてきたわ。",
-   "en": "",
+   "en": "I can't be certain yet. But I helped myself[n]to every document that looked useful.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:24",
    "jp": "全て頂いてきたって……[n]もしかして、勝手に持ってきたの？",
-   "en": "",
+   "en": "Helped yourself... You mean you just took[n]them without asking?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:26",
    "jp": "当然じゃない。[n]なんであいつらに断る必要が[n]あるのよ。",
-   "en": "",
+   "en": "Obviously. Why would I need[n]permission from them?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:28",
    "jp": "だって…それ泥棒じゃ…。",
-   "en": "",
+   "en": "But... isn't that stealing...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:30",
    "jp": "何言ってるのよ。[n]それは、あいつらでしょ。",
-   "en": "",
+   "en": "What are you talking about? They're the[n]ones who steal.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:32",
    "jp": "その通り。[n]%s君、盗賊ってのはね。",
-   "en": "",
+   "en": "Exactly. See, %s-kun, that's the[n]thing about thieves.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:33",
    "jp": "誰かに物をとられても文句の[n]言えない、ツラい立場なのよ。",
-   "en": "",
+   "en": "Even when somebody steals from us, we[n]can't complain. It's a hard life.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:37",
    "jp": "ほ～う。[n]盗賊専門の盗賊が言うと言葉の重みが[n]違うな。",
-   "en": "",
+   "en": "Ohhh? Words sure carry a[n]different weight comin' from a thief[n]who robs thieves.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:39",
    "jp": "そういやぁ。[n]最初に会ったのは、盗みに失敗して[n]追われていた時だったな。",
-   "en": "",
+   "en": "Come to think of it, when we first[n]met, you'd botched a theft and they[n]were chasin' you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:41",
    "jp": "あの時は、あたしも若かったから。[n]お姉さんも、色々無茶したものだよ。",
-   "en": "",
+   "en": "I was young back then. Your big sis did all[n]kinds of crazy stuff.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:43",
    "jp": "あっでも、%s君。[n]勘違いしないでね。",
-   "en": "",
+   "en": "Oh, but don't get me wrong,[n]%s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:45",
    "jp": "あたしの盗賊狙いはただの趣味で、[n]ちゃんと普通の盗みもやるからね。",
-   "en": "",
+   "en": "Robbing thieves is purely a hobby. I do[n]normal theft too, okay?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:47",
    "jp": "そいつは、逆に安心できねぇっスよ。[n]騎士団に狙われるような真似は[n]しないで下さいっスよ。",
-   "en": "",
+   "en": "That just makes me worry more, y'know![n]Please don't do nothin' that'll get the[n]Knights after ya!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn044:1:49",
    "jp": "大丈夫。大丈夫。[n]そこら辺の加減は昔、[n]ちゃんと身体で覚えたから。",
-   "en": "",
+   "en": "It's fine, it's fine. I learned how far I can[n]go a long time ago. The hard way.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:51",
    "jp": "もしかして……あの盗賊団に[n]入っていたのって……。",
-   "en": "",
+   "en": "Then... the reason you joined that[n]bandit gang was...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:53",
    "jp": "もっちろん。あそこのお宝狙い。",
-   "en": "",
+   "en": "But of course! I was after their loot.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:55",
    "jp": "あっ、逃げる時にちゃんと、[n]お宝は頂いてきておいたからね。",
-   "en": "",
+   "en": "Oh, and I made sure to grab the loot[n]when we ran, too.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:57",
    "jp": "まったく。[n]どうせそんな所だと思ってたぜ。",
-   "en": "",
+   "en": "Sheesh. Figured it was somethin' like that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:59",
    "jp": "でも、今回は途中で抜けちゃったし、[n]もう無理だと思ってたんだけどね。",
-   "en": "",
+   "en": "But I did quit halfway this time, so I[n]thought I'd kinda lost my chance.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn044:1:61",
    "jp": "本当に、相変わらずですね。",
-   "en": "",
+   "en": "You truly have not changed at all.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn044:1:63",
    "jp": "て、こんなことを言いに[n]きたんじゃなかった。",
-   "en": "",
+   "en": "Wait, that ain't what I came here to say.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:64",
    "jp": "坊主。[n]ちょっと話がある、来てくれねぇか？",
-   "en": "",
+   "en": "Kid. Got somethin' to talk to you about.[n]Come with me a sec?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:73",
    "jp": "それで、話というのは？",
-   "en": "",
+   "en": "So, what did you want to talk about?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:75",
    "jp": "あぁ、怪我も治ったし、[n]ちょいと俺とフィンチは別行動[n]しようかと思ってな。",
-   "en": "",
+   "en": "Yeah, well, our wounds are healed, so I[n]figured me and Finch would go our own[n]way for a bit.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:77",
    "jp": "どうしてですか！？[n]怪我はもう、治ったんでしょう？",
-   "en": "",
+   "en": "But why!? Your wounds have healed,[n]haven't they?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:79",
    "jp": "怪我は確かに治ったけれど、[n]体力や、実戦のカンがまだ[n]取り戻せていないのよ。",
-   "en": "",
+   "en": "Our wounds have healed, yes, but we[n]have yet to regain our stamina and our[n]feel for real combat.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn044:1:81",
    "jp": "お前らに、情けねぇ所は[n]見せられねぇしな。",
-   "en": "",
+   "en": "And I can't let you guys see me[n]lookin' pathetic.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:82",
    "jp": "しばらくはリハビリがてら、[n]好きにやらせてもらうぜ。",
-   "en": "",
+   "en": "Gonna do as I please for a[n]while. Call it rehab.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:84",
    "jp": "そんな…。",
-   "en": "",
+   "en": "But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:86",
    "jp": "そう暗い顔すんなよ、坊主。[n]人も増えたみたいだし、[n]結構上手くやってんだろ。",
-   "en": "",
+   "en": "Don't look so gloomy, kid. You got more[n]people now, and you're doin' pretty[n]well, ain't you?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:88",
    "jp": "けど、あの部隊は元々隊長の…。",
-   "en": "",
+   "en": "But that party was yours to begin[n]with, Captain...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:90",
    "jp": "う～む…別にお前がこのまま[n]隊長になっても問題ねぇと思うん[n]だけどな。",
-   "en": "",
+   "en": "Hmmm... I don't see any problem with you[n]just stayin' on as captain, though.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:92",
    "jp": "ありますよ！！",
-   "en": "",
+   "en": "Well, I do!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:93",
    "jp": "だったら！！[n]リアのことはどうするんですか！？",
-   "en": "",
+   "en": "What about Lia, then!? What are you[n]going to do about her!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:95",
    "jp": "まぁ、なるようになるだろ。[n]お嬢のことだ、そこまで[n]心配する必要はねぇよ。",
-   "en": "",
+   "en": "Eh, it'll work itself out. This is missy we're[n]talkin' about. No need to worry that much.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:97",
    "jp": "%sさん。[n]これ以上は……。",
-   "en": "",
+   "en": "%s-san. Please, no[n]more than that...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn044:1:99",
    "jp": "…わかりました。[n]でも、絶対に帰ってきてくださいよ。",
-   "en": "",
+   "en": "...I understand. But you have to come[n]back. Promise me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:101",
    "jp": "それじゃあな。坊主。[n]今度会うときには、もっと[n]しゃきっとしてろよ。",
-   "en": "",
+   "en": "See ya, kid. Next time we meet, you'd[n]better be standin' up straighter.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:103",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:114",
    "jp": "おかえり。[n]それで2人はなんて？",
-   "en": "",
+   "en": "Welcome back. So, what did[n]those two say?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:116",
    "jp": "それが…。",
-   "en": "",
+   "en": "Well...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:118",
    "jp": "どうせ、隊を%sに任せて[n]別行動するとか言ったんでしょ？",
-   "en": "",
+   "en": "Let me guess. They're leaving the[n]party to you, %s, and going[n]their own way?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:120",
    "jp": "どうしてそれを？",
-   "en": "",
+   "en": "How did you know?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:122",
    "jp": "まぁ、わたしもあの2人とは[n]結構長いから、なんとなくね。",
-   "en": "",
+   "en": "Well, I've known those two for quite a[n]while. I just had a feeling.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:124",
    "jp": "でも、別にいいじゃない。[n]今まで通りってことでしょ？",
-   "en": "",
+   "en": "But what does it matter? Everything[n]stays the way it's been, doesn't it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:126",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn044:1:128",
    "jp": "最近はずっと、あの2人抜きでも[n]依頼とかやってきてたじゃない。",
-   "en": "",
+   "en": "We've been handling jobs without those[n]two for some time now, haven't we?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:129",
    "jp": "大丈夫よ。[n]きっと、なんとかなるわよ。",
-   "en": "",
+   "en": "It's all right. I'm sure we'll manage.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn044:1:131",
    "jp": "そうだね。[n]ありがとう。[n]うん、頑張るよ。",
-   "en": "",
+   "en": "You're right. Thank you. I'll do my best.",
    "box": "msg",
    "speaker": "(hero)"
   }

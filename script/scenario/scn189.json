@@ -3,21 +3,21 @@
   {
    "id": "scn189:0:6",
    "jp": "盗賊団の討伐をやってくれるん[n]だってな。[n]今日は一つよろしく頼むぜ。",
-   "en": "",
+   "en": "So you're the one who'll take on those[n]bandits. I'm counting on you today.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn189:0:8",
    "jp": "はい。任せてください。",
-   "en": "",
+   "en": "Yes, sir. Leave it to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn189:0:10",
    "jp": "期待しているぜ。",
-   "en": "",
+   "en": "I'm expecting good things, lad.",
    "box": "msg",
    "speaker": "バルザック"
   }

@@ -3,427 +3,427 @@
   {
    "id": "scn067:0:8",
    "jp": "おい。坊主。[n]お嬢はどこに行った！",
-   "en": "",
+   "en": "Hey, kid! Where'd missy go!?",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:10",
    "jp": "リアは……ノーラさんに[n]連れ去られました…",
-   "en": "",
+   "en": "Lia was... Nora-san took her away...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:12",
    "jp": "ちっ。[n]一足遅かったか",
-   "en": "",
+   "en": "Tch. One step too late.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:14",
    "jp": "まさか、ノーラが本当に[n]リアに手を出すなんて。",
-   "en": "",
+   "en": "I never thought that Nora would really[n]lay hands on Lia.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn067:0:16",
    "jp": "隊長達は、どうしてここに？[n]ノーラさんに雇われて[n]いたんですよね？",
-   "en": "",
+   "en": "Why are you two here, Captain? You were[n]working for Nora-san, weren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:18",
    "jp": "意見の違いって奴だ。[n]今は、あいつとは何の関係もねぇ。",
-   "en": "",
+   "en": "Call it a difference of opinion. We ain't got[n]nothing to do with her now.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:20",
    "jp": "それは………[n]リアのことが原因ですよね。",
-   "en": "",
+   "en": "That was... because of Lia, wasn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:22",
    "jp": "教えて下さい隊長。[n]ノーラさんは何を[n]しようとしてるんですか？",
-   "en": "",
+   "en": "Please tell me, Captain. What is Nora-san[n]trying to do?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:25",
    "jp": "何を……か。[n]そいつは、俺達にもわからねぇな。",
-   "en": "",
+   "en": "What, huh... We don't know that, either.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:26",
    "jp": "全部、わかってるつもりだったん[n]だけどな。",
-   "en": "",
+   "en": "Thought I had it all figured out, too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:28",
    "jp": "なら、隊長が知っている[n]範囲で良いですから教えて下さい。",
-   "en": "",
+   "en": "Then please tell me what you do know,[n]Captain. Anything will do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:30",
    "jp": "隊長は、いつノーラさんと[n]合流したんですか？",
-   "en": "",
+   "en": "When did you join up with[n]Nora-san, Captain?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:32",
    "jp": "いつから……[n]リアを騙していたんですか！！",
-   "en": "",
+   "en": "Since when... have you been[n]deceiving Lia!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:34",
    "jp": "あいつと会ったのは、本当に偶然だ。[n]まぁ、向こうは俺達の動きを[n]把握していたみたいだったがな。",
-   "en": "",
+   "en": "Meeting her was pure chance,[n]honest. Though it looks like she knew[n]our every move.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:35",
    "jp": "坊主達と別れた後、[n]協力してほしいことがあると言って[n]ノーラの方から接触してきた。",
-   "en": "",
+   "en": "After we split up with you, Nora came to[n]us. Said there was something she wanted[n]our help with.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:37",
    "jp": "それが、あの時の遺跡のこと[n]だったんですよね。",
-   "en": "",
+   "en": "And that was the business at those[n]ruins, wasn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:39",
    "jp": "どうして……ですか。[n]隊長達も知っていたはずですよ。",
-   "en": "",
+   "en": "But... why? You both knew, Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:40",
    "jp": "リアが、ノーラさんを探すために[n]あのアートを探していたことは……[n]どうしてそれを裏切るようなことを…",
-   "en": "",
+   "en": "You knew Lia was after that Art so she[n]could find Nora-san... So why would you[n]betray her like that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:42",
    "jp": "なるほど。その様子だと坊主は[n]事情をお嬢から聞いてるみてぇだな。",
-   "en": "",
+   "en": "I get it. Sounds like missy's told you the[n]whole story, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:44",
    "jp": "坊主。神の癒しが、[n]元々どこにあったか…わかるか。",
-   "en": "",
+   "en": "Kid. The Healing of God... You know where it[n]was to begin with?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:46",
    "jp": "どこかの遺跡じゃないんですか？",
-   "en": "",
+   "en": "Wasn't it in some ruins somewhere?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:48",
    "jp": "神の癒しは、唯一公式に発見され、[n]研究されていたレティアートだ。[n]その保管場所は当然遺跡じゃない。",
-   "en": "",
+   "en": "It's the only Letiart ever officially found[n]and studied. So no, they didn't keep the[n]Healing of God in any ruins.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:50",
    "jp": "それじゃあ……どこに。",
-   "en": "",
+   "en": "Then... where was it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:52",
    "jp": "言っていいか？[n]ヴァーラ団長。確か騎士団の機密[n]事項だったと思うが。",
-   "en": "",
+   "en": "Mind if I tell him, Commander Vaara? Pretty[n]sure it's a secret of the Knights.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:54",
    "jp": "好きにしろ。守るべき物を奪われた[n]機密に価値などはない。",
-   "en": "",
+   "en": "Do as you please. A secret is worth[n]nothing once the thing it protects[n]has been stolen.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn067:0:56",
    "jp": "奪われた……？[n]…それじゃあ、神の癒しは…。",
-   "en": "",
+   "en": "Stolen...? ...Then the Healing of God was...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:58",
    "jp": "あぁ、神の癒しは騎士団が[n]保管していたものだ。",
-   "en": "",
+   "en": "Yeah. It was the Knights who were[n]keeping the Healing of God.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:59",
    "jp": "それを、どうやったかは知らねぇが[n]あいつは盗み出した。",
-   "en": "",
+   "en": "And she stole it from 'em.[n]Don't ask me how.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:61",
    "jp": "盗んだって、それじゃあ！！",
-   "en": "",
+   "en": "Stole it? But that means...!!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:63",
    "jp": "あぁ、今も騎士団より極秘に[n]指名手配が掛かっている。",
-   "en": "",
+   "en": "Yeah. The Knights have had a secret[n]warrant out for her ever since.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:65",
    "jp": "お嬢は、自分のことで誰かに[n]迷惑をかけることを、[n]恐れている所がある。",
-   "en": "",
+   "en": "Missy's always been scared of making[n]trouble for other people on her account.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:66",
    "jp": "だから、お嬢には絶対に知られる[n]わけにはいかなかった。[n]ノーラが消えた理由をな。",
-   "en": "",
+   "en": "So I couldn't ever let missy find out. Not[n]the reason why Nora disappeared.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:68",
    "jp": "だから隊長は……ノーラさんに[n]協力して、神の知識を持って行こう[n]とした………",
-   "en": "",
+   "en": "So that's why you helped Nora-san,[n]Captain... and tried to carry off the[n]Knowledge of God...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:70",
    "jp": "お嬢とノーラには悪いが、[n]2人は絶対に会うべきじゃない。",
-   "en": "",
+   "en": "Sorry to missy and Nora both, but those[n]two should never meet again.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:71",
    "jp": "俺は……ノーラも同じ考えだと[n]思っていたんだがな……",
-   "en": "",
+   "en": "And I figured... Nora saw it the same way...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:73",
    "jp": "けど……ノーラさんは、自分から[n]リアの前に姿を現した。",
-   "en": "",
+   "en": "But... Nora-san showed herself to Lia of[n]her own accord.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:75",
    "jp": "俺もあの後、あいつがどういうつもり[n]なのかを問いただした。",
-   "en": "",
+   "en": "Yeah. After that I asked her straight out[n]what she was playing at.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:76",
    "jp": "自分はレティアートを集めているだけ[n]…勝手に俺が勘違いをしていただけ。",
-   "en": "",
+   "en": "Said she's just collecting the[n]Letiarts... and I'd gone and got the[n]wrong idea all by myself.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:77",
    "jp": "お嬢の前から姿を消したのは、[n]純粋に騎士団の追跡から逃れる[n]ためだった。",
-   "en": "",
+   "en": "Said she only walked out on missy to[n]shake off the Knights. Nothing more to it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:79",
    "jp": "何度問い詰めても、答えは[n]変わらなかった。",
-   "en": "",
+   "en": "Kept on asking her, over and over. The[n]answer never changed.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:81",
    "jp": "そんなこと……。",
-   "en": "",
+   "en": "That can't be...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:83",
    "jp": "あいつがその気なら、俺達は俺達で[n]勝手にお嬢を守ろうと、お前らを[n]探していたんだが……。",
-   "en": "",
+   "en": "If that's how she wanted it, we'd[n]protect missy our own way. So we went[n]looking for you lot...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:85",
    "jp": "悪いな。[n]少し遅かった。",
-   "en": "",
+   "en": "Sorry. We were a bit too late.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:87",
    "jp": "謝らないで下さい。",
-   "en": "",
+   "en": "Please don't apologize.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:88",
    "jp": "僕の方こそ……リアの側にいたのに…[n]守れなかった……。",
-   "en": "",
+   "en": "I'm the one who... I was right there with[n]Lia... and I couldn't protect her...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:90",
    "jp": "まぁ、起きてしまったことは[n]仕方ねぇ。",
-   "en": "",
+   "en": "Well, what's done is done.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:93",
    "jp": "で、当然、行くんだろ。[n]お嬢を助けによ。[n]案内してやるぜ。",
-   "en": "",
+   "en": "So, you're going, right? To save missy. I'll[n]show you the way.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:95",
    "jp": "ノーラさん達の居場所を[n]知っているんですか！？",
-   "en": "",
+   "en": "You know where Nora-san and the[n]others are!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:97",
    "jp": "短い間でしたが、私達は、[n]そこを拠点にしていましたから。",
-   "en": "",
+   "en": "It was only for a short time, but we used[n]that place as our base, too.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn067:0:99",
    "jp": "お願いします！[n]僕をそこに案内して下さい！",
-   "en": "",
+   "en": "Please! Take me there!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn067:0:101",
    "jp": "よし、なら、早速出発するぞ。",
-   "en": "",
+   "en": "Right. Then we're leaving right now.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:103",
    "jp": "待って下さい！！[n]私も行きます。",
-   "en": "",
+   "en": "Please wait!! I am coming with you.",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn067:0:105",
    "jp": "騎士の嬢ちゃんか……いいのか。[n]そんな勝手なことを言ってよ。",
-   "en": "",
+   "en": "Miss Knight, huh... You sure? Can you just[n]up and decide that?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:107",
    "jp": "それは……。",
-   "en": "",
+   "en": "That is...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn067:0:109",
    "jp": "構わん。[n]好きにしろ。",
-   "en": "",
+   "en": "I do not mind. Do as you please.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn067:0:111",
    "jp": "よろしいのですか！？",
-   "en": "",
+   "en": "Are you certain, sir!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn067:0:113",
    "jp": "先程の戦いで、我が騎士団の[n]精鋭部隊はほぼ壊滅だ。",
-   "en": "",
+   "en": "That last battle all but wiped out the elite[n]force of my Knights.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn067:0:114",
    "jp": "今更、1人や2人抜けた所で[n]出る影響などたかがしれている。",
-   "en": "",
+   "en": "One or two more gone will make little[n]difference now.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn067:0:116",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you, sir.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn067:0:118",
    "jp": "さてと、坊主。[n]それじゃあ、改めて行くとするか。",
-   "en": "",
+   "en": "Well then, kid. Let's get going for real.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn067:0:120",
    "jp": "行こう！　みんな！[n]リアを取り戻しに！！",
-   "en": "",
+   "en": "Let's go, everyone! We're going to[n]get Lia back!!",
    "box": "shout",
    "speaker": "(hero)"
   }

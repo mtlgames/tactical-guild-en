@@ -3,63 +3,63 @@
   {
    "id": "scn018:1:9",
    "jp": "よし、全員揃ったな。[n]遅れるなよ。",
-   "en": "",
+   "en": "Good, everybody's here. Don't fall behind.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn018:1:11",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn018:2:17",
    "jp": "くそっ、ここまでか……。",
-   "en": "",
+   "en": "Damn it, is this as far as we go...?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn018:2:19",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn018:2:26",
    "jp": "僕達を襲ってこない…。",
-   "en": "",
+   "en": "They're not attacking us...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn018:2:28",
    "jp": "見てっ、あっち。",
-   "en": "",
+   "en": "Look! Over there.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn018:2:32",
    "jp": "我を狙うとは…野生化したか…。[n]身の程をしれ！！！",
-   "en": "",
+   "en": "You dare target me...? Have you gone[n]feral...? Know your place!!!",
    "box": "shout",
    "speaker": "シキ"
   },
   {
    "id": "scn018:2:47",
    "jp": "見たところ、あたし達よりシキっちの[n]方の排除を優先したようだね。",
-   "en": "",
+   "en": "From the look of it, they'd rather get rid[n]of Shiki-poo first than us.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn018:2:49",
    "jp": "こいつは好都合だ。[n]よし、今の内に一気に突破するぞ。",
-   "en": "",
+   "en": "Well, ain't that handy. All right, let's break[n]through in one go while we can!",
    "box": "msg",
    "speaker": "ロイ"
   }

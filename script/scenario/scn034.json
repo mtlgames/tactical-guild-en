@@ -3,357 +3,357 @@
   {
    "id": "scn034:3:22",
    "jp": "……セテクを我に渡せ。[n]汝には無用のもののはずだ。",
-   "en": "",
+   "en": "...Hand Setek over to me. You can have[n]no use for it.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:24",
    "jp": "なら、ボクの大事なものを返して！",
-   "en": "",
+   "en": "Then give me back my treasure!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:3:29",
    "jp": "あれは？",
-   "en": "",
+   "en": "What's that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:3:31",
    "jp": "あの魔物…それにあの集団。[n]…もしかして、遺跡盗掘団？",
-   "en": "",
+   "en": "Those monsters... and that band... Could[n]they be the ruin looters?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:3:35",
    "jp": "そんなに、『ハーティス』が大事か？",
-   "en": "",
+   "en": "Does 'Hartis' mean so much to you?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:37",
    "jp": "当たり前だよ！[n]さぁ、みんな。行くよ！！",
-   "en": "",
+   "en": "'Course it does! Come on,[n]everyone! Let's go!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:3:40",
    "jp": "ガァァァアア！",
-   "en": "",
+   "en": "GRAAAAAH!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn034:3:42",
    "jp": "まだ…呪縛に捕らわれるか…",
-   "en": "",
+   "en": "So you are still... bound by that curse...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:44",
    "jp": "だが、今は汝よりも[n]我が悲願を優先させてもらう。",
-   "en": "",
+   "en": "But for now, my own long-held wish[n]comes before you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:46",
    "jp": "行くぞ！",
-   "en": "",
+   "en": "Here I come!",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:57",
    "jp": "わぁっ！",
-   "en": "",
+   "en": "Waah!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:3:59",
    "jp": "『セテク』は頂いた。",
-   "en": "",
+   "en": "'Setek' is mine.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:63",
    "jp": "待て！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:3:72",
    "jp": "ガァァァアア",
-   "en": "",
+   "en": "GRAAAAAH!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn034:3:78",
    "jp": "待ちなさい！！[n]あなたは何者です！",
-   "en": "",
+   "en": "Halt!! Who are you!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:3:80",
    "jp": "汝らは……",
-   "en": "",
+   "en": "And you are...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:82",
    "jp": "やっほ～シキっち。[n]お久しぶり～。",
-   "en": "",
+   "en": "Hiya, Shiki-poo! Long time no see!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:3:84",
    "jp": "汝はアシュナ…汝の差し金か…。",
-   "en": "",
+   "en": "You... Ashna... So this is your doing...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:86",
    "jp": "そんなつもりもなかったんだけど、[n]でもまぁ、ここはそういうことに[n]しとこうかなって感じ？",
-   "en": "",
+   "en": "I didn't really mean it to be, but hey, let's[n]kinda just say it is, shall we?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:3:88",
    "jp": "さっき、セテクって言ってたけど、[n]あなたが持っているそれが、[n]レティアートなの？",
-   "en": "",
+   "en": "You said \"Setek\" just now. That thing[n]you're holding. Is that the Letiart?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:3:90",
    "jp": "違うと言ったらどうする？",
-   "en": "",
+   "en": "And if I said that it is not?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:92",
    "jp": "当然、信じないわね。",
-   "en": "",
+   "en": "I wouldn't believe you, obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:3:94",
    "jp": "だろうな。",
-   "en": "",
+   "en": "I thought as much.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:96",
    "jp": "あなたは……学士ではありませんね。",
-   "en": "",
+   "en": "You... are not a Scholar, are you?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:3:98",
    "jp": "さぁな、遺跡に連れを置いてきた[n]学士が混じっているかもしれんぞ。",
-   "en": "",
+   "en": "Who can say? There may be a Scholar[n]among us who left some companions[n]behind in the ruins.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:99",
    "jp": "もっとも、まだ生きてるかすら[n]わからぬがな。",
-   "en": "",
+   "en": "Though I could not tell you whether they[n]are even still alive.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:101",
    "jp": "我のことよりも、いいのか？[n]放っておくとアレが死ぬぞ。",
-   "en": "",
+   "en": "Is it wise to concern yourselves with me?[n]Leave that girl as she is, and she will die.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:108",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn034:3:110",
    "jp": "きゃぁ！！",
-   "en": "",
+   "en": "Eeek!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:3:114",
    "jp": "ガァァァアア",
-   "en": "",
+   "en": "GRAAAAAH!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn034:3:118",
    "jp": "大変だ。[n]あの子が襲われている。",
-   "en": "",
+   "en": "Oh no! That girl's being attacked!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:3:120",
    "jp": "任せる。",
-   "en": "",
+   "en": "I leave it to you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn034:3:124",
    "jp": "待つっスよ！！",
-   "en": "",
+   "en": "Hold it right there, y'know!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn034:3:126",
    "jp": "ダール！[n]今は、あの子の救出が優先です。",
-   "en": "",
+   "en": "Dahl! Rescuing that girl comes first now.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:3:128",
    "jp": "くっ……仕方ないっスね。",
-   "en": "",
+   "en": "Ngh... Guess I gotta.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn034:3:130",
    "jp": "%sさん。[n]早く、あの子を助けましょう。",
-   "en": "",
+   "en": "%s-san. Quickly, let us[n]help that girl.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:3:132",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:8:9",
    "jp": "ねぇ、さっきの奴は何者なの？[n]随分仲良さそうだったけど。",
-   "en": "",
+   "en": "Say, who was that just now? The two of[n]you seemed awfully friendly.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:8:11",
    "jp": "う～ん、実はそうでも[n]ないんだよね～。",
-   "en": "",
+   "en": "Mmm, we're not, actually.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:8:13",
    "jp": "むしろ、あたしが一方的に[n]気に入ってて避けられてたって感じ？",
-   "en": "",
+   "en": "It's more like I did all the liking, and kinda[n]got avoided for it?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:8:15",
    "jp": "自覚はあるんじゃない。",
-   "en": "",
+   "en": "So you ARE aware of it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:8:17",
    "jp": "でも、お姉さん。本当は照れてる[n]だけだと思うのよ。",
-   "en": "",
+   "en": "But your big sis thinks it's really just[n]shyness, see.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:8:19",
    "jp": "ほら、嫌も嫌よも好きのうちって[n]言うじゃない？",
-   "en": "",
+   "en": "You know what they say. \"No, no\" just[n]means \"I'm shy\", right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn034:8:21",
    "jp": "前言撤回。[n]まったく、自覚ないじゃない。",
-   "en": "",
+   "en": "I take that back. You're not[n]aware of it at all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:9:9",
    "jp": "よかったんですか？[n]確か、騎士団で盗掘犯を追いかけて[n]いるんですよね？",
-   "en": "",
+   "en": "Are you sure about this? The Knights[n]are chasing the looters, aren't they?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:9:11",
    "jp": "ロゼッタさん達だけでもあの人を[n]追いかけた方が…。",
-   "en": "",
+   "en": "Rosetta-san, maybe you and Dahl-san, at[n]least, should go after that person...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:9:13",
    "jp": "%sさん。[n]確かに、それも騎士の務めです。",
-   "en": "",
+   "en": "%s-san. It is true that that,[n]too, is a knight's duty.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:9:15",
    "jp": "けれどそれは、今目の前で[n]助けが必要な人を見捨てるための[n]理由にはなりませんよ。",
-   "en": "",
+   "en": "But it is no reason to abandon someone[n]who needs help right before our eyes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn034:9:17",
    "jp": "そうですね。[n]わかりました。",
-   "en": "",
+   "en": "You're right. I understand.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:9:19",
    "jp": "早くあの子を助けましょう。",
-   "en": "",
+   "en": "Let's hurry and help that girl.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:9:21",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -367,42 +367,42 @@
   {
    "id": "scn034:10:11",
    "jp": "どうしたの、リア？",
-   "en": "",
+   "en": "What's wrong, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:10:13",
    "jp": "なんで、遺跡に来るたびに[n]誰かが魔物に襲われてる所に[n]遭遇するのかなって思ってね。",
-   "en": "",
+   "en": "I was wondering why we run into someone[n]being attacked by monsters every time[n]we come to some ruins.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:10:15",
    "jp": "そう言えば……2回目だね。",
-   "en": "",
+   "en": "Now that you mention it... this is[n]the second time.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:10:17",
    "jp": "それも、決まって女の人が。",
-   "en": "",
+   "en": "And it's always a woman, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn034:10:19",
    "jp": "うん。[n]早く助けないと。",
-   "en": "",
+   "en": "Yes. We have to help her, quickly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:10:21",
    "jp": "何か変なものにとりつかれてん[n]じゃないの…？",
-   "en": "",
+   "en": "Are you cursed or something...?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -416,28 +416,28 @@
   {
    "id": "scn034:11:9",
    "jp": "大丈夫？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:11:11",
    "jp": "えっ？[n]お兄さん達……誰？",
-   "en": "",
+   "en": "Huh? Who're... you guys, Mister?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn034:11:13",
    "jp": "僕は%s。[n]今助けるから、もう少し頑張って。",
-   "en": "",
+   "en": "I'm %s. We're going to save you,[n]so hang on just a little longer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn034:11:15",
    "jp": "う、うん。",
-   "en": "",
+   "en": "O-Okay.",
    "box": "msg",
    "speaker": "ナツ"
   }

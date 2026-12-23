@@ -3,259 +3,259 @@
   {
    "id": "scn035:1:18",
    "jp": "きゃあぁ！！",
-   "en": "",
+   "en": "Eeeek!!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:1:24",
    "jp": "%sさん！！[n]こちらは、わたしとダールが[n]引き受けます。",
-   "en": "",
+   "en": "%s-san!! Dahl and I will take[n]care of this side.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn035:1:26",
    "jp": "%sさん達は、[n]彼女を助けに行ってくださいっス！",
-   "en": "",
+   "en": "%s-san, you guys go[n]and save her!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn035:1:28",
    "jp": "はい！",
-   "en": "",
+   "en": "Right!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:1:37",
    "jp": "くらえ！！",
-   "en": "",
+   "en": "Take this!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:1:47",
    "jp": "ぐぅぅぅぅ！！",
-   "en": "",
+   "en": "GRRRRRGH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn035:1:49",
    "jp": "ほら、あなた。[n]今のうちに行くわよ。",
-   "en": "",
+   "en": "Hey, you. Let's go, while we[n]have the chance.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn035:2:10",
    "jp": "ふぅ、これでなんとか[n]なったかな。",
-   "en": "",
+   "en": "Phew. I think that takes care of them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:2:14",
    "jp": "%sさん！！[n]まだです！　後ろ！！",
-   "en": "",
+   "en": "%s-san!! Not yet! Behind you!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn035:2:16",
    "jp": "くらえ！！",
-   "en": "",
+   "en": "Take this!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:1",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn035:3:3",
    "jp": "く、今度はこっちからか…。",
-   "en": "",
+   "en": "Ngh, now they're coming from this side...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:5",
    "jp": "ボクはいいから…[n]お兄さん達は逃げて…。",
-   "en": "",
+   "en": "Don't worry about me... You[n]guys run away...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:7",
    "jp": "だめだめ。[n]こんな可愛い子残して[n]逃げられないよ。",
-   "en": "",
+   "en": "Nope, nope. We can't run off and leave a[n]cutie like you behind.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn035:3:9",
    "jp": "お姉さん……また…[n]助けてくれるの？",
-   "en": "",
+   "en": "Miss... are you gonna... save me again?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:11",
    "jp": "どうせ助けるなら、1回も2回も[n]似たようなもんだしね～。",
-   "en": "",
+   "en": "Well, if I'm saving you anyway, once or[n]twice is all kinda the same.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn035:3:14",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn035:3:16",
    "jp": "ですが、本当にキリがありませんね。",
-   "en": "",
+   "en": "Still, there truly is no end to them.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn035:3:18",
    "jp": "どうして？[n]ボク達初めてあったばかりだよ？",
-   "en": "",
+   "en": "How come? We only just met, didn't we?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:19",
    "jp": "…どうしてボクを助けようと[n]してくれるの？",
-   "en": "",
+   "en": "...How come you're trying to save me?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:21",
    "jp": "助けの必要な人がいて、[n]自分達には助けられるかも[n]しれないだけの力がある。",
-   "en": "",
+   "en": "Someone needs help, and we have the[n]strength that might just be enough[n]to help them.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:23",
    "jp": "だったら、助けたいと思うのが[n]普通なんじゃないかな？",
-   "en": "",
+   "en": "Then isn't it normal to want to help?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:25",
    "jp": "まぁ、偽善もいい所だけどね。",
-   "en": "",
+   "en": "Well, it's hypocrisy at its finest.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn035:3:27",
    "jp": "だけど、たまにはそういうのも[n]悪くないかな。",
-   "en": "",
+   "en": "But I suppose it's not so bad[n]once in a while.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn035:3:29",
    "jp": "%s君。[n]その子を連れて先に行っちゃって、[n]ここはあたし達が食い止めるから。",
-   "en": "",
+   "en": "%s-kun, take her and go on[n]ahead. We'll hold them off here.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn035:3:33",
    "jp": "そうっスね。[n]適当に切り上げないとこっちが先に[n]まいっちまうっスよ。",
-   "en": "",
+   "en": "Yeah. If we don't quit while we're ahead,[n]we're gonna drop before they do, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn035:3:35",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:37",
    "jp": "君、僕の背中に乗って。",
-   "en": "",
+   "en": "You there, climb on my back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:39",
    "jp": "ありがとう。[n]けど、ボクは大丈夫。",
-   "en": "",
+   "en": "Thank you. But I'm okay.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:41",
    "jp": "後はボクがなんとかする。[n]だから、お兄さん達は逃げて。",
-   "en": "",
+   "en": "I'll do something about the rest. So you[n]guys run away.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:43",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:45",
    "jp": "ありがとう。お兄さん達。[n]ボクとっても嬉しかった。",
-   "en": "",
+   "en": "Thank you, all of you. I was really,[n]really happy.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:47",
    "jp": "…ちょっともったいないな。[n]こんな嬉しいの初めてなのに……。",
-   "en": "",
+   "en": "...It's kind of a waste, though. I've never[n]been this happy before...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:49",
    "jp": "でも……ボクにも力があるんだ[n]ボクはお兄さん達を助けたい。",
-   "en": "",
+   "en": "But... I've got power, too. I wanna[n]save you guys.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn035:3:54",
    "jp": "止まってください。[n]危険です。",
-   "en": "",
+   "en": "Please stop. It is dangerous.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn035:3:59",
    "jp": "ガァァァアア！！",
-   "en": "",
+   "en": "GRAAAAAH!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn035:3:67",
    "jp": "『ウィ・サレット』！！",
-   "en": "",
+   "en": "'Wi Saret'!!",
    "box": "shout",
    "speaker": "ナツ",
    "closes": 60
@@ -263,28 +263,28 @@
   {
    "id": "scn035:3:108",
    "jp": "いったい……なにが…。",
-   "en": "",
+   "en": "What in the world... just happened...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn035:3:110",
    "jp": "わからない……けど。[n]この子が何かをしたのよね。",
-   "en": "",
+   "en": "I don't know... But this girl did[n]something, didn't she?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn035:3:113",
    "jp": "ちょっと、大丈夫！！[n]しっかりして！",
-   "en": "",
+   "en": "Hey, are you okay!? Hang in there!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn035:3:119",
    "jp": "気を失ってるようですね。[n]怪我のこともあります。[n]街へ運びましょう。",
-   "en": "",
+   "en": "She seems to have fainted. And she is[n]injured, too. Let us carry her to town.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

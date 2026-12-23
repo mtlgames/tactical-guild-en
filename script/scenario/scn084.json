@@ -3,56 +3,56 @@
   {
    "id": "scn084:0:7",
    "jp": "やったぁ！！！[n]助かったぁぁ！！",
-   "en": "",
+   "en": "Hooray!!! We're saaaved!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn084:0:9",
    "jp": "ありがとうございます。[n]あなたがたのお陰で助かりました。",
-   "en": "",
+   "en": "Thank you so much. It's because of all of[n]you that we are safe.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn084:0:11",
    "jp": "こちらこそ。[n]それに、僕達だけの力じゃ[n]どうにもなりませんでしたし。",
-   "en": "",
+   "en": "We should thank you, too. We could never[n]have done it on our own.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:13",
    "jp": "そんなことはありません。[n]あなた方はこの街の恩人です！！",
-   "en": "",
+   "en": "That's not true at all. You people are the[n]heroes of this town!!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn084:0:15",
    "jp": "恩人だなんて。[n]お姉さんまいっちゃうなぁ。[n]ねぇ、%s君。ナツちゃん。",
-   "en": "",
+   "en": "Heroes? Aww, you're making big sis blush.[n]Right, %s-kun? Natsu-chan?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn084:0:17",
    "jp": "あれ? 　ねぇ、%s君。[n]ナツちゃんは？",
-   "en": "",
+   "en": "Huh? Hey, %s-kun, where's[n]Natsu-chan?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn084:0:19",
    "jp": "……ナツならそこに…[n]えっ……いない……？",
-   "en": "",
+   "en": "...Natsu's right over... Huh...? She's gone...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:29",
    "jp": "こんな所にいたんだね。[n]ナツ。",
-   "en": "",
+   "en": "So this is where you were, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -66,35 +66,35 @@
   {
    "id": "scn084:0:33",
    "jp": "どうしたの、そんなに慌てて、[n]大丈夫？",
-   "en": "",
+   "en": "What's wrong? You're in such a rush.[n]Are you okay?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:35",
    "jp": "それは僕の台詞だよ。",
-   "en": "",
+   "en": "That's my line.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:36",
    "jp": "突然いなくなるから、[n]もしかして、ナツもどこかに[n]行っちゃったのかと思ったよ。",
-   "en": "",
+   "en": "You vanished so suddenly, I[n]thought maybe you'd gone off[n]somewhere too, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:38",
    "jp": "心配かけてごめんなさい。",
-   "en": "",
+   "en": "I'm sorry I made you worry.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:40",
    "jp": "見つかってよかったよ。[n]さっ、みんなの所に戻ろう。",
-   "en": "",
+   "en": "I'm just glad I found you. Come on, let's go[n]back to the others.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -108,105 +108,105 @@
   {
    "id": "scn084:0:45",
    "jp": "ねぇ、%s………。[n]……ボク…怖いよ。",
-   "en": "",
+   "en": "Hey, %s... I'm... I'm scared.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:47",
    "jp": "ボクって何？",
-   "en": "",
+   "en": "What am I?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:49",
    "jp": "どうして、あの魔物達がアートに[n]支配されてるってわかったの？",
-   "en": "",
+   "en": "How'd I know the monsters were being[n]controlled by an Art?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:51",
    "jp": "どうして、あのアートを使えたの？[n]あのアートのことを知ってたの？",
-   "en": "",
+   "en": "How come I could use that Art? How come[n]I knew about that Art?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:53",
    "jp": "知らないはずなのに…[n]わかんないはずなのに……[n]全部知ってたんだよ。",
-   "en": "",
+   "en": "I shouldn't know... I shouldn't have a[n]clue... but I knew all of it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:54",
    "jp": "おかしいよ…こんなの。[n]ボクの中に……ボクの知らない[n]部分がある…怖いよ。",
-   "en": "",
+   "en": "It's weird... This is all weird. There's a part[n]inside me... that I don't know. I'm scared.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:56",
    "jp": "大丈夫だよ。",
-   "en": "",
+   "en": "It's all right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:57",
    "jp": "少しづつ、記憶が戻ってるだけだよ。[n]怖がるようなことじゃないよ。[n]不安なことじゃないよ。",
-   "en": "",
+   "en": "Your memory's just coming back, bit by[n]bit. It's nothing to be scared of. Nothing[n]to worry about.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:59",
    "jp": "でも……記憶が戻ったら……[n]ボクは…全然違う人になるかも[n]しれないんだよ。",
-   "en": "",
+   "en": "But... if my memory comes back... I might[n]turn into somebody totally different.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:61",
    "jp": "本当のボクは、アートを[n]使って悪いことをする人なのかも[n]しれないんだよ！！",
-   "en": "",
+   "en": "Maybe the real me's somebody who does[n]bad things with Arts!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:62",
    "jp": "だから、きっとシキに[n]アートを取られたんだよ！！",
-   "en": "",
+   "en": "I bet that's why Shiki took my Art away!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:64",
    "jp": "そんなことは……だって…[n]ナツはこの街を救ったじゃないか。",
-   "en": "",
+   "en": "That can't be... I mean... Natsu, you[n]saved this town.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:66",
    "jp": "違うよ！！",
-   "en": "",
+   "en": "No, I didn't!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:67",
    "jp": "この街を救ったのは[n]シキだよ！！",
-   "en": "",
+   "en": "Shiki saved this town!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:68",
    "jp": "ボクは何もできなかった！[n]誰も救えてないんだよ！！",
-   "en": "",
+   "en": "I couldn't do anything! I didn't[n]save anybody!!",
    "box": "shout",
    "speaker": "ナツ"
   },
@@ -220,245 +220,245 @@
   {
    "id": "scn084:0:72",
    "jp": "それは……僕も同じだよ。[n]いや、きっと僕の方が情けない。",
-   "en": "",
+   "en": "Well... it's the same for me. No, I'm sure I'm[n]the more pathetic one.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:74",
    "jp": "ナツは頑張ってた。[n]自分のできることをしようって。[n]自分で何ができるか考えてね。",
-   "en": "",
+   "en": "You did your best, Natsu. You thought[n]about what you could do, and you[n]tried to do it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:76",
    "jp": "けど、僕はどうなんだろうね。",
-   "en": "",
+   "en": "But what about me, I wonder?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:79",
    "jp": "僕がもっと、上手くやれば……[n]なんとかなったかもしれない……。",
-   "en": "",
+   "en": "If I'd just done better... maybe it would[n]have turned out all right...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:80",
    "jp": "僕もナツと一緒にあの人を[n]止めていれば……。",
-   "en": "",
+   "en": "If I'd been there with you, Natsu, and[n]stopped him...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:83",
    "jp": "僕がもっと、早く着いていれば…[n]なんとかなったかもしれない……。",
-   "en": "",
+   "en": "If I'd just gotten here sooner... maybe it[n]would have turned out all right...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:84",
    "jp": "街中に魔物がでるなんてことには…。",
-   "en": "",
+   "en": "There wouldn't have been monsters[n]all over town...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:86",
    "jp": "馬鹿だな……僕は…。[n]街の恩人だって言われて[n]いい気になって……。",
-   "en": "",
+   "en": "I'm such an idiot... They called me a hero,[n]and I let it go to my head...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:88",
    "jp": "ナツの言う通りだね。[n]全部、シキさんのお陰だよ……[n]くやしいな……。",
-   "en": "",
+   "en": "You're right, Natsu. It was all thanks to[n]Shiki-san... I hate that I couldn't do more...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:90",
    "jp": "%s……ボク…[n]そんなつもりじゃ…。",
-   "en": "",
+   "en": "%s... I... I didn't mean it like that...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:92",
    "jp": "……だから……",
-   "en": "",
+   "en": "...So...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:95",
    "jp": "…次は……頑張ろうよ。",
-   "en": "",
+   "en": "...Next time... let's do our best.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:97",
    "jp": "つ…ぎ？",
-   "en": "",
+   "en": "Next... time?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:99",
    "jp": "だって、僕達は生き残ったんだ。[n]次があるんだよ。",
-   "en": "",
+   "en": "We're still alive, aren't we? That means[n]there's a next time.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:100",
    "jp": "これで終わりなんかじゃない。[n]まだ、次がある。",
-   "en": "",
+   "en": "This isn't the end. There's[n]still a next time.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:102",
    "jp": "…次はきっと大丈夫。[n]次はもっとうまくやれるって…。",
-   "en": "",
+   "en": "...Next time we'll be all right. Next time[n]we'll do better...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:104",
    "jp": "明日はもっと強くなれる。",
-   "en": "",
+   "en": "Tomorrow, we can be stronger.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:106",
    "jp": "…そう思わないと……[n]情けない自分が……許せなくなる。",
-   "en": "",
+   "en": "...If I don't believe that... I'll never...[n]forgive myself for being so pathetic.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:108",
    "jp": "%s。[n]ごめん。ごめんね。",
-   "en": "",
+   "en": "%s. I'm sorry. I'm so sorry.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:110",
    "jp": "ボクも頑張るから……[n]……もっと頑張るから……。",
-   "en": "",
+   "en": "I'll do my best too... I'll try even harder...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:112",
    "jp": "次は絶対にうまくいくよ。",
-   "en": "",
+   "en": "Next time it'll go right. It will, for sure.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:114",
    "jp": "だから……[n]泣かないで、%s。",
-   "en": "",
+   "en": "So... don't cry, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:116",
    "jp": "……ありがとうナツ。",
-   "en": "",
+   "en": "...Thank you, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:118",
    "jp": "ねぇ%s。[n]ボク、決めたよ。",
-   "en": "",
+   "en": "Hey, %s. I made up my mind.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:120",
    "jp": "ボクが元々、どういう人なのかは[n]しばらくは、考えないことにするよ。",
-   "en": "",
+   "en": "I'm not gonna think about who I used to[n]be. Not for a while.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:122",
    "jp": "けどね、ボクはやっぱり、ボクの[n]大事な物を少しでも早く取り返さ[n]ないといけないと思うの。",
-   "en": "",
+   "en": "But, see, I still think I gotta get my[n]treasure back, as soon as I can.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:124",
    "jp": "ボクの大事な物も…こんな風に[n]街を壊したり、人を殺したりする[n]ものなのなら、放っておけないよ。",
-   "en": "",
+   "en": "If my treasure's a thing that wrecks[n]towns and kills people like this, I[n]can't just leave it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:126",
    "jp": "%sは……",
-   "en": "",
+   "en": "%s, will you...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:128",
    "jp": "手伝ってくれるかな？",
-   "en": "",
+   "en": "Will you help me?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:0:130",
    "jp": "当然だよ。",
-   "en": "",
+   "en": "Of course I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:132",
    "jp": "次は、もっと頑張ろう。[n]もっと、強くなろう。",
-   "en": "",
+   "en": "Next time, let's do even better. Let's get[n]even stronger.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:0:134",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn084:1:12",
    "jp": "それじゃ、情報を集めよう。",
-   "en": "",
+   "en": "Then let's gather some information.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:1:14",
    "jp": "もう一人、どこかに必ずナツの[n]アートを買った人がいるはずなんだ。",
-   "en": "",
+   "en": "There has to be one more person[n]somewhere, the one who bought[n]your Art, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn084:1:16",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   }

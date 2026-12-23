@@ -3,133 +3,133 @@
   {
    "id": "scn272:0:8",
    "jp": "今回は、世話になったな。[n]礼を言おう。",
-   "en": "",
+   "en": "You were a great help to me this time. You[n]have my thanks.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:10",
    "jp": "そんな、お礼だなんて、それに[n]僕はほとんど何もしていませんし。",
-   "en": "",
+   "en": "Oh, no, there's no need to thank me. I[n]hardly did anything, really.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:12",
    "jp": "その謙虚な所がさらに[n]気に入ったぞ。",
-   "en": "",
+   "en": "That modesty makes me like[n]you all the more!",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:13",
    "jp": "どうだ。[n]余の所で働かぬか？",
-   "en": "",
+   "en": "What do you say? Will you not come and[n]work for me?",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:15",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:17",
    "jp": "僕を気に入ってくれたことには[n]お礼を言いますが、僕は今の[n]暮らしが気に入ってるんです。",
-   "en": "",
+   "en": "Thank you for thinking so well of me, but I[n]like the life I have now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:19",
    "jp": "それに、僕には今、どうしても[n]放っておけない人がいますから。",
-   "en": "",
+   "en": "Besides, right now there's someone I just[n]can't leave on their own.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:21",
    "jp": "仕方ないのう。",
-   "en": "",
+   "en": "Ah, well. That is a pity.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:23",
    "jp": "まったく。[n]余の気に入る人物というのは、[n]余との縁が薄い者ばかりであるな。",
-   "en": "",
+   "en": "Honestly. The people I take a liking to[n]never seem fated to stay by me.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:25",
    "jp": "前にも、同じように声をかけた者は[n]「そんなことより、オレは騎士団に[n]　いれて欲しいっス。」",
-   "en": "",
+   "en": "I once made the same offer to a man who[n]said, \"Never mind that, you gotta get me[n]into the Knights!\"",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:26",
    "jp": "などと言っておったな。",
-   "en": "",
+   "en": "Or something of the sort.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:28",
    "jp": "その人って……。",
-   "en": "",
+   "en": "Could that be...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:30",
    "jp": "あの……それで…[n]その人はどうしたんですか？",
-   "en": "",
+   "en": "Um... so... what happened to him?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:32",
    "jp": "うむ、余も心が広い男であるからな。[n]無理矢理、騎士団にねじ込んでやった[n]のである。",
-   "en": "",
+   "en": "Mm, I am a man with a big heart, you[n]see. I pulled strings and forced him[n]into the Knights.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:34",
    "jp": "さて、余はもう行くことにしよう。",
-   "en": "",
+   "en": "Now, it is time I was going.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:36",
    "jp": "%s。[n]余とそなたは戦友。[n]友である。",
-   "en": "",
+   "en": "%s. You and I are brothers in[n]arms. We are friends.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:38",
    "jp": "何か余にできることがあれば[n]遠慮なく言うがよい。",
-   "en": "",
+   "en": "If there is ever anything I can do for[n]you, do not hesitate to say so.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn272:0:40",
    "jp": "はい。ありがとうございます。",
-   "en": "",
+   "en": "Yes. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn272:0:42",
    "jp": "ではな。[n]また会おう。",
-   "en": "",
+   "en": "Farewell, then. We shall meet again.",
    "box": "msg",
    "speaker": "ルナイ"
   }

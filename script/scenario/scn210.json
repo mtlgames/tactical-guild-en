@@ -3,203 +3,203 @@
   {
    "id": "scn210:3:7",
    "jp": "今日は、何をすれば[n]いいんですか？",
-   "en": "",
+   "en": "What would you like me to do today?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:9",
    "jp": "うむ、前回の実験結果から[n]あの金属には、姿だけでなく思考も[n]写し取る力があるようなのだ。",
-   "en": "",
+   "en": "Well, the last experiment suggests that[n]the metal can copy not only the form, but[n]the mind as well.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:12",
    "jp": "しかし、データ不足から、[n]何故分裂したかがわからぬ。[n]そこで、我輩は考えた。",
-   "en": "",
+   "en": "Yet for lack of data, I know not why it[n]split. And so, I pondered.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:14",
    "jp": "データが不足しているなら、[n]データを取ればいいのではないかと。",
-   "en": "",
+   "en": "If one lacks data, might one not simply go[n]and gather data?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:16",
    "jp": "ぬふふふっ、さすがは我輩。[n]着眼点が素晴らし過ぎるのである。",
-   "en": "",
+   "en": "Nu-fu-fu-fu! Genius that I am! What a[n]magnificent insight!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:18",
    "jp": "え～と……それってつまり……。",
-   "en": "",
+   "en": "Um... So, in other words, you mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn210:3:20",
    "jp": "察しがいいであるな。[n]また、お主のコピーを作らせて[n]もらうであるぞ。",
-   "en": "",
+   "en": "You catch on quickly! I shall be making[n]copies of you once again.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:22",
    "jp": "な～に、安心するといい。[n]ゴーレムにはあらかじめ緊急停止[n]コードを設定しておいた。",
-   "en": "",
+   "en": "Oh, you may rest easy! This time I have[n]given the golems an emergency stop[n]code in advance.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:24",
    "jp": "もしものことがあれば瞬時に[n]止まるようになっておるのだ。",
-   "en": "",
+   "en": "Should anything go wrong, they will halt[n]in an instant.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:26",
    "jp": "まぁ、そういうことなら……。",
-   "en": "",
+   "en": "Well, in that case...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn210:3:28",
    "jp": "商談成立であるな。[n]これも、一重に我輩の人徳の[n]なせる技。",
-   "en": "",
+   "en": "Then we have a deal! This, too, I owe[n]entirely to my own great virtue.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:31",
    "jp": "それでは、実験スタート！！",
-   "en": "",
+   "en": "And now, let the experiment... START!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:50",
    "jp": "うむうむ、予想通りである。[n]我輩は分裂機能などつけた覚えは…",
-   "en": "",
+   "en": "Yes, yes, just as I foresaw. I do not[n]recall giving it any splitting...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:59",
    "jp": "データが、データが次々と[n]来ているのである。",
-   "en": "",
+   "en": "The data! The data is pouring in, one[n]after another!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:81",
    "jp": "……流石に少し、多いような気が[n]してきたのであるが……。",
-   "en": "",
+   "en": "......I do begin to feel that this may be just[n]a few too many...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:83",
    "jp": "わしの、名前は[n]%sじゃ。",
-   "en": "",
+   "en": "Heh heh, %s's the name,[n]sonny, so it is.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn210:3:86",
    "jp": "おんしを倒して、[n]おいどんが本物になるでごわす。",
-   "en": "",
+   "en": "I'm fixin' to whup you, pardner, and then I[n]reckon I'll be the real one.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn210:3:88",
    "jp": "おぉ～すばらしいのである。[n]言語に淀みがないばかりか、[n]個性付けまで。",
-   "en": "",
+   "en": "Ohh, magnificent! Not only do they speak[n]without a stumble, they even have[n]personalities!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:91",
    "jp": "あの、そろそろ、[n]止めなくて良いんですか。",
-   "en": "",
+   "en": "Um, shouldn't you be stopping[n]them about now?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn210:3:93",
    "jp": "おっと、そうであったな。[n]ポチッとな。",
-   "en": "",
+   "en": "Oh my, so I should. Click!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:101",
    "jp": "ふっ、形状変化金属は伊達じゃない。[n]停止装置ごと、無害な装置に[n]変化させてもらったぜ。",
-   "en": "",
+   "en": "Heh. Shape-changing metal ain't just for[n]show. I changed the whole stop device[n]into something harmless.",
    "box": "msg",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn210:3:103",
    "jp": "さすがは我輩のゴーレム。[n]困難に立ち向かいさらなる力を[n]得たのであるな。",
-   "en": "",
+   "en": "That is my golem for you! It faced[n]adversity and gained still greater power!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:107",
    "jp": "喜んでいる場合じゃないでしょ！[n]どうするんですか！！",
-   "en": "",
+   "en": "This is no time to be happy about it! What[n]are we going to do!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn210:3:109",
    "jp": "大丈夫である！！[n]今回も念のため、燃料の魔力は[n]ちょびっとしか入れていない！！",
-   "en": "",
+   "en": "Fear not!! To be safe, I put in just a[n]teensy bit of magic for fuel this time too!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:110",
    "jp": "しばらく耐えれば、勝手に魔力が[n]なくなって停止するのである。",
-   "en": "",
+   "en": "Hold out for a while, and it shall run out of[n]magic and stop all by itself.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:3:111",
    "jp": "それでは、がんばるのである。",
-   "en": "",
+   "en": "Well then, do your best!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn210:4:8",
    "jp": "結局また、こうなるのか。",
-   "en": "",
+   "en": "So we end up like this again after all.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn210:4:10",
    "jp": "ヘイッ！！[n]ユーを倒して、ミーがリアリィだぜ！",
-   "en": "",
+   "en": "HEY!! Me beat You, then Me is the[n]REAL DEAL, baby!",
    "box": "shout",
    "speaker": "試作ゴーレム"
   },
   {
    "id": "scn210:4:12",
    "jp": "うわ。嫌だな…僕の顔と声で[n]変なこと言われるの……。",
-   "en": "",
+   "en": "Ugh. I hate this... Hearing weird things in[n]my own voice, from my own face...",
    "box": "msg",
    "speaker": "(hero)"
   }

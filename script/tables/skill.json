@@ -15,7 +15,7 @@
   {
    "id": "skill:1:desc",
    "jp": "剣を素早く動かし[n]2回敵を斬り付ける",
-   "en": "",
+   "en": "Swift swordplay that[n]slashes the foe twice.",
    "box": "skill_desc"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "skill:2:desc",
    "jp": "相手の手元を狙う[n]鋭い突きを放ち[n]確率で武器を弾く",
-   "en": "",
+   "en": "A sharp thrust at the[n]hand that may knock[n]the weapon away.",
    "box": "skill_desc"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "skill:3:desc",
    "jp": "斬撃が作る衝撃波が[n]遠くの敵を打ち倒す",
-   "en": "",
+   "en": "The shock wave of a[n]slash strikes down a[n]distant foe.",
    "box": "skill_desc"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "skill:4:desc",
    "jp": "風と剣、二つの[n]斬撃で敵を惑わす",
-   "en": "",
+   "en": "Two slashes, wind[n]and sword, bewilder[n]the foe.",
    "box": "skill_desc"
   },
   {
@@ -63,7 +63,7 @@
   {
    "id": "skill:5:desc",
    "jp": "相手の不意をつき[n]背後より斬りつけ[n]一定の確率で即死",
-   "en": "",
+   "en": "A surprise slash from[n]behind that may kill[n]instantly.",
    "box": "skill_desc"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "skill:6:desc",
    "jp": "複数の衝撃波が[n]遠くの敵を打ち倒す",
-   "en": "",
+   "en": "Several shock[n]waves strike down a[n]distant foe.",
    "box": "skill_desc"
   },
   {
@@ -87,7 +87,7 @@
   {
    "id": "skill:7:desc",
    "jp": "灼熱の息吹を[n]剣に込め打ち放つ",
-   "en": "",
+   "en": "Fills the sword with[n]scorching breath and[n]lets it fly.",
    "box": "skill_desc"
   },
   {
@@ -99,7 +99,7 @@
   {
    "id": "skill:8:desc",
    "jp": "電光を纏わせた[n]鋭い一撃を放ち[n]一定の確率で麻痺",
-   "en": "",
+   "en": "A sharp blow clad in[n]lightning that may[n]paralyze.",
    "box": "skill_desc"
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "skill:9:desc",
    "jp": "一瞬を永遠に[n]思わせる連続攻撃が[n]防御を無効化させる",
-   "en": "",
+   "en": "Endless blows in a[n]single instant.[n]Ignores defense.",
    "box": "skill_desc"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "skill:10:desc",
    "jp": "岩さえ打ち砕く[n]激しい突撃",
-   "en": "",
+   "en": "A fierce charge that[n]shatters even rock.",
    "box": "skill_desc"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "skill:11:desc",
    "jp": "電光を纏わせた[n]鋭い一撃を放ち[n]一定の確率で麻痺",
-   "en": "",
+   "en": "A sharp blow clad in[n]lightning that may[n]paralyze.",
    "box": "skill_desc"
   },
   {
@@ -147,7 +147,7 @@
   {
    "id": "skill:12:desc",
    "jp": "渾身の力を込め[n]振りぬく",
-   "en": "",
+   "en": "A swing with all of[n]one's strength.",
    "box": "skill_desc"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "skill:13:desc",
    "jp": "軽快なリズムで[n]敵を打ち据える",
-   "en": "",
+   "en": "Beats the foe to a[n]light rhythm.",
    "box": "skill_desc"
   },
   {
@@ -171,7 +171,7 @@
   {
    "id": "skill:14:desc",
    "jp": "炎の力を纏わせた[n]鋭い一撃を放つ",
-   "en": "",
+   "en": "A sharp blow clad in[n]the power of fire.",
    "box": "skill_desc"
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "skill:15:desc",
    "jp": "闇の力を貫く一撃が[n]貫いた敵の[n]体力を吸収する",
-   "en": "",
+   "en": "A piercing blow of[n]darkness that[n]absorbs the foe's HP.",
    "box": "skill_desc"
   },
   {
@@ -195,7 +195,7 @@
   {
    "id": "skill:16:desc",
    "jp": "鋭い付きが一条の[n]光となって敵を貫く",
-   "en": "",
+   "en": "A sharp thrust[n]becomes a ray of light[n]that pierces the foe.",
    "box": "skill_desc"
   },
   {
@@ -207,7 +207,7 @@
   {
    "id": "skill:17:desc",
    "jp": "回転を加えた[n]激しい突きが[n]防御を無効化させる",
-   "en": "",
+   "en": "A fierce, spinning[n]thrust. Ignores[n]defense.",
    "box": "skill_desc"
   },
   {
@@ -219,7 +219,7 @@
   {
    "id": "skill:18:desc",
    "jp": "武器に込めた闘気が[n]敵を貫き[n]確率で武器を弾く",
-   "en": "",
+   "en": "Spirit pierces the foe[n]and may knock the[n]weapon away.",
    "box": "skill_desc"
   },
   {
@@ -231,7 +231,7 @@
   {
    "id": "skill:19:desc",
    "jp": "実像と虚像の[n]矢が敵を射抜く",
-   "en": "",
+   "en": "Two arrows, one real[n]and one phantom,[n]pierce the foe.",
    "box": "skill_desc"
   },
   {
@@ -243,7 +243,7 @@
   {
    "id": "skill:20:desc",
    "jp": "至近距離から放つ[n]矢が敵を射抜く",
-   "en": "",
+   "en": "An arrow shot at[n]point-blank range[n]pierces the foe.",
    "box": "skill_desc"
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "skill:21:desc",
    "jp": "炎の力を纏わせた[n]矢が敵を射抜く",
-   "en": "",
+   "en": "An arrow clad in the[n]power of fire pierces[n]the foe.",
    "box": "skill_desc"
   },
   {
@@ -267,7 +267,7 @@
   {
    "id": "skill:22:desc",
    "jp": "氷の力を纏わせた[n]矢が敵を射抜く",
-   "en": "",
+   "en": "An arrow clad in the[n]power of ice pierces[n]the foe.",
    "box": "skill_desc"
   },
   {
@@ -279,7 +279,7 @@
   {
    "id": "skill:23:desc",
    "jp": "至近距離から[n]特大の矢を放つ",
-   "en": "",
+   "en": "Shoots a huge arrow[n]at point-blank range.",
    "box": "skill_desc"
   },
   {
@@ -291,7 +291,7 @@
   {
    "id": "skill:24:desc",
    "jp": "狙いすませた矢が[n]相手の頭部を射抜き[n]確率で頭防具を弾く",
-   "en": "",
+   "en": "A careful shot to the[n]head that may knock[n]headgear away.",
    "box": "skill_desc"
   },
   {
@@ -303,7 +303,7 @@
   {
    "id": "skill:25:desc",
    "jp": "至近距離から[n]複数の矢を放つ",
-   "en": "",
+   "en": "Shoots several[n]arrows at[n]point-blank range.",
    "box": "skill_desc"
   },
   {
@@ -315,7 +315,7 @@
   {
    "id": "skill:26:desc",
    "jp": "雨の如く降り注ぐ[n]矢が敵を射抜く",
-   "en": "",
+   "en": "Arrows that pour[n]down like rain pierce[n]the foe.",
    "box": "skill_desc"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "skill:27:desc",
    "jp": "闇の力を込めた[n]矢が敵を射抜き[n]一定の確率で封印",
-   "en": "",
+   "en": "An arrow filled with[n]darkness that may[n]seal the foe.",
    "box": "skill_desc"
   },
   {
@@ -339,7 +339,7 @@
   {
    "id": "skill:28:desc",
    "jp": "軽快なリズムで[n]敵を打ち据える",
-   "en": "",
+   "en": "Beats the foe to a[n]light rhythm.",
    "box": "skill_desc"
   },
   {
@@ -351,7 +351,7 @@
   {
    "id": "skill:29:desc",
    "jp": "骨にまで響く[n]強力な一撃が[n]防御を無効化させる",
-   "en": "",
+   "en": "A powerful blow felt to[n]the bone. Ignores[n]defense.",
    "box": "skill_desc"
   },
   {
@@ -363,7 +363,7 @@
   {
    "id": "skill:30:desc",
    "jp": "大地の力を纏わせた[n]重い一撃を打ち放つ",
-   "en": "",
+   "en": "A heavy blow clad in[n]the power of earth.",
    "box": "skill_desc"
   },
   {
@@ -375,7 +375,7 @@
   {
    "id": "skill:31:desc",
    "jp": "闇の力を込めた[n]強力な一撃を放ち[n]一定の確率で呪い",
-   "en": "",
+   "en": "A powerful blow filled[n]with darkness that[n]may curse the foe.",
    "box": "skill_desc"
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "skill:32:desc",
    "jp": "光の力を込めた[n]強力な一撃が[n]相手を転移させる",
-   "en": "",
+   "en": "A powerful blow filled[n]with light that warps[n]the foe away.",
    "box": "skill_desc"
   },
   {
@@ -399,7 +399,7 @@
   {
    "id": "skill:33:desc",
    "jp": "渾身の力を込めた[n]強力な一撃を放ち[n]確率で体防具を弾く",
-   "en": "",
+   "en": "A powerful, all-out[n]blow that may knock[n]body armor away.",
    "box": "skill_desc"
   },
   {
@@ -411,7 +411,7 @@
   {
    "id": "skill:34:desc",
    "jp": "氷の力を纏わせた[n]強力な一撃を放つ",
-   "en": "",
+   "en": "A powerful blow clad in[n]the power of ice.",
    "box": "skill_desc"
   },
   {
@@ -423,7 +423,7 @@
   {
    "id": "skill:35:desc",
    "jp": "魔力の衝撃が[n]遠くの敵を打ち倒す",
-   "en": "",
+   "en": "A shock of magic[n]strikes down a[n]distant foe.",
    "box": "skill_desc"
   },
   {
@@ -435,7 +435,7 @@
   {
    "id": "skill:36:desc",
    "jp": "魔力を込めた一撃を[n]連続で繰り出す",
-   "en": "",
+   "en": "A chain of blows filled[n]with magic.",
    "box": "skill_desc"
   },
   {
@@ -447,19 +447,19 @@
   {
    "id": "skill:37:desc",
    "jp": "二つの拳が[n]敵を貫く",
-   "en": "",
+   "en": "Two fists pierce[n]the foe.",
    "box": "skill_desc"
   },
   {
    "id": "skill:38:name",
    "jp": "スティールブロー",
-   "en": "Steel Blow",
+   "en": "Steal Blow",
    "box": "skill_name"
   },
   {
    "id": "skill:38:desc",
    "jp": "相手の不意をつく[n]鋭い一撃を放ち[n]確率で道具を盗む",
-   "en": "",
+   "en": "A sharp surprise[n]blow that may steal[n]an item.",
    "box": "skill_desc"
   },
   {
@@ -471,7 +471,7 @@
   {
    "id": "skill:39:desc",
    "jp": "氷の力を纏わせた[n]拳を繰り出す",
-   "en": "",
+   "en": "A punch clad in the[n]power of ice.",
    "box": "skill_desc"
   },
   {
@@ -483,7 +483,7 @@
   {
    "id": "skill:40:desc",
    "jp": "丸い孤を描く[n]鋭い一撃を放つ",
-   "en": "",
+   "en": "A sharp kick that[n]draws a round arc.",
    "box": "skill_desc"
   },
   {
@@ -495,7 +495,7 @@
   {
    "id": "skill:41:desc",
    "jp": "岩さえ打ち砕く[n]強力な一撃を放つ",
-   "en": "",
+   "en": "A powerful blow that[n]shatters even rock.",
    "box": "skill_desc"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "skill:42:desc",
    "jp": "炎の力を纏わせた[n]拳を繰り出す",
-   "en": "",
+   "en": "A punch clad in the[n]power of fire.",
    "box": "skill_desc"
   },
   {
@@ -519,7 +519,7 @@
   {
    "id": "skill:43:desc",
    "jp": "大地の力を纏わせた[n]拳を繰り出す",
-   "en": "",
+   "en": "A punch clad in the[n]power of earth.",
    "box": "skill_desc"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "skill:44:desc",
    "jp": "風の力を纏わせた[n]拳を繰り出す",
-   "en": "",
+   "en": "A punch clad in the[n]power of wind.",
    "box": "skill_desc"
   },
   {
@@ -543,7 +543,7 @@
   {
    "id": "skill:45:desc",
    "jp": "全身の闘気を[n]拳に込めた一撃が[n]防御を無効化させる",
-   "en": "",
+   "en": "A blow with all of one's[n]spirit in the fist.[n]Ignores defense.",
    "box": "skill_desc"
   },
   {
@@ -555,7 +555,7 @@
   {
    "id": "skill:46:desc",
    "jp": "炎の下位魔法[n]燃え盛る火球が[n]敵を打ち倒す",
-   "en": "",
+   "en": "Lesser fire magic[n]A blazing fireball[n]strikes down the foe.",
    "box": "skill_desc"
   },
   {
@@ -567,7 +567,7 @@
   {
    "id": "skill:47:desc",
    "jp": "炎の中位魔法[n]吹き出す炎が[n]壁となり相手を包む",
-   "en": "",
+   "en": "Medium fire magic[n]A wall of gushing fire[n]engulfs the foe.",
    "box": "skill_desc"
   },
   {
@@ -579,7 +579,7 @@
   {
    "id": "skill:48:desc",
    "jp": "炎の上位魔法[n]吹き出す炎が[n]道を焼き開く",
-   "en": "",
+   "en": "Greater fire magic[n]Gushing fire burns[n]open a path.",
    "box": "skill_desc"
   },
   {
@@ -591,7 +591,7 @@
   {
    "id": "skill:49:desc",
    "jp": "炎の範囲魔法[n]業火と爆発が[n]全てを焼き払う",
-   "en": "",
+   "en": "Area fire magic[n]Hellfire and blasts[n]burn all away.",
    "box": "skill_desc"
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "skill:50:desc",
    "jp": "炎の強化魔法[n]5ターンの間[n]STR/INT上昇",
-   "en": "",
+   "en": "Boosting fire magic[n]Raises STR and INT[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -615,7 +615,7 @@
   {
    "id": "skill:51:desc",
    "jp": "炎の弱体魔法[n]5ターンの間[n]STR/INT減少",
-   "en": "",
+   "en": "Sapping fire magic[n]Lowers STR and INT[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "skill:52:desc",
    "jp": "水の下位魔法[n]鋭い氷の刺が[n]敵を刺し貫く",
-   "en": "",
+   "en": "Lesser water magic[n]Sharp needles of ice[n]stab the foe.",
    "box": "skill_desc"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "skill:53:desc",
    "jp": "水の中位魔法[n]吹き付ける冷気が[n]敵を氷塊に変える",
-   "en": "",
+   "en": "Medium water magic[n]A blast of cold turns[n]the foe into ice.",
    "box": "skill_desc"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "skill:54:desc",
    "jp": "水の上位魔法[n]激しい水の刃が[n]阻むものを切り裂く",
-   "en": "",
+   "en": "Greater water magic[n]A fierce water blade[n]cuts all in its way.",
    "box": "skill_desc"
   },
   {
@@ -663,7 +663,7 @@
   {
    "id": "skill:55:desc",
    "jp": "水の範囲魔法[n]荒れ狂う冷気が[n]全てを凍らせる",
-   "en": "",
+   "en": "Area water magic[n]Raging cold freezes[n]everything.",
    "box": "skill_desc"
   },
   {
@@ -675,7 +675,7 @@
   {
    "id": "skill:56:desc",
    "jp": "水の強化魔法[n]5ターンの間[n]DEX/SPD上昇",
-   "en": "",
+   "en": "Boosting water magic[n]Raises DEX and SPD[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -687,7 +687,7 @@
   {
    "id": "skill:57:desc",
    "jp": "水の弱体魔法[n]5ターンの間[n]DEX/SPD減少",
-   "en": "",
+   "en": "Sapping water magic[n]Lowers DEX and SPD[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -699,7 +699,7 @@
   {
    "id": "skill:58:desc",
    "jp": "風の下位魔法[n]空気の刃が[n]敵を切り裂く",
-   "en": "",
+   "en": "Lesser wind magic[n]Blades of air slash[n]the foe.",
    "box": "skill_desc"
   },
   {
@@ -711,7 +711,7 @@
   {
    "id": "skill:59:desc",
    "jp": "風の中位魔法[n]降り注ぐ雷が[n]敵を討つ",
-   "en": "",
+   "en": "Medium wind magic[n]Lightning rains down[n]on the foe.",
    "box": "skill_desc"
   },
   {
@@ -723,7 +723,7 @@
   {
    "id": "skill:60:desc",
    "jp": "風の上位魔法[n]荒れ狂う暴風が[n]敵を吹き飛ばす",
-   "en": "",
+   "en": "Greater wind magic[n]A raging storm blows[n]the foe away.",
    "box": "skill_desc"
   },
   {
@@ -735,7 +735,7 @@
   {
    "id": "skill:61:desc",
    "jp": "風の範囲魔法[n]踊るような竜巻が[n]全てをなぎ払う",
-   "en": "",
+   "en": "Area wind magic[n]Dancing tornadoes[n]mow everything down.",
    "box": "skill_desc"
   },
   {
@@ -747,7 +747,7 @@
   {
    "id": "skill:62:desc",
    "jp": "風の強化魔法[n]5ターンの間[n]MOV+3",
-   "en": "",
+   "en": "Boosting wind magic[n]MOV +3 for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -759,7 +759,7 @@
   {
    "id": "skill:63:desc",
    "jp": "風の弱体魔法[n]5ターンの間[n]MOV-3",
-   "en": "",
+   "en": "Sapping wind magic[n]MOV -3 for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -771,7 +771,7 @@
   {
    "id": "skill:64:desc",
    "jp": "土の下位魔法[n]飛来する岩石が[n]敵を打ち倒す",
-   "en": "",
+   "en": "Lesser earth magic[n]Flying rocks strike[n]down the foe.",
    "box": "skill_desc"
   },
   {
@@ -783,7 +783,7 @@
   {
    "id": "skill:65:desc",
    "jp": "土の中位魔法[n]隆起する大地が[n]敵を吹き飛ばす",
-   "en": "",
+   "en": "Medium earth magic[n]Rising ground blows[n]the foe away.",
    "box": "skill_desc"
   },
   {
@@ -795,7 +795,7 @@
   {
    "id": "skill:66:desc",
    "jp": "土の上位魔法[n]荒れ狂う大地が[n]敵を押しつぶす",
-   "en": "",
+   "en": "Greater earth magic[n]The raging earth[n]crushes the foe.",
    "box": "skill_desc"
   },
   {
@@ -807,7 +807,7 @@
   {
    "id": "skill:67:desc",
    "jp": "土の範囲魔法[n]天からの流星が[n]全てを破壊する",
-   "en": "",
+   "en": "Area earth magic[n]Meteors from the sky[n]destroy everything.",
    "box": "skill_desc"
   },
   {
@@ -819,7 +819,7 @@
   {
    "id": "skill:68:desc",
    "jp": "土の強化魔法[n]5ターンの間[n]VIT/MEN上昇",
-   "en": "",
+   "en": "Boosting earth magic[n]Raises VIT and MEN[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -831,7 +831,7 @@
   {
    "id": "skill:69:desc",
    "jp": "土の弱体魔法[n]5ターンの間[n]VIT/MEN減少",
-   "en": "",
+   "en": "Sapping earth magic[n]Lowers VIT and MEN[n]for 5 turns.",
    "box": "skill_desc"
   },
   {
@@ -843,7 +843,7 @@
   {
    "id": "skill:70:desc",
    "jp": "渦巻く闇が[n]敵を包み込む",
-   "en": "",
+   "en": "Swirling darkness[n]engulfs the foe.",
    "box": "skill_desc"
   },
   {
@@ -855,7 +855,7 @@
   {
    "id": "skill:71:desc",
    "jp": "降り注ぐ光が[n]敵を焼き尽くす",
-   "en": "",
+   "en": "Light rains down and[n]burns the foe to[n]nothing.",
    "box": "skill_desc"
   },
   {
@@ -867,7 +867,7 @@
   {
    "id": "skill:72:desc",
    "jp": "神秘の光が[n]体力を[n]少し回復させる",
-   "en": "",
+   "en": "A mystical light[n]restores a little HP.",
    "box": "skill_desc"
   },
   {
@@ -879,7 +879,7 @@
   {
    "id": "skill:73:desc",
    "jp": "神秘の光が[n]体力を[n]回復させる",
-   "en": "",
+   "en": "A mystical light[n]restores HP.",
    "box": "skill_desc"
   },
   {
@@ -891,7 +891,7 @@
   {
    "id": "skill:74:desc",
    "jp": "神秘の光が[n]体力を[n]全回復させる",
-   "en": "",
+   "en": "A mystical light[n]restores all HP.",
    "box": "skill_desc"
   },
   {
@@ -903,7 +903,7 @@
   {
    "id": "skill:75:desc",
    "jp": "神秘の光が[n]体内の異常を[n]取り除く",
-   "en": "",
+   "en": "A mystical light[n]removes the body's[n]ailments.",
    "box": "skill_desc"
   },
   {
@@ -915,7 +915,7 @@
   {
    "id": "skill:76:desc",
    "jp": "神秘の光が[n]相手の全てを探る",
-   "en": "",
+   "en": "A mystical light[n]reveals all about the[n]target.",
    "box": "skill_desc"
   },
   {
@@ -927,7 +927,7 @@
   {
    "id": "skill:77:desc",
    "jp": "身体を貫くような[n]咆哮",
-   "en": "",
+   "en": "A roar that seems to[n]pierce the body.",
    "box": "skill_desc"
   },
   {
@@ -939,7 +939,7 @@
   {
    "id": "skill:78:desc",
    "jp": "身体を貫くような[n]咆哮",
-   "en": "",
+   "en": "A roar that seems to[n]pierce the body.",
    "box": "skill_desc"
   },
   {
@@ -951,7 +951,7 @@
   {
    "id": "skill:79:desc",
    "jp": "身体を貫くような[n]咆哮",
-   "en": "",
+   "en": "A roar that seems to[n]pierce the body.",
    "box": "skill_desc"
   },
   {
@@ -969,7 +969,7 @@
   {
    "id": "skill:81:desc",
    "jp": "弾丸ような[n]鋭い羽根を放つ",
-   "en": "",
+   "en": "Shoots feathers as[n]sharp as bullets.",
    "box": "skill_desc"
   },
   {
@@ -981,7 +981,7 @@
   {
    "id": "skill:82:desc",
    "jp": "弾丸ような[n]鋭い羽根を放つ",
-   "en": "",
+   "en": "Shoots feathers as[n]sharp as bullets.",
    "box": "skill_desc"
   },
   {
@@ -993,7 +993,7 @@
   {
    "id": "skill:83:desc",
    "jp": "弾丸ような[n]鋭い羽根を放つ",
-   "en": "",
+   "en": "Shoots feathers as[n]sharp as bullets.",
    "box": "skill_desc"
   },
   {
@@ -1011,7 +1011,7 @@
   {
    "id": "skill:85:desc",
    "jp": "勢い良く[n]拳を打ち放つ",
-   "en": "",
+   "en": "Throws a punch with[n]great force.",
    "box": "skill_desc"
   },
   {
@@ -1023,7 +1023,7 @@
   {
    "id": "skill:86:desc",
    "jp": "勢い良く[n]拳を打ち放つ",
-   "en": "",
+   "en": "Throws a punch with[n]great force.",
    "box": "skill_desc"
   },
   {
@@ -1035,7 +1035,7 @@
   {
    "id": "skill:87:desc",
    "jp": "勢い良く[n]拳を打ち放つ",
-   "en": "",
+   "en": "Throws a punch with[n]great force.",
    "box": "skill_desc"
   },
   {
@@ -1047,7 +1047,7 @@
   {
    "id": "skill:88:desc",
    "jp": "神も魔も等しく[n]封じてみせよう[n]確率で封印",
-   "en": "",
+   "en": "God or demon, I shall[n]seal you all alike. May[n]seal the foe.",
    "box": "skill_desc"
   },
   {
@@ -1059,7 +1059,7 @@
   {
    "id": "skill:89:desc",
    "jp": "我は全てを[n]開放する者なり[n]確率で鎧を弾く",
-   "en": "",
+   "en": "I am the one who sets[n]all free. May knock[n]armor away.",
    "box": "skill_desc"
   },
   {
@@ -1071,7 +1071,7 @@
   {
    "id": "skill:90:desc",
    "jp": "我が道は覇道[n]何者も我を阻めぬ[n]防御を無効化させる",
-   "en": "",
+   "en": "My path is conquest.[n]None can stop me.[n]Ignores defense.",
    "box": "skill_desc"
   },
   {
@@ -1089,7 +1089,7 @@
   {
    "id": "skill:92:desc",
    "jp": "全てを焼き尽くす[n]破滅の光",
-   "en": "",
+   "en": "The light of ruin[n]that burns[n]everything away.",
    "box": "skill_desc"
   },
   {
@@ -1101,7 +1101,7 @@
   {
    "id": "skill:93:desc",
    "jp": "全てを焼き尽くす[n]破滅の光",
-   "en": "",
+   "en": "The light of ruin[n]that burns[n]everything away.",
    "box": "skill_desc"
   },
   {
@@ -1113,7 +1113,7 @@
   {
    "id": "skill:94:desc",
    "jp": "全てを焼き尽くす[n]破滅の光",
-   "en": "",
+   "en": "The light of ruin[n]that burns[n]everything away.",
    "box": "skill_desc"
   },
   {
@@ -1131,7 +1131,7 @@
   {
    "id": "skill:96:desc",
    "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
-   "en": "",
+   "en": "The jaws of the king[n]of gluttony devour all.[n]Absorbs HP.",
    "box": "skill_desc"
   },
   {
@@ -1143,7 +1143,7 @@
   {
    "id": "skill:97:desc",
    "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
-   "en": "",
+   "en": "The jaws of the king[n]of gluttony devour all.[n]Absorbs HP.",
    "box": "skill_desc"
   },
   {
@@ -1155,7 +1155,7 @@
   {
    "id": "skill:98:desc",
    "jp": "全てを喰らい尽くす[n]暴食の王の顎[n]体力を吸収する",
-   "en": "",
+   "en": "The jaws of the king[n]of gluttony devour all.[n]Absorbs HP.",
    "box": "skill_desc"
   },
   {

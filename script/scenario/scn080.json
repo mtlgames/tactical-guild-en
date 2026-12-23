@@ -3,14 +3,14 @@
   {
    "id": "scn080:3:5",
    "jp": "う～ん、なんか妙に静かじゃない？",
-   "en": "",
+   "en": "Hmmm, isn't it kinda weirdly quiet?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn080:3:7",
    "jp": "そうですね……[n]街の入口なのに…人が全然いない…",
-   "en": "",
+   "en": "You're right... We're at the town entrance,[n]but nobody's here...",
    "box": "msg",
    "speaker": "(hero)",
    "closes": 60
@@ -18,49 +18,49 @@
   {
    "id": "scn080:3:15",
    "jp": "[n]ガァァァァ！！！",
-   "en": "",
+   "en": "Graaaaah!!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn080:3:17",
    "jp": "うわぁ！！！[n]助けてくれぇ！！！",
-   "en": "",
+   "en": "Waaah!!! Somebody help me!!!",
    "box": "shout",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:19",
    "jp": "危ない！！",
-   "en": "",
+   "en": "Look out!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:34",
    "jp": "大丈夫ですか？",
-   "en": "",
+   "en": "Are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:36",
    "jp": "あ、あぁぁ。[n]助かったよ。",
-   "en": "",
+   "en": "Y-Yeah... You saved me.",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:38",
    "jp": "なにがあったんですか。[n]この魔物達は？",
-   "en": "",
+   "en": "What happened here? Where did these[n]monsters come from?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:40",
    "jp": "わからない。[n]突然、街中に魔物が現れて…。",
-   "en": "",
+   "en": "I don't know. They just appeared, all of a[n]sudden, right in the middle of town...",
    "box": "msg",
    "speaker": "街人"
   },
@@ -74,238 +74,238 @@
   {
    "id": "scn080:3:44",
    "jp": "この子達は……アートの力で[n]呼び出されたんだと思う。",
-   "en": "",
+   "en": "These little guys... I think an Art[n]called them here.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:46",
    "jp": "あっちの方から、[n]何かの気配を感じる。",
-   "en": "",
+   "en": "I can feel something. It's coming[n]from over there.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:48",
    "jp": "向こうはコロシアムの方ですね。",
-   "en": "",
+   "en": "That's the way to the colosseum.",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:50",
    "jp": "そういえば……[n]魔物が現れる前に、コロシアムから[n]大きな音がしたような…。",
-   "en": "",
+   "en": "Come to think of it... I heard a loud noise[n]from the colosseum before the[n]monsters appeared...",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:52",
    "jp": "ナツ、何かわかるの？",
-   "en": "",
+   "en": "Natsu, can you tell what it is?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:54",
    "jp": "わかんない……[n]……よくわかんないけど…",
-   "en": "",
+   "en": "I dunno... I don't really get it, but...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:56",
    "jp": "わかる…気がするんだよ……[n]知ってる気がするんだよ。",
-   "en": "",
+   "en": "I feel like... I do know. Like it's[n]something I know.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:58",
    "jp": "…なんでボク…[n]こんなことがわかるのかな？",
-   "en": "",
+   "en": "...Why do I know stuff like this?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:60",
    "jp": "ナツ……。",
-   "en": "",
+   "en": "Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:63",
    "jp": "[n]ガァァァァ！！！",
-   "en": "",
+   "en": "Graaaaah!!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn080:3:65",
    "jp": "きゃぁぁぁ！！！",
-   "en": "",
+   "en": "Eeeeeek!!!",
    "box": "shout",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:68",
    "jp": "[n]ガァァァァ！！！",
-   "en": "",
+   "en": "Graaaaah!!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn080:3:71",
    "jp": "あんた達……冒険者なんだろ。[n]頼む。街のみんなを助けてくれ！",
-   "en": "",
+   "en": "You people... you're adventurers, right?[n]Please. Save everyone in town!",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:73",
    "jp": "金なら、後で絶対に払う。[n]他の奴らも、きっと払うと思う。[n]だから、お願いだ！！",
-   "en": "",
+   "en": "I'll pay you later, I swear. I'm sure the[n]others will pay too. So please, I'm[n]begging you!!",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:75",
    "jp": "うん。わかったよ。[n]ボク達に任せて。",
-   "en": "",
+   "en": "Yeah. Okay. Leave it to us.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:77",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thank you.",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:3:79",
    "jp": "%s。行こう！！",
-   "en": "",
+   "en": "%s, let's go!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:81",
    "jp": "今は、色々考えたり怖がったり[n]してる場合じゃないよ。[n]みんなを助けなきゃ。",
-   "en": "",
+   "en": "This is no time for thinking about[n]stuff and being scared. We gotta[n]save everybody.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:3:83",
    "jp": "うん。そうだね。",
-   "en": "",
+   "en": "Yeah. You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:3:84",
    "jp": "街のみんなを助けながら、[n]コロシアムの方へ向かおう！！",
-   "en": "",
+   "en": "Let's head for the colosseum and save[n]everyone we can on the way!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:10:0",
    "jp": "ぎゃぁぁぁ！！",
-   "en": "",
+   "en": "Gyaaaaah!!",
    "box": "shout",
    "speaker": "街人"
   },
   {
    "id": "scn080:11:0",
    "jp": "まだ、死にたくない……。",
-   "en": "",
+   "en": "I don't want to die yet...",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:12:0",
    "jp": "お母さん……。",
-   "en": "",
+   "en": "Mother...",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:13:0",
    "jp": "なんであたしがこんな目に…。",
-   "en": "",
+   "en": "Why is this happening to me...?",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:14:0",
    "jp": "みんな、みんな[n]死ぬんだわ……。",
-   "en": "",
+   "en": "We're all... We're all going to die...",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:16:9",
    "jp": "ナツ。よかったの？",
-   "en": "",
+   "en": "Natsu, are you sure about this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:16:11",
    "jp": "これで良いんだよ。%s。[n]それに、街の人達が大変なのを[n]ほおってなんておけないよ。",
-   "en": "",
+   "en": "This is right, %s. And I can't[n]just leave the people in town when[n]they're in trouble.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn080:16:13",
    "jp": "そうだね。",
-   "en": "",
+   "en": "You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:16:15",
    "jp": "早くみんなを助けよう。",
-   "en": "",
+   "en": "Let's hurry and save everyone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn080:22:2",
    "jp": "ありがとうございます！！[n]この恩はいつか必ず！！",
-   "en": "",
+   "en": "Thank you so much!! I'll repay you for this[n]someday, I promise!!",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:23:2",
    "jp": "たすかった～。",
-   "en": "",
+   "en": "Phew, I'm saved!",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:24:2",
    "jp": "た、たすかったぁ。",
-   "en": "",
+   "en": "I-I'm saved...",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:25:2",
    "jp": "こ、ここまで来れば大丈夫ですよね。",
-   "en": "",
+   "en": "I-I should be safe now that I've made it[n]this far, right?",
    "box": "msg",
    "speaker": "街人"
   },
   {
    "id": "scn080:26:2",
    "jp": "どうして魔物が[n]街に……。",
-   "en": "",
+   "en": "Why are there monsters in town...?",
    "box": "msg",
    "speaker": "街人"
   }

@@ -3,70 +3,70 @@
   {
    "id": "scn185:1:1",
    "jp": "え～と…[n]どういうことですか？",
-   "en": "",
+   "en": "Um... What do you mean, exactly?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn185:1:3",
    "jp": "うんうん。[n]%s君が驚く気持ちも[n]よ～く、わかるよ。",
-   "en": "",
+   "en": "Yep, yep. Big sis understands juuust how[n]shocked you are, %s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:4",
    "jp": "まさか、お姉さんの偽者が[n]現われるなんて、驚きだよね。",
-   "en": "",
+   "en": "I mean, a fake big sis showing up! Who'd[n]have thought, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:6",
    "jp": "いえ、それよりも、[n]本物の実力を思い知らせるって？",
-   "en": "",
+   "en": "No, I mean the other part. About showing[n]them what the real one can do?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn185:1:8",
    "jp": "うん。[n]だから、偽者のあたしが予告状[n]だしたでしょ。",
-   "en": "",
+   "en": "Yep. See, the fake me sent out a notice[n]announcing a theft, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:10",
    "jp": "そこであたしが、[n]さっそうと偽者よりも先に目標の物を[n]いただいちゃうの。",
-   "en": "",
+   "en": "So I'll swoop in all dashing and grab the[n]goods before the fake can!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:12",
    "jp": "偽者の悔しがる姿が目に浮かぶと[n]思わない？　思うよね？",
-   "en": "",
+   "en": "Can't you just picture the fake fuming[n]about it? You can, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:14",
    "jp": "…なんでそうなるんですか？",
-   "en": "",
+   "en": "...How did you end up at that idea?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn185:1:16",
    "jp": "そうと決まったらさっそく出発だよ。[n]%s君。",
-   "en": "",
+   "en": "Now that that's settled, off we go,[n]%s-kun!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn185:1:22",
    "jp": "えっ、あっ、アシュナさん。[n]引っ張らないで下さい。",
-   "en": "",
+   "en": "Huh? Ah, Ashna-san! Please don't pull me!",
    "box": "msg",
    "speaker": "(hero)"
   }

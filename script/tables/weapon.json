@@ -9,7 +9,7 @@
   {
    "id": "weapon:0:desc",
    "jp": "護身用に作られた[n]短めの刀剣",
-   "en": "",
+   "en": "A short sword made for[n]self-defense.",
    "box": "weapon_desc"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "weapon:1:desc",
    "jp": "戦うために作られた[n]長めの刀剣",
-   "en": "",
+   "en": "A long sword made[n]for battle.",
    "box": "weapon_desc"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "weapon:2:desc",
    "jp": "相手を叩き切るため[n]刀身が太く湾曲した[n]ロングソード",
-   "en": "",
+   "en": "A Long Sword with a[n]thick, curved blade for[n]hacking at foes.",
    "box": "weapon_desc"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "weapon:3:desc",
    "jp": "木でできているため[n]殺傷能力は低いが[n]威力は十分",
-   "en": "",
+   "en": "Being wooden, it rarely[n]kills, but it hits hard[n]enough.",
    "box": "weapon_desc"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "weapon:4:desc",
    "jp": "刀身に麻痺毒が[n]仕込まれたナイフ",
-   "en": "",
+   "en": "A knife with paralyzing[n]poison on its blade.",
    "box": "weapon_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "weapon:5:desc",
    "jp": "鋸上の刃が相手の[n]武器を弾き落とす",
-   "en": "",
+   "en": "Its saw-toothed blade[n]knocks the foe's[n]weapon away.",
    "box": "weapon_desc"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "weapon:6:desc",
    "jp": "接近戦用に強化され[n]たショートソード",
-   "en": "",
+   "en": "A Short Sword[n]reinforced for close[n]combat.",
    "box": "weapon_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "weapon:7:desc",
    "jp": "刀身を厚くし[n]切る力を強化した[n]シミター",
-   "en": "",
+   "en": "A Scimitar with a thicker[n]blade for greater[n]cutting power.",
    "box": "weapon_desc"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "weapon:8:desc",
    "jp": "斬る力に特化した[n]鋭い刃を持つ刀剣",
-   "en": "",
+   "en": "A sword with a keen[n]edge, made purely for[n]slashing.",
    "box": "weapon_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "weapon:9:desc",
    "jp": "魔力を高める効果を[n]持つ魔法剣",
-   "en": "",
+   "en": "A magic sword that[n]heightens magic power.",
    "box": "weapon_desc"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "weapon:10:desc",
    "jp": "炎を刀身に封じた[n]といわれる魔法剣",
-   "en": "",
+   "en": "A magic sword said[n]to have fire sealed[n]in its blade.",
    "box": "weapon_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "weapon:11:desc",
    "jp": "悪魔が宿るという[n]不吉な魔剣",
-   "en": "",
+   "en": "An ominous evil sword[n]said to house a demon.",
    "box": "weapon_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "weapon:12:desc",
    "jp": "刀身を厚くし[n]強度を強化した[n]ロングソード",
-   "en": "",
+   "en": "A Long Sword with a[n]thicker blade for[n]greater sturdiness.",
    "box": "weapon_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "weapon:13:desc",
    "jp": "氷木から削り作られ[n]た木刀",
-   "en": "",
+   "en": "A wooden sword carved[n]from ice wood.",
    "box": "weapon_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "weapon:14:desc",
    "jp": "グリーム鉱石で[n]作られた刀",
-   "en": "",
+   "en": "A katana made of[n]Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "weapon:15:desc",
    "jp": "グリーム鉱石が[n]血の様に怪しく光る[n]マジックソード",
-   "en": "",
+   "en": "A Magic Sword whose[n]Gleam Ore glows an eerie[n]blood red.",
    "box": "weapon_desc"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "weapon:16:desc",
    "jp": "雷を刀身に封じた[n]といわれる魔法剣",
-   "en": "",
+   "en": "A magic sword said to[n]have lightning sealed in[n]its blade.",
    "box": "weapon_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "weapon:17:desc",
    "jp": "鋸上の刃が相手の[n]鎧を弾き落とす",
-   "en": "",
+   "en": "Its saw-toothed blade[n]knocks the foe's[n]armor away.",
    "box": "weapon_desc"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "weapon:18:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]ショートソード",
-   "en": "",
+   "en": "A sturdy Short Sword[n]made of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "weapon:19:desc",
    "jp": "戦闘用に調整し[n]より洗練された[n]シミター",
-   "en": "",
+   "en": "A more refined Scimitar,[n]tuned for battle.",
    "box": "weapon_desc"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "weapon:20:desc",
    "jp": "重鉱石を使用し[n]作られた決して折れ[n]ることのない刀",
-   "en": "",
+   "en": "A katana made of[n]Heavy Ore that will[n]never break.",
    "box": "weapon_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "weapon:21:desc",
    "jp": "破滅の力が宿る[n]怪しい魔剣",
-   "en": "",
+   "en": "An eerie evil sword with[n]the power of ruin.",
    "box": "weapon_desc"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "weapon:22:desc",
    "jp": "刀身に猛毒が[n]仕込まれたナイフ",
-   "en": "",
+   "en": "A knife with deadly[n]poison on its blade.",
    "box": "weapon_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "weapon:23:desc",
    "jp": "刀身に睡眠毒が[n]仕込まれたナイフ",
-   "en": "",
+   "en": "A knife with sleeping[n]poison on its blade.",
    "box": "weapon_desc"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "weapon:24:desc",
    "jp": "守るべきの者のため[n]ならば、己でさえも[n]斬り捨てよう",
-   "en": "",
+   "en": "For those I must[n]protect, I will cut down[n]even myself.",
    "box": "weapon_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "weapon:25:desc",
    "jp": "斬るものを刀自身が[n]選ぶといわれる[n]黄金色に輝く名刀",
-   "en": "",
+   "en": "A fine katana, shining[n]gold, said to choose[n]what it cuts.",
    "box": "weapon_desc"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "weapon:26:desc",
    "jp": "神の力が宿るという[n]神聖な魔法剣",
-   "en": "",
+   "en": "A sacred magic sword[n]said to hold the[n]power of God.",
    "box": "weapon_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "weapon:27:desc",
    "jp": "冷気を刀身に封じた[n]といわれる魔法剣",
-   "en": "",
+   "en": "A magic sword said to[n]have cold sealed in[n]its blade.",
    "box": "weapon_desc"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "weapon:28:desc",
    "jp": "不死の力が宿る[n]危険な魔剣",
-   "en": "",
+   "en": "A dangerous evil sword[n]with the power of[n]undeath.",
    "box": "weapon_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "weapon:29:desc",
    "jp": "鋸上の刃が相手の[n]力を封じる",
-   "en": "",
+   "en": "Its saw-toothed blade[n]seals the foe's power.",
    "box": "weapon_desc"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "weapon:30:desc",
    "jp": "穂先の短い[n]標準的な槍",
-   "en": "",
+   "en": "A standard spear with a[n]short head.",
    "box": "weapon_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "weapon:31:desc",
    "jp": "鋭い刃を持ち[n]斬る力を与えれた槍",
-   "en": "",
+   "en": "A spear with a sharp[n]blade that gives it[n]slashing power.",
    "box": "weapon_desc"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "weapon:32:desc",
    "jp": "歯のような形状の[n]穂先を持つ[n]三又の槍",
-   "en": "",
+   "en": "A three-pronged[n]spear with a head[n]shaped like teeth.",
    "box": "weapon_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "weapon:33:desc",
    "jp": "突く力に特化した[n]三角錐の穂先を持つ[n]槍",
-   "en": "",
+   "en": "A spear with a conical[n]head, made purely for[n]thrusting.",
    "box": "weapon_desc"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "weapon:34:desc",
    "jp": "魔法の力が宿った[n]不思議な箒",
-   "en": "",
+   "en": "A mysterious broom with[n]magic power.",
    "box": "weapon_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "weapon:35:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]グレイブ",
-   "en": "",
+   "en": "A sturdy glaive made of[n]Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "weapon:36:desc",
    "jp": "長い刀身で[n]相手を切るために[n]作られた槍",
-   "en": "",
+   "en": "A spear with a long[n]blade, made to[n]slash foes.",
    "box": "weapon_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "weapon:37:desc",
    "jp": "突くだけでなく[n]多種の用途に使える[n]便利な槍",
-   "en": "",
+   "en": "A handy spear with[n]many uses besides[n]thrusting.",
    "box": "weapon_desc"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "weapon:38:desc",
    "jp": "竹で作られた[n]軽い槍",
-   "en": "",
+   "en": "A light spear made of[n]bamboo.",
    "box": "weapon_desc"
   },
   {
@@ -477,19 +477,19 @@
   {
    "id": "weapon:39:desc",
    "jp": "風の力を封じた[n]魔法の力が宿る槍",
-   "en": "",
+   "en": "A spear with magic[n]power that has wind[n]sealed inside.",
    "box": "weapon_desc"
   },
   {
    "id": "weapon:40:name",
    "jp": "輝鉱のハルバート",
-   "en": "Bright Ore Halberd",
+   "en": "Gleam Halberd",
    "box": "weapon_name"
   },
   {
    "id": "weapon:40:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]ハルバート",
-   "en": "",
+   "en": "A sturdy halberd made[n]of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "weapon:41:desc",
    "jp": "穂先を鋭くし[n]刺す力を強化した[n]トライデント",
-   "en": "",
+   "en": "A trident with a sharper[n]head for greater[n]stabbing power.",
    "box": "weapon_desc"
   },
   {
@@ -513,7 +513,7 @@
   {
    "id": "weapon:42:desc",
    "jp": "氷木から削り作られ[n]魔法の力が宿る槍",
-   "en": "",
+   "en": "A spear with magic[n]power, carved from[n]ice wood.",
    "box": "weapon_desc"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "weapon:43:desc",
    "jp": "長い間使われ[n]より強い魔法の力が[n]宿った箒",
-   "en": "",
+   "en": "A broom whose magic[n]power has grown over[n]long years of use.",
    "box": "weapon_desc"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "weapon:44:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]ショートスピア",
-   "en": "",
+   "en": "A sturdy Short Spear[n]made of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "weapon:45:desc",
    "jp": "分厚い刀身を持ち[n]切る力を強化された[n]槍",
-   "en": "",
+   "en": "A spear with a thick[n]blade for greater[n]cutting power.",
    "box": "weapon_desc"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "weapon:46:desc",
    "jp": "投擲用に強化・調整[n]したトライデント",
-   "en": "",
+   "en": "A trident reinforced[n]and tuned for throwing.",
    "box": "weapon_desc"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "weapon:47:desc",
    "jp": "ミスリルで作られた[n]神秘的なランス",
-   "en": "",
+   "en": "A mystical lance made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -585,7 +585,7 @@
   {
    "id": "weapon:48:desc",
    "jp": "炎の力を封じた[n]魔法の力が宿る槍",
-   "en": "",
+   "en": "A spear with magic[n]power that has fire[n]sealed inside.",
    "box": "weapon_desc"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "weapon:49:desc",
    "jp": "ミスリルで作られた[n]神秘的なグレイブ",
-   "en": "",
+   "en": "A mystical glaive made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -609,7 +609,7 @@
   {
    "id": "weapon:50:desc",
    "jp": "東洋の島国の[n]言葉を名づけられた[n]不思議な槍",
-   "en": "",
+   "en": "A mysterious spear[n]named in the tongue of[n]an eastern island.",
    "box": "weapon_desc"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "weapon:51:desc",
    "jp": "ミスリルで作られた[n]神秘的なハルバート",
-   "en": "",
+   "en": "A mystical halberd made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -633,7 +633,7 @@
   {
    "id": "weapon:52:desc",
    "jp": "持つ者に勇気を[n]与えるといわれる[n]ランス",
-   "en": "",
+   "en": "A lance said to give its[n]bearer courage.",
    "box": "weapon_desc"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "weapon:53:desc",
    "jp": "魔女のために[n]作られた[n]ミスリル製の箒",
-   "en": "",
+   "en": "A mithril broom made for[n]witches.",
    "box": "weapon_desc"
   },
   {
@@ -657,7 +657,7 @@
   {
    "id": "weapon:54:desc",
    "jp": "軽く持ち運びに[n]便利な弓",
-   "en": "",
+   "en": "A light bow that is easy[n]to carry.",
    "box": "weapon_desc"
   },
   {
@@ -669,7 +669,7 @@
   {
    "id": "weapon:55:desc",
    "jp": "広く狩猟用に[n]使われる弓",
-   "en": "",
+   "en": "A bow widely used for[n]hunting.",
    "box": "weapon_desc"
   },
   {
@@ -681,7 +681,7 @@
   {
    "id": "weapon:56:desc",
    "jp": "大きく射程距離の[n]長い弓",
-   "en": "",
+   "en": "A large bow with a[n]long range.",
    "box": "weapon_desc"
   },
   {
@@ -693,7 +693,7 @@
   {
    "id": "weapon:57:desc",
    "jp": "射た者に毒を与える[n]力を持つ不思議な[n]ショートボウ",
-   "en": "",
+   "en": "A mysterious Short Bow[n]with the power to[n]poison those it hits.",
    "box": "weapon_desc"
   },
   {
@@ -705,7 +705,7 @@
   {
    "id": "weapon:58:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]ハンティングボウ",
-   "en": "",
+   "en": "A sturdy Hunting Bow[n]made of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -717,7 +717,7 @@
   {
    "id": "weapon:59:desc",
    "jp": "ミスリルで作られた[n]神秘的なロングボウ",
-   "en": "",
+   "en": "A mystical longbow made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -729,7 +729,7 @@
   {
    "id": "weapon:60:desc",
    "jp": "なんでも飛ばせる[n]便利なパチンコ",
-   "en": "",
+   "en": "A handy slingshot that[n]can shoot anything.",
    "box": "weapon_desc"
   },
   {
@@ -741,7 +741,7 @@
   {
    "id": "weapon:61:desc",
    "jp": "戦闘用に調整した[n]ハンティングボウ",
-   "en": "",
+   "en": "A Hunting Bow tuned[n]for battle.",
    "box": "weapon_desc"
   },
   {
@@ -753,7 +753,7 @@
   {
    "id": "weapon:62:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]パチンコ",
-   "en": "",
+   "en": "A sturdy slingshot made[n]of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -765,7 +765,7 @@
   {
    "id": "weapon:63:desc",
    "jp": "射た者の光を奪う[n]力を持つ不思議な[n]ショートボウ",
-   "en": "",
+   "en": "A mysterious Short Bow[n]with the power to blind[n]those it hits.",
    "box": "weapon_desc"
   },
   {
@@ -777,7 +777,7 @@
   {
    "id": "weapon:64:desc",
    "jp": "東洋の島国で[n]作られたロングボウ",
-   "en": "",
+   "en": "A longbow made on an[n]eastern island.",
    "box": "weapon_desc"
   },
   {
@@ -789,7 +789,7 @@
   {
    "id": "weapon:65:desc",
    "jp": "どんな状況でも[n]決して諦めず何かを[n]飛ばし続ける",
-   "en": "",
+   "en": "Whatever happens,[n]never give up and keep[n]on shooting something.",
    "box": "weapon_desc"
   },
   {
@@ -801,7 +801,7 @@
   {
    "id": "weapon:66:desc",
    "jp": "精神を集中するため[n]魔法を使う者が[n]愛用する杖",
-   "en": "",
+   "en": "A staff beloved by[n]users of magic for[n]focusing the mind.",
    "box": "weapon_desc"
   },
   {
@@ -813,7 +813,7 @@
   {
    "id": "weapon:67:desc",
    "jp": "魔法の力を高める[n]不思議な水晶が[n]埋め込まれた杖",
-   "en": "",
+   "en": "A staff set with a[n]mysterious crystal that[n]heightens magic.",
    "box": "weapon_desc"
   },
   {
@@ -825,7 +825,7 @@
   {
    "id": "weapon:68:desc",
    "jp": "髑髏の飾りがついた[n]不気味な杖",
-   "en": "",
+   "en": "An eerie staff[n]decorated with a skull.",
    "box": "weapon_desc"
   },
   {
@@ -837,19 +837,19 @@
   {
    "id": "weapon:69:desc",
    "jp": "相手を叩く力を[n]強化した杖",
-   "en": "",
+   "en": "A staff reinforced for[n]beating foes.",
    "box": "weapon_desc"
   },
   {
    "id": "weapon:70:name",
    "jp": "タートの杖",
-   "en": "Tarot Staff",
+   "en": "Taat Staff",
    "box": "weapon_name"
   },
   {
    "id": "weapon:70:desc",
    "jp": "タートの木で作られ[n]魔法の力が宿る杖",
-   "en": "",
+   "en": "A staff with magic[n]power, made of[n]taat wood.",
    "box": "weapon_desc"
   },
   {
@@ -861,7 +861,7 @@
   {
    "id": "weapon:71:desc",
    "jp": "鉄球を付け[n]殺傷能力を高めた[n]メイス",
-   "en": "",
+   "en": "A mace with an iron ball[n]that makes it deadlier.",
    "box": "weapon_desc"
   },
   {
@@ -873,7 +873,7 @@
   {
    "id": "weapon:72:desc",
    "jp": "叩くと不思議な[n]音が鳴るハンマー",
-   "en": "",
+   "en": "A hammer that makes[n]a mysterious sound[n]when it hits.",
    "box": "weapon_desc"
   },
   {
@@ -885,7 +885,7 @@
   {
    "id": "weapon:73:desc",
    "jp": "魔法の力を高める[n]エメラルドが[n]埋め込まれた杖",
-   "en": "",
+   "en": "A staff set with an[n]emerald that[n]heightens magic.",
    "box": "weapon_desc"
   },
   {
@@ -897,7 +897,7 @@
   {
    "id": "weapon:74:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]メイス",
-   "en": "",
+   "en": "A sturdy mace made of[n]Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -909,7 +909,7 @@
   {
    "id": "weapon:75:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]モーニングスター",
-   "en": "",
+   "en": "A sturdy Morning Star[n]made of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -921,7 +921,7 @@
   {
    "id": "weapon:76:desc",
    "jp": "ミスリルで作られた[n]神秘的な杖",
-   "en": "",
+   "en": "A mystical staff made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -933,7 +933,7 @@
   {
    "id": "weapon:77:desc",
    "jp": "怨霊が宿るという[n]不吉な杖",
-   "en": "",
+   "en": "An ominous staff said to[n]house a vengeful ghost.",
    "box": "weapon_desc"
   },
   {
@@ -945,7 +945,7 @@
   {
    "id": "weapon:78:desc",
    "jp": "重鉱石を使用し[n]作られた重量のある[n]メイス",
-   "en": "",
+   "en": "A weighty mace made of[n]Heavy Ore.",
    "box": "weapon_desc"
   },
   {
@@ -957,7 +957,7 @@
   {
    "id": "weapon:79:desc",
    "jp": "叩くとマジカルな[n]音が鳴るハンマー",
-   "en": "",
+   "en": "A hammer that makes[n]a magical sound[n]when it hits.",
    "box": "weapon_desc"
   },
   {
@@ -969,7 +969,7 @@
   {
    "id": "weapon:80:desc",
    "jp": "魔法の力を高める[n]ルビーが[n]埋め込まれた杖",
-   "en": "",
+   "en": "A staff set with a ruby[n]that heightens magic.",
    "box": "weapon_desc"
   },
   {
@@ -981,7 +981,7 @@
   {
    "id": "weapon:81:desc",
    "jp": "死神が宿るという[n]危険な杖",
-   "en": "",
+   "en": "A dangerous staff said[n]to house a reaper.",
    "box": "weapon_desc"
   },
   {
@@ -993,7 +993,7 @@
   {
    "id": "weapon:82:desc",
    "jp": "ミスリルで作られた[n]神秘的な[n]モーニングスター",
-   "en": "",
+   "en": "A mystical Morning Star[n]made of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -1005,7 +1005,7 @@
   {
    "id": "weapon:83:desc",
    "jp": "フランケンが作った[n]殴れても『あまり』[n]痛くないハンマー",
-   "en": "",
+   "en": "A hammer made by[n]Franken. Its blows don't[n]hurt 'much'.",
    "box": "weapon_desc"
   },
   {
@@ -1017,7 +1017,7 @@
   {
    "id": "weapon:84:desc",
    "jp": "誰もが持っている[n]最後に残された武器",
-   "en": "",
+   "en": "The last weapon[n]left, one that[n]everybody has.",
    "box": "weapon_desc"
   },
   {
@@ -1029,7 +1029,7 @@
   {
    "id": "weapon:85:desc",
    "jp": "鋭い爪が付けられた[n]格闘戦用の武器",
-   "en": "",
+   "en": "A weapon with sharp[n]claws for hand-to-hand[n]fighting.",
    "box": "weapon_desc"
   },
   {
@@ -1041,7 +1041,7 @@
   {
    "id": "weapon:86:desc",
    "jp": "硬く重い金属が[n]殴る力を高める",
-   "en": "",
+   "en": "Hard, heavy metal adds[n]power to a punch.",
    "box": "weapon_desc"
   },
   {
@@ -1053,7 +1053,7 @@
   {
    "id": "weapon:87:desc",
    "jp": "自らの力で拳を[n]痛めない様に[n]作られたナックル",
-   "en": "",
+   "en": "Knuckles that keep[n]your fists safe from[n]your own strength.",
    "box": "weapon_desc"
   },
   {
@@ -1065,7 +1065,7 @@
   {
    "id": "weapon:88:desc",
    "jp": "ミスリルで作られた[n]神秘的なグローブ",
-   "en": "",
+   "en": "Mystical gloves made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -1077,7 +1077,7 @@
   {
    "id": "weapon:89:desc",
    "jp": "グリーム鉱石で[n]作られた丈夫な[n]ナックル",
-   "en": "",
+   "en": "Sturdy knuckles made[n]of Gleam Ore.",
    "box": "weapon_desc"
   },
   {
@@ -1089,7 +1089,7 @@
   {
    "id": "weapon:90:desc",
    "jp": "爪に猛毒が[n]仕込まれたクロー",
-   "en": "",
+   "en": "A claw with deadly[n]poison on its tips.",
    "box": "weapon_desc"
   },
   {
@@ -1101,7 +1101,7 @@
   {
    "id": "weapon:91:desc",
    "jp": "ミスリルで作られた[n]神秘的なナックル",
-   "en": "",
+   "en": "Mystical knuckles made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -1113,7 +1113,7 @@
   {
    "id": "weapon:92:desc",
    "jp": "ミスリルで作られた[n]神秘的なクロー",
-   "en": "",
+   "en": "A mystical claw made[n]of mithril.",
    "box": "weapon_desc"
   },
   {
@@ -1125,7 +1125,7 @@
   {
    "id": "weapon:93:desc",
    "jp": "守るべき者のため[n]いかなる敵をも[n]打ち倒す",
-   "en": "",
+   "en": "For those I must[n]protect, I will strike[n]down any foe.",
    "box": "weapon_desc"
   },
   {
@@ -1137,7 +1137,7 @@
   {
    "id": "weapon:94:desc",
    "jp": "魔物の鋭い牙",
-   "en": "",
+   "en": "The sharp fangs of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1149,7 +1149,7 @@
   {
    "id": "weapon:95:desc",
    "jp": "魔物の鋭い牙",
-   "en": "",
+   "en": "The sharp fangs of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1161,7 +1161,7 @@
   {
    "id": "weapon:96:desc",
    "jp": "魔物の鋭い牙",
-   "en": "",
+   "en": "The sharp fangs of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1173,7 +1173,7 @@
   {
    "id": "weapon:97:desc",
    "jp": "魔物の鋭い嘴",
-   "en": "",
+   "en": "The sharp beak of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1185,7 +1185,7 @@
   {
    "id": "weapon:98:desc",
    "jp": "魔物の鋭い嘴",
-   "en": "",
+   "en": "The sharp beak of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1197,7 +1197,7 @@
   {
    "id": "weapon:99:desc",
    "jp": "魔物の鋭い嘴",
-   "en": "",
+   "en": "The sharp beak of a[n]monster.",
    "box": "weapon_desc"
   },
   {
@@ -1209,7 +1209,7 @@
   {
    "id": "weapon:100:desc",
    "jp": "硬く無機質な[n]分厚い腕",
-   "en": "",
+   "en": "A thick arm, hard and[n]lifeless.",
    "box": "weapon_desc"
   },
   {
@@ -1221,7 +1221,7 @@
   {
    "id": "weapon:101:desc",
    "jp": "氷雪よりも無機質な[n]分厚い腕",
-   "en": "",
+   "en": "A thick arm, more[n]lifeless than ice[n]and snow.",
    "box": "weapon_desc"
   },
   {
@@ -1233,7 +1233,7 @@
   {
    "id": "weapon:102:desc",
    "jp": "無機質に輝く[n]分厚い腕",
-   "en": "",
+   "en": "A thick arm with a[n]lifeless shine.",
    "box": "weapon_desc"
   },
   {
@@ -1245,7 +1245,7 @@
   {
    "id": "weapon:103:desc",
    "jp": "我は狂いし神[n]立ち塞がる者よ[n]安らかに眠れ",
-   "en": "",
+   "en": "I am the Mad God. You[n]who bar my way, rest[n]in peace.",
    "box": "weapon_desc"
   },
   {
@@ -1257,7 +1257,7 @@
   {
    "id": "weapon:104:desc",
    "jp": "我は狂いし神[n]正義も悪も全ての[n]罪を我が裁く",
-   "en": "",
+   "en": "I am the Mad God.[n]Good or evil, I judge[n]every sin.",
    "box": "weapon_desc"
   },
   {
@@ -1269,7 +1269,7 @@
   {
    "id": "weapon:105:desc",
    "jp": "我は狂いし神[n]全ての愚かなる者に[n]狂気の罰を与える",
-   "en": "",
+   "en": "I am the Mad God. On all[n]fools I bring the[n]penalty of madness.",
    "box": "weapon_desc"
   },
   {
@@ -1281,7 +1281,7 @@
   {
    "id": "weapon:106:desc",
    "jp": "愚かなる者よ[n]我が支配を[n]受け入れよ",
-   "en": "",
+   "en": "You fools, accept my[n]dominion.",
    "box": "weapon_desc"
   },
   {
@@ -1293,7 +1293,7 @@
   {
    "id": "weapon:107:desc",
    "jp": "抗う者よ[n]我が力の前に消えよ",
-   "en": "",
+   "en": "You who resist, vanish[n]before my power.",
    "box": "weapon_desc"
   },
   {
@@ -1305,7 +1305,7 @@
   {
    "id": "weapon:108:desc",
    "jp": "守られる者よ[n]お前達は[n]どこに消えた？",
-   "en": "",
+   "en": "You who are[n]protected, where have[n]you all gone?",
    "box": "weapon_desc"
   },
   {
@@ -1317,7 +1317,7 @@
   {
    "id": "weapon:109:desc",
    "jp": "目に映る全てが[n]欲しい故に、[n]全てを喰らう",
-   "en": "",
+   "en": "I want all that my eyes[n]can see, and so I[n]devour it all.",
    "box": "weapon_desc"
   },
   {
@@ -1329,7 +1329,7 @@
   {
    "id": "weapon:110:desc",
    "jp": "喰らえば乾く[n]乾けば喰らう[n]無限の輪廻",
-   "en": "",
+   "en": "Eat, and I thirst.[n]Thirst, and I eat. An[n]endless cycle.",
    "box": "weapon_desc"
   },
   {
@@ -1341,7 +1341,7 @@
   {
    "id": "weapon:111:desc",
    "jp": "満たせど満たされず[n]永遠に満たされぬ[n]乾きに狂う",
-   "en": "",
+   "en": "Filled but never full,[n]mad with a thirst that[n]never ends.",
    "box": "weapon_desc"
   }
  ]

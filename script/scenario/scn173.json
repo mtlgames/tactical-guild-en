@@ -3,112 +3,112 @@
   {
    "id": "scn173:1:1",
    "jp": "よぉ。坊主。[n]久しぶりだな。",
-   "en": "",
+   "en": "Yo, kid. Been a while.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:3",
    "jp": "お久しぶりです。隊長。[n]もう、動いて平気なんですか？",
-   "en": "",
+   "en": "It's been a while, Captain. Are you all right[n]to be up and about already?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:5",
    "jp": "大丈夫だ。心配すんな。[n]こういうのはたまに動いた方が[n]早く治るんだよ。",
-   "en": "",
+   "en": "I'm fine. Quit worrying. This kinda[n]thing heals faster if you move[n]around now and then.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:6",
    "jp": "いつまでも、ベッドに縛り付けられて[n]いる方が身体に悪いぜ。",
-   "en": "",
+   "en": "Being tied to a bed forever is[n]worse for you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:8",
    "jp": "けど、無理に動いて傷が開いたら…",
-   "en": "",
+   "en": "But if you push yourself and your[n]wounds open up...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:10",
    "jp": "大丈夫だって言ってるだろう。[n]たく、坊主までそんなこと言うなよ。[n]昔のことを思い出しちまうぜ。",
-   "en": "",
+   "en": "Told you, I'm fine. Sheesh, don't you start[n]too, kid. You're giving me flashbacks to[n]the old days.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:12",
    "jp": "昔ですか？",
-   "en": "",
+   "en": "The old days?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:14",
    "jp": "どいつもこいつも人の顔を見たら[n]同じ事を言いやがって……",
-   "en": "",
+   "en": "Every last one of 'em says the same damn[n]thing the second they see my face...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:16",
    "jp": "この連携は騎士団に勝るとも[n]劣らねぇよ。",
-   "en": "",
+   "en": "When it comes to teamwork, this lot's[n]every bit as good as the Knights.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:18",
    "jp": "騎士団に……隊長。[n]もしかして、騎士団に追われる[n]ようなことをしていたんですか。",
-   "en": "",
+   "en": "The Knights...? Captain, don't tell me[n]you did something to get the[n]Knights after you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:20",
    "jp": "そんなわけねぇだろ。[n]そういや、お前にはまだ話して[n]いなかったか。",
-   "en": "",
+   "en": "'Course not. Come to think of it, I ain't[n]told you about that yet, have I?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:22",
    "jp": "何をですか？",
-   "en": "",
+   "en": "About what?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:24",
    "jp": "………別にいいか。[n]たいしたことじゃねぇし。",
-   "en": "",
+   "en": "......Eh, forget it. It's no big deal.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:25",
    "jp": "さてと、そろそろ行くぞ。[n]早く行かねぇと見つかっちまうかも[n]しれねぇからな。",
-   "en": "",
+   "en": "Right, time we got going. If we don't hurry,[n]they might find us.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn173:1:27",
    "jp": "あっ、待ってください。[n]気になるじゃないですか、[n]ちゃんと話してくださいよ。",
-   "en": "",
+   "en": "Ah, please wait! Now I'm curious.[n]Tell me properly!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn173:1:29",
    "jp": "また、後で覚えてたらな。[n]おら、さっさと来ないと置いてくぞ。",
-   "en": "",
+   "en": "Later, if I remember. C'mon, get moving or[n]I'm leaving you behind.",
    "box": "msg",
    "speaker": "ロイ"
   }

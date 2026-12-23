@@ -3,21 +3,21 @@
   {
    "id": "scn243:1:4",
    "jp": "よし、邪魔者は始末したぞ。[n]今のうちに仕事を終わらせるぞ。",
-   "en": "",
+   "en": "Right, that's the nuisance dealt with.[n]Let's finish the job while we can.",
    "box": "msg",
    "speaker": "密猟者"
   },
   {
    "id": "scn243:1:7",
    "jp": "愚かなる密猟者よ。[n]我が神域を侵した罪、[n]死をもって償え。",
-   "en": "",
+   "en": "Foolish poachers. You have[n]defiled my sacred ground. Atone[n]for it with your lives.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:1:16",
    "jp": "ぎゃぁぁ！！！",
-   "en": "",
+   "en": "Gyaaah!!!",
    "box": "shout",
    "speaker": "密猟者",
    "closes": 30
@@ -25,245 +25,245 @@
   {
    "id": "scn243:1:18",
    "jp": "くそっ、逃げろ！！[n]魔物の親玉が出やがった！！",
-   "en": "",
+   "en": "Damn, run for it!! The boss[n]monster's come out!!",
    "box": "shout",
    "speaker": "密猟者"
   },
   {
    "id": "scn243:1:27",
    "jp": "ぐるぅぅぅぅ……。",
-   "en": "",
+   "en": "Grrrrr...",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:1:29",
    "jp": "遅かったか……。[n]安らかに眠るがいい。",
-   "en": "",
+   "en": "I am too late... Sleep in peace.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:2:4",
    "jp": "くそっ、あと少しだったのに、[n]覚えてやがれ！！",
-   "en": "",
+   "en": "Damn, we were so close! You'll[n]pay for this!!",
    "box": "msg",
    "speaker": "密猟者"
   },
   {
    "id": "scn243:2:14",
    "jp": "早く、お母さんを！！",
-   "en": "",
+   "en": "Hurry, help my mom!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:2:16",
    "jp": "そうだったね。",
-   "en": "",
+   "en": "Right, of course!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:2:22",
    "jp": "ぐるぅぅぅぅ……。",
-   "en": "",
+   "en": "Grrrrr...",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:2:24",
    "jp": "この傷じゃ…[n]くそっ、どうすれば……。",
-   "en": "",
+   "en": "With wounds like these... Damn,[n]what do I do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:2:26",
    "jp": "少し遅かったな。[n]すでに、手遅れだ。[n]眠らせてやるといい。",
-   "en": "",
+   "en": "You came a little too late. She is past[n]saving. Let her sleep.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:2",
    "jp": "あなたは……？",
-   "en": "",
+   "en": "Who are you...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:4",
    "jp": "長老！！",
-   "en": "",
+   "en": "Elder!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:3:6",
    "jp": "ポポムタか、しばらく姿を見ぬとは[n]思っていたが、既に死んでおったか。",
-   "en": "",
+   "en": "Popomuta, is it? I had not seen you in[n]some time. So you were already dead.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:8",
    "jp": "この声が聞こえるんですか！！",
-   "en": "",
+   "en": "You can hear his voice!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:10",
    "jp": "あぁ、長年、神に仕えておるとな[n]精神で会話する方法を[n]覚えることもある。",
-   "en": "",
+   "en": "Yes. Serve a god for many years, and you[n]may learn to converse mind to mind.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:11",
    "jp": "それを言うなら、お主もこの[n]ポポムタの声が聞こえて[n]おるのだろう。",
-   "en": "",
+   "en": "For that matter, you hear Popomuta's[n]voice as well, do you not?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:13",
    "jp": "それは……まぁ、そうですけど。",
-   "en": "",
+   "en": "Well... yes, I suppose I do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:17",
    "jp": "るぅぅぅぅ……。",
-   "en": "",
+   "en": "Rrrrr...",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:19",
    "jp": "お母さん！！",
-   "en": "",
+   "en": "Mom!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:3:21",
    "jp": "亡くなったか……お主、この魔物を[n]弔ってやるのを手伝ってくれないか。",
-   "en": "",
+   "en": "She has passed... Will you help me lay this[n]monster to rest?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:23",
    "jp": "それは、別にいいですけど……。[n]ポポムタが……。",
-   "en": "",
+   "en": "I don't mind, but... Popomuta is...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:25",
    "jp": "うぅぅ、やっと会えたと思ったのに、[n]お母さん………うぅ。",
-   "en": "",
+   "en": "*sniff* I finally got to see you, and[n]now... Mom... *sob*",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:3:28",
    "jp": "本当に、その泣き虫なところは[n]かわらないですね。",
-   "en": "",
+   "en": "Honestly, you're the same little[n]crybaby as ever.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:30",
    "jp": "えっ、この声は……。",
-   "en": "",
+   "en": "Huh? That voice...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:32",
    "jp": "先程は助けようとしてくれて、[n]ありがとうございます。",
-   "en": "",
+   "en": "Thank you for trying to save me just now.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:34",
    "jp": "お母さん！！[n]やっと会えた！！",
-   "en": "",
+   "en": "Mom!! I found you, I finally found you!!",
    "box": "shout",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:3:36",
    "jp": "本当に泣き虫な子。",
-   "en": "",
+   "en": "Honestly, such a crybaby.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:38",
    "jp": "そういうお主も、ずいぶんと[n]心配しておったと思うがな。",
-   "en": "",
+   "en": "You say that, yet you were worried[n]enough yourself, as I recall.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:40",
    "jp": "それは言わないで下さい。",
-   "en": "",
+   "en": "Please don't tell him that.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:41",
    "jp": "この子は私が連れて[n]行こうと思います。",
-   "en": "",
+   "en": "I think I'll take this child along with me.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:43",
    "jp": "それがよかろう。ポポムタも[n]お主に会いたくて、成仏できずに[n]いたようだからな。",
-   "en": "",
+   "en": "That would be best. Popomuta[n]wished to see you so much that he[n]could not pass on.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:45",
    "jp": "さぁ、行きましょう。[n]ポポムタ。",
-   "en": "",
+   "en": "Come, let's go, Popomuta.",
    "box": "msg",
    "speaker": "ポポムタ母"
   },
   {
    "id": "scn243:3:47",
    "jp": "うん。お母さん。",
-   "en": "",
+   "en": "Okay, Mom.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn243:3:56",
    "jp": "成仏……したんですか……。",
-   "en": "",
+   "en": "Have they... passed on?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn243:3:58",
    "jp": "あぁ、気配が去った。[n]無事に成仏できたようだな。[n]では、亡骸を弔ってやるとしようか。",
-   "en": "",
+   "en": "Yes, I no longer sense them. They[n]passed on safely. Now, let us lay her[n]body to rest.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn243:3:60",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   }

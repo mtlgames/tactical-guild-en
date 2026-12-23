@@ -3,56 +3,56 @@
   {
    "id": "scn239:1:4",
    "jp": "よし、俺達の勝利だ！！",
-   "en": "",
+   "en": "All right, victory is ours!!",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn239:1:6",
    "jp": "くそっ、盗賊が調子にのりおって…。[n]今日の所はこのくらいにしてやるが[n]わしは絶対に諦めんぞ！！",
-   "en": "",
+   "en": "Curses! Impudent bandits... I shall let you[n]off for today, but I will NEVER give up!!",
    "box": "shout",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn239:2:21",
    "jp": "くそっ、村に入られたか…。",
-   "en": "",
+   "en": "Damn, they've got into the village...",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn239:2:23",
    "jp": "仕方ねぇ。合図を出せ！！",
-   "en": "",
+   "en": "No choice. Give the signal!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn239:2:34",
    "jp": "逃げるぞ！！[n]絶対に捕まるんじゃねぇぞ！！",
-   "en": "",
+   "en": "We're running for it!! Don't you[n]dare get caught!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn239:2:42",
    "jp": "待て！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn239:2:44",
    "jp": "追う必要はない。[n]わし達の目的は盗賊団の[n]アジトの制圧である。",
-   "en": "",
+   "en": "There is no need to give chase. Our[n]objective is to seize the bandits' hideout.",
    "box": "msg",
    "speaker": "ヘルマン"
   },
   {
    "id": "scn239:2:46",
    "jp": "さて、進むとしよう。",
-   "en": "",
+   "en": "Now then, let us advance.",
    "box": "msg",
    "speaker": "ヘルマン"
   }

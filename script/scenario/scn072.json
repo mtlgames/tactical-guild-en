@@ -3,21 +3,21 @@
   {
    "id": "scn072:3:15",
    "jp": "！！[n]何これっ、まぶしい！",
-   "en": "",
+   "en": "Whoa!! What is this!? It's so bright!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:3:17",
    "jp": "来ましたか？",
-   "en": "",
+   "en": "So you have come, have you?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:19",
    "jp": "リア！！[n]助けに来たよ！！",
-   "en": "",
+   "en": "Lia!! We've come to save you!!",
    "box": "shout",
    "speaker": "(hero)"
   },
@@ -31,273 +31,273 @@
   {
    "id": "scn072:3:24",
    "jp": "ノーラ……お前はいったい。[n]何をしているんだ！",
-   "en": "",
+   "en": "Nora... What the hell are you doing!?",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:26",
    "jp": "アートを分解しているんですよ。",
-   "en": "",
+   "en": "I am taking the Arts apart.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:28",
    "jp": "どういうことだ？[n]お前の目的はそいつを集める[n]ことじゃなかったのか？",
-   "en": "",
+   "en": "What's that mean? I thought collecting[n]'em was what you were after.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:30",
    "jp": "そうですよ。[n]ようやく、全て揃いました。",
-   "en": "",
+   "en": "It was. And now, at last, I have them all.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:32",
    "jp": "ですが、私は飾るために[n]集めたのではありません。",
-   "en": "",
+   "en": "But I did not collect them to put[n]them on display.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:34",
    "jp": "知っていますか？[n]何故7つのレティアートが[n]特別なのかを…。",
-   "en": "",
+   "en": "Do you know why the seven[n]Letiarts are special?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:35",
    "jp": "それは、アートの源となる力が、[n]通常のアートとは異なっている[n]からなんですよ。",
-   "en": "",
+   "en": "It is because the power at their source[n]differs from that of ordinary Arts.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:36",
    "jp": "レティアートには、かつて狂神と[n]呼ばれた神の力が宿っています。",
-   "en": "",
+   "en": "Within the Letiarts dwells the[n]power of a god, one who was once[n]called the Mad God.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:38",
    "jp": "それでは、その7つのレティアートを[n]全て壊し、力を取り出したら、さぁ[n]何ができるでしょうか？",
-   "en": "",
+   "en": "Now, if one were to break all seven[n]Letiarts and draw out that power, what[n]do you suppose would come of it?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:40",
    "jp": "力は力だ。どうにもならねぇ。",
-   "en": "",
+   "en": "Power's just power. Nothing's[n]gonna come of it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:42",
    "jp": "それとも、神様が復活するとか[n]言うんじゃないだろうな。",
-   "en": "",
+   "en": "Or are you gonna tell me some god's[n]coming back to life?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:44",
    "jp": "いえ。大正解ですよ。ロイさん。[n]そう、ただの力です。",
-   "en": "",
+   "en": "No. You are quite correct, Roy-san. Yes,[n]it is merely power.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:46",
    "jp": "ですが、神そのものと[n]呼ばる程の力を、ただの力と[n]言ってしまっていいのでしょうか？",
-   "en": "",
+   "en": "But when a power is so great that it is[n]called a god itself, can one really say it is[n]merely power?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:48",
    "jp": "例えば、それ程の力を手にした人は、[n]何と呼ばれるべきなのでしょうね？",
-   "en": "",
+   "en": "For example, what ought we to call a[n]person who has gained a power as[n]great as that?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:50",
    "jp": "てめぇは、そんなつまらねぇものに[n]なるために、お嬢を傷つけたのか…。",
-   "en": "",
+   "en": "You hurt missy... just to turn yourself[n]into some stupid thing like that...?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:52",
    "jp": "はい。これでも、目的のためなら[n]手段を選ばないつもりですので。",
-   "en": "",
+   "en": "Yes. I may not look it, but I will use any[n]means to reach my goal.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:54",
    "jp": "それでは、最後の仕上げです。",
-   "en": "",
+   "en": "And now, for the finishing touch.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:56",
    "jp": "リア。…あなたに宿した。[n]神の癒しの力を開放します。",
-   "en": "",
+   "en": "Lia. ...I shall now release the power I[n]placed within you, the Healing of God.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:62",
    "jp": "………いいわ。",
-   "en": "",
+   "en": "......Fine.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:64",
    "jp": "でも約束して、ノーラ。[n]わたしがこの力を返したら、[n]みんなには、何もしないって。",
-   "en": "",
+   "en": "But promise me, Nora. If I give this[n]power back, you won't do anything[n]to the others.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:66",
    "jp": "酷いですね。",
-   "en": "",
+   "en": "How cruel of you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:68",
    "jp": "リアは私が、ロイさん達に[n]何かすると思っているのですか？",
-   "en": "",
+   "en": "Lia, do you believe that I would do[n]something to Roy-san and the others?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:70",
    "jp": "……わからない。",
-   "en": "",
+   "en": "...I don't know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:72",
    "jp": "今のノーラのことが……[n]わたしにはわからない。",
-   "en": "",
+   "en": "The way you are now, Nora... I just[n]don't know you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:74",
    "jp": "わからない方がいいですよ。[n]リアは優しい子ですから。",
-   "en": "",
+   "en": "It is better that you do not. You are[n]a kind girl, Lia.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:76",
    "jp": "『フィータ』",
-   "en": "",
+   "en": "'Fita'.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:86",
    "jp": "リア！！",
-   "en": "",
+   "en": "Lia!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:3:94",
    "jp": "大丈夫………%s。[n]元に…戻っただけだから。",
-   "en": "",
+   "en": "I'm all right... %s. I've just... gone[n]back to how I was.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:96",
    "jp": "…そうだったっけ。[n]これがわたしの体………[n]力が…入らない……。",
-   "en": "",
+   "en": "...Oh, right. This is how it was. This is my[n]body... I've got... no strength...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:98",
    "jp": "これで……完成です。",
-   "en": "",
+   "en": "And with this... it is complete.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:100",
    "jp": "この小さな玉が、神の力なんですよ。[n]ちっぽけなものですね。",
-   "en": "",
+   "en": "This little orb is the power of a god. Such[n]a tiny thing, is it not?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:102",
    "jp": "言いたいことは……それだけか。",
-   "en": "",
+   "en": "Is that... all you've got to say?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:104",
    "jp": "何が不満だったんだ。[n]お前は、あれ程お嬢のことを、[n]娘のように可愛がってたじゃねぇか。",
-   "en": "",
+   "en": "What more did you want? You doted on[n]missy like she was your own daughter.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:106",
    "jp": "そんなもんのために……[n]てめぇは………。",
-   "en": "",
+   "en": "And for a thing like that... you went and...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:108",
    "jp": "いいえ。[n]まだ、終わりではありません。",
-   "en": "",
+   "en": "No. It is not over yet.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:110",
    "jp": "言いませんでしたか？[n]全ては私の目的のため。",
-   "en": "",
+   "en": "Did I not tell you? It is all for the[n]sake of my goal.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:112",
    "jp": "私はそのためなら、誰をも、[n]たとえリアをも傷つけても構わないと[n]誓いました。",
-   "en": "",
+   "en": "For that, I swore I would hurt anyone.[n]Yes, even Lia.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:116",
    "jp": "後は、手に入れた力を使うだけ。[n]ですから、最後にひとつだけ。",
-   "en": "",
+   "en": "All that remains is to use the power I[n]have gained. And so, just one last thing.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn072:3:120",
    "jp": "リアを……[n]……娘をお願いします。",
-   "en": "",
+   "en": "Please take care of Lia... of my daughter.",
    "box": "msg",
    "speaker": "ノーラ",
    "closes": 300
@@ -305,7 +305,7 @@
   {
    "id": "scn072:3:134",
    "jp": "……数千年ぶりであろうか。[n]再び……身体を得ることが[n]出来るとは……。",
-   "en": "",
+   "en": "...Has it been thousands of years? To[n]have a body... once again...",
    "box": "msg",
    "speaker": "？？？",
    "closes": 480
@@ -313,1239 +313,1239 @@
   {
    "id": "scn072:3:138",
    "jp": "何者だ。お前は……[n]ノーラじゃ、ねぇみたいだけどよ。",
-   "en": "",
+   "en": "Who are you? You ain't Nora. I can[n]tell that much.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:3:140",
    "jp": "あぁ、違うな。我は『シン』。",
-   "en": "",
+   "en": "No, I am not. I am 'Shin'.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:142",
    "jp": "かつて狂神と呼ばれ…[n]この身を7つに断たれ封じられた者。",
-   "en": "",
+   "en": "The one once called the Mad God... cut[n]into seven and sealed away.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:143",
    "jp": "素体となった女が、言っていただろう[n]神の力を宿した人がどうなるのか？",
-   "en": "",
+   "en": "The woman who became my host spoke of[n]it. What becomes of one who holds the[n]power of a god?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:145",
    "jp": "神となるのさ。",
-   "en": "",
+   "en": "She becomes a god.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:147",
    "jp": "ただし、我は力にして意思。[n]素体となった女の自我がどこまで[n]残っているかは知らぬがな。",
-   "en": "",
+   "en": "But I am both power and will. How much of[n]my host's own self remains, I do not know.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:149",
    "jp": "さて、[n]素体の願いを叶えるとしようか。",
-   "en": "",
+   "en": "Now, then. Let us grant my host's wish.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:152",
    "jp": "『ピデュシア』",
-   "en": "",
+   "en": "'Pidusia'.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:159",
    "jp": "えっ、何これ…力が入る…。[n]…嘘…治ったって言うの…？",
-   "en": "",
+   "en": "Huh? What is this... My strength's coming[n]back... No way... I'm cured?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:161",
    "jp": "あなた…いったい[n]わたしに何をしたの。",
-   "en": "",
+   "en": "You... What did you do to me?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:163",
    "jp": "体内の異常を取り除き。[n]活力を与えた。[n]もう、病に苦しむことはない。",
-   "en": "",
+   "en": "I removed what was wrong in your body[n]and gave it vigor. Your illness will[n]trouble you no more.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:165",
    "jp": "素体の願い。[n]確かに果たしたぞ。",
-   "en": "",
+   "en": "My host's wish is hereby granted.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:167",
    "jp": "素体って……ノーラのこと？[n]ノーラの……願い？",
-   "en": "",
+   "en": "Your host... You mean Nora? This[n]was... Nora's wish?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:169",
    "jp": "神頼み……だ。",
-   "en": "",
+   "en": "When all else fails... pray to a god.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:171",
    "jp": "娘よ。お前の病は、人の力では[n]完治させることは不可能。",
-   "en": "",
+   "en": "Girl. Your illness is beyond any human[n]power to cure.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:172",
    "jp": "我が力の一部を宿した所で、[n]所詮は一時凌ぎ、借り物だ。",
-   "en": "",
+   "en": "Even with a part of my power inside you,[n]it was a stopgap. A borrowed thing.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:173",
    "jp": "もし、力を使えばまた動けぬ[n]体に戻るであろう。",
-   "en": "",
+   "en": "Had you used that power, your body[n]would have failed you once more.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:174",
    "jp": "故に、素体は神にすがった。",
-   "en": "",
+   "en": "And so my host turned to a god.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:175",
    "jp": "一部の力だから駄目なのだ。[n]もし、全ての力を使えるなら、[n]病を完治させることができると。",
-   "en": "",
+   "en": "A part of the power would not do. But with[n]the whole of it, she thought, your illness[n]could be cured.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:176",
    "jp": "お前に、一時凌ぎではなく、[n]本当の健康な身体を与えられるとな。",
-   "en": "",
+   "en": "She could give you not a stopgap, but a[n]truly healthy body.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:178",
    "jp": "そんな………。",
-   "en": "",
+   "en": "No... That can't be...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:180",
    "jp": "さて…用も済んだ…。",
-   "en": "",
+   "en": "Now, then... My business here is done.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:182",
    "jp": "我は与えられた生を[n]謳歌するとしよう……さらばだ。",
-   "en": "",
+   "en": "I believe I shall enjoy this life I have been[n]given... Farewell.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:193",
    "jp": "待ちなさい！！！",
-   "en": "",
+   "en": "Stop right there!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:195",
    "jp": "まだ用があるのか？",
-   "en": "",
+   "en": "Do you still want something of me?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:197",
    "jp": "返しなさい……。",
-   "en": "",
+   "en": "Give her back...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:199",
    "jp": "…返しなさいよ！！[n]ノーラを返せ！！",
-   "en": "",
+   "en": "...I said, give her back!! Give Nora back!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:200",
    "jp": "シン。わたしの身体を[n]治してくれたこと。",
-   "en": "",
+   "en": "Shin. You healed my body.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:202",
    "jp": "ノーラの願いを聞いてくれたこと[n]に関してはお礼を言うわ。",
-   "en": "",
+   "en": "And you listened to Nora's wish. For[n]that, I thank you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:204",
    "jp": "けど、ノーラは渡さない！！",
-   "en": "",
+   "en": "But you can't have Nora!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:206",
    "jp": "わたしの……",
-   "en": "",
+   "en": "You can't have my...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:208",
    "jp": "わたしのお母さんは[n]絶対に渡さない！！",
-   "en": "",
+   "en": "You can't have my mother! Not ever!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:210",
    "jp": "わたしは、ノーラに[n]まだ何も返せてない。",
-   "en": "",
+   "en": "I haven't given Nora anything back yet.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:212",
    "jp": "いっぱい、いっぱい色んなものを[n]もらったのに……。",
-   "en": "",
+   "en": "She gave me so much. So, so much...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:214",
    "jp": "ありがとうすらまだ言えてない。",
-   "en": "",
+   "en": "And I haven't even said thank you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:215",
    "jp": "ノーラのこと、お母さんって[n]呼んであげられてない。",
-   "en": "",
+   "en": "I've never once called Nora 'Mother'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:217",
    "jp": "だから！！　[n]わたしのお母さんは絶対に[n]返してもらう！！",
-   "en": "",
+   "en": "So!! You WILL give me back my mother!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:219",
    "jp": "無理だ。",
-   "en": "",
+   "en": "Impossible.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:221",
    "jp": "我らは既に一心同体。[n]離れることはできぬ。",
-   "en": "",
+   "en": "We are already one in body and soul. We[n]cannot be parted.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:226",
    "jp": "本当にそうなのかな？",
-   "en": "",
+   "en": "Is that really true?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:3:228",
    "jp": "さっき言いましたよね。[n]神は力にして意思そのものだと、",
-   "en": "",
+   "en": "You said it yourself just now. A god is[n]both power and will...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:3:230",
    "jp": "なら、あなたを倒して、神の力を[n]ノーラさんの体から追い払えば！！",
-   "en": "",
+   "en": "Then if we defeat you and drive the god's[n]power out of Nora-san's body...!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:3:232",
    "jp": "理屈ではな。",
-   "en": "",
+   "en": "In theory, yes.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:234",
    "jp": "だが、愚かだな。神である我に[n]勝てると思っているのか？",
-   "en": "",
+   "en": "But how foolish. Do you think you can[n]defeat me, a god?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:3:236",
    "jp": "うるさい！！",
-   "en": "",
+   "en": "Shut up!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:3:238",
    "jp": "神がなんだっていうの！？[n]あなたは黙って、ノーラの体から[n]出て行けばいいのよ！！",
-   "en": "",
+   "en": "So what if you're a god!? Just shut your[n]mouth and get out of Nora's body!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:8:20",
    "jp": "人にしては、なかなか[n]やるようだが……無駄だ。",
-   "en": "",
+   "en": "You do rather well, for humans...[n]but it is useless.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:8:24",
    "jp": "そんな、回復した！？",
-   "en": "",
+   "en": "No way, it healed!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:8:26",
    "jp": "この、化け物が…。",
-   "en": "",
+   "en": "You damn monster...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:9:10",
    "jp": "無駄だ。[n]その程度の力では、我に勝つ[n]ことはできん。",
-   "en": "",
+   "en": "It is useless. With power such as that,[n]you cannot defeat me.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:12",
    "jp": "くそっ、なんて力だ。",
-   "en": "",
+   "en": "Damn it, how strong is this thing!?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:9:14",
    "jp": "ならば、こうすれば[n]どうであろうな。",
-   "en": "",
+   "en": "Then what if I were to do this?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:25",
    "jp": "ぐっ、力が……？",
-   "en": "",
+   "en": "Ngh, my power...?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:27",
    "jp": "久しいな。シンよ。[n]ここがどこか忘れたのか？",
-   "en": "",
+   "en": "It has been a long time, Shin. Have you[n]forgotten where you are?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:29",
    "jp": "装置を起動させた。",
-   "en": "",
+   "en": "I have started the device.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:30",
    "jp": "思い出すなシン。[n]汝を封じた、あの時の再現だ。",
-   "en": "",
+   "en": "Does it bring back memories, Shin? It is[n]the day I sealed you, all over again.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:32",
    "jp": "シキ…か。",
-   "en": "",
+   "en": "Shiki... is it?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:34",
    "jp": "あぁ、数千年ぶりだ。[n]また、我を封じる気か？",
-   "en": "",
+   "en": "Yes, it has been thousands of years. Do[n]you mean to seal me again?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:36",
    "jp": "違うな。シンよ。[n]今度こそ、貴様を滅殺する。",
-   "en": "",
+   "en": "No, Shin. This time, I will destroy you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:38",
    "jp": "なんで…あなたが…。",
-   "en": "",
+   "en": "Why... are you...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:9:40",
    "jp": "すまぬな。娘よ。[n]全ては我が仕組んだこと。",
-   "en": "",
+   "en": "Forgive me, girl. All of this was my design.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:42",
    "jp": "ノーラを唆し、シンの存在を[n]教えたのは、我だ。",
-   "en": "",
+   "en": "It was I who tempted Nora. It was I who[n]told her of Shin.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:44",
    "jp": "全てはシン。[n]汝を復活させ、今度こそ[n]滅ぼすために。",
-   "en": "",
+   "en": "All of it for you, Shin. To revive you, and[n]this time, to end you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:46",
    "jp": "後悔しているのか？[n]人を捨て、ガーディアンと[n]なったことを。",
-   "en": "",
+   "en": "Do you regret it? Casting off your[n]humanity to become a Guardian?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:48",
    "jp": "さてな。",
-   "en": "",
+   "en": "Who can say?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:50",
    "jp": "我はただ、悲願を叶えるのみ。",
-   "en": "",
+   "en": "I seek only to fulfill my long-held wish.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:9:53",
    "jp": "ならば、我も全力で答えよう。[n]来たれ。我が遠き兄弟よ。",
-   "en": "",
+   "en": "Then I, too, shall answer with all my power.[n]Come, my distant siblings.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:9:55",
    "jp": "『ルゥコｫラ』！！",
-   "en": "",
+   "en": "'Lukora'!!",
    "box": "shout",
    "speaker": "シン"
   },
   {
    "id": "scn072:14:4",
    "jp": "装置を破壊せよ。",
-   "en": "",
+   "en": "Destroy the device.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:14:9",
    "jp": "おっと、こいつは破壊させないっ[n]スよ。",
-   "en": "",
+   "en": "Whoa there, nobody's[n]destroyin' this thing!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn072:14:13",
    "jp": "うん。約束だからね。",
-   "en": "",
+   "en": "Yup. 'Cause we promised.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:14:15",
    "jp": "ナツ！　ダールさん！",
-   "en": "",
+   "en": "Natsu! Dahl-san!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:14:17",
    "jp": "%s。[n]今のうちだよ。",
-   "en": "",
+   "en": "%s. Now's your chance.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:14:19",
    "jp": "この装置は、シンを封じるために[n]作られたものなの。",
-   "en": "",
+   "en": "They made this device to seal Shin away.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:14:21",
    "jp": "だから、この装置が動いている限り、[n]シンはその力のほとんどが[n]使えないんだ。",
-   "en": "",
+   "en": "So as long as it's running, Shin can hardly[n]use any power.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:14:25",
    "jp": "リア。",
-   "en": "",
+   "en": "Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:14:27",
    "jp": "そうね。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:14:29",
    "jp": "どういうことかは…[n]わからないけど……。",
-   "en": "",
+   "en": "I don't know... what's going on here...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:14:31",
    "jp": "今が、チャンスだっていうのは[n]間違いないみたい。",
-   "en": "",
+   "en": "But this is our chance. That[n]much is obvious.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:14:33",
    "jp": "俺達が、シンを倒すのが先か[n]シンが装置を破壊するのが先か…[n]面白いじゃねぇか。",
-   "en": "",
+   "en": "So do we beat Shin first, or does Shin[n]wreck the device first...? Heh, now this[n]is getting fun.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:14:35",
    "jp": "さぁ、シン。[n]全てを終わらせよう。",
-   "en": "",
+   "en": "Come, Shin. Let us end it all.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:15:9",
    "jp": "%s。[n]来てくれてありがとう。",
-   "en": "",
+   "en": "%s. Thank you for coming for me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:15:11",
    "jp": "うん。",
-   "en": "",
+   "en": "Of course.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:15:13",
    "jp": "お願い。%s。[n]力を貸して。ノーラを助けたいの。",
-   "en": "",
+   "en": "Please, %s. Lend me your[n]strength. I want to save Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:15:15",
    "jp": "だって、ノーラは[n]やっぱりノーラだった。[n]ノーラのままだった。",
-   "en": "",
+   "en": "Because Nora was still Nora after all. She[n]was the same Nora all along.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:15:16",
    "jp": "これで終わりなんて嫌。[n]ちゃんとお礼が言いたい…[n]ありがとうって言いたい。",
-   "en": "",
+   "en": "I don't want it to end like this. I want[n]to thank her properly... I want to[n]say thank you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:15:17",
    "jp": "だから……お願い。%s。",
-   "en": "",
+   "en": "So... please. %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:15:19",
    "jp": "うん。ノーラさんを絶対に[n]取り返そう。",
-   "en": "",
+   "en": "Yes. We'll get Nora-san back,[n]no matter what.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:15:21",
    "jp": "僕だけじゃない。隊長も、ロゼッタも[n]みんな力を貸してくれている。[n]だから、絶対に大丈夫だよ。",
-   "en": "",
+   "en": "It's not just me. The Captain, Rosetta,[n]everyone's lending us their strength. So[n]I'm sure it'll be all right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:16:9",
    "jp": "愚かな。[n]神に勝てると思っているのか。",
-   "en": "",
+   "en": "Foolish. Do you think you can[n]defeat a god?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:16:11",
    "jp": "それでも、僕には負けられない[n]理由があるんです。",
-   "en": "",
+   "en": "Even so, I have a reason why I can't lose.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:16:13",
    "jp": "リアが……泣いていた。[n]僕は彼女には笑っていて欲しい。",
-   "en": "",
+   "en": "Lia... was crying. I want her to be smiling.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:16:15",
    "jp": "それだけか？",
-   "en": "",
+   "en": "Is that all?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:16:17",
    "jp": "なら、それ以上のどんな立派な[n]理由が必要なんですか？",
-   "en": "",
+   "en": "Why would I need any grander[n]reason than that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:16:19",
    "jp": "いや、好きな女のために[n]神に挑むか……確かにな。",
-   "en": "",
+   "en": "No, to challenge a god for the woman you[n]love... Indeed.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:16:21",
    "jp": "確かに……神に挑むには[n]それ以上の理由は確かに要らぬな。",
-   "en": "",
+   "en": "Indeed... to challenge a god, no greater[n]reason is needed.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:16:23",
    "jp": "来るがいい！！[n]我を超えて見せろ！　人間！",
-   "en": "",
+   "en": "Come, then!! Show me that you can[n]surpass me, human!",
    "box": "shout",
    "speaker": "シン"
   },
   {
    "id": "scn072:16:25",
    "jp": "はい！！",
-   "en": "",
+   "en": "I will!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:17:9",
    "jp": "今度はわたしの番だって……[n]ずっと思ってた……。",
-   "en": "",
+   "en": "I always thought... that this time it[n]was my turn...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:10",
    "jp": "全て、わたしがあの時、逃げ出した[n]ことから始まった……。",
-   "en": "",
+   "en": "It all started because I ran[n]away back then...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:11",
    "jp": "だから、私が逃げずに、[n]ノーラに従うことで、全部解決する。",
-   "en": "",
+   "en": "So if I didn't run, if I did what Nora said,[n]everything would be solved.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:12",
    "jp": "終わるんだって思ってた。",
-   "en": "",
+   "en": "I thought that would be the end of it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:14",
    "jp": "自らの運命を、他人に預けるか。[n]くだらぬ考えだな。",
-   "en": "",
+   "en": "You would leave your fate in the hands of[n]another? What a worthless idea.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:17:16",
    "jp": "全くね。わたしもそう思う。[n]そういう考えが、そもそも逃げてるん[n]だってね。",
-   "en": "",
+   "en": "Honestly. I think so, too. Thinking[n]like that was just another way of[n]running away.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:18",
    "jp": "だから、あなたを倒してわたしは[n]自分の手で運命を切り開いてやる！",
-   "en": "",
+   "en": "So I'm going to beat you, and carve out[n]my fate with my own two hands!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:17:19",
    "jp": "ノーラとあなたがくれた、[n]この元気な身体でね！！",
-   "en": "",
+   "en": "With this healthy body that you and[n]Nora gave me!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn072:18:9",
    "jp": "騎士か……お前は何故、我と戦う。[n]我を悪だと思うか？",
-   "en": "",
+   "en": "A knight, are you...? Why do you fight me?[n]Do you think me evil?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:18:11",
    "jp": "そうですね……。[n]あなたは……悪ではありません。",
-   "en": "",
+   "en": "Let me see... No. You are... not evil.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn072:18:13",
    "jp": "騎士としての私には[n]あなたを討つ理由なんてありません。",
-   "en": "",
+   "en": "As a knight, I have no reason to[n]strike you down.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn072:18:15",
    "jp": "ほう。",
-   "en": "",
+   "en": "Oh?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:18:17",
    "jp": "ですが、ここにいる私は……[n]騎士ではありません。",
-   "en": "",
+   "en": "But the Rosetta who stands here now... is[n]not a knight.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn072:18:19",
    "jp": "%sさんと、リアさんの[n]1人の友人としてここにいます。",
-   "en": "",
+   "en": "I am here as a friend of[n]%s-san and Lia-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn072:18:21",
    "jp": "あなたに恨みはありませんが、[n]私の友人のため、あなたを討ちます。",
-   "en": "",
+   "en": "I bear you no grudge, but for the sake[n]of my friends, I will strike you down.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn072:19:9",
    "jp": "色々と、周りくどかったけどよ。[n]結局、ノーラはお嬢を助ける[n]ためだけに行動してたってことか？",
-   "en": "",
+   "en": "Took the long way round to get here,[n]but... So all Nora ever did, she did just[n]to save missy?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:19:11",
    "jp": "あぁ、全てを自らの内に秘めて[n]誰にも自分の本心を知られぬまま[n]消えるつもりだったらしい。",
-   "en": "",
+   "en": "Yes. It seems she meant to keep it all[n]inside, and vanish without a soul knowing[n]her true heart.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:19:13",
    "jp": "いいのかよ。それなら、[n]お前さんがべらべら喋っちまった[n]せいで台無しじゃねぇか？",
-   "en": "",
+   "en": "You sure about this, then? You[n]went and blabbed the lot. Ain't that[n]ruined it for her?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:19:15",
    "jp": "知らぬのか？[n]神というものは、お節介な上に、[n]話したがりやなのだよ。",
-   "en": "",
+   "en": "Did you not know? Gods are meddlers,[n]and they love to talk.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:19:17",
    "jp": "そいつはいいな。ならよ。神様。[n]俺からも1つお願いだ。",
-   "en": "",
+   "en": "I like the sound of that. Then I've got a[n]prayer for you too, god.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:19:19",
    "jp": "お節介ついでに、[n]少し倒されてくれねぇか。",
-   "en": "",
+   "en": "While you're busy meddling, how about[n]letting us beat you a little?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:19:21",
    "jp": "坊主のお陰で笑顔が増えたお嬢を[n]沈ませたくないんでな！！",
-   "en": "",
+   "en": "Missy's been smiling more, thanks to the[n]kid. I ain't gonna let her go back to[n]being miserable!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn072:20:9",
    "jp": "お前にとっては、この方が[n]好都合であろう？[n]何故、我と敵対する。",
-   "en": "",
+   "en": "Is this not more convenient for you? Why[n]do you oppose me?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:20:11",
    "jp": "そうですね。[n]たしかに、私にとってはこの方が[n]都合がいいですね。",
-   "en": "",
+   "en": "True. It is certainly more convenient[n]for me this way.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn072:20:13",
    "jp": "ですが、私にとってもリアは[n]可愛い娘です。",
-   "en": "",
+   "en": "However, Lia is a dear[n]daughter to me, too.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn072:20:15",
    "jp": "悲しませる訳にはいきません。",
-   "en": "",
+   "en": "I will not stand by and see her sad.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn072:20:17",
    "jp": "それに、私にも女の意地があります。[n]この方が好都合ですって？[n]馬鹿にしないで下さい！！",
-   "en": "",
+   "en": "Besides, I have my pride as a woman.[n]More convenient, you say? Don't you[n]dare insult me!!",
    "box": "shout",
    "speaker": "フィンチ"
   },
   {
    "id": "scn072:21:9",
    "jp": "神様って言うよりもさ。[n]詐欺師か強盗って感じだよね。",
-   "en": "",
+   "en": "Y'know, you're less like a god and more[n]like a con man. Or a mugger.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:21:11",
    "jp": "我のことを言っているのか？",
-   "en": "",
+   "en": "Do you speak of me?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:21:13",
    "jp": "そうそう、身体を騙し取る。[n]また、力づくで身体を奪い取る。",
-   "en": "",
+   "en": "Yep, yep. You trick people out of their[n]bodies. Or you just grab 'em by force.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:21:15",
    "jp": "否定はせぬ。",
-   "en": "",
+   "en": "I do not deny it.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:21:17",
    "jp": "お姉さんさ。[n]悲しい物語って嫌いなんだよね。",
-   "en": "",
+   "en": "See, your big sis here hates sad stories.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:21:19",
    "jp": "やっぱり最後は、[n]めでたしめでたしで終わるべきだと[n]思うんだよね。",
-   "en": "",
+   "en": "I kinda think they should always end with[n]\"happily ever after\".",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:21:21",
    "jp": "だから、ノーラさんは[n]絶対に返してもらうよ！！",
-   "en": "",
+   "en": "So we're getting Nora-san back, no[n]matter what!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn072:22:9",
    "jp": "シキさん！！",
-   "en": "",
+   "en": "Shiki-san!!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:11",
    "jp": "すまぬな……[n]汝らにも、迷惑をかけた。",
-   "en": "",
+   "en": "Forgive me... I have brought trouble[n]upon you as well.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:22:13",
    "jp": "シキさんは、どうしてシンを？",
-   "en": "",
+   "en": "Shiki-san, why are you after Shin?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:15",
    "jp": "古い……約束を果たすために…。",
-   "en": "",
+   "en": "To keep... an old promise...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:22:17",
    "jp": "だが、そのために、我は[n]ノーラを……。",
-   "en": "",
+   "en": "Yet for its sake, I did this to Nora...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:22:19",
    "jp": "なら、これで、シンを倒せば。[n]無事に解決ですね。",
-   "en": "",
+   "en": "Then if we defeat Shin now, everything will[n]be settled, won't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:21",
    "jp": "我を責めぬのか？[n]我がノーラに余計なことを……。",
-   "en": "",
+   "en": "Do you not blame me? Had I not told[n]Nora what I did...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:22:23",
    "jp": "でも、そのお陰で、リアの病気を[n]治すことができた。",
-   "en": "",
+   "en": "But thanks to that, Lia's illness[n]could be cured.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:25",
    "jp": "後は、ノーラさんを取り戻せば、[n]無事に解決する。",
-   "en": "",
+   "en": "Now we just have to get Nora-san back,[n]and everything will be settled.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:27",
    "jp": "違いますか？",
-   "en": "",
+   "en": "Am I wrong?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn072:22:29",
    "jp": "いや。違わぬな。",
-   "en": "",
+   "en": "No. You are not wrong.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:23:9",
    "jp": "あなたが……ノーラに[n]シンのことを教えたの？",
-   "en": "",
+   "en": "You're the one... who told[n]Nora about Shin?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:11",
    "jp": "あぁ、ノーラはプラッツを越える[n]癒しの力を求めた。",
-   "en": "",
+   "en": "Yes. Nora sought a power of healing[n]beyond that of Platz.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:23:12",
    "jp": "我は、シキを復活させるだけの[n]強い意思を持った者を求めた。",
-   "en": "",
+   "en": "And I sought one with a will strong[n]enough to revive Shin.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:23:14",
    "jp": "利害の一致ってわけね。",
-   "en": "",
+   "en": "So you each had something to gain.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:16",
    "jp": "一応、あなたにもお礼を[n]言っておくわ。",
-   "en": "",
+   "en": "I suppose I should thank you, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:18",
    "jp": "今まで、ノーラを守ってくれて[n]ありがとう。",
-   "en": "",
+   "en": "Thank you for protecting[n]Nora all this time.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:20",
    "jp": "我を恨んではいないのか？[n]我のせいでノーラは……。",
-   "en": "",
+   "en": "Do you not hate me? It is my[n]doing that Nora...",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:23:22",
    "jp": "ノーラがシンの力を求めたのは[n]私のため。力を使ったのは[n]ノーラの意思。",
-   "en": "",
+   "en": "Nora went after Shin's power for me. And[n]using it was Nora's own will.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:24",
    "jp": "あなたは、ただ、必要な情報を[n]ノーラに与えただけ。[n]選んだのはノーラ。",
-   "en": "",
+   "en": "You just gave Nora the information she[n]needed. The one who chose was Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:26",
    "jp": "でも、少しでも責任を[n]感じるなら、力を貸して。[n]わたしはノーラを助ける。",
-   "en": "",
+   "en": "But if you feel even a little[n]responsible, lend me your strength.[n]I'm going to save Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn072:23:28",
    "jp": "シンを倒すことは我の悲願。[n]言うまでもないことだ。",
-   "en": "",
+   "en": "To defeat Shin is my long-held wish. It[n]goes without saying.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:24:9",
    "jp": "死人がいつまでもこの世をさ迷うな。",
-   "en": "",
+   "en": "The dead should not wander this[n]world forever.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:24:11",
    "jp": "貴様こそ。死者の願いが全てとは、[n]まるで、亡霊だな。",
-   "en": "",
+   "en": "And what of you? You live only for the[n]wishes of the dead. You are no more[n]than a ghost.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:24:13",
    "jp": "亡霊と死人。仲良く消えるのも[n]悪くないかもしれぬな。",
-   "en": "",
+   "en": "A ghost and one of the dead.[n]Perhaps it would not be so bad to[n]vanish side by side.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn072:24:15",
    "jp": "自らの生に執着を持てぬものに、[n]死人呼ばわりされる筋合いはない！",
-   "en": "",
+   "en": "I will not be called dead by one who[n]cannot even cling to life!",
    "box": "shout",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:9",
    "jp": "え～と、お久しぶりです。[n]でいいのかな？",
-   "en": "",
+   "en": "Ummm... Long time no see? Is that right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:25:11",
    "jp": "ナツ……か。",
-   "en": "",
+   "en": "Natsu... is it?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:13",
    "jp": "いや、お前にとっては、[n]はじめましてというべきであろうな。",
-   "en": "",
+   "en": "No. For you, I suppose it ought to be[n]\"nice to meet you\".",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:15",
    "jp": "うん。[n]それじゃあ、はじめまして、シン。",
-   "en": "",
+   "en": "Yup. Okay then, nice to meet you, Shin.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:25:17",
    "jp": "お前達に、対しては[n]すまないと思っている。",
-   "en": "",
+   "en": "I am sorry for what became of you[n]and your kind.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:19",
    "jp": "いいよ。",
-   "en": "",
+   "en": "It's okay.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:25:21",
    "jp": "それに、シンがいなければ[n]ボク達は生まれなかったんだよね？",
-   "en": "",
+   "en": "I mean, without you, Shin, we'd never[n]have been born, right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:25:22",
    "jp": "ボクは、生まれてこれて[n]よかったって思ってるよ。",
-   "en": "",
+   "en": "I'm glad I got to be born.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn072:25:24",
    "jp": "そうか。",
-   "en": "",
+   "en": "I see.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:26",
    "jp": "お前達が相手であるならば、[n]譲ってやるべきなのだろうが、[n]あいにく、そうはいかぬのでな。",
-   "en": "",
+   "en": "If it is you I face, I ought to stand aside.[n]Unfortunately, that I cannot do.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:25:28",
    "jp": "全力で来るがいい。",
-   "en": "",
+   "en": "Come at me with all your might.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:26:9",
    "jp": "不肖、ダール！！[n]義によって参上っスよ！",
-   "en": "",
+   "en": "Your humble servant Dahl!! Here in the[n]name of honor!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn072:26:11",
    "jp": "お前は、何故シキに従う。[n]この状況を理解しているのか？",
-   "en": "",
+   "en": "Why do you follow Shiki? Do you[n]understand what is happening here?",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:26:13",
    "jp": "全然っスね。",
-   "en": "",
+   "en": "Nope, not a bit.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn072:26:15",
    "jp": "昔のこととか、一通りの事情は[n]一応聞いてはいるっスけど、[n]さっぱり理解できないっスね。",
-   "en": "",
+   "en": "Got told the whole story, the old[n]days and all that. Didn't get one[n]word of it, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn072:26:17",
    "jp": "オレはシキさんに恩があるっス。[n]だから、それを返すために従う。[n]オレにはそれで十分なんスよ。",
-   "en": "",
+   "en": "I owe Shiki-san. So I follow her to pay it[n]back. That's plenty for me, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn072:26:19",
    "jp": "単純なものだな。[n]だが、それでいいのかもしれぬ。",
-   "en": "",
+   "en": "How simple. But perhaps that is[n]as it should be.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:26:21",
    "jp": "他人の昔話など、[n]所詮は意味のない話なのだからな。",
-   "en": "",
+   "en": "Tales of another's past mean[n]nothing, after all.",
    "box": "msg",
    "speaker": "シン"
   },
   {
    "id": "scn072:26:23",
    "jp": "そういうことっスよ。[n]じゃあ、行くっスよ！！",
-   "en": "",
+   "en": "That's about the size of it![n]Okay, here I come!!",
    "box": "shout",
    "speaker": "ダール"
   }

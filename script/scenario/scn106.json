@@ -3,40 +3,40 @@
   {
    "id": "scn106:0:1",
    "jp": "%sさん。[n]申し訳ありませんがそろそろ先を[n]急ぎましょう。",
-   "en": "",
+   "en": "%s-san. I am sorry to rush you,[n]but we should be on our way.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn106:0:2",
    "jp": "もう、準備は済んでいますか？",
-   "en": "",
+   "en": "Have you finished your preparations?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn106:0:3:0",
    "jp": "もう少し準備がしたい。",
-   "en": "",
+   "en": "I'd like to prepare a little more.",
    "box": "choice"
   },
   {
    "id": "scn106:0:3:1",
    "jp": "準備万端。",
-   "en": "",
+   "en": "I'm all set.",
    "box": "choice"
   },
   {
    "id": "scn106:1:1",
    "jp": "そうですね。[n]万全の体制を整えていきましょう。",
-   "en": "",
+   "en": "Very well. Let us make sure that we are[n]fully prepared.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn106:2:1",
    "jp": "では、早速行きましょう。",
-   "en": "",
+   "en": "Then let us leave at once.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

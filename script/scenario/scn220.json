@@ -3,98 +3,98 @@
   {
    "id": "scn220:0:6",
    "jp": "我輩のこの研究は、[n]封印するべきであるな。",
-   "en": "",
+   "en": "This research of mine ought to[n]be sealed away.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:8",
    "jp": "いいんですか？",
-   "en": "",
+   "en": "Are you sure?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn220:0:10",
    "jp": "我輩は、錬金術師である。[n]研究は全て、自らの真理の[n]探究のため。",
-   "en": "",
+   "en": "I am an alchemist. All my research is for[n]the sake of my own search for truth.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:11",
    "jp": "研究成果の発表は、全て次なる[n]研究のスポンサーを求めるため[n]なのであるよ。",
-   "en": "",
+   "en": "I only ever announce my results to[n]seek sponsors for the research[n]that comes next.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:13",
    "jp": "ヴィクターの言う通りである。[n]あの研究を発表すれば、真っ先に[n]飛びつくのは騎士団である。",
-   "en": "",
+   "en": "It is as Victor says. Were I to publish[n]that research, the Knights would be the[n]first to leap at it.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:15",
    "jp": "本当は、我輩もヴィクターを責める[n]ことなどできないのである。",
-   "en": "",
+   "en": "In truth, I have no right to blame Victor.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:17",
    "jp": "思ってしまったのである。[n]ヴィクターは錬金術師の道を[n]踏み外した。",
-   "en": "",
+   "en": "A thought came to me. Victor strayed[n]from the path of an alchemist.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:19",
    "jp": "しかし、我輩は人の道を[n]踏み外しているのではないかと。",
-   "en": "",
+   "en": "But have I not strayed from the path of[n]a human being?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:20",
    "jp": "本当は、前から薄々気付いては[n]いたのである。我輩達、錬金術師が[n]どれほど無責任な存在であるか。",
-   "en": "",
+   "en": "In truth, I have half known it for some[n]time. Just how irresponsible we[n]alchemists are.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:23",
    "jp": "さっ、しめっぽい話は[n]終わりであるよ。",
-   "en": "",
+   "en": "Come, that is enough gloomy talk.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:25",
    "jp": "世話になったであるな。[n]お主には、色々と迷惑をかけた[n]である。",
-   "en": "",
+   "en": "You have been a great help to me. I have[n]caused you no end of trouble.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:27",
    "jp": "そんなことないですよ。[n]こちらこそ、お世話になりました。",
-   "en": "",
+   "en": "Not at all. Thank you for everything[n]you've done for me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn220:0:29",
    "jp": "謙遜は時に、嫌味に[n]聞こえるであるよ。",
-   "en": "",
+   "en": "Modesty can sound like sarcasm at[n]times, you know.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn220:0:31",
    "jp": "それでは、お別れであるな。[n]また、どこかで会おうであるよ。",
-   "en": "",
+   "en": "Then this is farewell. Let us meet[n]again, somewhere.",
    "box": "msg",
    "speaker": "フランケン"
   }

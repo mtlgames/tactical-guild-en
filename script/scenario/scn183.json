@@ -3,35 +3,35 @@
   {
    "id": "scn183:1:7",
    "jp": "くそっ、追いつけないっス。",
-   "en": "",
+   "en": "Damn, can't catch up to it!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn183:1:9",
    "jp": "あっ、ダールさん。[n]向こうの方へ降りて行きます。[n]急ぎましょう。",
-   "en": "",
+   "en": "Ah, Dahl-san! It's coming down over[n]there. Let's hurry!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn183:1:11",
    "jp": "了解っスよ！　%sさん。[n]諦めるのはまだ早いっスね！！",
-   "en": "",
+   "en": "Yessir! Too early to give up yet,[n]%s-san!!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn183:2:11",
    "jp": "よし、やったっスよ！",
-   "en": "",
+   "en": "All right, got it!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn183:2:16",
    "jp": "あっ、向こうの方へ落ちていきます。[n]急ぎましょう。",
-   "en": "",
+   "en": "Ah, it's falling, over that way. Let's hurry!",
    "box": "msg",
    "speaker": "(hero)"
   }

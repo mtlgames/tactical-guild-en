@@ -3,21 +3,21 @@
   {
    "id": "scn115:0:8",
    "jp": "ここが…あのノーラさん達が[n]アジトにしているって遺跡っスか…。",
-   "en": "",
+   "en": "So these are... the ruins Nora-san's[n]people use as their hideout...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn115:0:10",
    "jp": "他にそれらしい建物も[n]見当たりませんし。[n]入ってみましょう。",
-   "en": "",
+   "en": "I don't see any other likely buildings[n]around here. Let's go in.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn115:0:12",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

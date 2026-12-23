@@ -3,14 +3,14 @@
   {
    "id": "scn221:0:7",
    "jp": "依頼を受けていただいて[n]ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much for[n]accepting my request.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn221:0:9",
    "jp": "あの、それで急いでいるので[n]すぐに来てもらえますか。",
-   "en": "",
+   "en": "Um, we're in a hurry, so could you please[n]come with me right away?",
    "box": "msg",
    "speaker": "クラーラ"
   }

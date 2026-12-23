@@ -3,147 +3,147 @@
   {
    "id": "scn162:4:11",
    "jp": "…あれは……ゴーレムですね。",
-   "en": "",
+   "en": "...That is... a golem, is it not?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn162:4:13",
    "jp": "なんでも最新式の奴らしくてな。",
-   "en": "",
+   "en": "Supposed to be the very latest model.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:14",
    "jp": "音声認証システムって[n]やつが付いてんだよ。",
-   "en": "",
+   "en": "It's got this thing called a voice[n]recognition system.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:16",
    "jp": "音声認証？",
-   "en": "",
+   "en": "Voice recognition?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn162:4:18",
    "jp": "合言葉で、通していいかの確認を[n]していてな。そいつを言わないと[n]通してくれねぇんだよ。",
-   "en": "",
+   "en": "It asks for a password to check if you[n]can go through. Won't let you by[n]unless you say it.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:20",
    "jp": "それで、何か問題が[n]発生しているんですよね。",
-   "en": "",
+   "en": "And there's some kind of problem[n]with that, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn162:4:23",
    "jp": "………忘れた。",
-   "en": "",
+   "en": "......I forgot it.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:25",
    "jp": "えっ？",
-   "en": "",
+   "en": "Pardon?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn162:4:27",
    "jp": "うっかり忘れちまったんだよ。[n]問題の合言葉って奴を。",
-   "en": "",
+   "en": "It just slipped my mind, all right? The[n]password in question, I mean.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:29",
    "jp": "長い合言葉だと思って[n]メモしてたはずなんだが……。[n]そのメモも見つかんねぇしよ…。",
-   "en": "",
+   "en": "It was a long one, so I'm sure I made[n]a note of it... but I can't find the[n]note either...",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:31",
    "jp": "それで……材料が倉庫から[n]とりだせなくなったんですか。",
-   "en": "",
+   "en": "So that's why... you can't get the material[n]out of the storehouse.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn162:4:33",
    "jp": "あぁ……だから嫌なんだよ。[n]最新型ってのは……やっぱり、旧式の[n]指輪認証式にしときゃよかった……。",
-   "en": "",
+   "en": "Yeah... That's why I hate these new[n]models... Should've stuck with the old one[n]that checks your ring...",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:34",
    "jp": "しかも……最新式ってだけあって[n]俺じゃあ、歯がたたねぇんだよ。",
-   "en": "",
+   "en": "And what's worse... it really is the latest[n]model. I'm no match for it.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:36",
    "jp": "わかりました。[n]では、私達があのゴーレムを倒せば[n]よろしいんですね。",
-   "en": "",
+   "en": "I understand. Then you would like us to[n]defeat that golem, correct?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn162:4:38",
    "jp": "すまない。[n]だけど、気をつけろよ。",
-   "en": "",
+   "en": "Sorry about this. But watch yourselves.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:39",
    "jp": "あのゴーレムの装甲は特別製だ。[n]物理的な攻撃じゃ傷1つ[n]つきやしねぇ。",
-   "en": "",
+   "en": "That golem's armor is specially made.[n]Physical attacks won't put a single[n]scratch on it.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:41",
    "jp": "つまり、物理的じゃない手段。[n]魔法とかじゃないと、効かない[n]ということですね。",
-   "en": "",
+   "en": "So nothing physical will work on it. It has[n]to be something like magic, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn162:4:42",
    "jp": "そういうことだ。なぁ、あんたら。[n]剣を直して欲しいんだろ。[n]なんとかしてくれねぇか。",
-   "en": "",
+   "en": "That's right. Hey, you two want that[n]sword fixed, don't you? Can't you do[n]something about it?",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:44",
    "jp": "わかりました。",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn162:4:46",
    "jp": "まぁ、どうしても無理だってのなら[n]俺のところまで戻って来てくれ。[n]ダメなものはしょうがねぇからよ。",
-   "en": "",
+   "en": "Well, if it's really too much for you, come[n]back to me. If it's no good, it's no good.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn162:4:47",
    "jp": "それじゃあ、任せたぜ。",
-   "en": "",
+   "en": "All right, I'm leaving it to you.",
    "box": "msg",
    "speaker": "鍛冶屋"
   }

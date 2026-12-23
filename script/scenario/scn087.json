@@ -3,91 +3,91 @@
   {
    "id": "scn087:0:8",
    "jp": "それで…[n]ここにロイ達がいるんだよね。",
-   "en": "",
+   "en": "So... Roy and the rest are in here, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn087:0:10",
    "jp": "多分ね。",
-   "en": "",
+   "en": "Probably.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn087:0:12",
    "jp": "ボッコボコにしてやるんだ。",
-   "en": "",
+   "en": "I'm gonna beat 'em to a pulp!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn087:0:14",
    "jp": "う～んでも、勝てるかな。[n]お姉さん。心配だよ。",
-   "en": "",
+   "en": "Hmmm, but can we win? Big sis is[n]kinda worried.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn087:0:16",
    "jp": "そうだね。あれから僕達も[n]強くなったからわかるけど。",
-   "en": "",
+   "en": "Yeah. We've gotten stronger since then[n]too, so I can tell.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn087:0:18",
    "jp": "やっぱり隊長達の強さは[n]僕達より上だって思う。",
-   "en": "",
+   "en": "I think the Captain and the others are[n]still stronger than we are.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn087:0:20",
    "jp": "そんなに強いの？",
-   "en": "",
+   "en": "They're that strong?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn087:0:22",
    "jp": "ボクは、みんなで行けば[n]なんとかなるって思うけど？",
-   "en": "",
+   "en": "But if we all go together, we'll manage[n]somehow. That's what I think.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn087:0:24",
    "jp": "それじゃあ、ナツちゃんの[n]期待に応えるため、やるだけ[n]やってみよっか。",
-   "en": "",
+   "en": "Well then, we can't let Natsu-chan down.[n]Let's give it all we've got!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn087:0:26",
    "jp": "やる前から諦めるなんて[n]あたし達らしくないしね。",
-   "en": "",
+   "en": "Giving up before we even start just isn't[n]like us, y'know?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn087:0:28",
    "jp": "なんとかなるよ。[n]さっ、当たって砕けましょう。",
-   "en": "",
+   "en": "It'll work out somehow. Come on, let's go[n]down swinging!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn087:0:30",
    "jp": "砕けないでくださいよ。",
-   "en": "",
+   "en": "Let's not go down, please.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn087:0:32",
    "jp": "でも、そうですね。[n]確かにやる前から諦めていても[n]仕方がない。行きましょう。",
-   "en": "",
+   "en": "But you're right. There's no point giving[n]up before we've even tried. Let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

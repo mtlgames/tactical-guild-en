@@ -3,98 +3,98 @@
   {
    "id": "scn261:0:6",
    "jp": "お願いします。[n]どうか、娘を助けてください。",
-   "en": "",
+   "en": "Please, I beg you. Please help[n]my daughter.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn261:0:8",
    "jp": "任せて下さい。[n]薬草を取ってくればいいんですよね。",
-   "en": "",
+   "en": "Leave it to us. We just have to bring[n]back the herbs, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn261:0:10",
    "jp": "はい。[n]森には魔物が出るという話で…。",
-   "en": "",
+   "en": "Yes. But they say monsters appear[n]in the forest...",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn261:0:12",
    "jp": "大丈夫ですよ。[n]そのために、僕達がいるんですから。",
-   "en": "",
+   "en": "Don't worry. That's what we're here for.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn261:0:14",
    "jp": "お願いします。[n]薬草は、森の奥の神木のそばに[n]生えています。",
-   "en": "",
+   "en": "Thank you. The herbs grow beside the[n]sacred tree, deep in the forest.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn261:0:16",
    "jp": "あの～、その森って[n]カムヤルの森のことですよね？",
-   "en": "",
+   "en": "Um, by that forest, you mean Kamuyal[n]Forest, right?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn261:0:18",
    "jp": "知っているんですか？",
-   "en": "",
+   "en": "Do you know it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn261:0:20",
    "jp": "はい。仕事がら、色々と情報が[n]集まってくるもので。",
-   "en": "",
+   "en": "Yes. In my line of work, I get to hear all[n]sorts of things.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn261:0:21",
    "jp": "ですけど……カムヤルの森に[n]魔物が出るなんて話は……？",
-   "en": "",
+   "en": "But... monsters in Kamuyal Forest? I've[n]never heard of...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn261:0:23",
    "jp": "あ、え～と……それは…[n]その、そう、最近なんです。[n]最近現われるようになったんです。",
-   "en": "",
+   "en": "Oh, um... that's... well, yes, it's recent.[n]They only started appearing recently.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn261:0:25",
    "jp": "そうなんですか？",
-   "en": "",
+   "en": "Is that so?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn261:0:27",
    "jp": "何か気になることでもあるんですか？",
-   "en": "",
+   "en": "Is something bothering you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn261:0:29",
    "jp": "あっ、いえ。こちらの話ですので、[n]%sさんは、気にしないで[n]下さい。",
-   "en": "",
+   "en": "Oh, no. It's just guild business, so please[n]don't worry about it, %s-san.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn261:0:31",
    "jp": "わかりました。[n]それでは、行ってきます。",
-   "en": "",
+   "en": "All right. We'll be off, then.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,42 +3,42 @@
   {
    "id": "scn217:0:7",
    "jp": "ふふふふっ、ついに[n]この時が来たのである。[n]決戦の時である。",
-   "en": "",
+   "en": "Fu-fu-fu-fu! At last the time has come![n]The time for the decisive battle!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn217:0:9",
    "jp": "いざ、いざ、いざ、我輩の[n]メアリーを奪ったにっくき敵の[n]顔を拝みに行くのである！！",
-   "en": "",
+   "en": "Onward, onward, onward! Let us go and[n]see the face of the hateful foe who[n]stole my Mary!!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn217:0:11",
    "jp": "あの、少し落ち着いた方が……",
-   "en": "",
+   "en": "Um, maybe you should calm down a little...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn217:0:13",
    "jp": "黙るのである！！",
-   "en": "",
+   "en": "Silence!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn217:0:15",
    "jp": "もとはと言えば、お主が奴らを取り[n]逃がしたことが原因であるのだぞ。",
-   "en": "",
+   "en": "This all came about because YOU let them[n]get away in the first place!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn217:0:17",
    "jp": "さぁ、早速行くのである！！",
-   "en": "",
+   "en": "Come, we leave at once!!",
    "box": "shout",
    "speaker": "フランケン"
   }

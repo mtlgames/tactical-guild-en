@@ -3,98 +3,98 @@
   {
    "id": "scn178:3:8",
    "jp": "そういえば、フィンチさんこそ、[n]体の方は大丈夫なんですか。",
-   "en": "",
+   "en": "Come to think of it, Finch-san, are you[n]well enough to be up yourself?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn178:3:10",
    "jp": "はい、隊長がかばって[n]くれていましたから。",
-   "en": "",
+   "en": "Yes. The Captain was[n]shielding me, you see.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:11",
    "jp": "それに、私は隊長ほど[n]無茶なことはしませんから。",
-   "en": "",
+   "en": "Besides, I don't do anything as[n]reckless as he does.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:13",
    "jp": "隊長は……初めて会った時から[n]本当に無茶ばかり……。",
-   "en": "",
+   "en": "From the day I first met him, the Captain...[n]has truly been nothing but reckless...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:16",
    "jp": "止まってください。[n]何かいます。",
-   "en": "",
+   "en": "Please stop. Something is there.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:24",
    "jp": "あれは………[n]ゴーレム…。",
-   "en": "",
+   "en": "Is that... a golem...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn178:3:26",
    "jp": "%sさん。[n]あれは壊してしまいましょう。",
-   "en": "",
+   "en": "%s-san. Let us destroy it.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:27",
    "jp": "こんな所に、ゴーレムが[n]自然にいるはずがありません。",
-   "en": "",
+   "en": "A golem would never be in a place like[n]this naturally.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:29",
    "jp": "今までの経験上、このタイミングで[n]見かけるゴーレムは隊長を[n]狙ってのものに間違いありません。",
-   "en": "",
+   "en": "In my experience, a golem that turns up[n]at a time like this is, without a doubt,[n]after the Captain.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:3:31",
    "jp": "経験上って……でも、[n]もし違っていたら……？",
-   "en": "",
+   "en": "In your experience...? But what if[n]you're wrong...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn178:3:33",
    "jp": "そうですね。[n]その時は……その時に考えましょう。",
-   "en": "",
+   "en": "Good question. In that case... we shall[n]think about it then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:5:10",
    "jp": "いけません[n]動き出しました。",
-   "en": "",
+   "en": "Oh no. It has started moving.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:5:11",
    "jp": "急ぎましょう。",
-   "en": "",
+   "en": "Let us hurry.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn178:5:13",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   }

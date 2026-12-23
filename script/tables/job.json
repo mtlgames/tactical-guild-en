@@ -9,7 +9,7 @@
   {
    "id": "job:0:desc",
    "jp": "冒険の初心者[n]誰でも一度は[n]通る道",
-   "en": "",
+   "en": "A beginner at[n]adventure. Everyone[n]walks this road once.",
    "box": "job_desc"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "job:1:desc",
    "jp": "力自慢の戦士[n]常に前線に立ち[n]部隊の要となる",
-   "en": "",
+   "en": "A mighty warrior. Always[n]at the front, the[n]linchpin of the party.",
    "box": "job_desc"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "job:2:desc",
    "jp": "平和を愛する騎士[n]誰かを護るため[n]その剣を振るう",
-   "en": "",
+   "en": "A peace-loving knight[n]whose sword is there to[n]protect others.",
    "box": "job_desc"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "job:3:desc",
    "jp": "獲物を狙う狩人[n]必殺の弓で[n]仲間を援護する",
-   "en": "",
+   "en": "A hunter stalking prey.[n]Backs up allies with a[n]deadly bow.",
    "box": "job_desc"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "job:4:desc",
    "jp": "法に逆らう盗賊[n]何者にも縛られず[n]素早く行動する",
-   "en": "",
+   "en": "A thief who defies the[n]law. Bound by no one[n]and quick to act.",
    "box": "job_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "job:5:desc",
    "jp": "戦いの探究者[n]日々の鍛錬で鍛えた[n]拳を武器とする",
-   "en": "",
+   "en": "A seeker of battle.[n]Fights with fists honed[n]by daily training.",
    "box": "job_desc"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "job:6:desc",
    "jp": "魔道を修めし術師[n]無限の魔力を[n]その身に宿す",
-   "en": "",
+   "en": "A mage who mastered[n]magic. Limitless power[n]dwells within.",
    "box": "job_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "job:7:desc",
    "jp": "神に仕える僧侶[n]神の加護が[n]その身を守る",
-   "en": "",
+   "en": "A priest who serves[n]God. Divine protection[n]guards the body.",
    "box": "job_desc"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "job:8:desc",
    "jp": "祈りを捧げる神子[n]神と言葉を交わし[n]精霊の力を宿す",
-   "en": "",
+   "en": "A shaman deep in[n]prayer. Speaks with God[n]and hosts spirits.",
    "box": "job_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "job:9:desc",
    "jp": "自由を愛する者[n]常に自らのルールで[n]行動する",
-   "en": "",
+   "en": "A lover of freedom.[n]Always acts by rules of[n]their own.",
    "box": "job_desc"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "job:10:desc",
    "jp": "己の為に戦う者[n]不屈の闘志で[n]立ち上がる",
-   "en": "",
+   "en": "A fighter for self alone.[n]Rises again with[n]unyielding spirit.",
    "box": "job_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "job:11:desc",
    "jp": "魔を宿す剣士[n]異常を持って[n]異常を制する",
-   "en": "",
+   "en": "A sword fighter hosting[n]dark power. Quells[n]ailment with ailment.",
    "box": "job_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "job:12:desc",
    "jp": "剣に命を捧げる者[n]その場にいるだけで[n]他の者を威圧する",
-   "en": "",
+   "en": "A life given to the[n]sword. Overawes others[n]just by being there.",
    "box": "job_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "job:13:desc",
    "jp": "誓いを捧げし聖戦士[n]誰かを護るため[n]何者にも屈しない",
-   "en": "",
+   "en": "A holy warrior under[n]oath. Yields to no one[n]to protect others.",
    "box": "job_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "job:14:desc",
    "jp": "非情なる仕事人[n]狙った獲物は[n]必ず仕留める",
-   "en": "",
+   "en": "A cold professional.[n]Always brings down the[n]chosen prey.",
    "box": "job_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "job:15:desc",
    "jp": "闇夜を渡る暗殺者[n]闇に紛れて[n]敵に近寄る",
-   "en": "",
+   "en": "An assassin of the[n]night. Nears the enemy[n]hidden in darkness.",
    "box": "job_desc"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "job:16:desc",
    "jp": "知識を蓄える賢者[n]知識を引き出し[n]魔力とする",
-   "en": "",
+   "en": "A sage who hoards[n]knowledge and draws on[n]it for magic power.",
    "box": "job_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "job:17:desc",
    "jp": "神の教えを伝える者[n]さらなる加護が[n]その身を守る",
-   "en": "",
+   "en": "A herald of God's word.[n]Greater protection[n]guards the body.",
    "box": "job_desc"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "job:18:desc",
    "jp": "熱き闘士を抱く王者[n]何にも負けぬ[n]不屈の闘志を持つ",
-   "en": "",
+   "en": "A champion with a fiery[n]heart and a spirit that[n]yields to nothing.",
    "box": "job_desc"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "job:19:desc",
    "jp": "未知に挑む錬金術師[n]真理を解析し[n]世界に挑む",
-   "en": "",
+   "en": "An alchemist facing the[n]unknown. Decodes[n]truth to defy the world.",
    "box": "job_desc"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "job:20:desc",
    "jp": "神出鬼没の忍び[n]主のために全ての[n]障害を乗り越える",
-   "en": "",
+   "en": "An elusive ninja who[n]beats every obstacle[n]for the master.",
    "box": "job_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "job:21:desc",
    "jp": "冒険の初心者[n]誰でも一度は[n]通る道",
-   "en": "",
+   "en": "A beginner at[n]adventure. Everyone[n]walks this road once.",
    "box": "job_desc"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "job:22:desc",
    "jp": "力自慢の戦士[n]常に前線に立ち[n]部隊の要となる",
-   "en": "",
+   "en": "A mighty warrior. Always[n]at the front, the[n]linchpin of the party.",
    "box": "job_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "job:23:desc",
    "jp": "平和を愛する騎士[n]誰かを護るため[n]その剣を振るう",
-   "en": "",
+   "en": "A peace-loving knight[n]whose sword is there to[n]protect others.",
    "box": "job_desc"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "job:24:desc",
    "jp": "獲物を狙う狩人[n]必殺の弓で[n]仲間を援護する",
-   "en": "",
+   "en": "A hunter stalking prey.[n]Backs up allies with a[n]deadly bow.",
    "box": "job_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "job:25:desc",
    "jp": "法に逆らう盗賊[n]何者にも縛られず[n]素早く行動する",
-   "en": "",
+   "en": "A thief who defies the[n]law. Bound by no one[n]and quick to act.",
    "box": "job_desc"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "job:26:desc",
    "jp": "戦いの探究者[n]日々の鍛錬で鍛えた[n]拳を武器とする",
-   "en": "",
+   "en": "A seeker of battle.[n]Fights with fists honed[n]by daily training.",
    "box": "job_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "job:27:desc",
    "jp": "魔道を修めし魔女[n]無限の魔力を[n]その身に宿す",
-   "en": "",
+   "en": "A witch who mastered[n]magic. Limitless power[n]dwells within.",
    "box": "job_desc"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "job:28:desc",
    "jp": "神に仕える僧侶[n]神の加護が[n]その身を守る",
-   "en": "",
+   "en": "A priest who serves[n]God. Divine protection[n]guards the body.",
    "box": "job_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "job:29:desc",
    "jp": "祈りを捧げる巫女[n]神と言葉を交わし[n]精霊の力を宿す",
-   "en": "",
+   "en": "A maiden deep in prayer.[n]Speaks with God and[n]hosts spirits.",
    "box": "job_desc"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "job:30:desc",
    "jp": "華麗に踊る者[n]誰も彼女を射止める[n]ことはできない",
-   "en": "",
+   "en": "A splendid dancer.[n]No one can ever pin[n]her down.",
    "box": "job_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "job:31:desc",
    "jp": "自由を愛する者[n]常に自らのルールで[n]行動する",
-   "en": "",
+   "en": "A lover of freedom.[n]Always acts by rules of[n]their own.",
    "box": "job_desc"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "job:32:desc",
    "jp": "己の為に戦う者[n]不屈の闘志で[n]立ち上がる",
-   "en": "",
+   "en": "A fighter for self alone.[n]Rises again with[n]unyielding spirit.",
    "box": "job_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "job:33:desc",
    "jp": "空を駆ける者[n]神秘の術法にて[n]空を駆ける",
-   "en": "",
+   "en": "A rider of the sky.[n]Soars through the air[n]by mystic arts.",
    "box": "job_desc"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "job:34:desc",
    "jp": "剣に命を捧げる者[n]その場にいるだけで[n]他の者を威圧する",
-   "en": "",
+   "en": "A life given to the[n]sword. Overawes others[n]just by being there.",
    "box": "job_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "job:35:desc",
    "jp": "誓いを捧げし聖戦士[n]誰かを護るため[n]何者にも屈しない",
-   "en": "",
+   "en": "A holy warrior under[n]oath. Yields to no one[n]to protect others.",
    "box": "job_desc"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "job:36:desc",
    "jp": "非情なる仕事人[n]狙った獲物は[n]必ず仕留める",
-   "en": "",
+   "en": "A cold professional.[n]Always brings down the[n]chosen prey.",
    "box": "job_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "job:37:desc",
    "jp": "闇夜を渡る暗殺者[n]闇に紛れて[n]敵に近寄る",
-   "en": "",
+   "en": "An assassin of the[n]night. Nears the enemy[n]hidden in darkness.",
    "box": "job_desc"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "job:38:desc",
    "jp": "知識を蓄える賢者[n]知識を引き出し[n]魔力とする",
-   "en": "",
+   "en": "A sage who hoards[n]knowledge and draws on[n]it for magic power.",
    "box": "job_desc"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "job:39:desc",
    "jp": "神の教えを伝える者[n]さらなる加護が[n]その身を守る",
-   "en": "",
+   "en": "A herald of God's word.[n]Greater protection[n]guards the body.",
    "box": "job_desc"
   },
   {
@@ -489,7 +489,7 @@
   {
    "id": "job:40:desc",
    "jp": "熱き闘士を抱く王者[n]何にも負けぬ[n]不屈の闘志を持つ",
-   "en": "",
+   "en": "A champion with a fiery[n]heart and a spirit that[n]yields to nothing.",
    "box": "job_desc"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "job:41:desc",
    "jp": "未知に挑む錬金術師[n]真理を解析し[n]世界に挑む",
-   "en": "",
+   "en": "An alchemist facing the[n]unknown. Decodes[n]truth to defy the world.",
    "box": "job_desc"
   },
   {
@@ -513,7 +513,7 @@
   {
    "id": "job:42:desc",
    "jp": "神出鬼没の忍び[n]主のために全ての[n]障害を乗り越える",
-   "en": "",
+   "en": "An elusive ninja who[n]beats every obstacle[n]for the master.",
    "box": "job_desc"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "job:43:desc",
    "jp": "大地を駆ける魔物[n]野生の牙が[n]獲物を引き裂く",
-   "en": "",
+   "en": "A monster that runs[n]the land. Its wild fangs[n]tear prey apart.",
    "box": "job_desc"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "job:44:desc",
    "jp": "大地を駆ける魔物[n]野生の牙が[n]獲物を引き裂く",
-   "en": "",
+   "en": "A monster that runs[n]the land. Its wild fangs[n]tear prey apart.",
    "box": "job_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "job:45:desc",
    "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
-   "en": "",
+   "en": "A monster that leaps[n]the sky, soaring the[n]heavens after prey.",
    "box": "job_desc"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "job:46:desc",
    "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
-   "en": "",
+   "en": "A monster that leaps[n]the sky, soaring the[n]heavens after prey.",
    "box": "job_desc"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "job:47:desc",
    "jp": "そびえ立つ魔物[n]何かを守る為[n]誰も通さない",
-   "en": "",
+   "en": "A towering monster.[n]Lets no one pass, to[n]protect something.",
    "box": "job_desc"
   },
   {
@@ -585,7 +585,7 @@
   {
    "id": "job:48:desc",
    "jp": "そびえ立つ魔物[n]何かを守る為[n]誰も通さない",
-   "en": "",
+   "en": "A towering monster.[n]Lets no one pass, to[n]protect something.",
    "box": "job_desc"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "job:49:desc",
    "jp": "力を宿し守護者[n]何かを守る為[n]人を捨てた者",
-   "en": "",
+   "en": "A guardian of power who[n]left humanity behind to[n]guard something.",
    "box": "job_desc"
   },
   {
@@ -609,7 +609,7 @@
   {
    "id": "job:50:desc",
    "jp": "戦う力なき者[n]ただ逃げ惑うのみ",
-   "en": "",
+   "en": "One with no power to[n]fight, who can only run[n]about in panic.",
    "box": "job_desc"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "job:51:desc",
    "jp": "戦う力なき者[n]ただ逃げ惑うのみ",
-   "en": "",
+   "en": "One with no power to[n]fight, who can only run[n]about in panic.",
    "box": "job_desc"
   },
   {
@@ -633,7 +633,7 @@
   {
    "id": "job:52:desc",
    "jp": "神に弓引く神[n]強大な力を持ち[n]何者にも屈しない",
-   "en": "",
+   "en": "A god who defies God.[n]Vast in power, yielding[n]to no one.",
    "box": "job_desc"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "job:53:desc",
    "jp": "怒りに溺れし王[n]怒りのままに[n]強大な力を振るう",
-   "en": "",
+   "en": "A king drowned in rage.[n]Wields vast power as[n]rage commands.",
    "box": "job_desc"
   },
   {
@@ -657,7 +657,7 @@
   {
    "id": "job:54:desc",
    "jp": "飢え乾く愚者[n]満たされぬ欲望を[n]食欲とする",
-   "en": "",
+   "en": "A starved, parched[n]fool. Endless desire[n]turns to hunger.",
    "box": "job_desc"
   },
   {

@@ -3,224 +3,224 @@
   {
    "id": "scn204:1:7",
    "jp": "よう。[n]こっぴどくやられちまったようだな。",
-   "en": "",
+   "en": "Hey there, lad. Looks like you took[n]quite a beating.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:9",
    "jp": "はい。[n]やられてしまいました。",
-   "en": "",
+   "en": "Yes. He beat me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:1:11",
    "jp": "あいつも、それ程悪い奴じゃ[n]ねぇんだけどな。",
-   "en": "",
+   "en": "He's not such a bad fellow, you know.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:13",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:1:15",
    "jp": "口では悪ぶってるけどな、[n]あいつに襲われたって商人の話を[n]聞いてると、奪うのは荷物だけで、",
-   "en": "",
+   "en": "He talks like a villain, but to hear the[n]merchants he's robbed tell it, all he ever[n]takes is the cargo,",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:17",
    "jp": "何だかんだと理由をつけては[n]他の物には一切手をださない。",
-   "en": "",
+   "en": "and he's always got some excuse or[n]other for not laying a finger on the rest.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:19",
    "jp": "だから、本当に大事な荷物は[n]懐に入れておけば奪われないって[n]話が広まってるくらいだ。",
-   "en": "",
+   "en": "Word's even got around that if you keep[n]your real valuables in your coat, he[n]won't take 'em.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:21",
    "jp": "まぁ、だからと言って、盗賊である[n]ことには変わりはねぇし、商人なら[n]荷物は絶対に守らなきゃいけねぇ。",
-   "en": "",
+   "en": "Well, he's still a bandit for all that, and[n]a merchant has to protect his cargo[n]no matter what.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:23",
    "jp": "俺も、あいつとはいつか[n]決着をつけねぇといけねぇな。",
-   "en": "",
+   "en": "I'll have to settle things with him myself[n]one of these days.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:25",
    "jp": "おっと、悪い悪い。[n]兄ちゃんには関係のない話だったな。",
-   "en": "",
+   "en": "Whoops, sorry, sorry. That's got nothing[n]to do with you, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:1:27",
    "jp": "さて、俺はもう行くぜ。[n]兄ちゃんも元気でな。",
-   "en": "",
+   "en": "Well, I'd best be off. You take care of[n]yourself, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:5",
    "jp": "ありがとよ。[n]マルティーニの奴を捕まえたん[n]だってな。",
-   "en": "",
+   "en": "Thanks, lad. I hear you caught Martini.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:7",
    "jp": "あいつも、本当は盗賊って[n]ガラじゃねぇくせに、[n]馬鹿なことしやがって。",
-   "en": "",
+   "en": "He's not really cut out to be a[n]bandit, and still he goes and does a[n]fool thing like that.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:9",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:11",
    "jp": "口では悪ぶってるけどな、[n]あいつに襲われたって商人の話を[n]聞いてると、奪うのは荷物だけで、",
-   "en": "",
+   "en": "He talks like a villain, but to hear the[n]merchants he's robbed tell it, all he ever[n]takes is the cargo,",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:12",
    "jp": "なんだかんだと理由をつけては[n]他の物には一切手をださない。",
-   "en": "",
+   "en": "and he's always got some excuse or[n]other for not laying a finger on the rest.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:13",
    "jp": "だから、本当に大事な荷物は[n]懐に入れておけば奪われないって[n]話が広まってるくらいだ。",
-   "en": "",
+   "en": "Word's even got around that if you keep[n]your real valuables in your coat, he[n]won't take 'em.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:16",
    "jp": "まっ、あいつも騎士団で[n]頭を冷やせば目も覚めるだろう。",
-   "en": "",
+   "en": "Well, once he's had some time in the[n]Knights' jail to cool off, he'll come[n]to his senses.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:18",
    "jp": "他の奴らに代わって俺から礼を[n]言わせてもらうぜ。[n]ありがとよ。",
-   "en": "",
+   "en": "Let me thank you on behalf of all the[n]others. Much obliged, lad.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:22",
    "jp": "あいつも一度は脱走したって[n]言うのに、また騎士団の牢屋に[n]逆戻りか……。",
-   "en": "",
+   "en": "So he broke out once, and now he's right[n]back in the Knights' jail...",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:24",
    "jp": "やっぱり、ちゃんとした奴が[n]見張ってる必要がありそうだな。",
-   "en": "",
+   "en": "Looks like he needs somebody decent to[n]keep an eye on him after all.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:26",
    "jp": "ずいぶん、気に入ってるんですね。",
-   "en": "",
+   "en": "You're quite fond of him, aren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:28",
    "jp": "まぁな。実際に俺も、街道で[n]何度か襲われたことがあるからな。",
-   "en": "",
+   "en": "I suppose so. He's held me up on the[n]highway a few times too, you see.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:29",
    "jp": "顔を見りゃ、いい奴か悪い奴か[n]くらいはわかるつもりだぜ。",
-   "en": "",
+   "en": "One look at a man's face, and I can tell if[n]he's a good sort or a bad one.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:30",
    "jp": "それに、奴隷の刻印も見ちまった。[n]あれを見たら、何があったかくらい、[n]だいたい予想はつく。",
-   "en": "",
+   "en": "And I saw his slave brand too. Once[n]you've seen that, you can pretty much[n]guess what he's been through.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:32",
    "jp": "あの、僕がこんなこと言うべきじゃ[n]ないとは思うんですけど。",
-   "en": "",
+   "en": "Um, I don't think it's really my place to[n]say this, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:34",
    "jp": "バルザックさんの所で、[n]マルティーニさんを雇っては[n]もらえないでしょうか？",
-   "en": "",
+   "en": "Balzac-san, couldn't you give[n]Martini-san a job?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:36",
    "jp": "それは、元盗賊とか元奴隷となると[n]信用とか色々と問題はあるかと[n]思うんですけど……。",
-   "en": "",
+   "en": "I know there'd be problems, like whether[n]you can trust a man who's been a bandit[n]and a slave...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:38",
    "jp": "そうだな……俺もそろそろ、[n]弟子が欲しいと思ってた所だしな。[n]…それに一人も二人も変わらんか。",
-   "en": "",
+   "en": "Let's see... I've been thinking it's about[n]time I took on an apprentice. ...And one or[n]two, it's all the same.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:40",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn204:2:42",
    "jp": "まったく、兄ちゃんもお人よしだな。[n]倒した相手の、その後の心配を[n]するなんてよ。",
-   "en": "",
+   "en": "Honestly, lad, you're too kind for your[n]own good. Worrying about what becomes[n]of the man you beat!",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn204:2:44",
    "jp": "さて、俺はもう行くぜ。[n]兄ちゃんも元気でな。",
-   "en": "",
+   "en": "Well, I'd best be off. You take care of[n]yourself, lad.",
    "box": "msg",
    "speaker": "バルザック"
   }

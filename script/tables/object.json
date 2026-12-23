@@ -15,7 +15,7 @@
   {
    "id": "object:1:desc",
    "jp": "少しの衝撃で簡単[n]に開きそうだ。",
-   "en": "",
+   "en": "Looks like the[n]slightest knock[n]would open it.",
    "box": "object_desc"
   },
   {
@@ -27,7 +27,7 @@
   {
    "id": "object:2:desc",
    "jp": "中に何かが[n]入っていたらしい",
-   "en": "",
+   "en": "It seems there was[n]something inside.",
    "box": "object_desc"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "object:3:desc",
    "jp": "他の樽と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]barrels, this one[n]looks breakable.",
    "box": "object_desc"
   },
   {
@@ -51,7 +51,7 @@
   {
    "id": "object:4:desc",
    "jp": "他の木箱と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]crates, this one[n]looks breakable.",
    "box": "object_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "object:6:desc",
    "jp": "他の壁と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]walls, this one looks[n]breakable.",
    "box": "object_desc"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "object:7:desc",
    "jp": "他の壁と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]walls, this one looks[n]breakable.",
    "box": "object_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "object:8:desc",
    "jp": "頑張れば壊せる[n]かもしれない。",
-   "en": "",
+   "en": "It might break if you[n]try hard enough.",
    "box": "object_desc"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "object:9:desc",
    "jp": "他の樽と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]barrels, this one[n]looks breakable.",
    "box": "object_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "object:10:desc",
    "jp": "他の木箱と違い[n]壊せそうだ。",
-   "en": "",
+   "en": "Unlike the other[n]crates, this one[n]looks breakable.",
    "box": "object_desc"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "object:11:desc",
    "jp": "束縛のアート[n]不思議な力を[n]放っている。",
-   "en": "",
+   "en": "Art of Binding[n]It gives off a[n]mysterious power.",
    "box": "object_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "object:12:desc",
    "jp": "束縛のアート[n]不思議な力を[n]放っている。",
-   "en": "",
+   "en": "Art of Binding It[n]gives off a[n]mysterious power.",
    "box": "object_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "object:13:desc",
    "jp": "束縛のアート[n]不思議な力を[n]放っている。",
-   "en": "",
+   "en": "Art of Binding It[n]gives off a[n]mysterious power.",
    "box": "object_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "object:14:desc",
    "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
-   "en": "",
+   "en": "Art of Interception[n]Attacks[n]nearby units.",
    "box": "object_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "object:15:desc",
    "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
-   "en": "",
+   "en": "Art of Interception[n]Attacks nearby[n]units.",
    "box": "object_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "object:16:desc",
    "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
-   "en": "",
+   "en": "Art of Interception[n]Attacks nearby[n]units.",
    "box": "object_desc"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "object:17:desc",
    "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
-   "en": "",
+   "en": "Art of Healing[n]Restores 1/2 HP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "object:18:desc",
    "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
-   "en": "",
+   "en": "Art of Healing[n]Restores 1/2 HP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "object:19:desc",
    "jp": "癒しのアート[n]隣接ユニットの[n]HPを1/2回復",
-   "en": "",
+   "en": "Art of Healing[n]Restores 1/2 HP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "object:20:desc",
    "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
-   "en": "",
+   "en": "Art of Vitality[n]Restores 1/2 MP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -249,7 +249,7 @@
   {
    "id": "object:21:desc",
    "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
-   "en": "",
+   "en": "Art of Vitality[n]Restores 1/2 MP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "object:22:desc",
    "jp": "活性のアート[n]隣接ユニットの[n]MPを1/2回復",
-   "en": "",
+   "en": "Art of Vitality[n]Restores 1/2 MP to[n]adjacent units.",
    "box": "object_desc"
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "object:23:desc",
    "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
-   "en": "",
+   "en": "Art of Cleansing[n]Cures the ailments[n]of adjacent units.",
    "box": "object_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "object:24:desc",
    "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
-   "en": "",
+   "en": "Art of Cleansing[n]Cures the ailments[n]of adjacent units.",
    "box": "object_desc"
   },
   {
@@ -297,7 +297,7 @@
   {
    "id": "object:25:desc",
    "jp": "浄化のアート[n]隣接ユニットの[n]状態異常回復",
-   "en": "",
+   "en": "Art of Cleansing[n]Cures the ailments[n]of adjacent units.",
    "box": "object_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "object:26:desc",
    "jp": "呼び声のアート[n]周囲に何かを[n]召喚する。",
-   "en": "",
+   "en": "Art of Calling[n]Summons something[n]nearby.",
    "box": "object_desc"
   },
   {
@@ -321,7 +321,7 @@
   {
    "id": "object:27:desc",
    "jp": "呼び声のアート[n]周囲に魔物を[n]召喚する。",
-   "en": "",
+   "en": "Art of Calling[n]Summons monsters[n]nearby.",
    "box": "object_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "object:28:desc",
    "jp": "コロシアムの[n]地下から魔物を[n]呼び出す。",
-   "en": "",
+   "en": "Calls monsters up[n]from beneath the[n]colosseum.",
    "box": "object_desc"
   },
   {
@@ -345,7 +345,7 @@
   {
    "id": "object:29:desc",
    "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
-   "en": "",
+   "en": "Art of Protection[n]Adjacent units take[n]0 damage.",
    "box": "object_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "object:30:desc",
    "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
-   "en": "",
+   "en": "Art of Protection[n]Adjacent units take[n]0 damage.",
    "box": "object_desc"
   },
   {
@@ -369,7 +369,7 @@
   {
    "id": "object:31:desc",
    "jp": "保護のアート[n]隣接ユニットの[n]ダメージ0",
-   "en": "",
+   "en": "Art of Protection[n]Adjacent units take[n]0 damage.",
    "box": "object_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "object:32:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "object:33:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "object:34:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "object:35:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "object:36:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "object:37:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "object:38:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -465,7 +465,7 @@
   {
    "id": "object:39:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "object:40:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -489,7 +489,7 @@
   {
    "id": "object:41:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "object:42:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -513,7 +513,7 @@
   {
    "id": "object:43:desc",
    "jp": "毎ターン矢を放ち[n]ダメージを与える。[n]射程10マス",
-   "en": "",
+   "en": "Deals damage with[n]arrows every turn.[n]Range: 10 squares",
    "box": "object_desc"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "object:44:desc",
    "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
-   "en": "",
+   "en": "Even the slightest[n]knock, and...[n]Area: 2 squares",
    "box": "object_desc"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "object:45:desc",
    "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
-   "en": "",
+   "en": "Even the slightest[n]knock, and... Area: 2[n]squares",
    "box": "object_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "object:46:desc",
    "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
-   "en": "",
+   "en": "Even the slightest[n]knock, and... Area: 2[n]squares",
    "box": "object_desc"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "object:47:desc",
    "jp": "どこかで仕掛けが[n]連動している。",
-   "en": "",
+   "en": "It's linked to a[n]device somewhere.",
    "box": "object_desc"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "object:48:desc",
    "jp": "どこかで仕掛けが[n]連動している。",
-   "en": "",
+   "en": "It's linked to a[n]device somewhere.",
    "box": "object_desc"
   },
   {
@@ -585,7 +585,7 @@
   {
    "id": "object:49:desc",
    "jp": "どこかで仕掛けが[n]連動している。",
-   "en": "",
+   "en": "It's linked to a[n]device somewhere.",
    "box": "object_desc"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "object:50:desc",
    "jp": "どこかで仕掛けが[n]連動している。",
-   "en": "",
+   "en": "It's linked to a[n]device somewhere.",
    "box": "object_desc"
   },
   {
@@ -609,7 +609,7 @@
   {
    "id": "object:51:desc",
    "jp": "誰よりも早く[n]破壊しよう。",
-   "en": "",
+   "en": "Break it before[n]anyone else does.",
    "box": "object_desc"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "object:52:desc",
    "jp": "謎のアート[n]白い光が[n]当たりを照らす。",
-   "en": "",
+   "en": "Mysterious Art[n]Its white light[n]shines all around.",
    "box": "object_desc"
   },
   {
@@ -633,7 +633,7 @@
   {
    "id": "object:53:desc",
    "jp": "神の力を封じる[n]力を放つ。",
-   "en": "",
+   "en": "It gives off a power[n]that seals the[n]power of God.",
    "box": "object_desc"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "object:54:desc",
    "jp": "何故こんな所に[n]置いてあるの[n]だろう？",
-   "en": "",
+   "en": "Why would this be[n]sitting in a place[n]like this?",
    "box": "object_desc"
   },
   {
@@ -657,7 +657,7 @@
   {
    "id": "object:55:desc",
    "jp": "きまぐれ料理[n]破壊すると何かが[n]起きる。",
-   "en": "",
+   "en": "Chef's Whim[n]Break it and[n]something happens.",
    "box": "object_desc"
   },
   {
@@ -669,7 +669,7 @@
   {
    "id": "object:56:desc",
    "jp": "フランケンが作成[n]した謎の装置。",
-   "en": "",
+   "en": "A Mystery Device[n]made by Franken.",
    "box": "object_desc"
   },
   {
@@ -681,7 +681,7 @@
   {
    "id": "object:57:desc",
    "jp": "決して壊れない。[n]素直に迂回しよう。",
-   "en": "",
+   "en": "It will never break.[n]Just go around it.",
    "box": "object_desc"
   },
   {
@@ -693,7 +693,7 @@
   {
    "id": "object:58:desc",
    "jp": "支配のアート[n]一刻も早く[n]取り戻そう。",
-   "en": "",
+   "en": "Art of Dominion[n]Take it back as[n]soon as you can.",
    "box": "object_desc"
   },
   {
@@ -705,7 +705,7 @@
   {
    "id": "object:59:desc",
    "jp": "ロイのために[n]リアが選んだ花が[n]入っている。",
-   "en": "",
+   "en": "It holds the flowers[n]Lia chose for Roy.",
    "box": "object_desc"
   }
  ]

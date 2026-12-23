@@ -3,210 +3,210 @@
   {
    "id": "scn270:2:8",
    "jp": "あたしは運がいいねぇ。",
-   "en": "",
+   "en": "My, my, aren't I the lucky one.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:2:10",
    "jp": "ギルドを襲うつもりで用意して[n]おいたけど、もっと良い獲物が[n]自分からやって来るんだからさ。",
-   "en": "",
+   "en": "I had all this ready to raid the guild,[n]and here comes even better prey,[n]all on its own.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:2:12",
    "jp": "余の正体を知ってなお[n]己を曲げぬその心意気、[n]見事と言っておこう。",
-   "en": "",
+   "en": "You know who I am, and still you do not[n]bend. That spirit, I will say, is splendid.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:2:14",
    "jp": "だが、余を倒せるなどと、[n]思い上がりも良いところだな。[n]余の力思い知るが良い。",
-   "en": "",
+   "en": "But to think you can defeat me is[n]the height of conceit. You shall[n]learn my power.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:2:16",
    "jp": "王子だかなんだか知らないけどね、[n]全てが自分の思うとおりにいくなんて[n]世の中甘くみてんじゃないよ！！",
-   "en": "",
+   "en": "Prince or whatever you are, if you[n]think it all goes your way, you don't[n]know the world!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:2:18",
    "jp": "ゆくぞ。謎の男4号。[n]遅れるでないぞ！！",
-   "en": "",
+   "en": "Let us go, Mystery Man No. 4. Do[n]not fall behind!!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:9",
    "jp": "さて、最後の仕上げといこうか。[n]謎の男4号よ。",
-   "en": "",
+   "en": "Now, let us add the finishing touch,[n]Mystery Man No. 4.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:11",
    "jp": "はい、ルナイ王子様。",
-   "en": "",
+   "en": "Yes, Prince Lunai.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn270:5:13",
    "jp": "ん、誰のことだ。[n]余は、謎の男1号。[n]そのような名前ではないぞ。",
-   "en": "",
+   "en": "Hm, who might that be? I am Mystery Man[n]No. 1. That is not my name.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:15",
    "jp": "わかりました。[n]謎の男1号さん。",
-   "en": "",
+   "en": "Understood, Mystery Man No. 1-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn270:5:17",
    "jp": "うむうむ。[n]そなたは、本当にものわかりの良い[n]男であるな。",
-   "en": "",
+   "en": "Good, good. You really are quick to[n]understand, my friend.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:18",
    "jp": "どうだ。余の近衛隊に入らぬか？[n]今なら、特別に隊長にしてやるぞ。",
-   "en": "",
+   "en": "What do you say? Will you not join my[n]Royal Guard? Do it now, and I shall make[n]you its captain.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:20",
    "jp": "今は、謎の男1号じゃなかったん[n]ですか？　ルナイ王子様。",
-   "en": "",
+   "en": "Aren't you Mystery Man No. 1 right now,[n]Prince Lunai?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn270:5:22",
    "jp": "おっと、余としたことが……。[n]正義とは、人の目を忍び行うもの。",
-   "en": "",
+   "en": "Oh, how careless of me... Justice is to be[n]done hidden from the eyes of men.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:23",
    "jp": "故に正義を成す時は一切の私事を[n]挟むべからずの教えを忘れる[n]ところであった。",
-   "en": "",
+   "en": "Thus, when doing justice, let[n]nothing private intrude. I nearly[n]forgot that teaching.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:25",
    "jp": "謎の男4号よ。[n]今こそ、共に正義を成す時。[n]行くぞ！！",
-   "en": "",
+   "en": "Mystery Man No. 4! Now is the time to do[n]justice together. Let us go!!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:5:27",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn270:6:9",
    "jp": "また、あんたかい。[n]3度目となるとね。",
-   "en": "",
+   "en": "You again? That makes three times now.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:6:11",
    "jp": "いい加減しつこいんだよ！！",
-   "en": "",
+   "en": "You just don't know when to quit!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:6:13",
    "jp": "あなたこそ。[n]どうして、こんなことばかり[n]しているんですか。",
-   "en": "",
+   "en": "Neither do you. Why do you keep doing[n]things like this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn270:6:15",
    "jp": "うるさいねぇ。[n]あんたみたいなお坊ちゃんには[n]わからないだろうさ。",
-   "en": "",
+   "en": "Oh, hush. A pampered sonny like you[n]wouldn't understand.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:6:16",
    "jp": "見たところ、たいした苦労せずに[n]今まで生きてきたんだろう？",
-   "en": "",
+   "en": "By the look of you, you've never known[n]any real hardship, have you?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:6:18",
    "jp": "虫唾が走るよ！",
-   "en": "",
+   "en": "You make my skin crawl!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:7:9",
    "jp": "道楽も結構だけどさ。[n]あんまり図に乗ってんじゃないよ！[n]王子様！！",
-   "en": "",
+   "en": "Have your fun, by all means. But don't go[n]getting too full of yourself, Prince!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:7:11",
    "jp": "余とて、伊達や酔狂で、[n]謎の男を名乗っているわけではない！",
-   "en": "",
+   "en": "I do not call myself the Mystery Man on[n]some mere whim!",
    "box": "shout",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:7:12",
    "jp": "さぁ、大人しくそなたの背後に[n]いる者を教えてもらおうか。",
-   "en": "",
+   "en": "Now, be good and tell me who[n]stands behind you.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:7:14",
    "jp": "はんっ、それが人に[n]物を頼む態度かい。",
-   "en": "",
+   "en": "Hah, is that any way to ask a favor?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:7:16",
    "jp": "教えて欲しければ、[n]力づくで聞き出すことだね。",
-   "en": "",
+   "en": "If you want to know, you'll have to[n]beat it out of me.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn270:7:18",
    "jp": "良いだろう。",
-   "en": "",
+   "en": "Very well!",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn270:7:19",
    "jp": "それが、そなたらの流儀と言うならば[n]力づくで聞き出してくれる。",
-   "en": "",
+   "en": "If that is how your kind does things, then[n]I shall get it out of you by force.",
    "box": "msg",
    "speaker": "ルナイ"
   }

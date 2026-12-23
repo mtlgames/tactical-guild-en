@@ -3,210 +3,210 @@
   {
    "id": "scn271:1:18",
    "jp": "その程度かい。[n]さんざん偉そうなことを言った割に[n]呆気ないねぇ。",
-   "en": "",
+   "en": "Is that all you've got? All that big talk,[n]and it's over just like that.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:1:20",
    "jp": "それは、どうであろうな。",
-   "en": "",
+   "en": "I would not be so sure.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:1:22",
    "jp": "余の力が、[n]いつ武の力であると言った？",
-   "en": "",
+   "en": "When did I ever say that my power was[n]the power of arms?",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:1:24",
    "jp": "いったい何を言ってるのか[n]さっぱりだね。",
-   "en": "",
+   "en": "I haven't the foggiest what[n]you're on about.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:1:26",
    "jp": "つまり、こういうことである。",
-   "en": "",
+   "en": "What I mean is this.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:1:43",
    "jp": "ヴァレスロア王国、ルナイ近衛隊[n]隊長。クイック＝カーマイン。[n]只今参りました。",
-   "en": "",
+   "en": "Quick Carmine, captain of Prince Lunai's[n]Royal Guard, Kingdom of Valesroa.[n]Reporting for duty.",
    "box": "msg",
    "speaker": "クイック"
   },
   {
    "id": "scn271:1:45",
    "jp": "ある時は、ギルド員。[n]また、ある時は謎の男3号。",
-   "en": "",
+   "en": "At times, a guild clerk. At other times,[n]Mystery Man No. 3.",
    "box": "msg",
    "speaker": "謎の男3号"
   },
   {
    "id": "scn271:1:47",
    "jp": "ルナイ近衛隊、客分。[n]サイゾウ参上。",
-   "en": "",
+   "en": "Saizo, guest member of Prince Lunai's[n]Royal Guard, is here!",
    "box": "msg",
    "speaker": "サイゾウ"
   },
   {
    "id": "scn271:1:49",
    "jp": "くっ、応援を呼ぶなんて、[n]卑怯なことしてくれるじゃないのさ！",
-   "en": "",
+   "en": "Ngh, calling for help? Now that's[n]a dirty trick!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:1:51",
    "jp": "偉そうなことを言っておいて本当に口[n]ばかりだねぇ。えぇ？　謎の男さん！[n]それでも、正義の味方かい！",
-   "en": "",
+   "en": "You really are all talk. Eh, Mystery[n]Man-san? And you call yourself a[n]champion of justice!?",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:1:54",
    "jp": "長の力、王の力とは人を導き[n]率いる力。自身の力に意味など[n]はないのだ。",
-   "en": "",
+   "en": "A leader's power, a king's power, is to[n]guide and lead others. His own strength[n]means nothing.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:1:56",
    "jp": "卑怯と呼びたくば、呼ぶが良い。[n]だが、多勢には更なる多勢をもって[n]当たることも正道なのである。",
-   "en": "",
+   "en": "Call it dirty if you will. But to meet many[n]with many more is also an honorable way.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:2:7",
    "jp": "やるじゃないのさ。",
-   "en": "",
+   "en": "Not bad at all.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:9",
    "jp": "投降するが良い。[n]もう、勝負は見えておる。",
-   "en": "",
+   "en": "Surrender. The outcome is already plain.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:2:11",
    "jp": "そうかもしれないねぇ。[n]確かに、正攻法じゃ勝てないねぇ。",
-   "en": "",
+   "en": "You may be right. Fighting fair, I can't win,[n]that's for sure.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:12",
    "jp": "だから、ここからは、[n]あたしの流儀でやらせてもらうよ。",
-   "en": "",
+   "en": "So from here on, I'll be doing[n]things my way.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:20",
    "jp": "さぁ、王子様。[n]あんたギルド長なんだってね。",
-   "en": "",
+   "en": "Now, Prince. They tell me you're[n]the guild master.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:21",
    "jp": "可愛い部下の命が惜しかったら、[n]降参してもらおうかねぇ。",
-   "en": "",
+   "en": "If you value the life of your cute little[n]subordinate, how about you surrender?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:23",
    "jp": "ふっ、確かに、そやつは余の部下で[n]あるが、可愛いとは余には[n]思えぬな。",
-   "en": "",
+   "en": "Ha. My subordinate, yes. Cute, no.[n]Not to my eyes.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:2:25",
    "jp": "いいのかい。そんなこと言って。[n]酷い王子様だねぇ。",
-   "en": "",
+   "en": "Sure you want to say that? My, my, what[n]a cruel prince.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:31",
    "jp": "きゃぁぁぁ、助けて、殿下ぁ！！",
-   "en": "",
+   "en": "Eeeeek, help me, Your Highnesssss!!",
    "box": "shout",
    "speaker": "ギルド員？"
   },
   {
    "id": "scn271:2:33",
    "jp": "なっ、誰だい。あんた。",
-   "en": "",
+   "en": "Wha-- Who are you?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:2:35",
    "jp": "えぇ、ただのギルド員ですよ～。",
-   "en": "",
+   "en": "Whaaat? Just a plain old guild clerk!",
    "box": "msg",
    "speaker": "ギルド員？"
   },
   {
    "id": "scn271:2:38",
    "jp": "サイゾウ。[n]変装が解けておるぞ。",
-   "en": "",
+   "en": "Saizo. Your disguise has come off.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:2:43",
    "jp": "きゃぁぁぁ、助けて、殿下ぁ！！",
-   "en": "",
+   "en": "Eeeeek, help me, Your Highnesssss!!",
    "box": "shout",
    "speaker": "サイゾウ"
   },
   {
    "id": "scn271:2:45",
    "jp": "つまり、変装が得意なのは、[n]そなただけではないということだ。",
-   "en": "",
+   "en": "In short, you are not the only one who is[n]good at disguises.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:3:2",
    "jp": "くくくくっ、[n]つくづく、ふざけた奴らだね。",
-   "en": "",
+   "en": "Heh heh heh, you really are a[n]bunch of clowns.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:3:3",
    "jp": "それで、あたしが降参したら、[n]安全は保障してくれるんだろうねぇ。",
-   "en": "",
+   "en": "So, if I surrender, you'll guarantee my[n]safety, won't you?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn271:3:5",
    "jp": "そなたが、知っていることを[n]正直に話すというのならばな。",
-   "en": "",
+   "en": "If you tell us honestly all that[n]you know, yes.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn271:3:7",
    "jp": "わかったよ。[n]あたしの負けさ。[n]好きにしな。",
-   "en": "",
+   "en": "All right. I lose. Do as you like with me.",
    "box": "msg",
    "speaker": "ソニア"
   }

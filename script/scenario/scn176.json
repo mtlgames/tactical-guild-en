@@ -3,189 +3,189 @@
   {
    "id": "scn176:1:1",
    "jp": "ロイの遊びに無理矢理つき合わ[n]されたんですって？[n]災難だったわね。",
-   "en": "",
+   "en": "I hear Roy dragged you along on his little[n]game. Rough luck.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:3",
    "jp": "まぁ……そうなるのかな。",
-   "en": "",
+   "en": "Well... I guess you could call it that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:5",
    "jp": "あっ、そうだ。[n]隊長が昔、騎士団と何かあったって[n]話知ってる？",
-   "en": "",
+   "en": "Oh, right. Do you know if something[n]happened between the Captain and the[n]Knights long ago?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:7",
    "jp": "後で教えてくれるって話[n]だったんだけど……。",
-   "en": "",
+   "en": "He said he'd tell me later, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:9",
    "jp": "それって、ロイが騎士団に[n]いた頃の話？[n]わたしもそんなに詳しくないけど…。",
-   "en": "",
+   "en": "You mean when Roy was in the[n]Knights? I don't know that much[n]about it either, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:11",
    "jp": "ええっ、隊長が？[n]騎士団にいたってことは…[n]元、騎士……だったってこと……。",
-   "en": "",
+   "en": "What, the Captain!? He was in the[n]Knights...? So he... used to be a knight...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:13",
    "jp": "知らなかったの？[n]わたしと会う前の話だから、[n]10年以上前の話にはなるけどね。",
-   "en": "",
+   "en": "You didn't know? It was before I met him,[n]so we're talking more than 10 years ago.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:14",
    "jp": "それじゃあ、この話知ってる？[n]ロイって、ああ見えて貴族の[n]ぼっちゃんだったんだって。",
-   "en": "",
+   "en": "Then have you heard this one? He may[n]not look it, but Roy was a little lord from[n]a noble family.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:16",
    "jp": "えぇぇ！！",
-   "en": "",
+   "en": "Whaaat!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:20",
    "jp": "貴族に見えなくて悪かったな。",
-   "en": "",
+   "en": "Well, sorry for not looking noble.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:22",
    "jp": "あっ、すみません。",
-   "en": "",
+   "en": "Ah, I'm sorry!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:24",
    "jp": "謝らなくていいぜ。俺も自覚は[n]あるからな。貴族とか騎士って[n]ガラじゃねぇことくらいよ。",
-   "en": "",
+   "en": "No need to apologize. I know it myself. I[n]ain't cut out to be a noble or a knight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:26",
    "jp": "早かったわね。[n]もう、説教は終わったの？",
-   "en": "",
+   "en": "That was quick. Is the lecture[n]over already?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:28",
    "jp": "いや、隙を見て抜け出してきた。",
-   "en": "",
+   "en": "Nah, I saw my chance and slipped out.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:30",
    "jp": "あのねえ。[n]フィンチの愚痴を聞くのはわたし[n]なのよ？",
-   "en": "",
+   "en": "Look, I'm the one who has to listen to[n]Finch complain, you know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:32",
    "jp": "仕方ねぇだろ。[n]説教っていうより、あいつのは[n]むしろ、お仕置きとか拷問なんだぞ。",
-   "en": "",
+   "en": "What was I supposed to do? What she[n]does ain't a lecture, it's more like[n]punishment, or torture.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:34",
    "jp": "だったら、もっとフィンチのこと[n]大事にしてあげなさいよ。あなたが[n]懲りないからそうなるんでしょ。",
-   "en": "",
+   "en": "Then treat Finch better. It turns out like[n]that because you never learn.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:36",
    "jp": "わかってるって、フィンチには[n]また後で俺の方から謝っておくし、[n]しばらくは大人しくしてるよ。",
-   "en": "",
+   "en": "I know, I know. I'll go apologize to Finch[n]later, and I'll lie low for a while.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:37",
    "jp": "それじゃあな、お嬢に坊主。[n]今日はつき合わせて悪かったな。",
-   "en": "",
+   "en": "See you, missy, kid. Sorry for dragging[n]you along today.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn176:1:42",
    "jp": "本当に、貴族とか騎士って言葉が[n]似合わない男ね。",
-   "en": "",
+   "en": "He really is a man who doesn't suit the[n]words \"noble\" or \"knight\".",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:44",
    "jp": "そうだね。[n]でも、貴族とか騎士らしくしてる[n]隊長なんて想像もできないよ。",
-   "en": "",
+   "en": "Yeah. But I can't even imagine the[n]Captain acting like a noble or a knight.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:46",
    "jp": "それもそうね。[n]それじゃあ、わたしも行くわ。",
-   "en": "",
+   "en": "That's true too. Well then, I'm[n]going as well.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:51",
    "jp": "あっ、リア！[n]今日は心配して助けに来てくれて[n]ありがとう。",
-   "en": "",
+   "en": "Oh, Lia! Thanks for worrying about us and[n]coming to help today.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:53",
    "jp": "%sがいきなり変なこと[n]言うから壁にぶつかったじゃない！！",
-   "en": "",
+   "en": "%s, you said something so weird[n]out of nowhere that I walked into a wall!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:55",
    "jp": "ごめん。[n]でも、ただ助けてくれたお礼を言った[n]だけじゃ……。",
-   "en": "",
+   "en": "Sorry. But all I did was thank you[n]for helping us...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn176:1:57",
    "jp": "それじゃ、本当にもう行くからね。[n]これ以上変なこと言わないでよね。",
-   "en": "",
+   "en": "Well, I'm really going now. So don't say[n]anything else weird.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn176:1:61",
    "jp": "………？[n]なにが変なことだったんだろう……。",
-   "en": "",
+   "en": "......? What was so weird about it, I wonder...",
    "box": "msg",
    "speaker": "(hero)"
   }

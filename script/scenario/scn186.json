@@ -3,147 +3,147 @@
   {
    "id": "scn186:2:8",
    "jp": "…本当にやるんですか？",
-   "en": "",
+   "en": "...Are we really doing this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:2:10",
    "jp": "もっちろん。[n]ほらほら、いい感じに自警団とか[n]集まってきてると思わない？",
-   "en": "",
+   "en": "Of cooourse! Look, look, the town watch[n]is turning out and everything. Kinda[n]perfect, don't you think?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:2:12",
    "jp": "あの…自警団も集まってきているなら[n]余計やめたほうが……。",
-   "en": "",
+   "en": "Um... If the town watch is turning out, isn't[n]that all the more reason to stop...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:2:14",
    "jp": "大丈夫、大丈夫。[n]これくらいたいしたことないって。",
-   "en": "",
+   "en": "It's fine, it's fine. This is no big deal at all.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:2:15",
    "jp": "前に、百人単位の警備を[n]こう、どか～ん！　って突破したこと[n]だってあるんだから。",
-   "en": "",
+   "en": "I mean, I once busted through a hundred[n]guards, like, kaboooom!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:2:17",
    "jp": "………。[n]どか～ん？",
-   "en": "",
+   "en": "......Kaboooom?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:2:19",
    "jp": "さ～て、それじゃあ、あたしの[n]偽者に先を越されないうちに、",
-   "en": "",
+   "en": "Sooo, before that fake of mine[n]beats us to it,",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:2:26",
    "jp": "この先にある[n]なんとかの秘宝っていう[n]宝石を奪っちゃいましょう。",
-   "en": "",
+   "en": "let's go steal that jewel up ahead, the[n]Secret Treasure of Something-or-Other!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:2:30",
    "jp": "……偽者をこらしめるだけで[n]盗みはしないって約束でしたよね？",
-   "en": "",
+   "en": "...You promised we'd only teach the[n]fake a lesson and not steal[n]anything, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:2:32",
    "jp": "あははははっ、そだったね。[n]じゃあ、今日はお仕事抜きで楽しく[n]いきましょうか！",
-   "en": "",
+   "en": "Ahahaha, so I did! Then let's forget work[n]today and just have fun!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:9",
    "jp": "あっ、あんな所に[n]可愛い動物の置物が！！",
-   "en": "",
+   "en": "Ah, there's a cute little animal[n]ornament over there!!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:11",
    "jp": "……アシュナさん？",
-   "en": "",
+   "en": "...Ashna-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:3:13",
    "jp": "も、もう。冗談だって、冗談。[n]大丈夫だからね。[n]ほら、お姉さん何も持ってないよ。",
-   "en": "",
+   "en": "C-Come on, I'm kidding, just kidding! It's[n]fine. See? Big sis isn't holding a thing.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:15",
    "jp": "それなら、そのポケットの[n]膨らみはなんですか？",
-   "en": "",
+   "en": "Then what's that bulge in your pocket?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:3:17",
    "jp": "はっ、まさか誰かがお姉さんを[n]罠にはめようとポケットに……",
-   "en": "",
+   "en": "Gasp! Did someone slip it in my pocket to[n]frame big sis...?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:19",
    "jp": "敵ながら、なかなかやるじゃない。",
-   "en": "",
+   "en": "Not bad, for an enemy.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:21",
    "jp": "言いながら、どうしてかばんに[n]しまい直そうとしてるんですか……。",
-   "en": "",
+   "en": "Then why are you moving it into your bag[n]while you say that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:3:23",
    "jp": "ちゃんと、元の場所に戻して[n]くださいよ。",
-   "en": "",
+   "en": "Please put it back where you found it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn186:3:25",
    "jp": "うぅ…さようなら。[n]あたしの可愛いマクシミリアン。",
-   "en": "",
+   "en": "Sniff... Goodbye, my cute little Maximilian.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:26",
    "jp": "%s君が厳しくておウチじゃ[n]飼っちゃダメっていうの。ごめんね。",
-   "en": "",
+   "en": "%s-kun's so strict, he says we[n]can't keep you at home. I'm sorry.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn186:3:28",
    "jp": "元々、アシュナさんの物じゃ[n]ないでしょう……。",
-   "en": "",
+   "en": "It was never yours in the first[n]place, Ashna-san...",
    "box": "msg",
    "speaker": "(hero)"
   }

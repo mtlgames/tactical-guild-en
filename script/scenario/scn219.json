@@ -3,154 +3,154 @@
   {
    "id": "scn219:1:5",
    "jp": "くそっ、強い。",
-   "en": "",
+   "en": "Damn, they're strong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn219:1:7",
    "jp": "さぁ、一気に押しつぶせ。[n]もう一度分裂だ。メアリー！！",
-   "en": "",
+   "en": "Now, crush them in one go![n]Split again, Mary!!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:2:5",
    "jp": "その程度で勝ったつもりか[n]こっちには無限の戦力があるのだぞ。",
-   "en": "",
+   "en": "You think you've won with that? My[n]forces are infinite!",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:2:7",
    "jp": "さぁ、分裂しろメアリー！！",
-   "en": "",
+   "en": "Now, split, Mary!!",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:3:1",
    "jp": "了解しました。",
-   "en": "",
+   "en": "Understood.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn219:3:7",
    "jp": "うっ、ぐ、がががが………。",
-   "en": "",
+   "en": "Ugh, g-g, gagagaga......",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn219:3:9",
    "jp": "なっ、どうした。何が起きた！！[n]何をしている動け！　メアリー！！",
-   "en": "",
+   "en": "Wha— What's wrong? What happened!?[n]What are you doing? Move! Mary!!",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:3:12",
    "jp": "やはり、無理であったか。",
-   "en": "",
+   "en": "So it was too much for her after all.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:14",
    "jp": "貴様！！　フランケン！！[n]一体何をした！！",
-   "en": "",
+   "en": "You!! Franken!! What the hell did you do!?",
    "box": "shout",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:3:16",
    "jp": "我輩は何もしていないであるよ。[n]ヴィクター、お主が分裂の仕組みを[n]勘違いしていただけである。",
-   "en": "",
+   "en": "I have done nothing. It is only that[n]you, Victor, misunderstood how the[n]splitting works.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:18",
    "jp": "お主、本当に無限に増殖する金属が[n]あるとでも思っているのであるか。",
-   "en": "",
+   "en": "Did you truly believe that there is a metal[n]that multiplies without end?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:20",
    "jp": "それは、アートの性質を利用した[n]お陰で、そういう機能が……。",
-   "en": "",
+   "en": "But it uses the properties of an Art, so I[n]thought it had a function like that...",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:3:22",
    "jp": "愚かであるな。[n]錬金術の基礎は、実験と観察で[n]あることを忘れたであるか。",
-   "en": "",
+   "en": "How foolish. Have you forgotten that the[n]foundation of alchemy is experiment and[n]observation?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:23",
    "jp": "分裂後と分裂前、金属の密度[n]の差を比べれば明白である。[n]1度分裂すれば、密度は半分になる。",
-   "en": "",
+   "en": "Compare the metal's density before and[n]after, and it is plain. With each split, the[n]density is halved.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:24",
    "jp": "分裂を繰り返せば、繰り返す程[n]中身はスカスカになり、自分の構造[n]に耐え切れず崩壊する。",
-   "en": "",
+   "en": "The more she splits, the hollower she[n]becomes, until she cannot bear her own[n]structure and collapses.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:25",
    "jp": "そいつは簡単な思考をもっているで[n]あるからな、普段はギリギリの所で[n]分裂は停止するであるが、",
-   "en": "",
+   "en": "She is capable of simple thought, so[n]ordinarily she stops splitting just[n]short of the brink.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:27",
    "jp": "お主の身勝手な命令が、[n]その限界を超えさせたのであるよ！！",
-   "en": "",
+   "en": "But your selfish orders drove her[n]past that limit!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:29",
    "jp": "なんと言うことだ……。[n]俺が…この俺が…そんな初歩的な[n]ミスをしてしまうとは……。",
-   "en": "",
+   "en": "How can this be...? I... Me, of all people... To[n]make such an elementary mistake...",
    "box": "msg",
    "speaker": "ヴィクター"
   },
   {
    "id": "scn219:3:31",
    "jp": "うっ、ぐ、がががが………。",
-   "en": "",
+   "en": "Ugh, g-g, gagagaga......",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn219:3:34",
    "jp": "メアリー……[n]今楽にしてあげるであるよ。",
-   "en": "",
+   "en": "Mary... I shall put you out of[n]your pain now.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn219:3:36",
    "jp": "が…お別れ……です…………。[n]……ま……すた……。",
-   "en": "",
+   "en": "G... This is... goodbye....... ...Mas...ter...",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn219:3:41",
    "jp": "用は済んだのである。[n]これ以上の長居は無用であるな。",
-   "en": "",
+   "en": "Our business here is done. There is no[n]reason to stay any longer.",
    "box": "msg",
    "speaker": "フランケン"
   }

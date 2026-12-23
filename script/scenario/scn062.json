@@ -3,119 +3,119 @@
   {
    "id": "scn062:0:7",
    "jp": "リアちゃ～ん。[n]%s君。",
-   "en": "",
+   "en": "Lia-chaaan! %s-kun!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:8",
    "jp": "ついに騎士団から[n]おふれが出たよ～。",
-   "en": "",
+   "en": "The Knights finally put out a[n]proclamation!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:9",
    "jp": "罪状は、遺跡の盗掘。海洋都市[n]ベルベラード襲撃。チェルシー村[n]襲撃。魔法都市ヴァイス襲撃……",
-   "en": "",
+   "en": "Charges: looting ruins, attacks on the[n]port city of Belberard, Chelsea Village,[n]Weiss the City of Magic...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:11",
    "jp": "ちょっと待って下さい。[n]それってノーラさんに対する[n]おふれですよね？",
-   "en": "",
+   "en": "Wait a moment, please. That's a[n]proclamation against Nora-san, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:13",
    "jp": "う～ん。そうなんだけどね。",
-   "en": "",
+   "en": "Hmm. Well, yeah, it is.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:15",
    "jp": "どうも、最近あった事件全ての[n]黒幕扱いになってて、ほら、[n]まだまだ続いてるよ。",
-   "en": "",
+   "en": "They've kinda made her the mastermind of[n]everything that's happened lately. Look,[n]it goes on and on.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:17",
    "jp": "そうなんだ。",
-   "en": "",
+   "en": "Oh. I see.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:19",
    "jp": "あっ、そうだ。%s君。[n]討伐隊への参加の依頼が[n]ギルドから出てたけどどうする？",
-   "en": "",
+   "en": "Oh, right! %s-kun, the Guild has[n]a request out for people to join the[n]strike force. What'll we do?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn062:0:21",
    "jp": "リア、どうする？",
-   "en": "",
+   "en": "Lia, what should we do?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:23",
    "jp": "えっ、何？[n]%s、なにか言った？",
-   "en": "",
+   "en": "Huh? What? Did you say something,[n]%s?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:25",
    "jp": "リア………[n]聞いていなかったの？",
-   "en": "",
+   "en": "Lia...... Weren't you listening?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:27",
    "jp": "少し考え事していて、[n]聞き逃しちゃったみたい。",
-   "en": "",
+   "en": "I was thinking about something. I[n]guess I missed it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:29",
    "jp": "ちょっと、外で頭冷やしてくる。",
-   "en": "",
+   "en": "I'm going outside for a bit, to[n]clear my head.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:39",
    "jp": "はぁ～懐かしいな。[n]そっか、まだ残ってたんだ。[n]わたしとノーラの家。",
-   "en": "",
+   "en": "Ahh, this takes me back. So it's still here.[n]Nora's and my house.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:41",
    "jp": "ここを出て、もう半年以上[n]たつのに……何も変わってない。",
-   "en": "",
+   "en": "It's been over half a year since I left...[n]and nothing's changed.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:43",
    "jp": "…そういえば…家を出る前の4年間は[n]ずっと勉強ばかりしてたっけ…。",
-   "en": "",
+   "en": "...Come to think of it... for the four years[n]before I left, all I ever did was study...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:45",
    "jp": "やっぱり…ここはわたしの家[n]なんだよね。",
-   "en": "",
+   "en": "After all... this is my house, isn't it?",
    "box": "msg",
    "speaker": "リア"
   },
@@ -129,28 +129,28 @@
   {
    "id": "scn062:0:52",
    "jp": "ノーラの馬鹿ぁ！！！[n]何考えてるのよ！！",
-   "en": "",
+   "en": "Nora, you dummyyy!!! What are[n]you thinking!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:57",
    "jp": "なんで騎士団なんて、[n]物騒な集団に喧嘩売ってるのよ！！",
-   "en": "",
+   "en": "Why would you pick a fight with a[n]dangerous bunch like the Knights!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:61",
    "jp": "意味がわからない！！[n]何がしたいのよ！！！",
-   "en": "",
+   "en": "It makes no sense!! What are you[n]trying to do!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:66",
    "jp": "わけがわからないわよ…。[n]あのバカ……。",
-   "en": "",
+   "en": "I don't understand any of it...[n]That dummy...",
    "box": "msg",
    "speaker": "リア"
   },
@@ -164,168 +164,168 @@
   {
    "id": "scn062:0:73",
    "jp": "それで……あなたは、いつまで[n]そこで様子をうかがってるの？",
-   "en": "",
+   "en": "So... how long are you going to stand[n]there spying on me?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:75",
    "jp": "えっ、あっ、その。[n]………ごめん。",
-   "en": "",
+   "en": "Huh? Oh, um, I... ......I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:77",
    "jp": "…いつから……見てたの？",
-   "en": "",
+   "en": "...How long... were you watching?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:79",
    "jp": "…え～と…[n]ここがわたしの家なんだよね。[n]あたりからかな…。",
-   "en": "",
+   "en": "...Um... from about 'this is my house,[n]isn't it?', I think...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:81",
    "jp": "全部じゃないのバカ！！",
-   "en": "",
+   "en": "That's ALL of it, dummy!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:83",
    "jp": "ごめん。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:85",
    "jp": "…別にいいけど。[n]…いまさらだし。",
-   "en": "",
+   "en": "...Whatever. ...It's too late now anyway.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:87",
    "jp": "それで、何か用？",
-   "en": "",
+   "en": "So, did you want something?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:89",
    "jp": "用…は別にないけど[n]ただ、僕は…リアが心配で、",
-   "en": "",
+   "en": "Not... really, no. It's just, I was... worried[n]about you, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:91",
    "jp": "なんで？",
-   "en": "",
+   "en": "Why?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:93",
    "jp": "もしかして、さっきのノーラの話？[n]騎士団が動くってこと気にしてるの？",
-   "en": "",
+   "en": "Is this about Nora, from before? Are[n]you bothered that the Knights are[n]making a move?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:95",
    "jp": "心配することなんてないわよ。[n]だって、自業自得じゃない。",
-   "en": "",
+   "en": "There's nothing to worry about. I mean,[n]she brought it on herself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:96",
    "jp": "街中であんなことしてたんだから、[n]あははははっ……。",
-   "en": "",
+   "en": "That's what she gets for doing all that in[n]the middle of a city. Ahahahaha...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:99",
    "jp": "…笑えてないよ。[n]全然、笑えてないよ。リア。",
-   "en": "",
+   "en": "...You're not laughing. You're not[n]laughing at all, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:101",
    "jp": "何言ってるのよ。[n]こんなに、おかしいのに、笑えて[n]ないはずないじゃない。",
-   "en": "",
+   "en": "What are you talking about? It's this[n]funny, so how could I not be laughing?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:102",
    "jp": "こんなに、おかしいのに……[n]笑えてないはずないじゃない。",
-   "en": "",
+   "en": "It's this funny... so how could I[n]not be laughing?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:104",
    "jp": "僕は、そんな辛そうに笑うリアの[n]顔なんて見たくない。",
-   "en": "",
+   "en": "I don't want to see you laugh when it[n]hurts you that much, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:106",
    "jp": "笑えるわけないじゃないか。[n]あのノーラって人、リアのお母さん[n]なんでしょ？",
-   "en": "",
+   "en": "Of course you can't laugh. That woman,[n]Nora... she's your mother, isn't she, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:108",
    "jp": "ただの育ての親。[n]血も繋がってない。",
-   "en": "",
+   "en": "She just raised me. We're not even[n]related by blood.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:110",
    "jp": "お母さんなんかじゃない。",
-   "en": "",
+   "en": "She's not my mother.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:112",
    "jp": "それでも、一緒に[n]暮らしていたんだよね？",
-   "en": "",
+   "en": "But you still lived together, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:114",
    "jp": "4年も昔の話よ。",
-   "en": "",
+   "en": "That was four years ago.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:116",
    "jp": "結局あの人は、わたしを置いて、[n]出て行ったんだから……。",
-   "en": "",
+   "en": "In the end, she walked out and[n]left me behind...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:118",
    "jp": "リア……[n]今度こそ話して欲しい。",
-   "en": "",
+   "en": "Lia... This time, I want you to tell me.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -339,735 +339,735 @@
   {
    "id": "scn062:0:122",
    "jp": "なんでよ……[n]関係ないじゃない…。",
-   "en": "",
+   "en": "Why...? It's got nothing to do with you...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:124",
    "jp": "……もう…放っておいてよ。",
-   "en": "",
+   "en": "...Just... leave me alone already.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:126",
    "jp": "わたしは……大丈夫だから……。",
-   "en": "",
+   "en": "I'm... fine, so...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:128",
    "jp": "嫌だよ。[n]放っておける訳ないだろ。",
-   "en": "",
+   "en": "No. There's no way I could[n]leave you alone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:130",
    "jp": "だって僕は…。[n]いや……",
-   "en": "",
+   "en": "Because I'm... No...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:133",
    "jp": "俺はリアのことが好きだから！",
-   "en": "",
+   "en": "Because I'm the man who loves you, Lia!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:134",
    "jp": "だから、リアが辛い顔を[n]している所は、絶対に見たくない！",
-   "en": "",
+   "en": "So I never, ever want to see you[n]look so sad, Lia!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:137",
    "jp": "ぷっ！[n]はははははっはっ",
-   "en": "",
+   "en": "Pfft! Ahahahahaha!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:139",
    "jp": "似合わない。ぜんっぜん似合わない。[n]あなたの口から、『俺』だって…。",
-   "en": "",
+   "en": "'The man'? You? That does NOT suit you![n]It doesn't suit you one bit...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:141",
    "jp": "…あぁ、おかしい。[n]変なこと言うから…涙が出て[n]きたじゃない。",
-   "en": "",
+   "en": "...Ahh, that's funny. You say such weird[n]things... now you've got me in tears.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:143",
    "jp": "リアが言ったんじゃないか。[n]もっと、格好良くしろって。",
-   "en": "",
+   "en": "You're the one who told me to[n]be cooler, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:145",
    "jp": "そんなこと言っても、[n]似合わないんだから、[n]仕方ないじゃない。",
-   "en": "",
+   "en": "Say what you like, it doesn't suit you.[n]What am I supposed to do about it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:148",
    "jp": "……リアは…俺のこと嫌い？",
-   "en": "",
+   "en": "...Lia... do you dislike a man like me?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:150",
    "jp": "………[n]わからない。",
-   "en": "",
+   "en": "......I don't know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:153",
    "jp": "そんなこと……急に言われても…。[n]だって……わたし……。",
-   "en": "",
+   "en": "You can't just... spring that on[n]me... I mean... I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:155",
    "jp": "……でも、多分。[n]嫌いじゃない……と思う。",
-   "en": "",
+   "en": "...But, probably... I don't[n]dislike you... I think.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:157",
    "jp": "ズルイかな？[n]わたしって。",
-   "en": "",
+   "en": "Is that unfair? Of me?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:160",
    "jp": "……多分ね。",
-   "en": "",
+   "en": "...Probably.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:162",
    "jp": "うん、でもいいよ。[n]嫌われてはいなかったみたいだしね。",
-   "en": "",
+   "en": "But yeah, that's all right. At least it[n]sounds like you don't dislike me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:164",
    "jp": "ねぇ…%s。",
-   "en": "",
+   "en": "Hey... %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:166",
    "jp": "わたしがさ…実は病弱で……[n]本当は歩くことすら満足にできない[n]そう言ったら……どうする？",
-   "en": "",
+   "en": "What if I told you... I'm actually sickly... and[n]really, I can't even walk properly? What[n]would you do?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:168",
    "jp": "どういうこと？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:170",
    "jp": "昔…昔…[n]山の中に、小さな村がありました。",
-   "en": "",
+   "en": "Once... upon a time... there was a small[n]village in the mountains.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:177",
    "jp": "それは、この国にある。[n]一般的で、ごく普通の猟師の村。",
-   "en": "",
+   "en": "It lay in this very country, and it was a[n]plain and ordinary village of hunters.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:178",
    "jp": "その村には、厄介者がいました。[n]生まれつき体の弱い小さな女の子。",
-   "en": "",
+   "en": "In that village, there was a nuisance: a[n]little girl who had been frail since birth.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:179",
    "jp": "掃除に、炊事に洗濯……。[n]同年代の女の子が見よう見まねで[n]親を手伝う中、",
-   "en": "",
+   "en": "Cleaning, cooking, laundry... Other[n]girls her age copied their parents[n]and helped them,",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:180",
    "jp": "その女の子は、満足に[n]ベッドから起き上がることすら[n]できませんでした。",
-   "en": "",
+   "en": "but that little girl could not even get up[n]from her bed properly.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:181",
    "jp": "何もできない役立たず。[n]村のお荷物。本来なら、すぐに村から[n]捨てられていたはずが、",
-   "en": "",
+   "en": "She was useless, a burden on the[n]village. By rights, she would soon have[n]been cast out,",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:182",
    "jp": "彼女の両親は、村の長。[n]誰も表立って、彼女を責められない。[n]小さな村のお姫様。それが彼女。",
-   "en": "",
+   "en": "but her parents were the village chiefs.[n]No one dared blame her openly. She was[n]its little princess.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:183",
    "jp": "そんなある日、初めて彼女が[n]村の役に立てる日が来ました。",
-   "en": "",
+   "en": "Then one day, for the first time, she had[n]a chance to be of use to the village.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:184",
    "jp": "近くに現れた盗賊団が、[n]村の安全と引き換えに、お金と[n]村一番の少女を要求しました。",
-   "en": "",
+   "en": "Bandits appeared nearby. The price[n]of the village's safety was money, and[n]its finest girl.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:185",
    "jp": "村人は、村一番の少女と言えば、[n]大事に大事に育てられたお姫様[n]だと主張しました。",
-   "en": "",
+   "en": "The villagers insisted that the finest girl[n]was the princess, who had been raised[n]with such loving care.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:186",
    "jp": "彼女の両親は、村の長という立場[n]から、村人の主張を受け入れました。",
-   "en": "",
+   "en": "Her parents, being the village chiefs,[n]accepted what the villagers said.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:187",
    "jp": "それで、小さな村には平和が[n]訪れるはずでした。",
-   "en": "",
+   "en": "And so, peace should have come to[n]the little village.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:188",
    "jp": "………少女が、引渡しの途中で[n]逃げ出さなければ……。",
-   "en": "",
+   "en": "......If only the girl had not run away while[n]she was being handed over...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:189",
    "jp": "誰もが予想外のできごと。[n]少女自身でさえも……。",
-   "en": "",
+   "en": "It was something no one had expected.[n]Not even the girl herself...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:190",
    "jp": "そして、後に待っていたのは[n]………盗賊団による報復。",
-   "en": "",
+   "en": "And what came afterward was... the[n]bandits' revenge.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:191",
    "jp": "…それは、逃げ出した少女に対しても[n]例外じゃありませんでした。",
-   "en": "",
+   "en": "...The girl who had run away was not[n]spared from it, either.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:192",
    "jp": "生まれて6年間、満足に動かして[n]こなかった体はすぐに力尽きました。",
-   "en": "",
+   "en": "She had hardly used her body in the six[n]years since her birth, and its strength[n]soon gave out.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:193",
    "jp": "暗い森の中……少女は、再び[n]盗賊たちに捕まりました。",
-   "en": "",
+   "en": "In the dark forest... the bandits caught[n]the girl once more.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:194",
    "jp": "少女は、恐怖のあまり[n]泣き出しました。",
-   "en": "",
+   "en": "The girl was so frightened that she[n]burst into tears.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:195",
    "jp": "盗賊達は、無駄だ、と笑いました。[n]けれど…奇跡が起きました。",
-   "en": "",
+   "en": "'It is no use,' laughed the bandits. But[n]then... a miracle happened.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:196",
    "jp": "偶然、近くを通りかかった冒険者が、[n]悲鳴を聞きつけ駆けつけたのでした。",
-   "en": "",
+   "en": "Some adventurers, who chanced to be[n]passing by, heard her screams and[n]came running.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:204",
    "jp": "その少女が……リアなんだよね？",
-   "en": "",
+   "en": "That girl... was you, wasn't she, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:206",
    "jp": "そうよ。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:207",
    "jp": "それで、その時通りかかったのが[n]駆け出しだった頃のロイとフィンチ。[n]そして……ノーラ。",
-   "en": "",
+   "en": "And the ones passing by were Roy[n]and Finch, back when they were[n]novices. And... Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:209",
    "jp": "村はどうなったの？[n]無事だったのかな？",
-   "en": "",
+   "en": "What happened to the village?[n]Was it all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:211",
    "jp": "さすがに、そこまでは[n]間に合わなかったかな。",
-   "en": "",
+   "en": "They couldn't make it in time for that, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:213",
    "jp": "村は焼かれていて、[n]わたしの本当の両親も死んでたわ。",
-   "en": "",
+   "en": "The village had been burned down, and my[n]real parents were dead.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:215",
    "jp": "わたしが殺したの………。[n]わたしが逃げださなかったら…[n]村は襲われなかった……。",
-   "en": "",
+   "en": "I killed them... If I hadn't run away... the[n]village wouldn't have been attacked...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:216",
    "jp": "わたしは最後まで、役立たずで……[n]村の疫病神だったの……。",
-   "en": "",
+   "en": "I was useless to the very end... I was the[n]village's curse...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:218",
    "jp": "あれ、なんで、こんなことまで[n]話してるのかな。",
-   "en": "",
+   "en": "Huh? Why am I even telling you all this?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:220",
    "jp": "こんなこと、ロイやフィンチ、[n]ノーラにも教えてないのに……。",
-   "en": "",
+   "en": "I've never told anyone this. Not Roy, or[n]Finch, or even Nora...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:222",
    "jp": "そうだったんだ。[n]大変だったんだね。",
-   "en": "",
+   "en": "So that's what happened. It must have[n]been so hard for you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:225",
    "jp": "%s。[n]まだ、話は終わってない。[n]ううん、ここからが本題。",
-   "en": "",
+   "en": "%s, I'm not done yet. No, this is[n]where the real story starts.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:226",
    "jp": "それで、行き場のなくなった[n]わたしを引き取ったのが、[n]ノーラだったの。",
-   "en": "",
+   "en": "I had nowhere left to go, and the one who[n]took me in was Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:227",
    "jp": "相変わらず、役立たずなわたしだった[n]けど、ノーラは優しくわたしの面倒を[n]みてくれていた。",
-   "en": "",
+   "en": "I was as useless as ever, but Nora was[n]kind and took care of me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:229",
    "jp": "寝たきりのわたしのために[n]勉強を教えてくれた。[n]色々なことを教えてくれた。",
-   "en": "",
+   "en": "I was bedridden, so she gave me lessons.[n]She taught me all sorts of things.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:230",
    "jp": "時々、ロイとフィンチが、一杯の[n]お土産を持って遊びに来てくれて、[n]色んな話を聞かせてくれた。",
-   "en": "",
+   "en": "Sometimes Roy and Finch came to visit[n]with piles of presents, and told me all[n]kinds of stories.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:231",
    "jp": "いつか、元気になったら、みんなに[n]一杯恩返ししようって…………[n]すごく幸せだった。",
-   "en": "",
+   "en": "Someday, when I got well, I'd give back so[n]much to all of them... ......I was so happy.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:233",
    "jp": "けど……わたしが13歳の時、[n]ひどい発作に襲われたの。",
-   "en": "",
+   "en": "But... when I was thirteen, I had a[n]terrible attack.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:235",
    "jp": "わたしはね。ここ、胸の奥にある[n]心臓っていうのがね。[n]生まれつきボロボロなのよ。",
-   "en": "",
+   "en": "You see, in here, deep in my chest,[n]there's this thing called a heart. Mine's[n]been in tatters since birth.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:236",
    "jp": "何もしなければ、悪くなるだけ、[n]勝手に治るような病気じゃない。",
-   "en": "",
+   "en": "Left alone, it only gets worse. It's not[n]the kind of illness that heals by itself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:238",
    "jp": "その時も発作を起こした。[n]もう、終わるんだ。嫌だな。",
-   "en": "",
+   "en": "Then I had another attack. 'So this is the[n]end,' I thought. 'I don't want it to be.'",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:239",
    "jp": "まだ、ノーラに何も恩返しできて[n]いないのにって……[n]そう思いながら意識を失った。",
-   "en": "",
+   "en": "'I haven't given anything back to[n]Nora yet...' And with that thought,[n]I passed out.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:240",
    "jp": "そして……次の朝、普通に[n]目を覚ましたわ。",
-   "en": "",
+   "en": "And then... the next morning, I woke[n]up like normal.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:242",
    "jp": "本当に……普通に。[n]何もなかったかのように…。",
-   "en": "",
+   "en": "Really... like normal. As if nothing had[n]ever happened...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:244",
    "jp": "けど、本当はそんなことなかった。[n]ノーラがいなくなってて、机の上には[n]書き置きが残っていたわ。",
-   "en": "",
+   "en": "But that wasn't true at all. Nora[n]was gone, and there was a note[n]left on the desk.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:245",
    "jp": "「聡明なあなたのことだから、[n]　今、自分が生きていることに対して[n]　疑問に思っていることでしょう。",
-   "en": "",
+   "en": "\"You are a bright girl, so you[n]must be wondering why you are[n]alive at this moment.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:246",
    "jp": "「ですから、私は、あなたに、[n]　簡潔に答えを伝えます。",
-   "en": "",
+   "en": "\"I will therefore give you the[n]answer in brief.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:247",
    "jp": "「私は、あなたに『神の癒し』を[n]　使いました。",
-   "en": "",
+   "en": "\"I used the 'Healing of God' on you.\"",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:249",
    "jp": "神の癒し？",
-   "en": "",
+   "en": "The Healing of God?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:251",
    "jp": "前に話さなかったっけ？[n]伝説の7つのレティアートの1つ。",
-   "en": "",
+   "en": "Didn't I tell you before? It's one of the[n]seven legendary Letiarts.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:252",
    "jp": "死者を呼び戻し、不死を授ける。[n]悠久のレティアート。[n]『プラッツ』。通称『神の癒し』",
-   "en": "",
+   "en": "It calls back the dead and grants[n]undying life. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:253",
    "jp": "不老不死まではいかなかったけど、[n]わたしは、治るはずのない病気が治り[n]健康な身体を手に入れたわ。",
-   "en": "",
+   "en": "It didn't make me ageless or immortal, but[n]it cured the incurable and gave me a[n]healthy body.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:254",
    "jp": "でも、その手紙には[n]続きがあったのよ。",
-   "en": "",
+   "en": "But there was more to that letter.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:255",
    "jp": "「これでもう、私が側にいる理由が[n]　なくなりました。",
-   "en": "",
+   "en": "\"There is no longer any reason for me to[n]be by your side.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:256",
    "jp": "「これからは、一人で頑張って[n]　ください。",
-   "en": "",
+   "en": "\"From now on, please do your best[n]on your own.\"",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:258",
    "jp": "ですって。[n]わけがわからなかった。[n]なにかの冗談かと思ったけど、",
-   "en": "",
+   "en": "That's what it said. It made no[n]sense to me. I thought it was some[n]kind of joke, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:260",
    "jp": "何時間たっても……[n]何日たっても……[n]いつまで待っても……",
-   "en": "",
+   "en": "hours went by... days went by... and[n]however long I waited...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:262",
    "jp": "それっきり……[n]ノーラは帰ってこなかった。",
-   "en": "",
+   "en": "Nora... never came back.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:264",
    "jp": "わたしなりに調べたけど…成果なし。",
-   "en": "",
+   "en": "I looked into it as best I could... but I[n]found nothing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:266",
    "jp": "ロイやフィンチにも連絡したけど……[n]同じだった。",
-   "en": "",
+   "en": "I got in touch with Roy and Finch too...[n]but it was the same with them.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:268",
    "jp": "そこで、馬鹿なわたしは、[n]馬鹿なりに、必死で考えた。",
-   "en": "",
+   "en": "So, dummy that I am, I thought as hard as[n]a dummy can.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:270",
    "jp": "その、考えに考え抜いた結果。",
-   "en": "",
+   "en": "And after thinking and thinking, this is[n]what I came up with.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:272",
    "jp": "神の癒しをノーラに返そう。[n]そうしたら、また2人で暮らせる。",
-   "en": "",
+   "en": "I'd give the Healing of God back to[n]Nora. Then the two of us could live[n]together again.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:273",
    "jp": "神の癒しがあったんだから、[n]神の知識も存在する。",
-   "en": "",
+   "en": "If the Healing of God was real, then the[n]Knowledge of God had to exist too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:274",
    "jp": "全知のアートって言うくらいだ。[n]それがあれば、絶対にノーラを[n]発見できる。",
-   "en": "",
+   "en": "They call it the all-knowing Art, after all.[n]With that, I'd be sure to find Nora.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:276",
    "jp": "馬鹿みたいな話だと思わない？[n]本気でそんなことを考えて、[n]本当に学士にまでなったんだから。",
-   "en": "",
+   "en": "Doesn't it sound dumb? I seriously[n]believed that, and I actually went and[n]became a Scholar.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:278",
    "jp": "思わないよ。[n]だって、リアはノーラさんのために[n]頑張って学士になったんじゃないか。",
-   "en": "",
+   "en": "No, it doesn't. You worked hard[n]and became a Scholar for[n]Nora-san's sake, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:281",
    "jp": "ねぇ。%s。",
-   "en": "",
+   "en": "Hey, %s?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:283",
    "jp": "わたしは……どうしたらいいのかな？",
-   "en": "",
+   "en": "What... should I do?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:284",
    "jp": "本当はまだ信じてるの……。[n]ノーラのことも……[n]ロイやフィンチのことも。",
-   "en": "",
+   "en": "The truth is, I still believe in them... In[n]Nora... and in Roy and Finch, too.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:285",
    "jp": "わたしに話せないだけできっと[n]何か理由があるんだって……。",
-   "en": "",
+   "en": "I keep thinking there must be some[n]reason, and they just can't tell me...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:287",
    "jp": "わたしは…あの3人が何をしようと[n]しているのか……したいのかが[n]わからない。",
-   "en": "",
+   "en": "I don't know... what those three are[n]trying to do... or what they want.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:289",
    "jp": "あの3人がしようとしてるのは[n]悪いことなの？",
-   "en": "",
+   "en": "Is it something bad, what those three[n]are trying to do?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:291",
    "jp": "わたしには、そうは思えない。[n]そんなことするなんて信じられない。",
-   "en": "",
+   "en": "I can't see it that way. I can't believe[n]they'd do something like that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:292",
    "jp": "信じたくない。",
-   "en": "",
+   "en": "I don't want to believe it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:294",
    "jp": "けど………。",
-   "en": "",
+   "en": "But......",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:297",
    "jp": "リア………ノーラさん達に[n]会いに行こうよ。",
-   "en": "",
+   "en": "Lia... Let's go and see Nora-san[n]and the others.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:298",
    "jp": "直接会って、ちゃんと話せば、[n]誤解も解けるよ。",
-   "en": "",
+   "en": "If we meet them face to face and talk[n]properly, we can clear up the[n]misunderstanding.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:300",
    "jp": "きっと、ノーラさんにも何か目的が[n]あると思う。",
-   "en": "",
+   "en": "I'm sure Nora-san has some[n]kind of goal, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:302",
    "jp": "僕にも、ノーラさんが、隊長達が[n]悪いことをする人だとは思えない。",
-   "en": "",
+   "en": "I can't believe that Nora-san, or the[n]Captain and Finch-san, would do bad[n]things, either.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:304",
    "jp": "僕はリアを信じる。",
-   "en": "",
+   "en": "I believe in you, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn062:0:306",
    "jp": "リアが信じたノーラさんを信じるよ。",
-   "en": "",
+   "en": "And I believe in Nora-san, because you[n]believed in her, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -1081,35 +1081,35 @@
   {
    "id": "scn062:0:311",
    "jp": "何よ………俺から、[n]僕に戻ってるじゃない……バカ。",
-   "en": "",
+   "en": "Hey...... What happened to 'the[n]man'? ...Dummy.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:313",
    "jp": "でも………そうね。",
-   "en": "",
+   "en": "But... you're right.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:315",
    "jp": "わたしもバカなんだから、[n]こんな所で悩んでいても仕方ない。[n]ノーラ達に会いに行きましょう。",
-   "en": "",
+   "en": "I'm a dummy too, so it's no use sitting[n]here worrying. Let's go and see Nora[n]and the others.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:317",
    "jp": "まずは、騎士団に合流するわよ。[n]ノーラの居場所を知ってるようだし。[n]利用してやりましょう。",
-   "en": "",
+   "en": "First, we join up with the Knights. They[n]seem to know where Nora is, so let's[n]make use of them.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn062:0:319",
    "jp": "うん。行こう。",
-   "en": "",
+   "en": "Right. Let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,119 +3,119 @@
   {
    "id": "scn230:3:9",
    "jp": "これは、お帰りなさいませ。[n]リカルドお坊ちゃま。",
-   "en": "",
+   "en": "Well, now. Welcome home, Young[n]Master Ricardo.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:11",
    "jp": "よくぞ、帰ってこられました。[n]私は必ず自らの意思で帰ってきて[n]くださると信じていましたよ。",
-   "en": "",
+   "en": "How good of you to return. I always[n]believed that you would come back to us[n]of your own free will.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:13",
    "jp": "親父はどこにいる。",
-   "en": "",
+   "en": "Where's my old man?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn230:3:15",
    "jp": "旦那様は、現在[n]屋敷の奥におられますが、[n]お会いすることはできません。",
-   "en": "",
+   "en": "The master is at the back of the mansion[n]at present, but you may not see him.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:17",
    "jp": "実の息子である。[n]オイラが相手でもか。",
-   "en": "",
+   "en": "Not even me, his own son?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn230:3:19",
    "jp": "はい。[n]相手が誰であってもお通しする[n]訳にはいきません。",
-   "en": "",
+   "en": "No. I cannot let anyone through, no[n]matter who it is.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:22",
    "jp": "オイラは親父に直接[n]言わなければいけないことがある。[n]通してもらうぞ。",
-   "en": "",
+   "en": "There's something I have to tell my[n]old man face to face. You're going to[n]let me through.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn230:3:24",
    "jp": "そうですか。",
-   "en": "",
+   "en": "Is that so?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:26",
    "jp": "では、ここを通るというなら、[n]私を倒してからにしてもらい[n]ましょうか。",
-   "en": "",
+   "en": "Then, if you mean to pass, I must ask you[n]to defeat me first.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:28",
    "jp": "もちろん。後ろの方に[n]協力して頂いてかまいませんよ。",
-   "en": "",
+   "en": "Of course, you are welcome to have the[n]people behind you help.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:3:30",
    "jp": "それでは、お言葉に甘えさせて[n]もらいますよ。",
-   "en": "",
+   "en": "Then we'll take you up on that offer.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn230:5:9",
    "jp": "本当にお節介な方ですね。",
-   "en": "",
+   "en": "You really are a meddlesome one.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:5:11",
    "jp": "たいした報酬も[n]頂いていないのでしょう。",
-   "en": "",
+   "en": "I do not suppose you are even being[n]paid very much.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:5:13",
    "jp": "あなたは、どうして[n]僕達の邪魔をするんですか？",
-   "en": "",
+   "en": "Why are you standing in our way?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn230:5:15",
    "jp": "リカルド君を連れ戻そうと[n]していたんじゃないんですか？",
-   "en": "",
+   "en": "Weren't you trying to bring[n]Ricardo-kun back home?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn230:5:17",
    "jp": "今日ここで私が立ちふさがることと[n]そのこととは別問題ですよ。",
-   "en": "",
+   "en": "That, and the fact that I stand in[n]your way here today, are two[n]separate matters.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn230:5:19",
    "jp": "それに、私にも、[n]意地というものがあるのです。",
-   "en": "",
+   "en": "Besides, even I have my pride.",
    "box": "msg",
    "speaker": "ロベルト"
   }

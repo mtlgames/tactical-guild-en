@@ -3,140 +3,140 @@
   {
    "id": "scn037:1:7",
    "jp": "[n]ぐうぅぅぅ",
-   "en": "",
+   "en": "[n]Grrrrgh...",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn037:1:15",
    "jp": "えっ、死んだ……。[n]でもどうして…。",
-   "en": "",
+   "en": "Huh? They died... But why...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn037:1:17",
    "jp": "きっと……最後の力で[n]わたし達と戦ってたんでしょうね。",
-   "en": "",
+   "en": "I suppose... they were fighting us with the[n]last of their strength.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn037:1:19",
    "jp": "命を捨ててまで戦う程の[n]理由が何かあったのでしょうか…。",
-   "en": "",
+   "en": "Did they have some reason to fight, even[n]at the cost of their lives...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn037:1:21",
    "jp": "………敵だったとは言え。[n]なんか悲しいっすね。",
-   "en": "",
+   "en": "...They were enemies and all, but... it's[n]kinda sad, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn037:1:23",
    "jp": "もう、何暗い顔してるかな。[n]助かったんだからいいじゃない。",
-   "en": "",
+   "en": "Hey now, why the long faces? We made it,[n]so it's all good, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn037:1:24",
    "jp": "ほら、%s君も、[n]これであの子を助けられるでしょ。",
-   "en": "",
+   "en": "Look, %s-kun, now you can go[n]save that girl.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn037:1:26",
    "jp": "そうですね。",
-   "en": "",
+   "en": "You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn037:2:3",
    "jp": "よし、これで後は[n]あの子を助けるだけだ。",
-   "en": "",
+   "en": "Good. Now all that's left is to[n]help that girl.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn037:2:5",
    "jp": "しかし、妙に抵抗が薄かったっスね。",
-   "en": "",
+   "en": "They sure didn't put up much of a fight,[n]though, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn037:2:7",
    "jp": "当然ね。",
-   "en": "",
+   "en": "Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn037:2:8",
    "jp": "気付かなかった？[n]魔物の体の所々に、焼け焦げて[n]炭化した火傷の跡があったでしょ。",
-   "en": "",
+   "en": "Didn't you notice? They had burns here[n]and there on their bodies, charred[n]right to charcoal.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn037:2:10",
    "jp": "そうですね。",
-   "en": "",
+   "en": "That is true.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn037:2:12",
    "jp": "あの時の光が、もし何かの[n]爆発だったのなら、そういうことも[n]あるかもしれませんね。",
-   "en": "",
+   "en": "If the light we saw then was some kind of[n]explosion, that could well explain it.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn037:2:14",
    "jp": "ほら、%s君。[n]何グズグズしてるの。",
-   "en": "",
+   "en": "Hey, %s-kun. What are you[n]dawdling for?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn037:2:15",
    "jp": "終わったんだから、[n]あの子を助けてあげないと。",
-   "en": "",
+   "en": "It's over, so you've gotta go and[n]help that girl.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn037:2:17",
    "jp": "そうでしたね。",
-   "en": "",
+   "en": "Oh, that's right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn037:3:7",
    "jp": "君、大丈夫？",
-   "en": "",
+   "en": "Hey, are you all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn037:3:9",
    "jp": "……はやく…[n]取り戻さないと……。[n]ボクの…大事な物……。",
-   "en": "",
+   "en": "...Gotta... get it back... quick...[n]My... treasure...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn037:3:11",
    "jp": "どこか、[n]安静に出来る場所に運びましょう。",
-   "en": "",
+   "en": "Let us carry her somewhere[n]she can rest.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

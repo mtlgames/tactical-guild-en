@@ -3,42 +3,42 @@
   {
    "id": "scn246:3:9",
    "jp": "ここまでは、なんとか[n]なったようですね。",
-   "en": "",
+   "en": "It seems we have managed to[n]come this far.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:11",
    "jp": "そうですね。",
-   "en": "",
+   "en": "Yes, we have.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:13",
    "jp": "……すみません。",
-   "en": "",
+   "en": "...I am sorry.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:15",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:17",
    "jp": "…こんな危険なことを[n]お願いしてしまって……。",
-   "en": "",
+   "en": "...For asking you to do something[n]so dangerous...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:19",
    "jp": "気にしないで下さい。[n]いつものことですから。",
-   "en": "",
+   "en": "Please don't worry about it. It's[n]nothing new for us.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -52,91 +52,91 @@
   {
    "id": "scn246:3:23",
    "jp": "%s様。[n]先程は言いませんでしたが、[n]私を狙う魔剣士は……",
-   "en": "",
+   "en": "%s-sama. I did not tell[n]you this before, but the[n]Spellsword who hunts me is...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:28",
    "jp": "…うぅ……がぁぁ、[n]ぐ、ク……クシュナ。",
-   "en": "",
+   "en": "...Ugh... graaah... K-Ku... Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:3:30",
    "jp": "アトラ！！",
-   "en": "",
+   "en": "Atra!!",
    "box": "shout",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:32",
    "jp": "クシュナさん。[n]あの人は？",
-   "en": "",
+   "en": "Kushna-san, who is he?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:34",
    "jp": "あの人はアトラ。[n]私の守人です。",
-   "en": "",
+   "en": "That is Atra. He is my guardian.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:36",
    "jp": "ですが……今は…[n]…私を狙う一人の魔剣士です……。",
-   "en": "",
+   "en": "But now... he is... the Spellsword[n]who hunts me...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:38",
    "jp": "それじゃあ、[n]あの人があなたを狙う……。",
-   "en": "",
+   "en": "Then he's the one who's after you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:40",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yes.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:42",
    "jp": "%s様。[n]私はこれより、奥で儀式を行います。",
-   "en": "",
+   "en": "%s-sama. I will now go further in[n]and perform the rite.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:43",
    "jp": "この場はお願いします。[n]儀式が終わるまで……[n]あの人を……止めてください。",
-   "en": "",
+   "en": "Please hold this place. Until the rite is[n]over... please... stop him.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:45",
    "jp": "……わかりました。[n]この場は任せて下さい。",
-   "en": "",
+   "en": "...I understand. Leave this to us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:47",
    "jp": "はい。[n]お願いします。",
-   "en": "",
+   "en": "Thank you. I am counting on you.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn246:3:51",
    "jp": "ク……クシュナ。[n]…クシュナァァァ！！！！",
-   "en": "",
+   "en": "Ku... Kushna. ...KUSHNAAA!!!",
    "box": "shout",
    "speaker": "アトラ",
    "closes": 60
@@ -144,98 +144,98 @@
   {
    "id": "scn246:3:59",
    "jp": "魔物を呼んだ……。",
-   "en": "",
+   "en": "He called monsters...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:3:63",
    "jp": "だけど、ここから先へ[n]行かす訳にはいかない。",
-   "en": "",
+   "en": "But I can't let you go any further.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:5:9",
    "jp": "クシュナ………[n]……クシュナ……。",
-   "en": "",
+   "en": "Kushna... Kushna...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:5:11",
    "jp": "どうして、あの人を[n]狙うのかはわからないけど、[n]ここから先へは通さない。",
-   "en": "",
+   "en": "I don't know why you're after her, but[n]you're not getting past me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:5:13",
    "jp": "…逃げてくれ……。",
-   "en": "",
+   "en": "...Run... please...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:10",
    "jp": "ぐっ、俺は………。",
-   "en": "",
+   "en": "Ngh, I'm...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:12",
    "jp": "正気に戻ったんですか！！",
-   "en": "",
+   "en": "You're yourself again!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:6:14",
    "jp": "お前は……。[n]くっ、ダメだ。早く逃げろ。",
-   "en": "",
+   "en": "You're... Ngh, no good. Run, quick.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:16",
    "jp": "傷が治れば……[n]…俺の意識はまた……。",
-   "en": "",
+   "en": "Once my wounds heal... my[n]mind'll go... again...",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:18",
    "jp": "死ぬことすら、[n]許さねぇって言うのか！！！",
-   "en": "",
+   "en": "So you won't even let me DIE!?",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:20",
    "jp": "くっそぉぉぉ！！！！[n]絶対に、許さねぇぞぉぉ！！[n]ゼドギアァ！！！！",
-   "en": "",
+   "en": "Damn iiit!!! I'll never forgive you for[n]this!! ZEDGIAAA!!!",
    "box": "shout",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:24",
    "jp": "…うぅ……がぁぁ。",
-   "en": "",
+   "en": "...Ugh... graaah.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn246:6:26",
    "jp": "傷が治った……[n]これが不死の呪い…。",
-   "en": "",
+   "en": "His wounds healed... So this is the[n]curse of undeath...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn246:6:28",
    "jp": "けど、それでもここを[n]通すわけにはいかない！！",
-   "en": "",
+   "en": "Even so, I can't let you through here!!",
    "box": "shout",
    "speaker": "(hero)"
   }

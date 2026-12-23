@@ -3,420 +3,420 @@
   {
    "id": "scn131:0:12",
    "jp": "生き…てる……。[n]どうして…？",
-   "en": "",
+   "en": "I'm... alive... But how...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:15",
    "jp": "くくくくっ。[n]滑稽なものだな。",
-   "en": "",
+   "en": "Heh heh heh. How laughable.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:17",
    "jp": "この焦土と化した街が、[n]私の目指したものだと言うのか。",
-   "en": "",
+   "en": "This city turned to scorched earth. Is[n]this what I was striving for?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:19",
    "jp": "だが、民を殺めずに済んだのは[n]ロゼッタ。貴様のお陰だ。[n]礼を言おう。",
-   "en": "",
+   "en": "And yet, I did not kill the people. That is[n]your doing, Rosetta. You have my thanks.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:21",
    "jp": "……ヴァーラ様。",
-   "en": "",
+   "en": "...Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:23",
    "jp": "己を過信し……力に…[n]惑わされたか……未熟だな。",
-   "en": "",
+   "en": "I trusted too much in myself... and[n]let power... lead me astray... I had[n]much yet to learn.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:25",
    "jp": "ヴァーラ様。[n]何故このようなことを……。",
-   "en": "",
+   "en": "Vaara-sama. Why did you do[n]such a thing...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:27",
    "jp": "知ってどうする？[n]理由があれば、私が行ったことを[n]許すとでもいうのか？",
-   "en": "",
+   "en": "What will you do if you know? If I[n]had a reason, would you forgive[n]what I have done?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:29",
    "jp": "いや、ヴァーラ団長。[n]あんたがしたことは許されることじゃ[n]ねぇよ。どんな理由があってもな。",
-   "en": "",
+   "en": "No, Commander Vaara. What you did[n]can't be forgiven. No matter what[n]reason you had.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:31",
    "jp": "その通りだ。",
-   "en": "",
+   "en": "Precisely.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:33",
    "jp": "どうだ。ロイ。[n]貴様、次の団長をやってみぬか。",
-   "en": "",
+   "en": "Well, Roy. Will you not try your hand as[n]the next Commander?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:35",
    "jp": "勘弁してくれよ、そんな面倒な仕事。[n]俺には荷が重いんだよ。",
-   "en": "",
+   "en": "Gimme a break. A pain in the neck of a job[n]like that? That's too heavy a load for me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:37",
    "jp": "ふん。[n]貴様はつくづく自分勝手な奴だな。",
-   "en": "",
+   "en": "Hmph. You truly are a man who only ever[n]does as he pleases.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:39",
    "jp": "ロゼッタ。",
-   "en": "",
+   "en": "Rosetta.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:41",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:43",
    "jp": "この国を……頼む。",
-   "en": "",
+   "en": "This country... is in your hands.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:45",
    "jp": "さらばだ！！",
-   "en": "",
+   "en": "Farewell!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn131:0:55",
    "jp": "消えちまったっスか。[n]……オレには……[n]何も言ってくれないんスね。",
-   "en": "",
+   "en": "He's gone, huh. ...And not one[n]word... for me.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn131:0:57",
    "jp": "ダールさん……。",
-   "en": "",
+   "en": "Dahl-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:59",
    "jp": "気を使わなくても良いっスよ。[n]%sさん。",
-   "en": "",
+   "en": "You don't gotta tiptoe around me,[n]%s-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn131:0:61",
    "jp": "……オレにとって団長は……[n]あこがれで……目標だったっス。[n]それは、変わらないっス。",
-   "en": "",
+   "en": "...To me, the Commander was... who I looked[n]up to... who I wanted to be. That ain't[n]gonna change.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn131:0:63",
    "jp": "さて……我はこれで去らせてもらう。",
-   "en": "",
+   "en": "Now... I shall take my leave.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn131:0:65",
    "jp": "もう行ってしまうんですか？",
-   "en": "",
+   "en": "You're leaving already?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:67",
    "jp": "あぁ、この手で奴を討つことは[n]できなかったが、目的は果たした。[n]もうここにいる理由はない。",
-   "en": "",
+   "en": "Yes. I could not strike him down with my[n]own hand, but my purpose is fulfilled. I[n]have no more reason to be here.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn131:0:68",
    "jp": "ではな。",
-   "en": "",
+   "en": "Farewell.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn131:0:73",
    "jp": "行ってしまいましたね。",
-   "en": "",
+   "en": "And so Shiki-san is gone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:75",
    "jp": "さて、それじゃあ俺達も[n]行くとするか。しばらくは、[n]仕事に困りそうにないな。",
-   "en": "",
+   "en": "Well then, guess we'd better get goin'[n]too. Don't look like we'll be short of[n]work for a while.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:77",
    "jp": "建物は高熱で溶解したり、[n]衝撃で崩れたりしてるっていうのに、[n]人には、全くの無害だったなんてね。",
-   "en": "",
+   "en": "The buildings melted in the heat or[n]collapsed from the shock, and yet it did[n]no harm at all to people.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn131:0:79",
    "jp": "どういう理屈かわからない[n]けど、本当に非常識な力だわ。",
-   "en": "",
+   "en": "I don't know what the principle is, but[n]that power really does defy all[n]common sense.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn131:0:81",
    "jp": "それでは……みなさんとは[n]ここでお別れですね。",
-   "en": "",
+   "en": "Then... this is where I must[n]part with you all.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:83",
    "jp": "私は騎士団を[n]再興しなければなりません。",
-   "en": "",
+   "en": "I must rebuild the Knights.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:84",
    "jp": "%sさん。リアさん。[n]他の方々もありがとうございました。",
-   "en": "",
+   "en": "%s-san. Lia-san. And all the rest[n]of you. Thank you very much.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:86",
    "jp": "そういうことなら、僕もここで[n]みんなとはお別れですね。",
-   "en": "",
+   "en": "In that case, this is where I say goodbye[n]to everyone, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:88",
    "jp": "えっ。%sさん……[n]何を………",
-   "en": "",
+   "en": "What? %s-san...[n]What are you.........",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:90",
    "jp": "隊長。部隊をお返しします。[n]僕はロゼッタさんと一緒に行きます。",
-   "en": "",
+   "en": "Captain. I'm returning the party to you.[n]I'm going with Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:92",
    "jp": "おい、お前らの隊長はあんなこと[n]言ってるが、いいのか？",
-   "en": "",
+   "en": "Hey, you lot, hear what your captain's[n]sayin'? You all right with that?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:94",
    "jp": "ボクは別にそれでいいよ。[n]%sの邪魔はしたくないし。",
-   "en": "",
+   "en": "I'm okay with it. I don't wanna get in[n]%s's way.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn131:0:96",
    "jp": "あたしも別にいいかな。[n]さすがに、騎士団はガラじゃないし、[n]そこまではついてけないかな。",
-   "en": "",
+   "en": "I don't mind either. The Knights really[n]aren't my style, though, so I can't tag[n]along that far, hon.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn131:0:98",
    "jp": "申し訳ないっス。ロゼッタさん。[n]オレ、騎士団にはまだ戻れないっス。[n]もう少し心の整理がしたいっス。",
-   "en": "",
+   "en": "I'm real sorry, Rosetta-san. I can't go[n]back to the Knights yet. Gotta sort out[n]my feelings some more.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn131:0:100",
    "jp": "ダール。気にすることはありません。[n]ですが、いつでも戻って来てくれて[n]いいのですよ。",
-   "en": "",
+   "en": "Dahl. You need not worry about it. But[n]you may come back whenever you wish.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:102",
    "jp": "すまねぇっす。",
-   "en": "",
+   "en": "Sorry 'bout that.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn131:0:104",
    "jp": "仕方ねぇな。わかったよ坊主。[n]隊のことは安心しろ。俺が隊長に[n]復帰して面倒みてやるよ。",
-   "en": "",
+   "en": "Can't be helped. All right, kid. Don't worry[n]about the party. I'll go back to bein'[n]Captain and look after 'em.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:106",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:108",
    "jp": "それじゃあ、元気でな。坊主。",
-   "en": "",
+   "en": "Well then, take care of yourself, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn131:0:113",
    "jp": "よかったのですか……？[n]私と一緒に来るなんて……。",
-   "en": "",
+   "en": "Are you sure about this...?[n]Coming with me...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:115",
    "jp": "私は……騎士団を再興します…。[n]そして、その後は……。",
-   "en": "",
+   "en": "I... will rebuild the Knights...[n]And after that...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:117",
    "jp": "この国の、王子と結婚する。[n]……そういう話だったよね。",
-   "en": "",
+   "en": "You'll marry the prince of this country.[n]...That was the plan, wasn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:119",
    "jp": "はい。この国を変えるためには……[n]その方法しかありません……。",
-   "en": "",
+   "en": "Yes. To change this country... there is[n]no other way...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:122",
    "jp": "いいよ。",
-   "en": "",
+   "en": "That's okay.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:124",
    "jp": "言ったよね。僕は君の盾になるって。[n]盾が勝手に持ち主から離れる[n]わけにはいかないよ。",
-   "en": "",
+   "en": "I told you, didn't I? I'll be your[n]shield. A shield can't just wander off[n]from its owner.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:126",
    "jp": "元々、冒険者になって何かしたい[n]というわけじゃなかったからね。",
-   "en": "",
+   "en": "It's not like I became an adventurer[n]because there was something I[n]wanted to do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:128",
    "jp": "少しの間だけど、この国を旅して、[n]僕はこの国が大好きになった。[n]それが理由ってことじゃだめかな？",
-   "en": "",
+   "en": "I've only traveled this country a little[n]while, but I've come to love it. Isn't that[n]reason enough?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:130",
    "jp": "ロゼッタさんがどう言おうと、[n]僕はロゼッタさんに協力するって[n]決めたんです。",
-   "en": "",
+   "en": "Whatever you say, Rosetta-san, I've[n]decided that I'm going to help you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:132",
    "jp": "前に言ったよね。[n]僕は自分で決めたことに対して[n]後悔はしないって。",
-   "en": "",
+   "en": "I told you before, didn't I?[n]Whatever comes of the road I[n]choose, I won't regret it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:134",
    "jp": "ありがとう……ございます。",
-   "en": "",
+   "en": "Thank you... very much.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:136",
    "jp": "さっ、これから、忙しくなるね。[n]まずは何をすればいいのかな。",
-   "en": "",
+   "en": "Well, we're going to be busy from now on.[n]What should we do first?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn131:0:138",
    "jp": "そうですね。[n]色々と面倒な手続きがありますが、[n]まずは街のみなさんを助けましょう。",
-   "en": "",
+   "en": "Let me see. There are many tiresome[n]formalities, but first, let us help the[n]people of the city.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:140",
    "jp": "人に直接的な害はないようですが、[n]建物が崩れた時に怪我をした人が[n]いるかもしれません。",
-   "en": "",
+   "en": "It seems to have done people no direct[n]harm, but some may have been hurt when[n]the buildings collapsed.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:142",
    "jp": "行きましょう。[n]%sさん。",
-   "en": "",
+   "en": "Let us go, %s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn131:0:144",
    "jp": "うん、行こう。",
-   "en": "",
+   "en": "Yeah, let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

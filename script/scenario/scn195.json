@@ -3,42 +3,42 @@
   {
    "id": "scn195:1:5",
    "jp": "はっ、口ほどにもない奴らだな。",
-   "en": "",
+   "en": "Hah, all talk and no muscle, the lot of you.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn195:1:6",
    "jp": "これだけ荷物が手に入れば[n]十分だ。",
-   "en": "",
+   "en": "This much cargo will do me just fine.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn195:1:7",
    "jp": "今日のところは[n]このくらいにしておいてやるぜ。",
-   "en": "",
+   "en": "I'll let you off with that for today.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn195:2:7",
    "jp": "へっ、今日の所はてめぇらの[n]勝ちってことにしといてやるぜ。",
-   "en": "",
+   "en": "Heh, I'll let you lot call this one a[n]win for today.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn195:2:9",
    "jp": "だがな、つぎに会った時は[n]この俺、マルティーニ様の恐ろしさ[n]存分に思い知らせてやるからな！",
-   "en": "",
+   "en": "But next time we meet, you'll learn just[n]how terrifying the great Martini can be!",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn195:2:11",
    "jp": "あばよ～！",
-   "en": "",
+   "en": "So long, suckers!",
    "box": "msg",
    "speaker": "マルティーニ"
   }

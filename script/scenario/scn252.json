@@ -3,224 +3,224 @@
   {
    "id": "scn252:0:6",
    "jp": "どうやら、来るのが[n]少し遅かったようであるな。",
-   "en": "",
+   "en": "It would seem I came a little late.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:8",
    "jp": "そんなことねぇよ。[n]王子様。助かったぜ。",
-   "en": "",
+   "en": "Nah, not at all, Prince. You[n]saved our necks.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:10",
    "jp": "はい。助かりました。",
-   "en": "",
+   "en": "Yes. Thank you for your help.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn252:0:13",
    "jp": "おぉ、%sではないか。[n]そなたまでおったのか。",
-   "en": "",
+   "en": "Oh, if it isn't %s! So you are[n]here as well?",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:15",
    "jp": "察するに、依頼中というわけか。[n]そなたも忙しい男であるな。",
-   "en": "",
+   "en": "On a job, I take it. You are a busy man[n]too, my friend.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:17",
    "jp": "お前、この王子とも知り合いなのか？[n]顔の広い奴だな。",
-   "en": "",
+   "en": "You know this prince too? You[n]sure get around.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:19",
    "jp": "さて、話し込みたいところなのだが、[n]今は公務中なのでな。",
-   "en": "",
+   "en": "Now, I would love to stay and talk, but I[n]am here on official duty.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:20",
    "jp": "すまぬが、ゼドギア卿を[n]余に引き渡して欲しい。",
-   "en": "",
+   "en": "Forgive me, but I would like you to hand[n]Lord Zedgia over to me.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:21",
    "jp": "そなた達にも、何か事情があっての[n]ことであろうから、この者の屋敷に[n]いたことについては不問とする。",
-   "en": "",
+   "en": "You must have had your reasons too,[n]so I shall not ask why you were in this[n]man's mansion.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:22",
    "jp": "だが、ゼドギア卿はヴァレスロアに[n]対する重大な反逆行為に手を貸して[n]いた疑いがあるのだ。",
-   "en": "",
+   "en": "But Lord Zedgia is suspected of aiding a[n]grave act of treason against Valesroa.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:24",
    "jp": "構いませんよ。",
-   "en": "",
+   "en": "I do not mind.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn252:0:27",
    "jp": "お、おい。いいのかよ。[n]お前だって、こいつには恨みが[n]あるんだろう。",
-   "en": "",
+   "en": "H-Hey. You sure? You've got a grudge[n]against this guy too, right?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:29",
    "jp": "私は、もう狙われることが[n]ないのならそれで十分ですよ。[n]恨みなんて……。",
-   "en": "",
+   "en": "If I am no longer hunted, that is enough[n]for me. As for a grudge...",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn252:0:31",
    "jp": "セルビオの旦那はどうなんだよ。[n]ディエゴも、神木の恨みがあるん[n]だろう。%sも。",
-   "en": "",
+   "en": "What about you, Servio, pal? Diego,[n]you've got the sacred tree to avenge.[n]And you, %s?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:33",
    "jp": "この未熟者。私達は恨みなど持たぬ。[n]目の前の、仲間への脅威が拭えれば[n]それで十分なのだ。",
-   "en": "",
+   "en": "You are still green. We bear no[n]grudges. That the threat to our[n]friends is gone is enough.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn252:0:36",
    "jp": "神木に危害を与えたことは己の罪、[n]戒めは己に対して行えばいい。[n]他人にしたところでなんになる。",
-   "en": "",
+   "en": "The harm to the sacred tree is my own[n]fault. I should punish myself. What good is[n]punishing others?",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn252:0:38",
    "jp": "僕は、特別何かされたという[n]わけじゃないですし……。",
-   "en": "",
+   "en": "He hasn't really done anything to me[n]in particular...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn252:0:40",
    "jp": "はぁ、なんなんだよこの聖人軍団は。[n]守人ってのは聖人なのか……。[n]聖人なんだな。",
-   "en": "",
+   "en": "Sheesh, what is this, an army of saints?[n]Are guardians all saints...? They are,[n]aren't they?",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:42",
    "jp": "女のためとはいえ、[n]良く知りもせずとんでもないものを[n]引き受けちまったぜ。",
-   "en": "",
+   "en": "It was for a woman, sure, but I had no[n]clue what a crazy job I was taking on.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:44",
    "jp": "アトラ……[n]私の守人になったこと後悔してるの？",
-   "en": "",
+   "en": "Atra... do you regret becoming[n]my guardian?",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn252:0:46",
    "jp": "そんなことあるはずねぇだろ。[n]俺がクシュナのことで後悔することが[n]あるはずねぇんだよ。",
-   "en": "",
+   "en": "'Course not. There ain't a thing about[n]you I could ever regret, Kushna.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:49",
    "jp": "王子様よ。[n]そいつは好きにしてくれ、ただし、[n]二度と好き勝手させないでくれよな。",
-   "en": "",
+   "en": "Hey, Prince. Do what you like with him.[n]Just don't let him run wild ever again.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:51",
    "jp": "あぁ、任せておくのだ。[n]例え、冤罪だったとしても余の権限で[n]一生幽閉してくれるのだ。",
-   "en": "",
+   "en": "Leave it to me. Even if he proves[n]innocent, I shall use my power to lock[n]him up for life.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:53",
    "jp": "では、また会おう。",
-   "en": "",
+   "en": "Well then, until we meet again.",
    "box": "msg",
    "speaker": "ルナイ"
   },
   {
    "id": "scn252:0:57",
    "jp": "それじゃあ、僕もこれで。",
-   "en": "",
+   "en": "Then I'll be going too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn252:0:60",
    "jp": "%s。ありがとうよ。[n]お前にはいくら感謝してもしたり[n]ないくらい世話になっちまった。",
-   "en": "",
+   "en": "%s. Thanks. You've done[n]so much for us, I could never[n]thank you enough.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:61",
    "jp": "もしお前が困った時は、今度は[n]俺の番だ。絶対にお前の力になる。",
-   "en": "",
+   "en": "If you're ever in trouble, it's my turn. I'll[n]be there to help you, no matter what.",
    "box": "msg",
    "speaker": "アトラ"
   },
   {
    "id": "scn252:0:63",
    "jp": "ダメですよ。アトラ。[n]俺じゃなくて、俺達です。",
-   "en": "",
+   "en": "No, Atra. Not \"I'll be there\".[n]\"We'll be there\".",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn252:0:65",
    "jp": "%s様。[n]私も、絶対に力になります。",
-   "en": "",
+   "en": "%s-sama. I too will help you,[n]no matter what.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn252:0:67",
    "jp": "当然。",
-   "en": "",
+   "en": "Naturally.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn252:0:70",
    "jp": "私達もだ。",
-   "en": "",
+   "en": "As will we.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn252:0:72",
    "jp": "はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "Yes. Thank you very much.",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,357 +3,357 @@
   {
    "id": "scn216:1:5",
    "jp": "メアリー。あぁ、メアリー[n]愛しのメアリーがあぁ………。",
-   "en": "",
+   "en": "Mary. Ahh, Mary, my beloved Maryyy......",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:7",
    "jp": "あの、すいません。[n]僕が不甲斐ないばかりに。",
-   "en": "",
+   "en": "Um, I'm sorry. If only I[n]weren't so useless...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:1:9",
    "jp": "良い。良いのであるよ。[n]奪われたのなら……取り戻せば[n]良いのであるからな。",
-   "en": "",
+   "en": "It is all right. Quite all right. If she[n]was stolen... then we need only[n]steal her back.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:11",
    "jp": "犯人に心当たりがあるんですか？",
-   "en": "",
+   "en": "Do you have any idea who did it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:1:14",
    "jp": "ない。",
-   "en": "",
+   "en": "None.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:16",
    "jp": "しかし、そんなものが無くとも[n]我輩は天才であるからな。",
-   "en": "",
+   "en": "But I need no such thing, for[n]I am a genius.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:18",
    "jp": "メアリーの居場所を察知する[n]装置を発明することなど[n]造作も無いはずなのである。",
-   "en": "",
+   "en": "Inventing a device to detect[n]Mary's whereabouts ought to be[n]child's play for me.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:20",
    "jp": "装置が完成次第、お主には[n]メアリーを取り返すのを手伝って[n]もらうであるぞ。",
-   "en": "",
+   "en": "As soon as the device is complete, you[n]shall help me take Mary back!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:1:22",
    "jp": "わかりました。[n]その時は任せて下さい。",
-   "en": "",
+   "en": "All right. When the time comes,[n]leave it to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:6",
    "jp": "それでは、それではそれでは、[n]いよいよ、我輩の最高傑作の[n]起動である！！",
-   "en": "",
+   "en": "And now, and now, and now! The time has[n]come to activate my masterpiece!!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:7",
    "jp": "はぁ～～～ポチッとな。[n]ポチッと、あ～～～ポチ！！ッと",
-   "en": "",
+   "en": "Haaaah, click! Cli-- aaaaah, cliiick! And...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:10",
    "jp": "……押さないんですか？",
-   "en": "",
+   "en": "...Aren't you going to press it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:13",
    "jp": "少し違うのである。",
-   "en": "",
+   "en": "Not quite.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:15",
    "jp": "押さないわけではなく、[n]押せないのであるよ。",
-   "en": "",
+   "en": "It is not that I will not press it. I[n]cannot press it.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:17",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:19",
    "jp": "我輩はふと考えてしまったのである。[n]我輩の作った物が、多くの[n]人の命を奪うことがあることを…。",
-   "en": "",
+   "en": "A thought came to me. That the things I[n]make may at times take the lives of[n]many people...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:21",
    "jp": "この研究のスポンサーには[n]騎士団が加わっている。",
-   "en": "",
+   "en": "The Knights are among the sponsors of[n]this research.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:22",
    "jp": "もし、我輩の研究を、兵器に[n]転用すれば…。",
-   "en": "",
+   "en": "If they were to turn my research[n]into a weapon...",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:24",
    "jp": "…今までにはない画期的な、[n]兵器が誕生するであろうな。[n]想像するだけで身震いが止まらぬ程",
-   "en": "",
+   "en": "...it would be a revolutionary weapon, like[n]none before it. The mere thought sets me[n]trembling without end.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:26",
    "jp": "恐ろしいことである。",
-   "en": "",
+   "en": "It is a terrifying thing.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:28",
    "jp": "……フランケンさん。",
-   "en": "",
+   "en": "...Franken-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:30",
    "jp": "我輩は恐ろしいのである。[n]今さらの話ではあるが、[n]この研究は封印してしまう方が",
-   "en": "",
+   "en": "I am afraid. It is late in the day to say so,[n]but I have even begun to think that it[n]might be better",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:31",
    "jp": "良いのではないかとすら[n]考えているのであるよ。",
-   "en": "",
+   "en": "to seal this research away.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:33",
    "jp": "……フランケンさんは[n]どうしたいんですか？",
-   "en": "",
+   "en": "...What do YOU want to do, Franken-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:35",
    "jp": "我輩が……であるか？",
-   "en": "",
+   "en": "What do... I want?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:37",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:39",
    "jp": "僕の師匠が言っていました。[n]悩んでる時点で答えは出ている。[n]選ぶ勇気がないだけだって。",
-   "en": "",
+   "en": "My master used to say that if you're[n]torn, you already have your answer. You[n]just lack the courage to choose it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:41",
    "jp": "けど、僕の師匠って酷いんですよ。[n]悩みを打ち明けると、",
-   "en": "",
+   "en": "But my master's awful, you know. When I[n]tell him what's troubling me,",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:43",
    "jp": "自分の運命を他人に任せるような[n]卑怯な男に育てた覚えはないって[n]怒るんですよ。",
-   "en": "",
+   "en": "he gets angry and says he didn't raise[n]me to be a coward who leaves his fate to[n]other people.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:45",
    "jp": "それは、面白い師匠であるな。",
-   "en": "",
+   "en": "That is an amusing master you have.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:48",
    "jp": "しかし、その通りである。[n]我輩は天才である。",
-   "en": "",
+   "en": "And yet, he is right. I am a genius.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:50",
    "jp": "運命は自分で切り開くもの、[n]それが天才である！！",
-   "en": "",
+   "en": "One who carves out his fate with his own[n]hands! That is a genius!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:52",
    "jp": "ならば、我輩が選ぶ道はただ1つ！[n]目覚めるのだ！！　メアリー！！！！",
-   "en": "",
+   "en": "Then there is but one path for me to[n]choose! Awaken!! MARY!!!",
    "box": "shout",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:54",
    "jp": "ポチッとな。",
-   "en": "",
+   "en": "Click.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:58",
    "jp": "いいんですか？",
-   "en": "",
+   "en": "Are you sure about this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:60",
    "jp": "うむ。我輩は研究者である。[n]その成果を、見ないでどうするの[n]であるか？",
-   "en": "",
+   "en": "Indeed. I am a researcher. What would I[n]be if I did not look upon my own results?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:63",
    "jp": "さて、お主。[n]我輩は引っ越さねばならぬ。[n]荷物を片付けるのを手伝うのだ。",
-   "en": "",
+   "en": "Now then, I must move house. You shall[n]help me pack my belongings.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:65",
    "jp": "引っ越す？",
-   "en": "",
+   "en": "Move house?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:67",
    "jp": "当然であろう。我輩は研究資金を[n]受け取っておいて、研究成果の報告[n]の義務を無視するのであるからな。",
-   "en": "",
+   "en": "But of course! I took their research[n]funds, and now I am ignoring my duty to[n]report the results.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:69",
    "jp": "フランケンさん。",
-   "en": "",
+   "en": "Franken-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:71",
    "jp": "天才とは常に孤高の存在である。[n]故に、学会など不要。[n]スポンサーなど不要なのである。",
-   "en": "",
+   "en": "A genius ever stands alone. Therefore, I[n]need no Society! I need no sponsors!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:72",
    "jp": "我輩のことは我輩が決める。[n]それが我輩の進むべき道。[n]誰にも邪魔はさせないのである。",
-   "en": "",
+   "en": "I alone decide what I do. That is the[n]path I must take, and I shall let no one[n]stand in my way.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:74",
    "jp": "それに、今の我輩には優秀な[n]助手が付いている。[n]そうであろう。メアリー。",
-   "en": "",
+   "en": "Besides, I now have a brilliant assistant[n]at my side. Is that not so, Mary?",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:76",
    "jp": "肯定です。マスター。",
-   "en": "",
+   "en": "Affirmative, Master.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn216:2:78",
    "jp": "もう話すことができるんですか？",
-   "en": "",
+   "en": "She can talk already?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn216:2:80",
    "jp": "肯定です。%s様。",
-   "en": "",
+   "en": "Affirmative, %s-sama.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn216:2:82",
    "jp": "何をグズグズしているのであるか。[n]時間は有限である、さっさと片付けを[n]手伝うのである。",
-   "en": "",
+   "en": "What are you dawdling for? Time is finite![n]Hurry up and help with the packing!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:84",
    "jp": "はい。マスター。",
-   "en": "",
+   "en": "Yes, Master.",
    "box": "msg",
    "speaker": "メアリー"
   },
   {
    "id": "scn216:2:92",
    "jp": "お主には随分と世話になって[n]しまったであるな。[n]この恩は必ずいつか返すのである。",
-   "en": "",
+   "en": "You have done a very great deal[n]for me. I shall repay this debt[n]someday, without fail.",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:94",
    "jp": "我輩の生涯最高の友、%s！[n]また会おうである。",
-   "en": "",
+   "en": "%s, my best friend for life! We[n]shall meet again!",
    "box": "msg",
    "speaker": "フランケン"
   },
   {
    "id": "scn216:2:96",
    "jp": "はい。[n]フランケンさんも気を付けて！",
-   "en": "",
+   "en": "Yes! You take care too, Franken-san!",
    "box": "msg",
    "speaker": "(hero)"
   }

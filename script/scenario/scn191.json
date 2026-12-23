@@ -3,70 +3,70 @@
   {
    "id": "scn191:1:11",
    "jp": "はっ、口ほどにもない奴らだな。",
-   "en": "",
+   "en": "Hah, all talk and no muscle, the lot of you.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:1:12",
    "jp": "身包みを剥いだ所で、たかが[n]しれてるだろうし見逃してやるぜ。",
-   "en": "",
+   "en": "Even if I stripped you bare, I bet I[n]wouldn't get much, so I'll let you off.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:1:13",
    "jp": "これに懲りたら、盗賊退治なんて[n]身の程知らずなことは[n]しないことだな。",
-   "en": "",
+   "en": "Let this teach you not to go hunting[n]bandits when you ain't up to it.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:2:7",
    "jp": "へっ、今日の所はてめぇらの[n]勝ちってことにしといてやるぜ。",
-   "en": "",
+   "en": "Heh, I'll let you lot call this one a[n]win for today.",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:2:9",
    "jp": "だがな、つぎに会った時は[n]この俺、マルティーニ様の恐ろしさ[n]存分に思い知らせてやるからな！",
-   "en": "",
+   "en": "But next time we meet, you'll learn just[n]how terrifying the great Martini can be!",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:2:11",
    "jp": "あばよ～！",
-   "en": "",
+   "en": "So long, suckers!",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:3:5",
    "jp": "くそっ、何しやがるてめぇ！！[n]俺様を誰だと思ってんだ。[n]マルティーニ様だぞ。",
-   "en": "",
+   "en": "Damn it, get your hands off me!! Who do[n]you think I am? I'm the great Martini!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:3:6",
    "jp": "さっさと俺様を解放しろ！！",
-   "en": "",
+   "en": "Let me go right now!!",
    "box": "shout",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn191:3:8",
    "jp": "駄目だよ。悪いけど、[n]騎士団に逮捕してもらうよ。",
-   "en": "",
+   "en": "No. I'm sorry, but I'm handing you over[n]to the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn191:3:10",
    "jp": "くっそ～。[n]俺様の野望がこんなところで[n]終わるなんて…。",
-   "en": "",
+   "en": "Damn iiit! To think the great Martini's[n]ambition ends in a place like this...",
    "box": "msg",
    "speaker": "マルティーニ"
   }

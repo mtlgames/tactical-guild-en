@@ -3,56 +3,56 @@
   {
    "id": "scn229:0:7",
    "jp": "ついにこの日が来た。[n]オイラが親父を超える日が…",
-   "en": "",
+   "en": "The day has come at last. The day I[n]surpass my old man...",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn229:0:9",
    "jp": "%sさん。[n]力を貸してください。",
-   "en": "",
+   "en": "%s-san, please lend me[n]your strength.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn229:0:11",
    "jp": "うん。僕の力で良ければ、[n]いくらでも貸すよ。",
-   "en": "",
+   "en": "Yeah. If my strength is any use to you,[n]take all you need.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn229:0:13",
    "jp": "お兄ちゃん………。[n]私も一緒に行く。",
-   "en": "",
+   "en": "Brother...... I'm going with you.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn229:0:15",
    "jp": "それはダメだ。[n]何度も言っているだろう。",
-   "en": "",
+   "en": "You can't. How many times[n]have I told you?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn229:0:17",
    "jp": "オイラはお前を危険な目に[n]合わせたくないんだ。",
-   "en": "",
+   "en": "I don't want to put you in danger.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn229:0:19",
    "jp": "%sさん。[n]行きましょう。",
-   "en": "",
+   "en": "%s-san, let's be on our way.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn229:0:21",
    "jp": "そうだね。[n]行こう。",
-   "en": "",
+   "en": "Right. Let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

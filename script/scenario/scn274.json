@@ -3,98 +3,98 @@
   {
    "id": "scn274:3:1",
    "jp": "さぁさぁ、本日も開かれました[n]コロシアム。",
-   "en": "",
+   "en": "Step right up, step right up! The[n]colosseum is open for another day!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:3:3",
    "jp": "さぁ、新たな挑戦者の入場です。",
-   "en": "",
+   "en": "And here comes our new challenger!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:3:5",
    "jp": "ルールは簡単、1対1の[n]勝ち抜きバトル。",
-   "en": "",
+   "en": "The rules are simple: one-on-one, and the[n]winner stays on!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:3:7",
    "jp": "次々と現われる敵を倒し、[n]5勝すれば優勝だ。",
-   "en": "",
+   "en": "Beat each foe as they come. Five wins,[n]and you're the champion!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:3:9",
    "jp": "それでは、さっそく参りましょう。",
-   "en": "",
+   "en": "And now, let's get right to it!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:3:11",
    "jp": "バトル・スタート！！！",
-   "en": "",
+   "en": "Let the battle begin!!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn274:5:8",
    "jp": "おぉっと、順調に1人目を撃破。[n]この程度は序の口。肩ならし。[n]準備運動は終わりだ。",
-   "en": "",
+   "en": "Ohhh, the first one goes down with ease![n]But that was just the opener. The[n]warm-up's over, folks!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:5:10",
    "jp": "本番はここから、[n]2回戦開始！！",
-   "en": "",
+   "en": "The real show starts here![n]Round two, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn274:6:8",
    "jp": "今日の挑戦者は一味違うか。[n]勝負はここからが本番だ！！",
-   "en": "",
+   "en": "Is today's challenger something else?[n]This is where the real battle starts!!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:6:10",
    "jp": "さぁさぁ、燃えてきた。[n]続いて行くぞ。[n]3回戦スタート！！",
-   "en": "",
+   "en": "Oh yes, now I'm fired up! On we go! Round[n]three, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn274:7:8",
    "jp": "いい感じにノッてきた。[n]ここまで来たらやるしかない。",
-   "en": "",
+   "en": "Now we're on a roll! Come this far, and[n]there's no turning back!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:7:10",
    "jp": "いよいよ、残すところはあと2人。[n]ここまで来たらあと少し。[n]4回戦スタート！！",
-   "en": "",
+   "en": "Only two more to go! Come this far, and[n]you're almost there! Round four, begin!!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn274:8:8",
    "jp": "なんてこったぁ。[n]ついに最終防衛ラインが突破された！[n]残りは直線一本勝負。",
-   "en": "",
+   "en": "Oh, my word! The last line of defense is[n]broken! It's a straight run to the finish!",
    "box": "msg",
    "speaker": "実況"
   },
   {
    "id": "scn274:8:10",
    "jp": "さぁ、ついに来た最終決戦。[n]泣いても笑っても、これでラスト。[n]5回戦スタート！！",
-   "en": "",
+   "en": "Here it is, the final showdown! Laugh or[n]cry, this is the last! Round five, begin!!",
    "box": "shout",
    "speaker": "実況"
   }

@@ -3,105 +3,105 @@
   {
    "id": "scn056:0:7",
    "jp": "すみません。[n]ノーラという人を知りませんか？",
-   "en": "",
+   "en": "Excuse me. Do you know[n]someone called Nora?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn056:0:9",
    "jp": "う～ん。名前だけじゃちょっとな。[n]兄さんこの街に何人のノーラが[n]いると思ってるんだ？",
-   "en": "",
+   "en": "Hmm. A name ain't much to go on. You[n]know how many Noras there are in[n]this town, pal?",
    "box": "msg",
    "speaker": ""
   },
   {
    "id": "scn056:0:11",
    "jp": "そうですね…。[n]ありがとうございます。",
-   "en": "",
+   "en": "I suppose you're right... Thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn056:0:13",
    "jp": "どう。そっちは？",
-   "en": "",
+   "en": "Well? Any luck?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn056:0:15",
    "jp": "ごめん。手がかりなし。",
-   "en": "",
+   "en": "Sorry. Not a clue.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn056:0:17",
    "jp": "わたしも。[n]やっぱり、あの時、逃げられたのは[n]痛かったわね。",
-   "en": "",
+   "en": "Me neither. Letting them get away back[n]then really did hurt us.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn056:0:19",
    "jp": "お～い。[n]%sく～ん。リアちゃ～ん。[n]ビッグニュース。ビッグニュース！",
-   "en": "",
+   "en": "Yoo-hoo! %s-kuuun! Lia-chaaan![n]Big news! Big news!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn056:0:21",
    "jp": "アシュナさん。[n]どうしたんですか？",
-   "en": "",
+   "en": "What is it, Ashna-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn056:0:23",
    "jp": "ほら、あたし達、ノーラって[n]人探してるじゃない。",
-   "en": "",
+   "en": "Y'know how we're looking for this Nora?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn056:0:24",
    "jp": "ギルドに行ったら、そのノーラがね。[n]魔法都市『ヴァイス』で冒険者の[n]募集をかけているのよ。",
-   "en": "",
+   "en": "Well, I went to the Guild, and that Nora's[n]recruiting adventurers in 'Weiss', the[n]City of Magic!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn056:0:25",
    "jp": "ほらほら、依頼書も持って来たよ。",
-   "en": "",
+   "en": "Look, look! Big sis even brought you[n]the request.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn056:0:27",
    "jp": "確かに、依頼人は[n]ノーラ=ウィスタナになってるわね。[n]内容も、間違ってない。",
-   "en": "",
+   "en": "It's true. The client is listed as[n]Nora Wistana. And the details are[n]just as you said.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn056:0:29",
    "jp": "どういうことかな？",
-   "en": "",
+   "en": "What do you think it means?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn056:0:31",
    "jp": "わからない。",
-   "en": "",
+   "en": "I don't know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn056:0:33",
    "jp": "けど…[n]行ってみるしかないわね。[n]魔法都市ヴァイスへ。",
-   "en": "",
+   "en": "But... we'll just have to go and see. To[n]Weiss, the City of Magic.",
    "box": "msg",
    "speaker": "リア"
   }

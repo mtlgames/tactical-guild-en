@@ -3,315 +3,315 @@
   {
    "id": "scn175:1:3",
    "jp": "さすがに、病み上がりの体に、[n]この数はちょいときつかったか……。",
-   "en": "",
+   "en": "Guess this many was a bit much for a guy[n]fresh outta his sickbed...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:1:5",
    "jp": "はっ、口ほどにもねぇな。[n]これで終わりだ。",
-   "en": "",
+   "en": "Hah, you're all talk. This is[n]the end for you.",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:9",
    "jp": "させません！！",
-   "en": "",
+   "en": "I will not let you!!",
    "box": "shout",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:1:26",
    "jp": "な、いきなり何しやがる！！[n]あぶねぇだろうが。",
-   "en": "",
+   "en": "Hey, what's the big idea!? That[n]was dangerous!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:28",
    "jp": "黙りなさい。[n]それ以上やると言うなら、命の[n]保証はできませんよ。",
-   "en": "",
+   "en": "Be quiet. If you intend to go any further,[n]I cannot guarantee your life.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:1:30",
    "jp": "フィンチさん！！",
-   "en": "",
+   "en": "Finch-san!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:1:32",
    "jp": "そんな脅しがこの俺に………",
-   "en": "",
+   "en": "You think a threat like that's[n]gonna scare me...",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:39",
    "jp": "いってえぇな！　てめぇ！！[n]ここは後もう一回くらいは[n]脅しをかけるところだろうが！！",
-   "en": "",
+   "en": "OWWW! Why, you!! This is the part where[n]you threaten me at least one more time!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:41",
    "jp": "動けば撃つと言ったはずです。",
-   "en": "",
+   "en": "I believe I said that I would shoot[n]if you moved.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:1:43",
    "jp": "言ってねぇよ！！[n]こうなったら、奥の手だ。[n]出て来いデカブツ！！",
-   "en": "",
+   "en": "No, you didn't!! That does it, time for my[n]trump card. Come on out, big guy!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:51",
    "jp": "えっ、なんで……",
-   "en": "",
+   "en": "Huh? Why's it...",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:1:55",
    "jp": "やっぱりあなた達のだったのね。[n]邪魔だったから、壊しといたわよ。",
-   "en": "",
+   "en": "So it was yours after all. It was in my way,[n]so I broke it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn175:2:4",
    "jp": "よっしゃ。坊主。[n]どうやらこの勝負、俺の勝ちの[n]ようだな。",
-   "en": "",
+   "en": "All right! Looks like this contest[n]goes to me, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:2:6",
    "jp": "さすがですね。隊長。",
-   "en": "",
+   "en": "I should have known I couldn't beat[n]you, Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:3:4",
    "jp": "これで、僕の勝ちですよね。[n]隊長。",
-   "en": "",
+   "en": "That means I win, right, Captain?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:3:6",
    "jp": "やるじゃねぇか、坊主。",
-   "en": "",
+   "en": "Not bad at all, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:4:1",
    "jp": "よくもやりやがったな。[n]このバケモノが。",
-   "en": "",
+   "en": "Now you've done it. You damn freak.",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:3",
    "jp": "あのな。お前らが弱いだけだろうが。[n]勝手に人をバケモノ扱いするん[n]じゃねぇよ。",
-   "en": "",
+   "en": "Look, you lot are just weak, that's all.[n]Don't go calling people freaks.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:4:5",
    "jp": "うるせぇ！！！[n]こうなったら、奥の手だ。[n]出て来いデカブツ！！",
-   "en": "",
+   "en": "Shut up!!! That does it, time for my trump[n]card. Come on out, big guy!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:11",
    "jp": "油断したな。[n]これで、お前らも終わりだ！！",
-   "en": "",
+   "en": "You let your guard down! Now you're[n]finished, both of you!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:18",
    "jp": "誰だ！[n]いきなり何しやがる！！",
-   "en": "",
+   "en": "Who's there!? What's the big idea!?",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:22",
    "jp": "なんとか間に合ったようですね。",
-   "en": "",
+   "en": "It seems we made it in time.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:4:24",
    "jp": "フィンチさん！！",
-   "en": "",
+   "en": "Finch-san!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:4:26",
    "jp": "くそっ、他にもいやがったか。[n]だが、その程度じゃあ[n]こいつを倒すことはできねぇな。",
-   "en": "",
+   "en": "Damn, there were more of you? But[n]that puny stuff ain't enough to bring[n]this thing down.",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:34",
    "jp": "嘘…だろ。",
-   "en": "",
+   "en": "No... way.",
    "box": "msg",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:4:38",
    "jp": "まったく、何であたしまで[n]ロイ達の追跡に付き合わないと[n]いけないのよ。",
-   "en": "",
+   "en": "Honestly, why do I have to come along to[n]chase after Roy and company?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn175:5:1",
    "jp": "お嬢まで来てるのかよ。",
-   "en": "",
+   "en": "Even missy's here?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:5:3",
    "jp": "まだ、やりますか。",
-   "en": "",
+   "en": "Do you still wish to continue?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:5",
    "jp": "こ、この…[n]よくも俺の奥の手を……！！[n]お、覚えてろよ！！！",
-   "en": "",
+   "en": "Y-You... How dare you do that to my trump[n]card...!! Y-You'll pay for this!!!",
    "box": "shout",
    "speaker": "アルフォンソ"
   },
   {
    "id": "scn175:5:10",
    "jp": "隊長。[n]大丈夫ですか。",
-   "en": "",
+   "en": "Captain. Are you all right?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:12",
    "jp": "おう。ありがとよ。[n]助かったぜ。",
-   "en": "",
+   "en": "Yeah. Thanks. You saved my hide.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:5:14",
    "jp": "そうですか。[n]よかった。",
-   "en": "",
+   "en": "I see. I'm so glad.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:16",
    "jp": "それなら、多少は厳しく[n]しても大丈夫ですよね。",
-   "en": "",
+   "en": "Then it will be all right if I am a little hard[n]on you, won't it?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:21",
    "jp": "約束してくれましたよね。[n]もう、勝手に外を出歩かないと。",
-   "en": "",
+   "en": "You did promise me, Captain. That[n]you would not go wandering off on[n]your own again.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:23",
    "jp": "あ～……いや。フィンチよ。[n]これには深いワケがあってだな。",
-   "en": "",
+   "en": "Aaah... no, see, Finch. There's a real good[n]reason for this.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:5:25",
    "jp": "言ったはずですよね。[n]そうやって出歩いて、[n]傷口が開いたらどうするのかと。",
-   "en": "",
+   "en": "I did tell you, didn't I? What will you do if[n]you wander about like that and your[n]wounds open up?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:26",
    "jp": "それとも、私の言ったことなど、[n]覚えておく価値もないということ[n]でしょうか。",
-   "en": "",
+   "en": "Or are you saying that my words are not[n]even worth remembering?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:28",
    "jp": "それは……だな…。",
-   "en": "",
+   "en": "That's... well...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:5:30",
    "jp": "%sさん。[n]申し訳ありませんが、少し隊長に[n]用がありますのでお借りします。",
-   "en": "",
+   "en": "%s-san. I'm sorry, but I have[n]some business with the Captain, so I will[n]be borrowing him.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:32",
    "jp": "えっ……[n]あ、はい。どうぞ。",
-   "en": "",
+   "en": "Huh...? Oh, okay. Go ahead.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:5:34",
    "jp": "坊主。そりゃねぇだろ。[n]一緒に暴れた仲じゃねぇか。",
-   "en": "",
+   "en": "Kid. That's cold. After we went on a[n]rampage together and all?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn175:5:36",
    "jp": "それでは、隊長。[n]少し話しがあるので、あちらの方へ。",
-   "en": "",
+   "en": "Now then, Captain. I would like a little talk[n]with you, so if you would step over there.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn175:5:42",
    "jp": "まったく。[n]ロイも本当に懲りないわね。",
-   "en": "",
+   "en": "Honestly. Roy really never learns.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn175:5:44",
    "jp": "え～と……隊長と副隊長って[n]普段はいつもあんな感じなの？",
-   "en": "",
+   "en": "Um... Are the Captain and the Vice-Captain[n]always like that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn175:5:46",
    "jp": "まぁ、あんな感じね。[n]それじゃあ、わたし達も[n]帰りましょうか。",
-   "en": "",
+   "en": "Pretty much, yes. Well then, shall we[n]go home too?",
    "box": "msg",
    "speaker": "リア"
   }

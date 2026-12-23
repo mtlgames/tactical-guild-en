@@ -3,28 +3,28 @@
   {
    "id": "scn142:3:8",
    "jp": "こんな所に本当にいるのかな。",
-   "en": "",
+   "en": "Are they really in a place like this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:3:10",
    "jp": "まだ、そんなこと言ってるの？",
-   "en": "",
+   "en": "Are you still going on about that?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:11",
    "jp": "ほら、文句を言わずに[n]さっさと行くわよ。",
-   "en": "",
+   "en": "Come on, stop complaining[n]and keep moving.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:26",
    "jp": "きゃぁ！！",
-   "en": "",
+   "en": "Eeek!",
    "box": "shout",
    "speaker": "リア",
    "closes": 60
@@ -32,469 +32,469 @@
   {
    "id": "scn142:3:28",
    "jp": "はっ、馬鹿が一人引っかかったか。",
-   "en": "",
+   "en": "Hah! Caught myself one idiot, did I?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:32",
    "jp": "お前は！！",
-   "en": "",
+   "en": "It's you!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:3:34",
    "jp": "会いたかったぜ。[n]てめぇらから受けたあの屈辱[n]忘れた日はなかったぜ。",
-   "en": "",
+   "en": "I've been dying to see you. Not a day's[n]gone by that I forgot how you lot[n]humiliated me.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:36",
    "jp": "リアにいったい何をした！！",
-   "en": "",
+   "en": "What have you done to Lia!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:3:38",
    "jp": "安心しな。[n]もうすぐそこに現われるからよ。",
-   "en": "",
+   "en": "Relax. She'll pop up right over there[n]any second now.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:39",
    "jp": "転移のアートだ。[n]たまに遺跡で罠として仕掛け[n]られている奴だよ。",
-   "en": "",
+   "en": "It's a Teleport Art. You find 'em in ruins[n]sometimes, set up as traps.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:40",
    "jp": "使えるものは何でも有効利用[n]するのが、オレ達盗賊だ。",
-   "en": "",
+   "en": "Us bandits put anything we can[n]use to good use.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:41",
    "jp": "遺跡の床ごと削り取って有効利用[n]してやったんだよ。",
-   "en": "",
+   "en": "So we carved it out of the ruins, floor[n]and all, and put it to good use.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:48",
    "jp": "リア。大丈夫？",
-   "en": "",
+   "en": "Lia. Are you okay?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:3:50",
    "jp": "まさか、こんなものを仕掛けてる[n]なんて……油断したわ。",
-   "en": "",
+   "en": "I never thought they'd set up something[n]like this... I let my guard down.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:52",
    "jp": "てめぇらには用はない。[n]一緒についてくるかと思ったが[n]用心深い野郎だ。",
-   "en": "",
+   "en": "I've got no business with you lot.[n]Thought she'd come along with you, but[n]she's a careful one, damn her.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:54",
    "jp": "アシュナの野郎はどこに行った。",
-   "en": "",
+   "en": "Where'd that damn Ashna go?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:55",
    "jp": "大人しく、あの女を差し出せば、[n]命だけは助けてやるよ。",
-   "en": "",
+   "en": "Hand that woman over nice and quiet, and[n]I'll let you off with your lives.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:57",
    "jp": "馬鹿にしないで。",
-   "en": "",
+   "en": "Don't insult me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:58",
    "jp": "誰だか知らないけど、[n]こんなことしてただで済むと思ってる[n]訳じゃないでしょうね。",
-   "en": "",
+   "en": "I don't know who you are, but surely you[n]don't think you'll get away with this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:61",
    "jp": "ちょっと待て……。[n]お前、今なんて言った。",
-   "en": "",
+   "en": "Hold on a second... What did you just say?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:62",
    "jp": "まさか……俺のこと忘れたとか[n]言うんじゃねぇだろうな。",
-   "en": "",
+   "en": "Don't tell me... you've gone and[n]forgotten me.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:64",
    "jp": "え～と……%s。[n]あなたの知り合い？",
-   "en": "",
+   "en": "Um... %s. Is he a friend of yours?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:66",
    "jp": "えっ、覚えてないの？[n]ほら、アシュナさんがいた盗賊団の。",
-   "en": "",
+   "en": "Huh? You don't remember? You know, from[n]the gang of bandits Ashna-san was in.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:3:68",
    "jp": "え～と…………誰だっけ？",
-   "en": "",
+   "en": "Um... who are you again?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:3:73",
    "jp": "………そうか。[n]よ～く、わかったぜ。",
-   "en": "",
+   "en": "......I see. Oh, I see how it is.",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:75",
    "jp": "本気で俺を怒らせたいらしいな。[n]アシュナの野郎を引き渡せば[n]見逃してやろうと思ったが、",
-   "en": "",
+   "en": "You really wanna make me mad, huh? I[n]was gonna let you go if you handed over[n]that damn Ashna,",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:3:76",
    "jp": "今すぐこの場でぶっ殺してやる！",
-   "en": "",
+   "en": "but now I'll kill you right here on the spot!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:5:5",
    "jp": "早くリアを助けないと……。[n]でもどうすれば……？",
-   "en": "",
+   "en": "I have to save Lia, quickly... But how...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:9",
    "jp": "いたっ。",
-   "en": "",
+   "en": "Ow!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:11",
    "jp": "これは、石と…手紙？",
-   "en": "",
+   "en": "What's this? A stone and... a letter?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:13",
    "jp": "ピンチの時は、[n]お姉さんにお任せ～。[n]そういうことだから、",
-   "en": "",
+   "en": "In a pinch? Leave it to big sis! So, that[n]being the case,",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:5:15",
    "jp": "%s君。[n]ゼバラットをちょっとだけ、[n]引き付けてくれないかな？",
-   "en": "",
+   "en": "%s-kun, could you keep[n]Zebarat busy for just a teeny bit?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:5:17",
    "jp": "リアちゃんは[n]あたしがなんとかするから。",
-   "en": "",
+   "en": "I'll take care of Lia-chan.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:5:20",
    "jp": "アシュナさん……[n]わかりました。",
-   "en": "",
+   "en": "Ashna-san... All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:22",
    "jp": "おぃ、ゼバラット！！",
-   "en": "",
+   "en": "Hey, Zebarat!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:24",
    "jp": "あぁ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:5:26",
    "jp": "アシュナさんの居場所を[n]知りたかったら僕を捕まえてみろ。",
-   "en": "",
+   "en": "If you want to know where Ashna-san is,[n]try and catch me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:5:28",
    "jp": "いいだろう。[n]まずは、てめぇからだ！！",
-   "en": "",
+   "en": "Fine by me. You're first!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:6:9",
    "jp": "ちょこまかと逃げ回って[n]くれたみてぇだが……[n]そろそろ終わりにしてやるぜ！",
-   "en": "",
+   "en": "You've done plenty of scurrying around...[n]but it's about time I put an end to it!",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:6:11",
    "jp": "くっ……",
-   "en": "",
+   "en": "Ngh...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:7:9",
    "jp": "やっと捕まえたぜ。",
-   "en": "",
+   "en": "Finally caught you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:7:11",
    "jp": "くっ……",
-   "en": "",
+   "en": "Ngh...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:9:8",
    "jp": "さぁ、アシュナの奴の[n]居場所を吐いてもらおうか。",
-   "en": "",
+   "en": "Now then, cough it up. Where's that[n]damn Ashna?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:9:10",
    "jp": "それは……",
-   "en": "",
+   "en": "She's...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:9:14",
    "jp": "お姉さんなら、[n]わざわざ探さなくてもここにいるよ。",
-   "en": "",
+   "en": "No need to go looking for big sis.[n]I'm right here.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:9:16",
    "jp": "ずいぶんと、[n]舐めた真似してくれたわね。",
-   "en": "",
+   "en": "You've got some nerve, making a fool[n]of me like that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:9:18",
    "jp": "てめぇら！！[n]いつの間に！！",
-   "en": "",
+   "en": "You lot! When did you get here!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:9:20",
    "jp": "%s君が引き付けて[n]くれてたから、楽勝だったかな。",
-   "en": "",
+   "en": "%s-kun was keeping you busy,[n]so it was kinda a breeze.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:9:22",
    "jp": "まぁいい。[n]やっと見つけたぜ。",
-   "en": "",
+   "en": "Whatever. I've finally found you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:9:23",
    "jp": "あの時の恨み、[n]忘れたとは言わさねぇぞ。",
-   "en": "",
+   "en": "Don't you dare say you've forgotten[n]what you did to me back then.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:9:25",
    "jp": "そっちこそ。",
-   "en": "",
+   "en": "Right back at you.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:9:27",
    "jp": "リアちゃん達に手を出すなんて[n]ふざけたことしてくれるじゃない。",
-   "en": "",
+   "en": "Laying hands on Lia-chan and the[n]others. That's some stunt you pulled.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:9:28",
    "jp": "覚悟はできてるでしょうね！！",
-   "en": "",
+   "en": "You'd better be ready to pay for it!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:10:9",
    "jp": "ねぇ、リア。[n]本当にあの人のこと[n]覚えていなかったの。",
-   "en": "",
+   "en": "Hey, Lia. Did you really not remember him?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:10:11",
    "jp": "仕方ないじゃない。[n]いちいち倒した相手のことなんて[n]覚えていないわよ。",
-   "en": "",
+   "en": "What do you expect? I don't remember[n]every single person I've beaten.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:10:13",
    "jp": "%sは覚えてるの？[n]あいつが言ってる恨みっていうの。[n]たいした恨みじゃないんでしょ。",
-   "en": "",
+   "en": "Do you remember this grudge he's on[n]about, %s? It can't be[n]much of a grudge.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:10:15",
    "jp": "どうなんだろ。アジトを[n]潰されるのって……十分たいした[n]恨みのような気もするけど。",
-   "en": "",
+   "en": "I wonder. Having your hideout[n]wrecked... seems like plenty to hold a[n]grudge over, to me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:10:17",
    "jp": "呆れた、[n]盗賊のくせに心の狭い奴。[n]いいじゃない、生きてるんだから。",
-   "en": "",
+   "en": "Unbelievable. So petty, and he calls[n]himself a bandit. He's alive, so what's[n]the problem?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:10:18",
    "jp": "逆恨みもいい所ね。[n]盗賊なんて何されたって文句も[n]言えないような立場のくせに。",
-   "en": "",
+   "en": "He has no right to a grudge. A bandit is[n]in no position to complain, whatever[n]anyone does to him.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:10:20",
    "jp": "……そういえば[n]あの時もそんなこと言ってたね。",
-   "en": "",
+   "en": "...Come to think of it, you said the same[n]thing back then, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn142:11:9",
    "jp": "あっ、アシュナ。[n]……助けてくれてありがとう。",
-   "en": "",
+   "en": "Ah, Ashna. ...Thank you for saving me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:11:11",
    "jp": "えっ、リアちゃん。[n]今、何か言った？",
-   "en": "",
+   "en": "Huh? Lia-chan, did you say[n]something just now?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:11:13",
    "jp": "別に、何も言ってないわよ。",
-   "en": "",
+   "en": "No, I didn't say anything.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn142:11:15",
    "jp": "そうなんだ。[n]ありがとうって聞こえた気が[n]したけど。",
-   "en": "",
+   "en": "Is that so? I could've sworn I heard[n]a \"thank you\".",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:11:17",
    "jp": "お姉さんの気のせいだったのかな？",
-   "en": "",
+   "en": "Was big sis just hearing things?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:11:19",
    "jp": "しっかり聞こえてるじゃない！！",
-   "en": "",
+   "en": "You heard me just fine!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn142:12:9",
    "jp": "ようやく見つけたぞ。[n]会いたかったぜ。",
-   "en": "",
+   "en": "Finally found you. I've been[n]dying to see you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:12:11",
    "jp": "う～ん、別にあたしは[n]そうでもなかったかな？",
-   "en": "",
+   "en": "Hmm, can't say I felt the same.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:12:13",
    "jp": "てめぇに潰されたアジトの[n]恨み忘れたとは言わさねぇぞ。",
-   "en": "",
+   "en": "Don't you dare say you've forgotten how[n]you wrecked my hideout.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn142:12:15",
    "jp": "うんうん、アレは不幸な事故[n]だったとお姉さんもそう思うわ。",
-   "en": "",
+   "en": "Yep, yep. Your big sis agrees, that was a[n]very unfortunate accident.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn142:12:17",
    "jp": "アレのどこが不幸な事故だ！！",
-   "en": "",
+   "en": "How the hell was that an accident!?",
    "box": "shout",
    "speaker": "ゼバラット"
   }

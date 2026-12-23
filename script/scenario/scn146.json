@@ -3,63 +3,63 @@
   {
    "id": "scn146:3:9",
    "jp": "逃げ出さずに、良く来たな。",
-   "en": "",
+   "en": "So you came and didn't run off.[n]Good for you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:10",
    "jp": "だが、奇跡がそう何度も続くなんて[n]思うんじゃねぇぞ。",
-   "en": "",
+   "en": "But don't you go thinking miracles just[n]keep on happening.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:12",
    "jp": "そっかな。[n]2度あることは3度あるって[n]言わない？",
-   "en": "",
+   "en": "You think? Don't they say things that[n]happen twice happen three times?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:3:14",
    "jp": "あぁ、そうだったな。[n]小細工好きのお前がいたんだったな。",
-   "en": "",
+   "en": "Oh, that's right. We've got you here, and[n]you just love your little tricks.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:15",
    "jp": "だから、その万が一が起きないように[n]とびっきりのゲストを用意して[n]おいたぜ。",
-   "en": "",
+   "en": "So to make sure there's no freak[n]accident, I've got a very special[n]guest lined up.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:20",
    "jp": "ようやく、私の出番ですか。[n]少し待たせすぎなのではなくて？",
-   "en": "",
+   "en": "My turn at last, is it? Have you not kept[n]me waiting rather too long?",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn146:3:21",
    "jp": "ごきげんよう。リアさん。",
-   "en": "",
+   "en": "Good day to you, Lia-san.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn146:3:22",
    "jp": "学園を辞めて、学士になったとは[n]聞いていましたが、まさかこんな[n]形でお会いすることになるとは",
-   "en": "",
+   "en": "I had heard that you left the[n]Academy and became a Scholar, but I[n]never dreamed",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn146:3:23",
    "jp": "思いませんでしたわ。",
-   "en": "",
+   "en": "that we would meet again like this.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -73,581 +73,581 @@
   {
    "id": "scn146:3:27",
    "jp": "ご、き、げ、ん、よう。リアさん。",
-   "en": "",
+   "en": "Good. Day. To. You. Lia-san.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn146:3:29",
    "jp": "え～と……誰だっけ？",
-   "en": "",
+   "en": "Um... who are you again?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:3:31",
    "jp": "忘れた振りをしようとしても[n]無駄ですよ。リアさん。",
-   "en": "",
+   "en": "It is no use pretending to have[n]forgotten, Lia-san.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn146:3:32",
    "jp": "貴方の永遠のライバルである、[n]この私、サーラ=イクトナのことを[n]忘れたなどとありえませんわ。",
-   "en": "",
+   "en": "You could not possibly have forgotten[n]me, Sarah Ictona, your eternal rival!",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:34",
    "jp": "それで、そのライバルのあなたが[n]一体わたしになんの用なのよ。",
-   "en": "",
+   "en": "So, what does this rival of mine[n]want with me?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:3:36",
    "jp": "あくまでも忘れた振りをすると[n]言うのですか、良いでしょう。",
-   "en": "",
+   "en": "You insist on pretending you have[n]forgotten? Very well.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:37",
    "jp": "それでは、存分に私のことを[n]思い出させて差し上げますわ。",
-   "en": "",
+   "en": "Then I shall make you remember me to[n]your heart's content.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:38",
    "jp": "おいでなさい。[n]私の可愛いゴーレム。",
-   "en": "",
+   "en": "Come forth, my darling golem!",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:45",
    "jp": "おい、勝手に何をやっている。[n]話がちがうじゃねぇか。",
-   "en": "",
+   "en": "Oi, what d'you think you're doing? This[n]ain't what we agreed.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:47",
    "jp": "ゼバラット様。この子を[n]お貸しするという話でしたが[n]気が変わりましたわ。",
-   "en": "",
+   "en": "Zebarat-sama. I did agree to lend you[n]this child, but I have changed my mind.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:48",
    "jp": "この私の力もお貸しして[n]差し上げます。",
-   "en": "",
+   "en": "I shall lend you my own power as well.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:50",
    "jp": "ふざけるなよ。[n]そいつらは、俺の獲物だ。[n]勝手な真似するんじゃねぇ。",
-   "en": "",
+   "en": "Don't screw with me. That lot's my prey.[n]Don't you go doing as you please.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:52",
    "jp": "それを言うのでしたら、[n]リアさんは、私のライバルです。",
-   "en": "",
+   "en": "By that reasoning, Lia-san is my rival.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:53",
    "jp": "貴方こそ余計な真似はしないで[n]下さい。",
-   "en": "",
+   "en": "It is you who should kindly not meddle.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:55",
    "jp": "余計な真似だと？[n]誰が高い金払って[n]お前を雇っていると思っていやがる。",
-   "en": "",
+   "en": "Meddle!? Who d'you think is paying[n]through the nose to hire you?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:56",
    "jp": "契約破棄なら金を返しやがれ。",
-   "en": "",
+   "en": "If you're breaking the contract, gimme[n]my money back.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:58",
    "jp": "それは不可能です。[n]この子を作るのに全て[n]使ってしまいましたから。",
-   "en": "",
+   "en": "That is impossible. I spent every last coin[n]on making this child.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:59",
    "jp": "それに、雇い主だからと言って[n]そのような命令を聞くいわれは[n]ありません。",
-   "en": "",
+   "en": "Besides, being my employer gives you no[n]right to order me about like that.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:62",
    "jp": "う～ん、面倒くさそうな話に[n]なってきたし……今の内に[n]逃げよっか。",
-   "en": "",
+   "en": "Hmm, this is turning into kind of a hassle...[n]Wanna run for it while we can?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:3:64",
    "jp": "そうね。[n]さすがに、ゴーレムまで付いてくると[n]骨が折れるわ。",
-   "en": "",
+   "en": "Yes, let's. With a golem on top of[n]everything, even I would have my work[n]cut out for me.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:3:66",
    "jp": "無駄ですわよ。[n]この辺りには、保護のアートを[n]利用した結界を貼っておきました。",
-   "en": "",
+   "en": "It is no use. I have put up a barrier[n]around this area with a Protection Art.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:67",
    "jp": "この私の許可無しに、この辺りから[n]出ることはできませんわ。",
-   "en": "",
+   "en": "Without my permission, you cannot[n]leave this place.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:3:68",
    "jp": "それでは、行きますわよ。",
-   "en": "",
+   "en": "Now then, here I come!",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:5:10",
    "jp": "よし、やった。",
-   "en": "",
+   "en": "Yes! Got it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:5:12",
    "jp": "無駄ですわよ。[n]立ち上がりなさい。[n]私の可愛いゴーレム。",
-   "en": "",
+   "en": "It is no use. Rise, my darling golem!",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:5:14",
    "jp": "復活した！",
-   "en": "",
+   "en": "It came back to life!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:5:16",
    "jp": "私のゴーレムは特別製ですから[n]核は別の所に移してあります。",
-   "en": "",
+   "en": "My golem is specially made, you see. I[n]have moved its core to another place.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:5:17",
    "jp": "ですから、何度体を破壊しても[n]核が無事である限り、何度でも[n]復活いたしますわ。",
-   "en": "",
+   "en": "So however often you destroy its body,[n]it shall revive as long as its core is safe.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:5:19",
    "jp": "つまり、先に核を壊せって[n]ことだよね。[n]面倒なゴーレムだね。",
-   "en": "",
+   "en": "So we've gotta smash the core first,[n]huh? What a pain of a golem.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:5:21",
    "jp": "とっとと観念した方が[n]いいんじゃねぇか。てめぇら。",
-   "en": "",
+   "en": "How about you just give up[n]already, you lot?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:6:9",
    "jp": "これを壊せば！！",
-   "en": "",
+   "en": "If I break this...!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn146:6:19",
    "jp": "やりますわね。[n]さすがは私のライバルです。",
-   "en": "",
+   "en": "Well done. I would expect no[n]less of my rival.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:6:23",
    "jp": "なんだかわかんないけど、[n]とりあえず壊しとくね。",
-   "en": "",
+   "en": "Dunno what this is, but I'll go ahead and[n]smash it anyway.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:6:33",
    "jp": "あぁ、私のゴーレムが……[n]流石ですね。それが私のゴーレムの[n]核であると見抜くなんて。",
-   "en": "",
+   "en": "Ah, my golem... Impressive. To think you[n]saw through to my golem's core.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:6:34",
    "jp": "ですが、まだ私は負けた訳では[n]ありません。[n]さぁ、行きますわよ。",
-   "en": "",
+   "en": "But I have not lost yet. Now, here I come!",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:7:9",
    "jp": "リアって確か、ヴァイスの街の[n]学園に行ってたんだよね？",
-   "en": "",
+   "en": "Lia, you used to go to the Academy in[n]Weiss, didn't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:7:11",
    "jp": "あの人も、学園って言ってたし[n]もしかして、その時の[n]友達じゃないかな？",
-   "en": "",
+   "en": "She mentioned the Academy too,[n]so maybe she's a friend of yours[n]from back then?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:7:13",
    "jp": "え～と、あの頃ってわたし[n]学士になるのに夢中で、あんまり[n]他のことって覚えてないのよね。",
-   "en": "",
+   "en": "Um... I was so set on becoming a Scholar in[n]those days, I don't remember much else.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:7:15",
    "jp": "けど、ライバルって言ってるよ。[n]本当に覚えてないの？",
-   "en": "",
+   "en": "But she says she's your rival. Do you[n]really not remember her?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:7:17",
    "jp": "う～ん。確かにあれくらい印象が[n]強いと簡単に忘れるはずないん[n]だけど……。",
-   "en": "",
+   "en": "Hmm. It's true that nobody should be able[n]to forget a person that memorable, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:7:18",
    "jp": "どうしても、結びつかないのよね。[n]あっ、でもあの顔には確かに見覚え[n]あるような気もするし……。",
-   "en": "",
+   "en": "I just can't connect the two. Ah, but[n]I do sort of feel like I've seen that[n]face before...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:8:9",
    "jp": "ゼバラットも災難だよね。[n]今回の挑戦状、どっちがメインか[n]わかんなくない？",
-   "en": "",
+   "en": "Poor Zebarat, huh? Can you even[n]tell which of them this challenge is[n]about anymore?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:8:11",
    "jp": "確かに……あのサーラさんって人[n]印象強いですから。",
-   "en": "",
+   "en": "True... That Sarah-san does leave quite[n]an impression.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:8:13",
    "jp": "そうだよねぇ～。[n]あっ、でも、お姉さんの[n]面白センサーが反応してるから、",
-   "en": "",
+   "en": "Doesn't she just? Ah, but your big sis's[n]fun sensor is tingling,",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:8:14",
    "jp": "もっと凄い秘密が隠れてるはずだよ。",
-   "en": "",
+   "en": "so there's gotta be some even juicier[n]secret hidden here.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:8:16",
    "jp": "お、面白センサー？？",
-   "en": "",
+   "en": "F-Fun sensor??",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:9:9",
    "jp": "くそっ、てめぇらと[n]出会ってからはケチがつきまくりだ。",
-   "en": "",
+   "en": "Damn it! Nothing but rotten luck ever[n]since I ran into you lot.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:9:11",
    "jp": "なけなしの金で買った[n]ゴーレムも、訳のわかんねぇことに[n]なっちまったし。",
-   "en": "",
+   "en": "Spent my last coins on that golem, and[n]now that's gone all screwy on me too.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:9:14",
    "jp": "ゼドギアの奴も[n]捕まっちまうし最悪だぜ。",
-   "en": "",
+   "en": "And that Zedgia went and got himself[n]caught. This is the pits.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:9:16",
    "jp": "なら、盗賊なんてやめて…",
-   "en": "",
+   "en": "Then why not stop being a bandit and...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:9:18",
    "jp": "馬鹿言うんじゃねぇ！！[n]一度、盗賊をやっちまうとな、[n]馬鹿らしくて普通に働けるかよ！",
-   "en": "",
+   "en": "Don't be stupid! Once you've been a[n]bandit, honest work's a joke! Who[n]could stand it!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:10:9",
    "jp": "いい加減、しつこいんじゃない？",
-   "en": "",
+   "en": "Don't you think you're being a little[n]too persistent?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:10:11",
    "jp": "かもしれねぇな。[n]最近は、寝ても覚めてもてめぇらの[n]ことが忘れられねぇよ。",
-   "en": "",
+   "en": "Maybe I am. These days, awake or asleep,[n]I can't get you lot out of my head.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:10:13",
    "jp": "それって、告白？[n]ごめんなさい。興味ないから。",
-   "en": "",
+   "en": "Is that a love confession? I'm sorry. I'm[n]not interested.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:10:15",
    "jp": "全然ちげぇよ！！！[n]恨みでだ！！[n]ふざけたこと言ってんじゃねぇ！！",
-   "en": "",
+   "en": "Not even close! 'Cause I hate your guts![n]Quit talking crap!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:11:9",
    "jp": "全部てめぇのせぇだ。[n]てめぇさえいなければよぉ！！",
-   "en": "",
+   "en": "This is all your fault! If it wasn't for you...!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:11:11",
    "jp": "そっかな、自業自得って奴じゃない？",
-   "en": "",
+   "en": "You think? Isn't that what they call[n]reaping what you sow?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:11:13",
    "jp": "どこがだよ！！",
-   "en": "",
+   "en": "How d'you figure that!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:11:15",
    "jp": "だってほら、盗賊なんて[n]やってなかったら、こんなことには[n]ならなかったんじゃないかな？",
-   "en": "",
+   "en": "I mean, look, if you'd never been a[n]bandit, you wouldn't have ended up[n]like this, right?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:11:17",
    "jp": "お、お前だって盗賊だろうが。[n]偉そうなこと言ってんじゃねぇよ！",
-   "en": "",
+   "en": "Y-You're a thief yourself, damn it! Don't[n]you get all high and mighty with me!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:11:19",
    "jp": "まぁ、そうなんだけどさ。",
-   "en": "",
+   "en": "Well, yeah, there is that.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:11:21",
    "jp": "お姉さんは、盗賊始めた時に[n]そこら辺の覚悟はできてるよ！！[n]ケチ臭いこというんじゃない！！",
-   "en": "",
+   "en": "But big sis was ready for all that the day[n]she became a thief! So quit your sniveling!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:12:9",
    "jp": "貴方、リアさんと随分仲が[n]よろしいようですが。",
-   "en": "",
+   "en": "You there. You seem to be on awfully[n]good terms with Lia-san.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:12:11",
    "jp": "貴方……[n]リアさんとどういう関係なのですか？",
-   "en": "",
+   "en": "Just what... is your[n]relationship to Lia-san?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:12:13",
    "jp": "関係……て言われても……。",
-   "en": "",
+   "en": "Relationship...? How do I put it...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:12:15",
    "jp": "わかりましたわ。[n]貴方、リアさんの下僕ね。",
-   "en": "",
+   "en": "I see it now. You are Lia-san's servant.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:12:17",
    "jp": "そうに、違いありませんわ。[n]リアさんが、貴方のような方を側に[n]置く理由は他に考えられませんもの。",
-   "en": "",
+   "en": "It must be so. I can think of no other[n]reason why Lia-san would keep the likes[n]of you at her side.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:12:19",
    "jp": "げ、下僕……",
-   "en": "",
+   "en": "S-Servant...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn146:12:21",
    "jp": "ですが…下僕であっても、[n]目障りであることには[n]変わりありません。",
-   "en": "",
+   "en": "However... servant or not, you are[n]still an eyesore.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:12:23",
    "jp": "ぶっとばして差し上げますわ。",
-   "en": "",
+   "en": "I shall send you flying.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:13:9",
    "jp": "サーラ……サーラ…？",
-   "en": "",
+   "en": "Sarah... Sarah...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:13:11",
    "jp": "リアさん！！[n]思い出して下さったのですか！！",
-   "en": "",
+   "en": "Lia-san! Have you remembered me!?",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:13:13",
    "jp": "人違いじゃない？",
-   "en": "",
+   "en": "Don't you have the wrong person?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:13:15",
    "jp": "い～え。この永遠のライバルである[n]この私がリアさんのことを間違える[n]なんてありえません！！",
-   "en": "",
+   "en": "I do not! I, your eternal rival, could never[n]mistake anyone else for you, Lia-san!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:13:17",
    "jp": "……やっぱり聞き覚えの[n]ある声なんだけど……。",
-   "en": "",
+   "en": "...I'm sure I've heard that voice[n]before, though...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:13:19",
    "jp": "思い出そうとすると…[n]…寒気が……。",
-   "en": "",
+   "en": "When I try to remember... I get the chills...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn146:14:9",
    "jp": "貴方、リアさんと随分仲が[n]よろしいようですが。",
-   "en": "",
+   "en": "You there. You seem to be on awfully[n]good terms with Lia-san.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:14:11",
    "jp": "貴方……[n]リアさんとどういう関係なのですか？",
-   "en": "",
+   "en": "Just what... is your[n]relationship to Lia-san?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:14:13",
    "jp": "あたし？[n]あたしは、リアちゃんのお姉さんの[n]ようなもんだね。",
-   "en": "",
+   "en": "Me? I'm kinda like Lia-chan's big sis.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:14:15",
    "jp": "なっ、リアさんのお姉さん変わり……[n]…そそそれでは、リアさんから[n]お姉様などと呼ばれているのですか？",
-   "en": "",
+   "en": "What!? Like a sister to Lia-san......[n]Th-Th-Then does Lia-san call you[n]\"dear Sister\"!?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:14:17",
    "jp": "えっ、それはないけど……[n]面白そうだし、今度呼んでもらおう。",
-   "en": "",
+   "en": "Huh? No, she doesn't... But that sounds[n]fun. I'll get her to do it sometime.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn146:14:19",
    "jp": "いけません！！！[n]そんなこと、絶対にいけません！！",
-   "en": "",
+   "en": "You must not! That must never,[n]ever happen!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn146:14:21",
    "jp": "リアさんの永遠のライバルである[n]この私、サーラ=イクトナの目の黒い[n]うちは、絶対に許しませんよ！！",
-   "en": "",
+   "en": "As long as I, Sarah Ictona, Lia-san's[n]eternal rival, live and breathe, I shall[n]never allow it!",
    "box": "shout",
    "speaker": "サーラ"
   }

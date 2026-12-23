@@ -3,70 +3,70 @@
   {
    "id": "scn155:1:3",
    "jp": "くそっ、俺のことはもういい。[n]だから、早くお前達だけで逃げろ！！",
-   "en": "",
+   "en": "Damn it, never mind me! Just run, you two,[n]while you can!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn155:1:5",
    "jp": "絶対に嫌！！",
-   "en": "",
+   "en": "No! Never!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn155:1:7",
    "jp": "あと少し…あと少しくらいは……[n]何とかなりますよ。",
-   "en": "",
+   "en": "Just a bit more... We can manage... just a[n]little bit more...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn155:1:22",
    "jp": "なっ、なんだ？[n]時間まで、まだあと少しあった[n]はずだが………。",
-   "en": "",
+   "en": "Wh-What? There should've been a little[n]time left on that thing...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn155:1:24",
    "jp": "助かったのか……。",
-   "en": "",
+   "en": "Are we saved...?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn155:2:13",
    "jp": "きゃぁ！！",
-   "en": "",
+   "en": "Eeek!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn155:2:15",
    "jp": "くそっ、あと少し[n]頑張れば、時間なのに……。",
-   "en": "",
+   "en": "Damn, if we could just hold on a little[n]longer, the time would be up...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn155:2:17",
    "jp": "もういい。俺のことはもういい。[n]だから、早くお前達だけで逃げろ！！",
-   "en": "",
+   "en": "Enough! Never mind me! Just run, you two,[n]while you can!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn155:2:32",
    "jp": "やっと時間が来たのか…。[n]だが時間まではあと少しあった[n]はずだが………。",
-   "en": "",
+   "en": "Time's up at last... But there should've[n]been a little left on that thing...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn155:3:4",
    "jp": "なんとか間に合ったみたいですね。",
-   "en": "",
+   "en": "It appears I made it in time.",
    "box": "msg",
    "speaker": "イングリッド"
   }

@@ -3,322 +3,322 @@
   {
    "id": "scn172:1:1",
    "jp": "全く、私が敵だと言うことが[n]わからないのですか？",
-   "en": "",
+   "en": "Honestly, do you people not understand[n]that I am your enemy?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:3",
    "jp": "ベッドから動けない人が[n]何を言っても怖くないっスね。",
-   "en": "",
+   "en": "Say what you like, a guy who can't get[n]outta bed isn't scary.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn172:1:5",
    "jp": "はぁ、嘆かわしい。[n]重傷者に対して、なんて酷い扱い。",
-   "en": "",
+   "en": "Haah, how deplorable. What a cruel way to[n]treat a gravely wounded man.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:7",
    "jp": "インナ様……[n]どうして手加減したのですか？",
-   "en": "",
+   "en": "Inna-sama... why did you hold back?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:9",
    "jp": "はて、なんのことですか？",
-   "en": "",
+   "en": "Dear me, whatever do you mean?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:11",
    "jp": "ごまかさないで下さい。[n]ヴァーラ様に並ぶとも劣らないと[n]言われたあなたが、",
-   "en": "",
+   "en": "Please do not dodge the question.[n]You were said to be every bit the[n]equal of Vaara-sama.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:12",
    "jp": "あの程度のはずがありません。",
-   "en": "",
+   "en": "That cannot have been all you can do.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:14",
    "jp": "はぁ、わかっちゃいましたか。[n]そうですね。確かにアレは[n]私の全力ではありません。",
-   "en": "",
+   "en": "Haah, so you noticed. Yes, you are right.[n]That was not my full strength.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:16",
    "jp": "どうして手加減を？",
-   "en": "",
+   "en": "Why did you hold back?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn172:1:18",
    "jp": "手加減という訳じゃないんですよ。[n]あの場では、アレが私の全力です。",
-   "en": "",
+   "en": "It is not that I held back, you see. In[n]that place, that was my full strength.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:19",
    "jp": "力が入らなくなるんですよ。",
-   "en": "",
+   "en": "The strength simply goes out of me.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:21",
    "jp": "自分が何処に行こうとしているのか、[n]何をしようとしているのかを[n]考えてしまうとね。",
-   "en": "",
+   "en": "Once I begin to think about where I am[n]going, and what I am about to do.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:23",
    "jp": "何度斬っても、何度聞いても、[n]慣れる事はできません。",
-   "en": "",
+   "en": "However many times I cut people down,[n]however many times I hear their cries, I[n]cannot get used to it.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:24",
    "jp": "例え、それが最善のための一手[n]だとしても、無力な人をこの手に[n]かけるという行為はね。",
-   "en": "",
+   "en": "To killing the powerless with my own[n]hands. Not even if it is the best[n]move there is.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:26",
    "jp": "それよりも、私を[n]助けてよかったのですか？",
-   "en": "",
+   "en": "More to the point, are you sure you[n]should have saved me?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:27",
    "jp": "傷が治れば、またこの村を[n]襲うかもしれませんよ。",
-   "en": "",
+   "en": "Once my wounds have healed, I may well[n]attack this village again.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:29",
    "jp": "でも、インナさんの傷が治る頃には[n]この村はすっかり復興してるっスよ。",
-   "en": "",
+   "en": "But by the time you're healed up,[n]Inna-san, this village'll be all[n]rebuilt, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn172:1:31",
    "jp": "一度立った噂は……中々消せない。[n]でしたよね。",
-   "en": "",
+   "en": "Once a rumor has spread... it does not die[n]down easily. Is that not what you said?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:32",
    "jp": "噂が立ってしまった後では、[n]成果と襲撃の労力が見合わないの[n]ではないでしょうか？",
-   "en": "",
+   "en": "Once it has spread, would the results of[n]an attack still be worth the effort?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:34",
    "jp": "そうですね。[n]確かに……そうです。",
-   "en": "",
+   "en": "I suppose not. No... they would not.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:36",
    "jp": "私としたことが、大失敗ですね。",
-   "en": "",
+   "en": "How unlike me. A colossal failure, I'm afraid.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:38",
    "jp": "インナさんも、しばらく、[n]この村にいればわかるっスよ。",
-   "en": "",
+   "en": "Stick around this village for a while,[n]Inna-san, and you'll see.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn172:1:39",
    "jp": "この村が、反乱なんて[n]だいそれたことする訳ないっスよ。",
-   "en": "",
+   "en": "No way would this village do anything as[n]crazy as a rebellion.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn172:1:42",
    "jp": "そうでしょうね。",
-   "en": "",
+   "en": "No, I don't suppose it would.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:44",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn172:1:46",
    "jp": "12年前のあの時と同じく、[n]誰かが、何かの目的のため騎士団を[n]利用したのでしょうね。",
-   "en": "",
+   "en": "Just like 12 years ago, someone must[n]have used the Knights for some[n]purpose of their own.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:48",
    "jp": "インナ様……。",
-   "en": "",
+   "en": "Inna-sama...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:50",
    "jp": "私が、何年この仕事をやってると[n]思っているんですか？",
-   "en": "",
+   "en": "How many years do you think I have been[n]doing this job?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:51",
    "jp": "そういった村には、独特の気配と[n]いうものがあるんですよ。",
-   "en": "",
+   "en": "Villages like that have a certain air about[n]them, you see.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:52",
    "jp": "ですが、この村にはありません。[n]本当は、わかっていました。",
-   "en": "",
+   "en": "But this one does not. The[n]truth is, I knew.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:54",
    "jp": "そんな！！[n]わかっていて、どうして！！",
-   "en": "",
+   "en": "What!? You knew, and you[n]still did it!? Why!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn172:1:56",
    "jp": "そう言えば、あの時も[n]同じことを言われましたね。",
-   "en": "",
+   "en": "Come to think of it, I was told the very[n]same thing back then.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:58",
    "jp": "あの時は、拳がセットで付いてました[n]けどね。今思えば、私には似合わない[n]良くできた部下でした。",
-   "en": "",
+   "en": "Though that time, it came with a fist.[n]Looking back, a fine subordinate, far too[n]good for the likes of me.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:59",
    "jp": "もう、騎士団を辞めてしまいました[n]けどね。",
-   "en": "",
+   "en": "And one who has since left the[n]Knights, I'm afraid.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:62",
    "jp": "最初から……こうするつもりだったの[n]ですか？",
-   "en": "",
+   "en": "Did you intend it to end this way... from[n]the very beginning?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:64",
    "jp": "買い被らないで下さい。[n]成り行きですよ。",
-   "en": "",
+   "en": "Now, now, don't overrate me. It simply[n]turned out that way.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:66",
    "jp": "それで、2人はまだ騎士団には[n]戻らないのですか？",
-   "en": "",
+   "en": "So, will you two not be coming back to the[n]Knights yet?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:67",
    "jp": "今なら特別に、私が口添え[n]してあげますよ。",
-   "en": "",
+   "en": "If you do it now, I'll put in a good word for[n]you, as a special favor.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:69",
    "jp": "すみません。インナさん。[n]オレはまだ騎士団には戻れないっス。",
-   "en": "",
+   "en": "Sorry, Inna-san. I can't go back to[n]the Knights yet.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn172:1:71",
    "jp": "そうですか……[n]ロゼッタも同じ気持ちなんだね。",
-   "en": "",
+   "en": "I see... And you feel the same way, don't[n]you, Rosetta?",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:73",
    "jp": "すみません。",
-   "en": "",
+   "en": "I am sorry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn172:1:75",
    "jp": "まったく、本当に優秀な人材は[n]さっさと騎士団を離れて行って[n]しまう。",
-   "en": "",
+   "en": "Honestly, the truly talented ones are[n]always so quick to leave the Knights.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:76",
    "jp": "困ったものですね。",
-   "en": "",
+   "en": "It's quite a problem.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:77",
    "jp": "さっ、若い人がいつまでも、病室に[n]いる物じゃありませんよ。",
-   "en": "",
+   "en": "Now then, a sickroom is no place for[n]young people to linger.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:79",
    "jp": "面会時間は終わりです。[n]どこへでも好きに行きなさい。[n]元気にやるんですよ。",
-   "en": "",
+   "en": "Visiting hours are over. Go wherever you[n]please. And do take care of yourselves.",
    "box": "msg",
    "speaker": "インナ"
   },
   {
    "id": "scn172:1:81",
    "jp": "はい。インナ様も。[n]どうか、お元気で。",
-   "en": "",
+   "en": "Yes. You as well, Inna-sama.[n]Please, take care.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

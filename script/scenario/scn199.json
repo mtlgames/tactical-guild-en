@@ -3,49 +3,49 @@
   {
    "id": "scn199:1:16",
    "jp": "残念だったな。[n]お前達の行為は無駄だったようだな。",
-   "en": "",
+   "en": "Too bad. It looks like you did all[n]this for nothing.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn199:1:18",
    "jp": "間に合わなかった。[n]……これ以上ここにいても[n]捕まるだけだ……ここは退こう。",
-   "en": "",
+   "en": "We didn't make it in time. ...If we stay here,[n]we'll only get caught... Let's fall back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn199:2:13",
    "jp": "さっ、マルティーニさん。[n]逃げますよ。急いで。",
-   "en": "",
+   "en": "Come on, Martini-san. We're getting out[n]of here. Hurry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn199:2:15",
    "jp": "てめぇは……！[n]いったい何考えてやがる。",
-   "en": "",
+   "en": "You're that...! What the hell are[n]you thinking?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn199:2:17",
    "jp": "カルディナさんから、[n]あなたを助けるように[n]頼まれました。",
-   "en": "",
+   "en": "Cardina-san asked me to save you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn199:2:19",
    "jp": "あいつ……余計なことを…[n]…で、どこに逃げればいいんだ。",
-   "en": "",
+   "en": "That girl... Sticking her nose in... So, where[n]do we run to?",
    "box": "msg",
    "speaker": "マルティーニ"
   },
   {
    "id": "scn199:2:21",
    "jp": "はい。ついて来て下さい。",
-   "en": "",
+   "en": "Right. Please follow me.",
    "box": "msg",
    "speaker": "(hero)"
   }

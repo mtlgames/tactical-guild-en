@@ -3,308 +3,308 @@
   {
    "id": "scn147:1:1",
    "jp": "リアさん。[n]これで終わりです。",
-   "en": "",
+   "en": "Lia-san. This is the end.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:1:3",
    "jp": "それとも、こっからまたいつもの[n]卑怯な手で挽回できるとか思ってる[n]んじゃねぇだろうな。",
-   "en": "",
+   "en": "Or d'you still think you can turn it around[n]with one of your usual dirty tricks?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:1:5",
    "jp": "う～ん、今回ばっかりはきついわね。[n]お姉さんはネタ切れだけど、[n]そっちは？",
-   "en": "",
+   "en": "Hmm, this one's kinda rough, even[n]for us. Big sis is fresh out of tricks.[n]How about you?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn147:1:7",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn147:1:9",
    "jp": "こんな奴らに負けるなんて……。",
-   "en": "",
+   "en": "I can't believe we lost to people like this...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:2:1",
    "jp": "くっ、リアさん。[n]さすがですわ。",
-   "en": "",
+   "en": "Ngh... Lia-san. Magnificent, as ever.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:2:3",
    "jp": "ねぇ、本当にわたしの知り合いなの？[n]人違いとかじゃなくて？",
-   "en": "",
+   "en": "Listen, do you really know me? You[n]haven't got the wrong person?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:1",
    "jp": "まだ……思い出しませんか[n]この私のことを……。",
-   "en": "",
+   "en": "Do you still... not remember me...?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:2",
    "jp": "それとも、昔みたいにこう呼べば[n]思い出してくれますか。",
-   "en": "",
+   "en": "Or will you remember if I call you what I[n]used to call you, long ago?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:5",
    "jp": "リアお姉様。",
-   "en": "",
+   "en": "Dear Sister Lia.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:7",
    "jp": "お姉様って………。",
-   "en": "",
+   "en": "\"Dear Sister\"......?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:10",
    "jp": "あぁぁ！！！[n]あなた、あのサーラなの！！！",
-   "en": "",
+   "en": "Aaah! You're THAT Sarah!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:12",
    "jp": "そうです。あのサーラです。[n]あぁ、やっと思い出してくださったの[n]ですね。リアお姉様！！",
-   "en": "",
+   "en": "Yes! I am that Sarah! Ah, you have[n]remembered me at last, dear Sister Lia!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:14",
    "jp": "お姉様が学園を辞めてから……[n]私は決めたのです。",
-   "en": "",
+   "en": "After you left the Academy, dear Sister...[n]I made up my mind.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:16",
    "jp": "お姉様のお側にいるに相応しい[n]女性になろうと……。",
-   "en": "",
+   "en": "I would become a woman worthy of[n]standing at dear Sister's side...",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:18",
    "jp": "お姉様のライバルになろうと！！",
-   "en": "",
+   "en": "I would become dear Sister's rival!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:20",
    "jp": "え～と、どういうことかな。[n]リアちゃん。",
-   "en": "",
+   "en": "Um... What's this all about, Lia-chan?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn147:3:22",
    "jp": "まずい…まずいわ。[n]そうだった……ここにはサーラが[n]いたんだった……うっかりしてたわ。",
-   "en": "",
+   "en": "This is bad... This is very bad. That's[n]right... Sarah was here... It completely[n]slipped my mind.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:24",
    "jp": "おい。[n]どういうことだ。",
-   "en": "",
+   "en": "Oi. What's going on here?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:26",
    "jp": "あら、貴方。まだいましたの。[n]お姉様が私のことを思い出して[n]くださった以上、貴方は不要です。",
-   "en": "",
+   "en": "Oh, are you still here? Now that dear[n]Sister has remembered me, you are no[n]longer needed.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:27",
    "jp": "お引取り下さいませ。",
-   "en": "",
+   "en": "Kindly take your leave.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:29",
    "jp": "てめぇ！！[n]舐めたことを言ってんじゃねぇぞ！！[n]さっさとそいつらを渡せ！！",
-   "en": "",
+   "en": "Damn you! Don't you mess with me! Hand[n]that lot over, now!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:30",
    "jp": "俺達はな、そいつらに[n]恨みがあるんだよ！！",
-   "en": "",
+   "en": "We've got a grudge to settle with 'em!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:32",
    "jp": "貴方、先程もそのようなことを言って[n]おりましたが………",
-   "en": "",
+   "en": "You did say something of the[n]sort earlier......",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:33",
    "jp": "まさか、私のお姉様に危害を加え[n]ようと言うのではないでしょうね。",
-   "en": "",
+   "en": "Surely you do not mean to say that you[n]intend to harm my dear Sister?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:35",
    "jp": "当たり前だろうが！！[n]このまま、何もせずに引き下がれる[n]わけねぇだろ！！",
-   "en": "",
+   "en": "'Course I do! You think I can just slink off[n]without doing a thing!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:37",
    "jp": "そう……そうですか。[n]私のお姉様に危害を加える。[n]そう言いましたか……。",
-   "en": "",
+   "en": "I see... Is that so? You will harm my dear[n]Sister. That is what you said...",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:46",
    "jp": "なっ、てめぇ。[n]何考えている！？",
-   "en": "",
+   "en": "Wha... Hey, you. What d'you think[n]you're doing!?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:48",
    "jp": "お、俺はお前の雇い主だぞ！！",
-   "en": "",
+   "en": "I-I'm your employer, damn it!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:50",
    "jp": "関係ありませんわ。",
-   "en": "",
+   "en": "That is of no concern to me.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:52",
    "jp": "誰であろうと、お姉様に危害を[n]加える者は、この私が抹殺します。",
-   "en": "",
+   "en": "Whoever it may be, I shall obliterate[n]anyone who would harm dear Sister.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:54",
    "jp": "いや、関係ねぇってお前。[n]だったら、金返せよって…おまっ[n]ちょっ……待って……",
-   "en": "",
+   "en": "What d'you mean, no concern? Then gimme[n]my money ba... Hey, hold o... Wait...",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:56",
    "jp": "やっておしまいなさい！！[n]私の可愛いゴーレム！！",
-   "en": "",
+   "en": "Finish them off, my darling golem!",
    "box": "shout",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:61",
    "jp": "おい！　そいつはさっき[n]あいつらに壊されたんじゃ[n]なかったのか！？",
-   "en": "",
+   "en": "Oi! Didn't they just smash that[n]thing to bits!?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:63",
    "jp": "この子は、予備ですわ。",
-   "en": "",
+   "en": "This child is the spare.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:65",
    "jp": "そんなのがあるなら、[n]さっさと出せよ！！",
-   "en": "",
+   "en": "If you had one of those, you should've[n]brought it out sooner!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:67",
    "jp": "うるさいですわね。[n]ゴーレムやってしまいなさい。",
-   "en": "",
+   "en": "How noisy you are. Golem, finish them off.",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:82",
    "jp": "覚えてろォォ！！！",
-   "en": "",
+   "en": "You'll pay for thiiis!",
    "box": "shout",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn147:3:84",
    "jp": "うっわぁ～、[n]ゼバラットも、すっかり三下っぽく[n]なっちゃったね～。",
-   "en": "",
+   "en": "Wooow. Zebarat's turned into a real[n]two-bit goon, hasn't he?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn147:3:86",
    "jp": "…%s。[n]今の内に逃げるわよ。",
-   "en": "",
+   "en": "...%s. We're running for[n]it while we can.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:88",
    "jp": "逃げるって……[n]あの娘のことはいいの？",
-   "en": "",
+   "en": "Running? But... what about that girl?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn147:3:90",
    "jp": "いいのよ。[n]ほら、置いてくわよ。",
-   "en": "",
+   "en": "Never mind her. Come on, or I'll[n]leave you behind.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn147:3:96",
    "jp": "さぁ、お姉様、邪魔者はいなく……[n]……って、あら？",
-   "en": "",
+   "en": "Now, dear Sister, the nuisances are[n]all go......... Oh?",
    "box": "msg",
    "speaker": "サーラ"
   },
   {
    "id": "scn147:3:98",
    "jp": "お、お姉様！！[n]どこに行ってしまったのですか！！[n]お姉様！！！",
-   "en": "",
+   "en": "D-Dear Sister! Wherever have you[n]gone!? Dear Sister!",
    "box": "shout",
    "speaker": "サーラ"
   }

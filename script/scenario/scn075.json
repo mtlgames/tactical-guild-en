@@ -3,546 +3,546 @@
   {
    "id": "scn075:0:11",
    "jp": "リア！！",
-   "en": "",
+   "en": "Lia!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:14",
    "jp": "大丈夫ですよ。[n]見た目は派手ですが、ただの[n]光ですから。",
-   "en": "",
+   "en": "It is all right. It may look showy, but[n]it is only light.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:16",
    "jp": "ノーラ……ごめんなさい。[n]わたしのために…[n]ノーラぁ…ありがとう。",
-   "en": "",
+   "en": "Nora... I'm sorry. You did it for me...[n]Noraaa... Thank you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:18",
    "jp": "謝るのは、私の方ですね。[n]ごめんなさい。リア。[n]あなたを騙すようなことをして。",
-   "en": "",
+   "en": "I am the one who should apologize. I am[n]sorry, Lia. I as good as deceived you.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:20",
    "jp": "そんなことない。[n]ノーラは、お母さんは……。",
-   "en": "",
+   "en": "That's not true. Nora, you're...[n]Mother, you're...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:22",
    "jp": "お母さん……。[n]やっと、そう呼んでくれましたね。",
-   "en": "",
+   "en": "Mother... You have called me that at last.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:24",
    "jp": "だって………。",
-   "en": "",
+   "en": "Well, I...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:26",
    "jp": "ほらっ、リア。[n]そろそろ泣きやみなさい。",
-   "en": "",
+   "en": "Come now, Lia. It is about time you[n]stopped crying.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:28",
    "jp": "別に……最初から、[n]泣いてなんかないわよ。",
-   "en": "",
+   "en": "What? I... I was never crying in[n]the first place.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:30",
    "jp": "あなたは……。[n]しかし、無茶をしすぎですよ。",
-   "en": "",
+   "en": "Oh, you... But really, you are far[n]too reckless.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:32",
    "jp": "そいつを、お前に言われるようじゃあ[n]お嬢の無茶も相当なもんだな。",
-   "en": "",
+   "en": "If YOU'RE the one saying it, missy must be[n]reckless as hell.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn075:0:34",
    "jp": "あら。ロイさん。[n]私は別に無茶なんて[n]していませんよ。",
-   "en": "",
+   "en": "Oh my, Roy-san. I have not done anything[n]reckless at all.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:36",
    "jp": "よく言いやがる。",
-   "en": "",
+   "en": "Yeah, right. Listen to her.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn075:0:38",
    "jp": "シキ。[n]あなたも、ありがとうございました。",
-   "en": "",
+   "en": "Shiki. I must thank you as well.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:40",
    "jp": "……我はただ。[n]我が悲願のために汝を[n]利用しただけだ。",
-   "en": "",
+   "en": "...I merely used you, for the sake of my[n]long-held wish.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn075:0:42",
    "jp": "そうでしたね……。[n]それでは、そういうことに[n]しておきましょうか。",
-   "en": "",
+   "en": "So you did... Then let us leave it at[n]that, shall we?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:44",
    "jp": "シキ。あなたはこれから[n]どうするのですか？",
-   "en": "",
+   "en": "Shiki, what will you do now?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:46",
    "jp": "また、世界が見たくなった。[n]旅に出る。",
-   "en": "",
+   "en": "I wish to see the world again. I will go[n]on a journey.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn075:0:48",
    "jp": "そうっスか。[n]それじゃあ、オレもシキさんに[n]ついて行くっスかね。",
-   "en": "",
+   "en": "That right? Then guess I'll tag along with[n]you, Shiki-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn075:0:50",
    "jp": "シキさんはオレの命の恩人っスから[n]断っても無駄っスよ。[n]勝手について行くっス。",
-   "en": "",
+   "en": "You saved my life, Shiki-san, so no use[n]sayin' no. I'm comin' along anyway, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn075:0:52",
    "jp": "好きにしろ。",
-   "en": "",
+   "en": "Do as you please.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn075:0:54",
    "jp": "ダール。[n]騎士団には、戻らないのですか？",
-   "en": "",
+   "en": "Dahl. Will you not come back to[n]the Knights?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn075:0:56",
    "jp": "オレはもう死人っスからね。[n]それに元々向いていなかったんスよ。[n]ロゼッタさん。お別れっス。",
-   "en": "",
+   "en": "I'm a dead man now, y'know. And I never[n]was cut out for it. So this is goodbye,[n]Rosetta-san.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn075:0:58",
    "jp": "わかりました。[n]ダール。お元気で。",
-   "en": "",
+   "en": "I understand. Take care of[n]yourself, Dahl.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn075:0:60",
    "jp": "さらばだ。[n]…マイ…マスター。",
-   "en": "",
+   "en": "Farewell. ...My... Master.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn075:0:64",
    "jp": "さてと、あいつらも行っちまったし、[n]俺たちは先に引き上げるとするか。",
-   "en": "",
+   "en": "Well then. Those two are off, so how[n]about the rest of us head out first?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn075:0:66",
    "jp": "はぁ～今回は、[n]流石にお姉さんも疲れたよ。",
-   "en": "",
+   "en": "Phewww... Even your big sis is worn[n]out this time.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn075:0:68",
    "jp": "あっ、それじゃ僕も先に…",
-   "en": "",
+   "en": "Oh, then I'll go on ahead, too...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:70",
    "jp": "ダメだよ。",
-   "en": "",
+   "en": "No! You can't!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn075:0:72",
    "jp": "%sは[n]もう少し残っていなくちゃ。",
-   "en": "",
+   "en": "You've gotta stay here a little longer,[n]%s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn075:0:74",
    "jp": "えっ…でも……。",
-   "en": "",
+   "en": "Huh...? But...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:76",
    "jp": "いけません。",
-   "en": "",
+   "en": "You must not.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn075:0:78",
    "jp": "%sさんは[n]後から来てください。",
-   "en": "",
+   "en": "Please come along later,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn075:0:80",
    "jp": "それでは、私達は先に[n]失礼します。",
-   "en": "",
+   "en": "Well then, if you'll excuse us, we will[n]go on ahead.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn075:0:85",
    "jp": "まったく……。[n]あれで気を利かせたつもり……？",
-   "en": "",
+   "en": "Honestly... Was that supposed[n]to be tactful...?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:87",
    "jp": "でも……%sには[n]ちゃんとお礼を言いたかったし…[n]助かったかな。",
-   "en": "",
+   "en": "But... I did want to thank %s[n]properly... so I guess it helps.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:89",
    "jp": "%s。[n]今までありがとう。",
-   "en": "",
+   "en": "%s. Thank you for everything.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:90",
    "jp": "ここまで来れたのも、[n]お母さんを助けられたのも、[n]全部あなたのおかげ。",
-   "en": "",
+   "en": "Getting this far, saving my mother... it's all[n]thanks to you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:92",
    "jp": "そんなことないよ。[n]僕は少し手伝っただけ。",
-   "en": "",
+   "en": "That's not true. I only helped a little.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:94",
    "jp": "全部、リアがしたことだよ。",
-   "en": "",
+   "en": "It was all your doing, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:97",
    "jp": "愛の力ですね。",
-   "en": "",
+   "en": "The power of love, I see.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:99",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:101",
    "jp": "あ、愛って…[n]な、いきなりなに言ってるのよ。",
-   "en": "",
+   "en": "L-Love...? Wh-What are you talking about,[n]all of a sudden!?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:103",
    "jp": "もう、照れなくてもいいのですよ。",
-   "en": "",
+   "en": "Now, now. There is no need to be shy.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:105",
    "jp": "愛の力で、神に勝った。[n]素晴らしいことじゃないですか。",
-   "en": "",
+   "en": "You defeated a god with the power of[n]love. Is that not wonderful?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:107",
    "jp": "ち、違うわよ！！[n]勘違いしないでよ！！",
-   "en": "",
+   "en": "N-No, we didn't!! Don't get the wrong idea!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:109",
    "jp": "あ、愛って…わ、わたしは…[n]%sと…そんな…",
-   "en": "",
+   "en": "L-Love... I-I'm not... %s and I[n]aren't... like that...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:111",
    "jp": "%sさん。[n]我が儘な娘ですが、これからも[n]よろしくお願いしますね。",
-   "en": "",
+   "en": "%s-san. She is a willful daughter,[n]but please go on taking care of her.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:113",
    "jp": "…はい。",
-   "en": "",
+   "en": "...I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:115",
    "jp": "僕は………。",
-   "en": "",
+   "en": "I'm...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:117",
    "jp": "俺はリアをずっと大切にします。",
-   "en": "",
+   "en": "I'm the man who'll cherish Lia, always.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:119",
    "jp": "似合わないんだから俺とか言うな！！",
-   "en": "",
+   "en": "It doesn't suit you, so drop 'the man'!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:121",
    "jp": "もう、わたし行くからね！！",
-   "en": "",
+   "en": "Oh, that's it! I'm leaving!!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:125",
    "jp": "行っちゃいましたか……。",
-   "en": "",
+   "en": "And there she goes...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:128",
    "jp": "それでは、私もそろそろ[n]時間のようですね。",
-   "en": "",
+   "en": "Well, then. It seems it is nearly time[n]for me as well.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:130",
    "jp": "…どうにも………ならないんですか？",
-   "en": "",
+   "en": "...Isn't there... anything we can do?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:132",
    "jp": "…なりませんね。[n]こればっかりは……。",
-   "en": "",
+   "en": "...There is not. Not about this, I'm afraid...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:134",
    "jp": "リアには、またなにも言わないで[n]行ってしまうんですか？",
-   "en": "",
+   "en": "Are you going to leave without telling Lia[n]anything again?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:136",
    "jp": "あなたは言えますか？",
-   "en": "",
+   "en": "Could you tell her?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:138",
    "jp": "シンを倒せば、力が消え、[n]私は元の姿に戻る。",
-   "en": "",
+   "en": "If Shin is defeated, the power vanishes,[n]and I return to my former self.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:140",
    "jp": "ですが、シンと私は既に一心同体。[n]シンが消えれば、私もまたともに[n]消えてしまうということを。",
-   "en": "",
+   "en": "But Shin and I are already one in[n]body and soul. If Shin vanishes, then[n]I too will vanish.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:142",
    "jp": "シンに勝っても、意味がなかったと。[n]無駄だったのだと。",
-   "en": "",
+   "en": "Could you tell her that beating Shin[n]meant nothing? That it was all in vain?",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:145",
    "jp": "そんなことない。",
-   "en": "",
+   "en": "That's not true.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:147",
    "jp": "……意味ならあります。[n]無意味なんかじゃありません。",
-   "en": "",
+   "en": "...It did mean something. It[n]wasn't for nothing.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:149",
    "jp": "あなたと、リアが[n]ちゃんと話をすることが出来た。",
-   "en": "",
+   "en": "You and Lia were able to have[n]a proper talk.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:150",
    "jp": "リアがあなたにやっとお礼を言えた。[n]お母さんって呼ぶことができた。",
-   "en": "",
+   "en": "Lia could finally thank you. She could[n]call you Mother.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:152",
    "jp": "あのまま、お別れでは……[n]悲しすぎます……。",
-   "en": "",
+   "en": "If you'd parted the way things were... it[n]would have been too sad...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:154",
    "jp": "そうですね。",
-   "en": "",
+   "en": "You are right.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:155",
    "jp": "それは確かに、立派に意味の[n]あることですね。",
-   "en": "",
+   "en": "Yes, that certainly does mean something.[n]It means a great deal.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:157",
    "jp": "%sさん。[n]あの娘は、私の全てです。",
-   "en": "",
+   "en": "%s-san. That girl is[n]everything to me.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:159",
    "jp": "アートの研究しか能のなかった私を、[n]私という個人を必要としてくれた。[n]初めての存在。",
-   "en": "",
+   "en": "I was good for nothing but studying[n]Arts. She was the first who ever needed[n]me, as a person.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:161",
    "jp": "たとえ、私の全てと引き換えに[n]してでも、リアには幸せに[n]なって欲しい。",
-   "en": "",
+   "en": "Even if it costs me everything I have, I[n]want Lia to be happy.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:163",
    "jp": "勝手ですね。[n]本当の親でもないのに……。",
-   "en": "",
+   "en": "How selfish of me. I am not even her[n]real mother...",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:165",
    "jp": "そんなことないですよ。[n]ノーラさんは、立派にリアの[n]お母さんですよ。",
-   "en": "",
+   "en": "That's not true. You're every bit Lia's[n]mother, Nora-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:167",
    "jp": "%sさん。[n]あの娘をよろしくお願いします。",
-   "en": "",
+   "en": "%s-san. Please take[n]care of my girl.",
    "box": "msg",
    "speaker": "ノーラ"
   },
   {
    "id": "scn075:0:169",
    "jp": "はい。",
-   "en": "",
+   "en": "I will.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:171",
    "jp": "俺は何があってもリアを守ります！",
-   "en": "",
+   "en": "I'm the man who'll protect Lia,[n]no matter what!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:173",
    "jp": "はい。約束ですよ。",
-   "en": "",
+   "en": "Good. That is a promise, then.",
    "box": "msg",
    "speaker": "ノーラ"
   },
@@ -556,56 +556,56 @@
   {
    "id": "scn075:0:189",
    "jp": "リア……もう、出てきて[n]良いんじゃないかな。",
-   "en": "",
+   "en": "Lia... I think you can come out now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:191",
    "jp": "ちゃんと、お別れ言わなくて[n]よかったの？",
-   "en": "",
+   "en": "Are you sure you didn't want to say a[n]proper goodbye?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:194",
    "jp": "だって、お母さんが知ってる[n]最後のわたしの顔が………[n]こんな顔じゃ嫌だもん。",
-   "en": "",
+   "en": "Because I don't want the last face[n]of mine Mother ever sees... to be a[n]face like this.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:196",
    "jp": "ねぇ、%s。[n]わたしのお母さん……どうだった。",
-   "en": "",
+   "en": "Hey, %s. My mother... What did[n]you think of her?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:198",
    "jp": "うん。[n]すごく優しくて……強い人だね。",
-   "en": "",
+   "en": "Well... she's very kind... and very strong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:200",
    "jp": "わたしもそう思う。[n]すごく……馬鹿な人……だった。",
-   "en": "",
+   "en": "I think so, too. She was... such[n]a big... dummy.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:202",
    "jp": "なのに……わたし…また[n]犠牲にしちゃった……。",
-   "en": "",
+   "en": "And still... I... I let her sacrifice[n]herself again...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:203",
    "jp": "今度こそは……って思ったのに……[n]わたしは………。",
-   "en": "",
+   "en": "I thought, this time, for sure... And I...",
    "box": "msg",
    "speaker": "リア"
   },
@@ -619,77 +619,77 @@
   {
    "id": "scn075:0:209",
    "jp": "リア。冒険にいこうよ！！",
-   "en": "",
+   "en": "Lia. Let's go on an adventure!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:211",
    "jp": "色んなところに行こう。[n]色んなものを見よう。[n]色んな人を助けよう。",
-   "en": "",
+   "en": "Let's go to all kinds of places. Let's[n]see all kinds of things. Let's help all[n]kinds of people.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:213",
    "jp": "辛いこと、悲しいこと、[n]全部、俺がリアを守るから！",
-   "en": "",
+   "en": "All the pain, all the sadness, I'll protect[n]you from every bit of it, Lia!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:214",
    "jp": "楽しいこと、嬉しいこと、[n]全部、俺がリアにあげるから！！",
-   "en": "",
+   "en": "All the fun, all the joy, I'll give you[n]every bit of it, Lia!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:216",
    "jp": "ノーラさんが望んだのは、[n]リアが幸せになること。",
-   "en": "",
+   "en": "What Nora-san wanted was for you to[n]be happy, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:218",
    "jp": "だから、俺がリアを絶対に幸せする！",
-   "en": "",
+   "en": "So I'm the man who's going to make you[n]happy, Lia! I swear it!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn075:0:220",
    "jp": "そうね…。",
-   "en": "",
+   "en": "You're right...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:222",
    "jp": "お母さんの最後の願いだしね。[n]わたしが、幸せにならなかったら、[n]お母さんの命が無駄になっちゃう。",
-   "en": "",
+   "en": "It was Mother's last wish, after all. If I[n]don't end up happy, she'll have given her[n]life for nothing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:224",
    "jp": "でも、%sがわたしを[n]幸せにする、なんていうのは[n]100年早いのよ！",
-   "en": "",
+   "en": "But you, make me happy? You're a[n]hundred years too early for that,[n]%s!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:226",
    "jp": "さ、行くわよ！！　%s。[n]ちゃんとわたしを幸せにしてよね！",
-   "en": "",
+   "en": "Come on, let's go!! And you'd better make[n]me happy, %s!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn075:0:230",
    "jp": "あっ、リア。[n]待ってよ！！",
-   "en": "",
+   "en": "Ah, Lia! Wait for me!!",
    "box": "msg",
    "speaker": "(hero)"
   }

@@ -3,140 +3,140 @@
   {
    "id": "scn165:1:1",
    "jp": "この話は本当なのですか？",
-   "en": "",
+   "en": "Is this really true?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:3",
    "jp": "えっ？　あ、はい。[n]その依頼書でしたら本物ですよ。[n]先日騎士団より申請がありました。",
-   "en": "",
+   "en": "Huh? Oh, yes. That request is genuine.[n]The Knights filed it with us the other day.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn165:1:5",
    "jp": "そんな……まさか[n]インナ様が盗賊に捕まる[n]なんて……。",
-   "en": "",
+   "en": "It cannot be... Inna-sama, captured[n]by bandits...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:7",
    "jp": "知っているんですか？",
-   "en": "",
+   "en": "Do you know him?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn165:1:9",
    "jp": "当然っスよ。[n]インナさんは騎士団の副団長っスよ。",
-   "en": "",
+   "en": "'Course we do. Inna-san's the[n]Vice-Commander of the Knights, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:11",
    "jp": "まさか、あの人が捕まるなんて……。",
-   "en": "",
+   "en": "Can't believe he'd get caught...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:13",
    "jp": "どういう人なんですか？",
-   "en": "",
+   "en": "What kind of person is he?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn165:1:15",
    "jp": "そうですね……。",
-   "en": "",
+   "en": "Let me see...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:17",
    "jp": "ヴァーラ様が貴族や騎士団の[n]伝統を重んじる保守派なのに対して[n]インナ様は革新派。",
-   "en": "",
+   "en": "Vaara-sama is a conservative who[n]honors the traditions of the nobles and[n]the Knights. Inna-sama is a reformer.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:18",
    "jp": "伝統や考え方に拘らず、[n]より効率よく、人を助ける道を[n]模索する、そういう方ですね。",
-   "en": "",
+   "en": "He is not bound by tradition or old[n]ideas. He searches for more efficient[n]ways to help people.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:20",
    "jp": "といっても、団長と仲が悪いという[n]わけじゃないっスよ。",
-   "en": "",
+   "en": "Not that he's on bad terms with the[n]Commander or anything, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:22",
    "jp": "2人とも、人を助けたいっていう[n]根っこの部分は同じだったっスから。",
-   "en": "",
+   "en": "Deep down, both of 'em just wanted to[n]help people. That part was the same.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:23",
    "jp": "よく口論はあっても、お互いを[n]認め合っていたって感じだったっス。",
-   "en": "",
+   "en": "They argued plenty, but it felt like they[n]respected each other.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:25",
    "jp": "なのに……ヴァーラ団長、[n]どうしてっスか……。",
-   "en": "",
+   "en": "And yet... Commander Vaara,[n]why'd you do it...?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:27",
    "jp": "その、インナさんって言う人。[n]僕達で助けられないかな？",
-   "en": "",
+   "en": "This Inna-san... Couldn't we rescue him?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn165:1:29",
    "jp": "騎士団の重要人物なんだよね？",
-   "en": "",
+   "en": "He's someone important in the[n]Knights, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn165:1:30",
    "jp": "なら、恩を売るって訳じゃないけど[n]なんとか騎士団を止めるように[n]説得できないかな？",
-   "en": "",
+   "en": "Then, not that I want him in our debt, but[n]maybe we could persuade him to stop the[n]Knights somehow?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn165:1:32",
    "jp": "それは……わかりませんが、[n]ですが…やってみる価値はある[n]かもしれませんね。",
-   "en": "",
+   "en": "That... I do not know. But... it may be[n]worth trying.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn165:1:34",
    "jp": "そうっスね。[n]インナさんなら、きっと協力して[n]くれるっスよ。",
-   "en": "",
+   "en": "Yeah, good thinking. Inna-san'll help us[n]out, I just know it.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn165:1:36",
    "jp": "よし、それじゃあ、[n]早速行こう。",
-   "en": "",
+   "en": "All right, then let's go right away.",
    "box": "msg",
    "speaker": "(hero)"
   }

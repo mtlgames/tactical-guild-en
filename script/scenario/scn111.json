@@ -3,168 +3,168 @@
   {
    "id": "scn111:1:3",
    "jp": "くそっ。[n]やっぱり団長は強いっス。",
-   "en": "",
+   "en": "Damn. The Commander's strong, all right.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn111:1:5",
    "jp": "さて、そろそろ終わりにしてやろう。",
-   "en": "",
+   "en": "Now, it is time that I finished this.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:1:9",
    "jp": "ぬぅ！[n]何者だ！！",
-   "en": "",
+   "en": "Nngh! Who is there!?",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:1:13",
    "jp": "そこまでだよ。ヴァーラ。[n]殺す必要はない。",
-   "en": "",
+   "en": "That'll do, Vaara. There's no[n]need to kill them.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn111:2:4",
    "jp": "ぐっ、不覚。",
-   "en": "",
+   "en": "Ngh. I was careless.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:2:6",
    "jp": "団長！！[n]覚悟してもらうっスよ！！",
-   "en": "",
+   "en": "Commander!! You're gonna pay for this!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn111:2:12",
    "jp": "ぐはぁぁぁぁ！！",
-   "en": "",
+   "en": "Gwaaaaah!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn111:2:16",
    "jp": "キミさあ。[n]調子乗りすぎ。",
-   "en": "",
+   "en": "You know what? You're getting way too[n]full of yourself.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn111:3:2",
    "jp": "フロイ様！！",
-   "en": "",
+   "en": "Floy-sama!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:3:4",
    "jp": "やぁ、ヴァーラ。[n]楽しそうなことしてるね。[n]でも、お遊びは終わりだよ。",
-   "en": "",
+   "en": "Hey, Vaara. Looks like you're having fun.[n]But playtime's over.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:6",
    "jp": "申し訳ありません。[n]今、とどめを…。",
-   "en": "",
+   "en": "My apologies. I will finish them at once...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:3:8",
    "jp": "あぁ、違う違う。[n]別にいいよ。そんなの。",
-   "en": "",
+   "en": "Oh, no, no. Don't bother with that.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:10",
    "jp": "な、ですが、我らの計画に…。",
-   "en": "",
+   "en": "What? But our plan...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:3:12",
    "jp": "何？　僕らの計画って、こいつら程度[n]に邪魔されただけで支障がでるような[n]ずさんな計画なわけ？",
-   "en": "",
+   "en": "What? Is our plan so slipshod that it[n]falls apart the moment a few nobodies[n]get in the way?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:14",
    "jp": "いえ、既に万全の準備は[n]整っております。",
-   "en": "",
+   "en": "No. Every preparation has[n]already been made.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:3:16",
    "jp": "なら、いいじゃん。[n]それにさ、少し位障害があった方が[n]面白くなるでしょ。",
-   "en": "",
+   "en": "Then who cares? Besides, a few little[n]obstacles make it more fun, don't they?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:20",
    "jp": "フロイ！　いったい、なんの話を[n]しているのですか！？[n]計画とはどういう意味ですか！？",
-   "en": "",
+   "en": "Floy! What in the world are you talking[n]about!? What plan do you mean!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn111:3:26",
    "jp": "フ、ロ、イ様だろ。",
-   "en": "",
+   "en": "That's LORD Floy to you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:27",
    "jp": "しばらく会わないうちに、自分の[n]立場を忘れてしまったようだね。",
-   "en": "",
+   "en": "We don't meet for a while, and you[n]forget your place.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:28",
    "jp": "まぁ、でも僕は寛大だからね。[n]特別に教えてあげるよ。",
-   "en": "",
+   "en": "Oh, well. I'm a generous man. I'll make an[n]exception and tell you.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:30",
    "jp": "ちょっと、邪魔な集団がいてさ。[n]騎士団で退治するのに適当な[n]理由が必要なのさ。",
-   "en": "",
+   "en": "There's this group that's in our way.[n]The Knights need a good excuse to[n]wipe them out.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:31",
    "jp": "だから、騎士団で適当な村を[n]襲撃してその罪を被って[n]もらおうかなって思うんだよね。",
-   "en": "",
+   "en": "So I thought, why not have the[n]Knights raid some random village and[n]pin it on them?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:33",
    "jp": "そんな……。",
-   "en": "",
+   "en": "No...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn111:3:34",
    "jp": "……本当……なのですか…[n]ヴァーラ様。騎士団が……この村を[n]襲ったというのは。",
-   "en": "",
+   "en": "...Is it... true... Vaara-sama? That the[n]Knights... attacked this village?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
@@ -178,91 +178,91 @@
   {
    "id": "scn111:3:38",
    "jp": "……本当なのですね。",
-   "en": "",
+   "en": "...So it is true.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn111:3:40",
    "jp": "驚いただろ？[n]あぁ、満足だよ僕は。お前のその[n]驚いた顔がみれたんだからさぁ。",
-   "en": "",
+   "en": "Surprised? Ahh, I'm satisfied. I got to see[n]that shocked look on your face.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:42",
    "jp": "あっははははははは！！",
-   "en": "",
+   "en": "Ahahahahahaha!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:46",
    "jp": "あなた達は、そんなことのために[n]こんな酷いことをしたんですか！！",
-   "en": "",
+   "en": "You people did something this terrible for[n]a reason like that!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn111:3:52",
    "jp": "ぐぁっ！",
-   "en": "",
+   "en": "Gah!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn111:3:54",
    "jp": "おい、お前。[n]僕は発言を許可した覚えはないよ。",
-   "en": "",
+   "en": "Hey, you. I don't recall giving you[n]permission to speak.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:56",
    "jp": "虫けらは虫けららしく貴族様の[n]ご機嫌伺って這いつくばってろよ！！",
-   "en": "",
+   "en": "You're a worm, so act like one! Grovel and[n]keep your noble betters happy!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:57",
    "jp": "温厚な僕でも、[n]ぷちって踏み潰しちゃうよ？",
-   "en": "",
+   "en": "I'm a gentle soul, but even I might just go[n]squish and flatten you, you know?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:59",
    "jp": "それじゃあ、そろそろ行こうか。[n]ヴァーラ。",
-   "en": "",
+   "en": "Well then, shall we be going, Vaara?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:61",
    "jp": "とどめは下さないのですか？",
-   "en": "",
+   "en": "Will you not finish them off?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn111:3:63",
    "jp": "いいんじゃない。[n]どうせ、こいつらには[n]何もできないだろうしね。",
-   "en": "",
+   "en": "Why bother? It's not like this lot can do[n]anything anyway.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn111:3:65",
    "jp": "待ちなさい！！",
-   "en": "",
+   "en": "Stop right there!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn111:3:69",
    "jp": "それじゃあ、もう会うことも[n]ないと思うけど、さようなら。",
-   "en": "",
+   "en": "Well, I doubt we'll meet again, so farewell.",
    "box": "msg",
    "speaker": "フロイ"
   }

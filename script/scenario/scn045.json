@@ -3,196 +3,196 @@
   {
    "id": "scn045:0:7",
    "jp": "ここよ！！[n]間違いない。",
-   "en": "",
+   "en": "Here!! There's no mistake.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:9",
    "jp": "『神の知識』…ブレイス…。[n]ようやく、その在り処が……。",
-   "en": "",
+   "en": "The 'Knowledge of God'... Breis... At last, I[n]know where it is...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:11",
    "jp": "これだけはどんな手を[n]使ってでも手に入れないと…。",
-   "en": "",
+   "en": "This one I have to get,[n]whatever it takes...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:20",
    "jp": "これくださ～い。",
-   "en": "",
+   "en": "This one, pleeease!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:22",
    "jp": "おっ、よく来るな。[n]毎度あり。",
-   "en": "",
+   "en": "Hey, you're here a lot. Thanks for[n]your business.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:24",
    "jp": "うん。[n]ボクこれ大好き。",
-   "en": "",
+   "en": "Yeah. I love these!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:26",
    "jp": "そうかい、[n]いつもありがとよ。",
-   "en": "",
+   "en": "That so? Well, thanks, as always.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:28",
    "jp": "そういや、お嬢ちゃんは、[n]アートって奴を探してるんだってな。",
-   "en": "",
+   "en": "Say, little lady, I hear you're lookin' for[n]one of them Arts.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:29",
    "jp": "なんでも、バドレーネの方で[n]凄いアートを買ったって商人がいる[n]らしいぜ。",
-   "en": "",
+   "en": "Word is there's a merchant over in[n]Badrene who bought some amazin' Art.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:30",
    "jp": "伝説のレティアートだって言って、[n]コロシアムを丸ごと貸しきって[n]派手な見世物だしてるって話だ。",
-   "en": "",
+   "en": "Calls it a legendary Letiart. Rented out[n]the whole colosseum and puts on a flashy[n]show with it, they say.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:31",
    "jp": "まぁ、嬢ちゃんが探してる[n]ものかはわからねぇんだけどな。",
-   "en": "",
+   "en": "Can't say if it's the one you're lookin' for,[n]though, little lady.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:33",
    "jp": "ううん。[n]それでも、ありがとう。[n]おじちゃん。",
-   "en": "",
+   "en": "Uh-uh. Thank you anyway, Mister.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:34",
    "jp": "%sに頼んで[n]つれてってもらうよ。",
-   "en": "",
+   "en": "I'm gonna ask %s to[n]take me there.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:36",
    "jp": "おぉ、そうかい。[n]気をつけてな。",
-   "en": "",
+   "en": "Oh, yeah? You take care, then.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn045:0:47",
    "jp": "どうぞ。",
-   "en": "",
+   "en": "Come in.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:49",
    "jp": "ロゼッタ様。",
-   "en": "",
+   "en": "Rosetta-sama.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn045:0:51",
    "jp": "あなたは？",
-   "en": "",
+   "en": "And you are?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:53",
    "jp": "騎士団の使いのものです。[n]この文をロゼッタ様に渡すようにと。",
-   "en": "",
+   "en": "A messenger from the Knights. I was told[n]to give you this letter, Rosetta-sama.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn045:0:55",
    "jp": "はい。確かに受け取りました。[n]伝令ご苦労様です。",
-   "en": "",
+   "en": "Yes. I have received it. Thank you for[n]bringing the message.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:57",
    "jp": "はっ、失礼致します。",
-   "en": "",
+   "en": "Yes, ma'am. Please excuse me.",
    "box": "msg",
    "speaker": "兵士"
   },
   {
    "id": "scn045:0:61",
    "jp": "珍しいですね……[n]騎士団から文が届くなんて。",
-   "en": "",
+   "en": "How unusual... A letter from the Knights...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:63",
    "jp": "そんな！！",
-   "en": "",
+   "en": "Oh no!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:71",
    "jp": "%s！[n]起きなさい！　出発よ！！",
-   "en": "",
+   "en": "%s! Wake up! We're leaving!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:73",
    "jp": "えっ、わっ！？[n]り、リア？",
-   "en": "",
+   "en": "Huh? Whoa!? L-Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:75",
    "jp": "出発って……どこに？",
-   "en": "",
+   "en": "Leaving...? For where?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:77",
    "jp": "決まってるでしょ。[n]次の遺跡よ。",
-   "en": "",
+   "en": "The next ruins, obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:79",
    "jp": "ついに見つけたのよ！[n]わたしの探しているレティアートが[n]ある遺跡を！！",
-   "en": "",
+   "en": "I finally found them! The ruins with the[n]Letiart I've been looking for!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:81",
    "jp": "わかった。[n]それじゃ、みんなに知らせてくるよ。",
-   "en": "",
+   "en": "Okay. Then I'll go and tell everyone.",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -206,292 +206,292 @@
   {
    "id": "scn045:0:91",
    "jp": "あれ？　リアがいる。[n]ねぇ、%sはどこ？[n]ここリアの部屋だっけ？",
-   "en": "",
+   "en": "Huh? Lia's here. Hey, where's[n]%s? Is this your room, Lia?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:93",
    "jp": "………扉の後ろよ。",
-   "en": "",
+   "en": ".........Behind the door.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:95",
    "jp": "あっ、ホントだ。[n]もう。なんで、こんなところに[n]隠れてるの。",
-   "en": "",
+   "en": "Oh, you're right! Jeez, why're you[n]hiding there?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:98",
    "jp": "%s！　%s！[n]大変なの、大変なの、大変なんだよ！",
-   "en": "",
+   "en": "%s![n]%s! Big news! Big news! It's[n]really big news!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:100",
    "jp": "バドレーネって所にね、[n]アートを買った人がいるらしいの。[n]きっと、あの盗賊団が売った奴だよ。",
-   "en": "",
+   "en": "There's somebody in a place called[n]Badrene who bought an Art. I bet it's the[n]one those bandits sold!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:101",
    "jp": "だからね。[n]すぐに確かめに行こうよ。",
-   "en": "",
+   "en": "So let's go check, right now!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:103",
    "jp": "待ちなさい。こっちが先よ。[n]これから、遺跡に行くの。",
-   "en": "",
+   "en": "Wait. Mine comes first. We're going to[n]some ruins now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:105",
    "jp": "えぇ～～！！[n]遺跡なんて行ってもつまんないよ。",
-   "en": "",
+   "en": "Awwww!! Ruins are no fun.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:109",
    "jp": "取り込み中のところすみません。",
-   "en": "",
+   "en": "Excuse me for interrupting.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:111",
    "jp": "%sさん。[n]少し話があるのですがよろしい[n]でしょうか？",
-   "en": "",
+   "en": "%s-san. There is something I[n]would like to discuss. May I?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:113",
    "jp": "わかった。[n]すぐいくよ。",
-   "en": "",
+   "en": "Okay. I'll be right there.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:115",
    "jp": "ちょっと待って。",
-   "en": "",
+   "en": "Wait a minute.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:116",
    "jp": "まさか、あなたもどこかに[n]行きたいって言うんじゃ[n]ないでしょうね？",
-   "en": "",
+   "en": "Don't tell me you want to go[n]somewhere, too?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:118",
    "jp": "はい。その通りですが…。",
-   "en": "",
+   "en": "Yes. That is exactly right, but...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:120",
    "jp": "そのあなた『も』と言うのは？",
-   "en": "",
+   "en": "What do you mean by \"too\"?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:122",
    "jp": "えぇ～ロゼッタもなの。",
-   "en": "",
+   "en": "Awww, you too, Rosetta?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:124",
    "jp": "ロゼッタさんは、[n]どこに行きたいんですか？",
-   "en": "",
+   "en": "Where do you want to go, Rosetta-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:126",
    "jp": "先程、騎士団の伝令があり[n]チェルシー村が盗賊団に[n]襲われているらしいのです。",
-   "en": "",
+   "en": "A messenger from the Knights just came.[n]It seems that bandits are attacking[n]Chelsea Village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:128",
    "jp": "チェルシーというと、王都方面ね。[n]まったく、3人とも見事に[n]バラバラの方向ね。",
-   "en": "",
+   "en": "Chelsea is over toward the capital.[n]Honestly, that makes three of us and[n]three different directions.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:129",
    "jp": "一応確認するけど、[n]みんな急ぎなのよね？",
-   "en": "",
+   "en": "Just to be sure: it's urgent for[n]all of us, right?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:131",
    "jp": "うん。急がないと、また誰かに[n]売られてどっか行っちゃうかも[n]しれないし。",
-   "en": "",
+   "en": "Yeah. If we don't hurry, somebody might[n]sell it again and it'll be gone.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:133",
    "jp": "すみません。",
-   "en": "",
+   "en": "I am sorry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:135",
    "jp": "わたしも、のんびりしていて、[n]誰かに横取りされる訳には[n]いかないし……。",
-   "en": "",
+   "en": "And I can't take my time and let someone[n]else snatch mine away, either...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:137",
    "jp": "仕方ないわね。%s。[n]あなた誰と一緒に行くの？",
-   "en": "",
+   "en": "Oh, well. %s. Who are[n]you going with?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:140",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:142",
    "jp": "わたしも、2人も急ぎなの。[n]順番に、なんて悠長なことは[n]してられないの。",
-   "en": "",
+   "en": "It's urgent for me, and for the[n]two of them. We don't have the[n]time to take turns.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:143",
    "jp": "しょうがないけど、[n]別行動することになるわね。",
-   "en": "",
+   "en": "I don't like it, but we'll have to split up.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:145",
    "jp": "別行動って……。[n]リアは遺跡に行くんだろう？[n]一人じゃ危ないよ。",
-   "en": "",
+   "en": "Split up...? You're going to the ruins,[n]right, Lia? It's dangerous on your own.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:147",
    "jp": "でも、ナツも一人にはできないし…[n]盗賊団に襲われている村が[n]あるなら…放ってもおけない。",
-   "en": "",
+   "en": "But I can't leave Natsu alone either...[n]And if bandits are attacking a village... I[n]can't ignore that.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:149",
    "jp": "%s。[n]心配してくれる気持ちは嬉しいけど…",
-   "en": "",
+   "en": "%s. I'm glad that you're worried[n]about me, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:151",
    "jp": "今、ここで決めて。[n]わたしもそうのんびりできなけど、[n]ロゼッタは特に時間がないんでしょ？",
-   "en": "",
+   "en": "Decide here and now. I can't wait around[n]either, but Rosetta has the least time of[n]all, doesn't she?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:153",
    "jp": "それはそうなのですが、[n]これは騎士団の任務です。",
-   "en": "",
+   "en": "That is true, but this is a mission[n]of the Knights.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:155",
    "jp": "チェルシーには私とダールが[n]行きますので無理に付き合って[n]いただかなくても…。",
-   "en": "",
+   "en": "Dahl and I will go to Chelsea, so please do[n]not feel that you must come with us...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn045:0:157",
    "jp": "バドレーネに行きたいのは[n]ボクのわがままだし…。",
-   "en": "",
+   "en": "Going to Badrene is just me being selfish...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:159",
    "jp": "%sは、2人と一緒に行って[n]ボクの方は、きっとなんとかなるよ。",
-   "en": "",
+   "en": "%s, you go with one of them. I'll[n]be okay somehow, I bet.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn045:0:161",
    "jp": "一応言っておくけど、[n]冒険者はあなただけじゃないのよ。",
-   "en": "",
+   "en": "Just so you know, you aren't the only[n]adventurer around.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:163",
    "jp": "今からギルドに行って新しい人を[n]雇うこともできるんだから。[n]わたしに遠慮する必要はないからね。",
-   "en": "",
+   "en": "I could go to the Guild right now and hire[n]someone new. So you don't need to hold[n]back for my sake.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:165",
    "jp": "それで、%s。[n]あなたは誰と一緒に行くの？",
-   "en": "",
+   "en": "So, %s. Who are you going with?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn045:0:167",
    "jp": "僕は……。",
-   "en": "",
+   "en": "I'm...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn045:0:172:0",
    "jp": "リアと一緒に行く。",
-   "en": "",
+   "en": "Go with Lia.",
    "box": "choice"
   },
   {
    "id": "scn045:0:172:1",
    "jp": "ナツと一緒に行く。",
-   "en": "",
+   "en": "Go with Natsu.",
    "box": "choice"
   },
   {
    "id": "scn045:0:172:2",
    "jp": "ロゼッタと一緒に行く",
-   "en": "",
+   "en": "Go with Rosetta.",
    "box": "choice"
   }
  ]

@@ -3,84 +3,84 @@
   {
    "id": "scn151:1:7",
    "jp": "ざんねん！！[n]ここで、タイムアップだぁ！！",
-   "en": "",
+   "en": "Ohhh, too bad! That's it, folks, time's up!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:1:9",
    "jp": "またしても、チャンピオンの勝利！！",
-   "en": "",
+   "en": "Once again, the champion wins!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:1:10",
    "jp": "わうぅ～～ん！！",
-   "en": "",
+   "en": "Awoooo!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn151:1:12",
    "jp": "あ～あ、負けちゃったね。",
-   "en": "",
+   "en": "Aww, we lost.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn151:1:14",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn151:2:4",
    "jp": "ななななな、なんと言うことだ！！[n]ついについについに！！",
-   "en": "",
+   "en": "W-W-W-W-What's this!? At last, at[n]last, at LAST!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:2:6",
    "jp": "このゴッドクラッシャーコースを[n]制するものが現れたぁぁぁ！！！",
-   "en": "",
+   "en": "Someone has conquered the God[n]Crusher Course!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:2:8",
    "jp": "さぁ、皆さん！！",
-   "en": "",
+   "en": "Now, everybody!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:2:10",
    "jp": "実況にして、店長であるこの私の[n]数々のきまぐれにも負けず！！[n]勝利をもぎ取った勇者に拍手を！！",
-   "en": "",
+   "en": "I, your announcer AND chef, threw whim[n]after whim at them! Applause for the[n]heroes who still won!",
    "box": "shout",
    "speaker": "実況"
   },
   {
    "id": "scn151:2:13",
    "jp": "おぉぉぉぉぉ！！",
-   "en": "",
+   "en": "Ooooooh!",
    "box": "shout",
    "speaker": "観客"
   },
   {
    "id": "scn151:2:15",
    "jp": "%s。[n]やったね。",
-   "en": "",
+   "en": "%s! We did it!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn151:2:17",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "(hero)"
   }

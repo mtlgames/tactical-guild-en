@@ -3,7 +3,7 @@
   {
    "id": "scn100:0:14",
    "jp": "そろそろ、終わりにしてあげるね。[n]%s。",
-   "en": "",
+   "en": "I'm gonna finish this for you now, okay,[n]%s?",
    "box": "msg",
    "speaker": "ナツ"
   },
@@ -17,567 +17,567 @@
   {
    "id": "scn100:0:25",
    "jp": "やっと……捕まえた。[n]もう、放さないよ。",
-   "en": "",
+   "en": "I finally... caught you. I'm not[n]letting go again.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:27",
    "jp": "えっ、何するの%s！[n]放してよ！！",
-   "en": "",
+   "en": "Huh? What are you doing,[n]%s!? Let go!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:31",
    "jp": "坊主！！[n]よし、そのまま放すなよ！！",
-   "en": "",
+   "en": "Kid!! All right, don't you let go of her!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:42",
    "jp": "こ、この馬鹿野郎！！！[n]なんでちっこいのを[n]坊主が庇ってんだ！！",
-   "en": "",
+   "en": "Y-You damn fool!!! What are you shielding[n]short stuff for, kid!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:44",
    "jp": "だ……ダメですよ隊長。[n]ナツは、僕が守るんですから…。",
-   "en": "",
+   "en": "Y-You can't, Captain. I'm the one... who[n]protects Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:46",
    "jp": "えっ、%s？[n]どうして……。",
-   "en": "",
+   "en": "Huh, %s? Why...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:48",
    "jp": "約束しただろ。[n]僕が……君を守るって…。",
-   "en": "",
+   "en": "I promised, didn't I? That I'd...[n]protect you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:50",
    "jp": "%sを殺すのは[n]最後にするよ……先に他の人を…。",
-   "en": "",
+   "en": "I'll kill you last, %s... I'll do the[n]others first...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:52",
    "jp": "まずは、アシュナから！！",
-   "en": "",
+   "en": "Ashna, you're first!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:62",
    "jp": "なんで……[n]…%sが…そこにいるの…。[n]えっ、ボクは…。",
-   "en": "",
+   "en": "Why... are you... over there,[n]%s...? Huh? I...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:64",
    "jp": "もう1つ、約束したよね。[n]君に誰も殺させないって……ぐっ。",
-   "en": "",
+   "en": "I promised you one more thing. That I'll[n]never let you kill anyone... Ngh.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:66",
    "jp": "%s……[n]…約束……あぁ…あ…あ…ぁ。",
-   "en": "",
+   "en": "%s... Promise... Ah... ah... aah...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:70",
    "jp": "何…これ……ボクは…[n]マスターの命令で……[n]…みんなを…殺さないと…。",
-   "en": "",
+   "en": "What... is this...? I'm... Master ordered me... I[n]have to... kill everybody...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:72",
    "jp": "うるさい……マスターの言う通り…[n]きっと、%sを最初に[n]殺せば……こんな頭痛なんて…。",
-   "en": "",
+   "en": "Shut up... Do what Master says... If I just[n]kill %s first... this headache will...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:74",
    "jp": "いやだ……ボクは……[n]%sを……殺さないと[n]…せない……殺させない。",
-   "en": "",
+   "en": "No... I... have to kill... %s... I won't...[n]I won't let you kill him.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:76",
    "jp": "うるさいよ！！！[n]死ぬ！！　%s！！",
-   "en": "",
+   "en": "Shut up!!! Die!! %s!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:86",
    "jp": "もうやめて下さい！！！[n]ナツさん！！！",
-   "en": "",
+   "en": "Please, stop this!!! Natsu-san!!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:88",
    "jp": "ロゼッタさん……[n]どうして…僕を…。",
-   "en": "",
+   "en": "Rosetta-san... why did you... save me...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:90",
    "jp": "私は！　貴族です！！　[n]人々を守る騎士です！！",
-   "en": "",
+   "en": "I am a noble!! I am a knight who[n]protects the people!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:92",
    "jp": "私には、果たすべき義務がある……[n]そのためならどんなことでもすると[n]私は誓いました！！！",
-   "en": "",
+   "en": "I have a duty to fulfill... and I swore that I[n]would do anything for its sake!!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:94",
    "jp": "ですけど……私の友人が……[n]大切な友人が……こんな姿に…。",
-   "en": "",
+   "en": "But... my friend... my precious friend... has[n]been turned into this...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:96",
    "jp": "ナツさん！！[n]あなたは、%sさんが[n]好きなんじゃないんですか！！",
-   "en": "",
+   "en": "Natsu-san!! Do you not love[n]%s-san!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:105",
    "jp": "何を言っているの。[n]ボクにとって大切なのはマスターだ…[n]……違うよ……。",
-   "en": "",
+   "en": "What are you talking about? The one who[n]matters to me is Master... No, he's not...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:107",
    "jp": "…ボクは…マスターなんて[n]……知らない…ボクが…好きなの[n]…は……%s。",
-   "en": "",
+   "en": "...I... don't know... any Master... The one... I[n]love... is... %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:109",
    "jp": "…うるさいよ……。[n]…さっきから…何なの…これ…。",
-   "en": "",
+   "en": "...Shut up... What... is this...? It[n]won't... stop...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:111",
    "jp": "ありえない……[n]…これじゃあ…まるで…",
-   "en": "",
+   "en": "Impossible... It's... it's almost as if...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:112",
    "jp": "…ナツの人格が……[n]……残ってるみたいじゃない…。",
-   "en": "",
+   "en": "...as if Natsu's own personality... were[n]still in there...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:114",
    "jp": "…%s……[n]……ボクを……殺して……。[n]…なにを言って…",
-   "en": "",
+   "en": "...%s... Kill... me... ...What[n]am I... saying...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:116",
    "jp": "…ボクこんなの嫌だよ……[n]……ボクは…誰も殺したくないよ…。[n]…違う…マスターのため…。",
-   "en": "",
+   "en": "...I don't want this... I don't... wanna kill[n]anybody... ...No... It's for Master...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:118",
    "jp": "ナツ…なの……？",
-   "en": "",
+   "en": "Natsu... Is that you...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:120",
    "jp": "…早く、%s……。[n]%sのお陰で……[n]…少しだけ戻ってこれたから。",
-   "en": "",
+   "en": "...Hurry, %s... You helped me...[n]come back... just for a little bit...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:122",
    "jp": "嫌だよ。[n]あの時、約束しただろ。",
-   "en": "",
+   "en": "No. I promised you back then, didn't I?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:124",
    "jp": "僕は、ナツを殺さない代わりに、[n]誰も殺させない。ずっと守り続ける。[n]絶対に悲しい思いはさせないって。",
-   "en": "",
+   "en": "I won't kill you. But I'll never let you kill[n]anyone, Natsu. I'll always protect you. I'll[n]never let you be that sad.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:126",
    "jp": "…やっぱり……[n]%sは……バカだよね。",
-   "en": "",
+   "en": "...%s... you really are... a dummy.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:128",
    "jp": "ありえなくても……[n]…なんでもいい…。",
-   "en": "",
+   "en": "It may be impossible... but I don't[n]care what it is...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:130",
    "jp": "…これなら可能性があるじゃない。",
-   "en": "",
+   "en": "...If she's there, then there's a chance.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:132",
    "jp": "ナツ！！　開放して！！[n]そうしたら、助かるから！！",
-   "en": "",
+   "en": "Natsu!! Release it!! If you do,[n]you'll be saved!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:134",
    "jp": "何か方法があるの。リア。[n]あの時、何も方法はないって…。",
-   "en": "",
+   "en": "Is there a way, Lia? Before, you said[n]there was no way...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:136",
    "jp": "残念だけど、ナツに対して、[n]わたし達ができることはない。[n]それは、今も変わらない。",
-   "en": "",
+   "en": "I'm sorry, but there's nothing we can do[n]for Natsu. That hasn't changed.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:138",
    "jp": "けど、ナツが、少しだけ[n]わたし達の知ってるナツが[n]戻って来てるなら可能性はあるの。",
-   "en": "",
+   "en": "But if the Natsu we know has come back,[n]even just a little, then there's a chance.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:140",
    "jp": "ナツ！！　お願い！！[n]力を使って！！",
-   "en": "",
+   "en": "Natsu!! Please!! Use your power!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:143",
    "jp": "けど……そうしたら……[n]ボクは…全て忘れちゃうよね。",
-   "en": "",
+   "en": "But... if I do that... I'll... forget[n]everything, won't I?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:145",
    "jp": "えっ………。[n]……全て……忘れる？",
-   "en": "",
+   "en": "What...? ...Forget... everything?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:147",
    "jp": "……なんでそういう余計なこと[n]覚えてるのよ…。[n]記憶喪失なんでしょ…。",
-   "en": "",
+   "en": "...Why do you have to remember a[n]thing like that...? You're supposed to[n]have amnesia...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:149",
    "jp": "……ごめんねリア……[n]…本当のボクが生まれた時に……[n]記憶は……取り戻しちゃったよ…。",
-   "en": "",
+   "en": "...Sorry, Lia... When the real me was born... I[n]got my memories... back...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:151",
    "jp": "……どういうこと…リア？",
-   "en": "",
+   "en": "...What does she mean... Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:153",
    "jp": "…ガーディアンには、守護する[n]レティアートの力が備わってるの。",
-   "en": "",
+   "en": "...A Guardian holds the power of the[n]Letiart they protect.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:154",
    "jp": "自分の全ての記憶と思いを力に[n]代えて……発動する……[n]ガーディアン…本来の力……。",
-   "en": "",
+   "en": "It turns all of their memories and feelings[n]into power... A Guardian's... true power...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:156",
    "jp": "…きっと、使えば本当のボクは…[n]消えると思うよ……。",
-   "en": "",
+   "en": "...If I use it, I think the real me...[n]will disappear...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:158",
    "jp": "けど……ボクは、%sとの[n]みんなとの……思い出を……[n]なくしたくない……。",
-   "en": "",
+   "en": "But... my memories with %s, with[n]everybody... I don't... wanna lose them...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:160",
    "jp": "この馬鹿！！！",
-   "en": "",
+   "en": "You dummy!!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:164",
    "jp": "……リア、お願い……。[n]…%sには無理みたいだから[n]……リアがボクを殺して…。",
-   "en": "",
+   "en": "...Lia, please... %s can't do it, I[n]think... so you kill me, Lia...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:166",
    "jp": "…リアなら……%sを[n]任せられるから……。",
-   "en": "",
+   "en": "...If it's you, Lia... I can leave[n]%s to you...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:168",
    "jp": "いらないわよ！！[n]勝手に任せないでそんなの！！",
-   "en": "",
+   "en": "I don't want him!! Don't you go[n]leaving that to me!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:172",
    "jp": "坊主。お嬢。[n]お前らがやらないってのなら、[n]俺がやってやる。",
-   "en": "",
+   "en": "Kid. Missy. If you two won't do it, I will.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:176",
    "jp": "…ありがとう……実はね…[n]ボク…そろそろ…限界なんだ……。",
-   "en": "",
+   "en": "...Thank you... You know... I can't... hold on...[n]much longer...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:178",
    "jp": "…また…本物のボクが出てきちゃう。[n]……だから…その前に……[n]…お願い……。",
-   "en": "",
+   "en": "...The real me... is gonna come out again...[n]So... before that... please...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:180",
    "jp": "あぁ、任せろ。",
-   "en": "",
+   "en": "Yeah. Leave it to me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:182",
    "jp": "何が…本物よ…[n]あっちの方が偽者じゃない……。[n]あんな異常なナツの……。",
-   "en": "",
+   "en": "The real you...? That one's the fake...[n]That abnormal Natsu is...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:184",
    "jp": "……えっ………異常？",
-   "en": "",
+   "en": "...Wait... Abnormal?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:188",
    "jp": "隊長……駄目ですよ。[n]どうしても、やらなきゃいけない時は[n]僕が、って……。",
-   "en": "",
+   "en": "Captain... you can't. I said if it ever has to[n]be done, I'd be the one...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:190",
    "jp": "お前には…無理だ。[n]お前は、優しすぎる。",
-   "en": "",
+   "en": "You... can't do it. You're too kind.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:192",
    "jp": "待って、ロイ。",
-   "en": "",
+   "en": "Wait, Roy.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:194",
    "jp": "お嬢。止めるな。",
-   "en": "",
+   "en": "Don't stop me, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:196",
    "jp": "駄目よ、ロイ。[n]だって、まだやれることを[n]全部やってないから。",
-   "en": "",
+   "en": "No, Roy. We haven't done[n]everything we can yet.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:198",
    "jp": "お嬢……何を考えて…。",
-   "en": "",
+   "en": "Missy... what are you thinking...?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:200",
    "jp": "お前、まさか……。",
-   "en": "",
+   "en": "Don't tell me you're...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:202",
    "jp": "止めないでロイ。[n]上手くいくかわからないけど、",
-   "en": "",
+   "en": "Don't stop me, Roy. I don't know if[n]it'll work, but...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:204",
    "jp": "わたしは、いつものナツが[n]正常な状態だって信じてる。",
-   "en": "",
+   "en": "I believe the Natsu we've always known is[n]the normal one.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:207",
    "jp": "『フィータ』。",
-   "en": "",
+   "en": "'Fita'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:213",
    "jp": "リア…何を？[n]その光は……。",
-   "en": "",
+   "en": "Lia... what are you doing? That light...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:215",
    "jp": "実はね。%s。[n]わたしも、1つだけレティアートを[n]隠し持ってたの。",
-   "en": "",
+   "en": "The truth is, %s, I had a Letiart[n]hidden away too. Just one.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:217",
    "jp": "死者を呼び戻し、不死を授ける。[n]悠久のレティアート。[n]『プラッツ』。通称『神の癒し』",
-   "en": "",
+   "en": "It calls back the dead and grants[n]undying life. The Letiart of Eternity,[n]'Platz', or the 'Healing of God'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:219",
    "jp": "け、けど…ナツのこれは…[n]怪我とかそんなんじゃ…。",
-   "en": "",
+   "en": "B-But... what's wrong with Natsu... it isn't a[n]wound or anything...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:221",
    "jp": "心配しないで、不死を授けるとか、[n]死者を呼び戻すとか言うのは、[n]ただの誇張表現。",
-   "en": "",
+   "en": "Don't worry. Granting immortality, calling[n]back the dead... that's all just[n]exaggeration.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:223",
    "jp": "これの本当の力は、異常を治すこと。[n]病とか怪我とか、どんな異常な状態も[n]治してしまうことができる。",
-   "en": "",
+   "en": "Its true power is to cure what's[n]abnormal. Illness, wounds, any[n]abnormal state at all.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:225",
    "jp": "だったら……人格が2つあるなんて[n]異常な状態も治してしまえるはずよ。",
-   "en": "",
+   "en": "In that case... having two[n]personalities is abnormal too. It[n]should be able to cure that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:226",
    "jp": "どっちの人格に固定されるかは[n]賭けだけど……[n]負ける気はしないわね。",
-   "en": "",
+   "en": "Which one she ends up with is a gamble...[n]but it's not one I plan on losing.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:228",
    "jp": "リア……駄目だよ。[n]だって、リアはそれがなかったら。",
-   "en": "",
+   "en": "Lia... you can't. I mean,[n]without that, you'll...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:230",
    "jp": "あのね。自分は散々わがまま言って[n]おいて、わたしがナツの言うことを[n]聞くなんて思ったら大間違いよ。",
-   "en": "",
+   "en": "Listen. After all your selfish demands,[n]you're very wrong if you think I'll do what[n]YOU say, Natsu.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:232",
    "jp": "『ピュディシア』！！",
-   "en": "",
+   "en": "'Pidusia'!!",
    "box": "shout",
    "speaker": "リア"
   },
@@ -591,357 +591,357 @@
   {
    "id": "scn100:0:242",
    "jp": "ナツ！！",
-   "en": "",
+   "en": "Natsu!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:244",
    "jp": "待って！！[n]%s！！",
-   "en": "",
+   "en": "Wait!! %s!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:246",
    "jp": "さっきので、人格が2つある異常は[n]治ったと思うけど……まだどっちに[n]固定されたか……。",
-   "en": "",
+   "en": "That should have cured her of having[n]two personalities... but we don't know yet[n]which one stayed...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:249",
    "jp": "大丈夫だよ。リア。[n]僕達が誰よりも知ってるはずだよ。[n]本当のナツがどっちか。",
-   "en": "",
+   "en": "It's all right, Lia. We should know better[n]than anyone which one is the real Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:251",
    "jp": "%s……。[n]ごめんなさい…ボク…。",
-   "en": "",
+   "en": "%s... I'm sorry... I...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:255",
    "jp": "おかえり。ナツ。",
-   "en": "",
+   "en": "Welcome back, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:259",
    "jp": "%sさん。[n]これで引いてはくれませんか。",
-   "en": "",
+   "en": "%s-san. Will you not[n]withdraw now?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:261",
    "jp": "悪りぃな。[n]坊主の用事はついでみたいなもんだ。",
-   "en": "",
+   "en": "Sorry. The kid's business was more[n]of a side job.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:263",
    "jp": "本当の用事は、これからだ。[n]そこを通してくれねぇか。[n]騎士の嬢ちゃん。",
-   "en": "",
+   "en": "The real job starts now. Mind letting us[n]through, Miss Knight?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:265",
    "jp": "それはできません……と言いたい[n]ところですが…残念です。",
-   "en": "",
+   "en": "That I cannot do... is what I would like to[n]say, but... regrettably...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:267",
    "jp": "今の、立つことすら[n]満足にできない状態では、皆さんを[n]止めることはできません。",
-   "en": "",
+   "en": "In my present state, I cannot even[n]stand properly. I am unable to stop you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:269",
    "jp": "そうかよ。[n]なら、そうさせて貰うぜ。",
-   "en": "",
+   "en": "That so? Then we'll do just that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:271",
    "jp": "%s。[n]ボクも一緒に行くよ。",
-   "en": "",
+   "en": "%s. I'm going with you.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:273",
    "jp": "この奥に、あいつがいるんだよね。[n]だったら、ボクも戦うよ。",
-   "en": "",
+   "en": "He's in there, right? Then I'm[n]gonna fight too.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:275",
    "jp": "うん。わかった。[n]一緒に行こう。ナツ。",
-   "en": "",
+   "en": "Yes. All right. Let's go together, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:277",
    "jp": "ナツがいくなら、[n]戦力的には問題ないわね。",
-   "en": "",
+   "en": "If Natsu's going, you'll have all the[n]strength you need.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:279",
    "jp": "少し疲れたから、[n]ここで休ませてもらうわ。",
-   "en": "",
+   "en": "I'm a little tired, so I'll rest here.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:281",
    "jp": "リア！？",
-   "en": "",
+   "en": "Lia!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:283",
    "jp": "大丈夫。心配しないで。[n]ほら、ロゼッタもいるでしょう。[n]今さら何もしないだろうし。安全よ。",
-   "en": "",
+   "en": "I'm fine. Don't worry. Look, Rosetta's here[n]too. She won't try anything now. It's safe.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:285",
    "jp": "でも、その顔色……。",
-   "en": "",
+   "en": "But you look so pale...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn100:0:287",
    "jp": "本当に疲れただけ[n]だから大丈夫。",
-   "en": "",
+   "en": "I'm really just tired, so I'm fine.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:290",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn100:0:292",
    "jp": "どうやら…[n]奥で何か始まっちまったみたいだな。",
-   "en": "",
+   "en": "Looks like... something's already[n]started in there.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:294",
    "jp": "ホラ、早く行って、[n]少し休んだら、追いつくから。",
-   "en": "",
+   "en": "Come on, get going. I'll catch up once I've[n]rested a little.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:296",
    "jp": "……リア。[n]本当に疲れただけなんだよね。",
-   "en": "",
+   "en": "...Lia. You really are just[n]tired, aren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:298",
    "jp": "当たり前でしょ。[n]まったく、心配性なんだから。",
-   "en": "",
+   "en": "Obviously. Honestly, you worry too much.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:300",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn100:0:302",
    "jp": "坊主。[n]奥の様子がおかしい。[n]急ぐぞ。",
-   "en": "",
+   "en": "Kid. Something's wrong in[n]there. Let's move.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn100:0:308",
    "jp": "リア。[n]必ず後から追いかけてきてね。",
-   "en": "",
+   "en": "Lia. You have to come after us,[n]no matter what.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn100:0:315",
    "jp": "はぁ……でも……[n]本当に疲れたなぁ…",
-   "en": "",
+   "en": "Haah... But... I really am tired...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:321",
    "jp": "辛そうだな。",
-   "en": "",
+   "en": "You seem to be in pain.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:326",
    "jp": "あなたは、シキ。[n]何をしに来たのですか！",
-   "en": "",
+   "en": "You are... Shiki. Why have you come here!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:327",
    "jp": "リアさんには、[n]指一本触れさせません！！",
-   "en": "",
+   "en": "I will not let you lay a finger on Lia-san!!",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:332",
    "jp": "待って下さいっス！！",
-   "en": "",
+   "en": "Whoa, whoa! Gotta ask you to[n]hold on, please!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn100:0:334",
    "jp": "ダール！！[n]あなたは…死んだはずでは…[n]まさか…。",
-   "en": "",
+   "en": "Dahl!! You... You were supposed to be[n]dead... It cannot be...",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:336",
    "jp": "大丈夫っス。[n]ちゃんと足もあるし、[n]生きてるっスよ。",
-   "en": "",
+   "en": "It's all good! I'm no ghost, y'know! Still[n]breathing, see?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn100:0:340",
    "jp": "汝は無茶をするな。",
-   "en": "",
+   "en": "You are reckless.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:342",
    "jp": "うるさいわね。[n]放っておいて、わたしの身体よ。",
-   "en": "",
+   "en": "Oh, be quiet. Leave me alone. It's my body.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:345",
    "jp": "だが、今の状態で放っておくと[n]汝、死ぬぞ。",
-   "en": "",
+   "en": "But if you are left in this[n]state, you will die.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:347",
    "jp": "知ってるわ。",
-   "en": "",
+   "en": "I know that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:349",
    "jp": "な、リアさん！！[n]どういうことですか！！",
-   "en": "",
+   "en": "Wh... Lia-san!! What does this mean!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn100:0:351",
    "jp": "あのね。[n]奇跡なんてそう都合よく[n]起きるはずないでしょ。",
-   "en": "",
+   "en": "Listen. Miracles don't just happen[n]whenever it suits you.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:353",
    "jp": "奇跡には、それに見合う[n]代償が必要なの。それだけよ。",
-   "en": "",
+   "en": "A miracle needs a price to match.[n]That's all it is.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:355",
    "jp": "そうだな。",
-   "en": "",
+   "en": "Indeed.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:357",
    "jp": "故に、その代償を我が[n]肩代わりにしに来た。",
-   "en": "",
+   "en": "That is why I have come to pay that price[n]in your stead.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:359",
    "jp": "えっ？",
-   "en": "",
+   "en": "What?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn100:0:361",
    "jp": "ダール。[n]後のことは任せたぞ。",
-   "en": "",
+   "en": "Dahl. I leave the rest to you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:363",
    "jp": "大丈夫っスよ。[n]後始末は、全部俺がやるっスから[n]シキさんは心配要らないっスよ。",
-   "en": "",
+   "en": "It's all good! I'll do all the cleaning up[n]after, so don't you worry about a thing,[n]Shiki-san, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn100:0:365",
    "jp": "すまぬな。世話になる。[n]ではな。",
-   "en": "",
+   "en": "Forgive me. I am in your debt.[n]Farewell, then.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:366",
    "jp": "『ウィ・サレット』",
-   "en": "",
+   "en": "'Wi Saret'.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn100:0:372",
    "jp": "えっ…そんな。[n]それじゃ…まさかあなたって……。",
-   "en": "",
+   "en": "Wait... No. Then... don't tell me you're...",
    "box": "msg",
    "speaker": "リア"
   }

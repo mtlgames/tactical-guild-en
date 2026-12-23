@@ -3,182 +3,182 @@
   {
    "id": "scn233:0:7",
    "jp": "貴方が%sさんですか？",
-   "en": "",
+   "en": "Are you %s-san?",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn233:0:9",
    "jp": "はい。[n]そうですけど。",
-   "en": "",
+   "en": "Yes, that's me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:11",
    "jp": "私は、ジャンゴの使いの者です。[n]一緒に来てもらえますか。",
-   "en": "",
+   "en": "Django sent me. Would you come[n]with me, please?",
    "box": "msg",
    "speaker": "男"
   },
   {
    "id": "scn233:0:20",
    "jp": "いよぅ、久しぶりだな。[n]よく来てくれた。",
-   "en": "",
+   "en": "Hey there. Been a while. Good[n]of you to come.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:22",
    "jp": "はい。お久しぶりです。[n]それで、僕達に頼みたいことがある[n]という話でしたけど。",
-   "en": "",
+   "en": "Yes, it's been a while. So, I heard there's[n]something you want to ask of us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:24",
    "jp": "あぁ………ん。[n]お前達だけなのか、豪腕のロイは[n]どうしたんだ。",
-   "en": "",
+   "en": "Yeah...... Huh? Just you lot? What[n]happened to Roy the Strongarm?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:26",
    "jp": "隊長は……[n]今は部隊にいません。",
-   "en": "",
+   "en": "The Captain... isn't with the[n]party right now.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:28",
    "jp": "何かわけありということか……。[n]まぁいい。今は猫の手も借りたい[n]時だからな。",
-   "en": "",
+   "en": "Got your reasons, I guess... Well,[n]fine. Right now I'd take help from a[n]cat if it offered.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:30",
    "jp": "何があったんですか？",
-   "en": "",
+   "en": "What happened?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:32",
    "jp": "あぁ……今、俺達のアジト……[n]いや、村が狙われている。[n]相手は、俺達の村の領主様だ。",
-   "en": "",
+   "en": "Yeah... Somebody's after our hideout...[n]no, our village. And it's the lord of the[n]village himself.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:33",
    "jp": "俺達は、元々盗賊じゃねぇ。[n]昔は、普通に畑を耕したりしていた。",
-   "en": "",
+   "en": "We weren't always bandits. We used to[n]work the fields like anybody else.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:35",
    "jp": "だが、2年前、村の領主が死んだ。[n]代わりに、息子のヘルマンが新しい[n]領主になったんだが、",
-   "en": "",
+   "en": "But two years ago, the lord of the[n]village died. His son Hermann took over[n]as the new lord,",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:37",
    "jp": "あいつは、不当な税を要求した。[n]それを払うためには、別の収入源、[n]盗賊の仕事が必要だった。",
-   "en": "",
+   "en": "and he demanded unfair taxes. To pay[n]'em, we needed another source of[n]income. Banditry.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:39",
    "jp": "…そうだったんですか。",
-   "en": "",
+   "en": "...I had no idea.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:41",
    "jp": "それでも、少し前までは、[n]なんとかやってこれた。",
-   "en": "",
+   "en": "Even so, up until a while ago, we were[n]getting by somehow.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:43",
    "jp": "村に流行り病がやってくるまでは…[n]薬を買うには莫大な金が必要だった。",
-   "en": "",
+   "en": "Till the plague came to the village...[n]We needed a huge pile of money to[n]buy medicine.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:45",
    "jp": "その金自体はお前達の[n]お陰でなんとかなったんだがな。",
-   "en": "",
+   "en": "The money itself worked out somehow,[n]thanks to you lot.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:47",
    "jp": "だが、そのことを、[n]ヘルマンの奴は嗅ぎ付けやがった。",
-   "en": "",
+   "en": "But that damn Hermann got wind of it.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:49",
    "jp": "あの野郎も、俺達が税を払うことで[n]盗賊行為を黙認していたんだがな。",
-   "en": "",
+   "en": "As long as we paid our taxes, the[n]bastard turned a blind eye to the[n]banditry, see.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:50",
    "jp": "薬を買ったことで、俺達が莫大な[n]大金を蓄えていると勘違いした。",
-   "en": "",
+   "en": "But when we bought the medicine, he got[n]it in his head that we've got a fortune[n]stashed away.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:52",
    "jp": "全て使ったと説明したんだがな。[n]全く信じやがらねぇ。",
-   "en": "",
+   "en": "I told him we spent it all, but he won't[n]believe a word of it.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:53",
    "jp": "村を焼かれたくなければ[n]宝をよこせと要求してきたのが、[n]つい先日というわけだ。",
-   "en": "",
+   "en": "Then just the other day, he tells us to[n]hand over the treasure if we don't want[n]our village burned.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:56",
    "jp": "俺達はこれ以上、ヘルマンの要求に[n]従うわけにはいかない。",
-   "en": "",
+   "en": "We can't go on bowing to Hermann's[n]demands any longer.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:58",
    "jp": "事情はわかったよ。[n]協力する。",
-   "en": "",
+   "en": "I understand. We'll help you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn233:0:60",
    "jp": "すまねぇな。",
-   "en": "",
+   "en": "Much obliged.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn233:0:61",
    "jp": "じゃあ、さっそく行くぞ。[n]もうすぐそこまで来ているはずだ。",
-   "en": "",
+   "en": "Then let's get going. They oughta be[n]almost here by now.",
    "box": "msg",
    "speaker": "ジャンゴ"
   }

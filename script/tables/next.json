@@ -3,175 +3,175 @@
   {
    "id": "next:0",
    "jp": "フィズレット村[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to Fizlet[n]Village.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:3",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:6",
    "jp": "カルネア遺跡[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Carnea Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:9",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:12",
    "jp": "ラッセル遺跡[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Russell Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:15",
    "jp": "盗賊団のアジト[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]bandits' hideout.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:18",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:21",
    "jp": "レクガレイド[n]遺跡へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Rekgareid Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:24",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:27",
    "jp": "ヴァイス[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to Weiss.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:30",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:33",
    "jp": "カーネバンク[n]遺跡へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Carnebank Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:36",
    "jp": "ラーネバイト[n]遺跡へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Larnebite Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:39",
    "jp": "バドレーネ[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to[n]Badrene.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:42",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:45",
    "jp": "郊外の屋敷[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Suburban Mansion.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:48",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:51",
    "jp": "ツィエラ森林[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Ziera Forest.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:54",
    "jp": "アルンヘレム[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to[n]Arnhelem.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:57",
    "jp": "チェルシー村[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to[n]Chelsea Village.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:60",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:63",
    "jp": "カーネバンク[n]遺跡へ行こう。",
-   "en": "",
+   "en": "Let's go to the[n]Carnebank Ruins.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:66",
    "jp": "ギルドで[n]依頼を行おう。",
-   "en": "",
+   "en": "Let's take a job at[n]the Guild.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:69",
    "jp": "バドレーネ[n]へ行こう",
-   "en": "",
+   "en": "Let's go to[n]Badrene.",
    "box": "next",
    "rows": 2
   },
   {
    "id": "next:72",
    "jp": "アルンヘレム[n]へ行こう。",
-   "en": "",
+   "en": "Let's go to[n]Arnhelem.",
    "box": "next",
    "rows": 2
   }

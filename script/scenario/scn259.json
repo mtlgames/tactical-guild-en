@@ -3,364 +3,364 @@
   {
    "id": "scn259:1:5",
    "jp": "さぁ、これで終わりだよ。[n]そのふざけた仮面を取って[n]ツラを拝ませてもらうよ。",
-   "en": "",
+   "en": "Right, it's all over for you. Let's[n]have that silly mask off and get a[n]look at your mug.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:1:10",
    "jp": "えっ！？",
-   "en": "",
+   "en": "Huh!?",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:1:12",
    "jp": "…顔が……ない。",
-   "en": "",
+   "en": "...There's no... face.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:1:14",
    "jp": "当然であるな。",
-   "en": "",
+   "en": "Naturally.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:1:16",
    "jp": "この顔は仮面などではなく、[n]我輩の顔そのものであるからな。",
-   "en": "",
+   "en": "This is no mask, you see. It is my[n]very own face.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:1:18",
    "jp": "ゆっ、ゆっ、ゆっ………[n]ゆ、幽霊ぇ！！！！！",
-   "en": "",
+   "en": "Gh-- Gh-- Gh-- G-Ghooost!!!",
    "box": "shout",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:1:22",
    "jp": "おっと、そうであったな。[n]ネーネは昔から、怖い話が[n]苦手であった。",
-   "en": "",
+   "en": "Ah, yes, of course. Nene never could[n]stand scary stories.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:1:23",
    "jp": "すっかり失念して[n]しまっていたのである。",
-   "en": "",
+   "en": "It had quite slipped my mind.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:2:4",
    "jp": "くそっ、あたしが、このあたしが、[n]こんな所で負けるなんて……。",
-   "en": "",
+   "en": "Damn it, me... How could I lose in a[n]place like this...?",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:2:5",
    "jp": "パパのことを馬鹿にした奴らに[n]負けるなんて……。",
-   "en": "",
+   "en": "And to the ones who made fun of Papa...",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:2:7",
    "jp": "しばらく、休むのである。",
-   "en": "",
+   "en": "Rest for a while.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:2:15",
    "jp": "う……。",
-   "en": "",
+   "en": "Uh...",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:3",
    "jp": "……あんた…は…[n]いや、あなたはやはり、[n]デッドラン船長なのか……。",
-   "en": "",
+   "en": "...You're... No, sir, you really are...[n]Cap'n Deadran...?",
    "box": "msg",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:5",
    "jp": "いかにも我輩はデッドランである。[n]今は亡霊の身であるがな。",
-   "en": "",
+   "en": "Indeed, I am Deadran. Though I am a[n]ghost at present.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:7",
    "jp": "そういう、貴公は誰であるかな？[n]我輩を船長と呼んだようだが、我輩の[n]部下は共に処刑されたはずだが？",
-   "en": "",
+   "en": "And who might you be? You called me[n]captain, but my crew were executed[n]along with me.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:9",
    "jp": "こんなに大きくなっちまって[n]わからないかもしれないですけど…。",
-   "en": "",
+   "en": "I've gotten so big, you might not[n]know me, but...",
    "box": "msg",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:11",
    "jp": "船長の船で、水夫をやっていた[n]見習いのマッドですよ。",
-   "en": "",
+   "en": "I'm Mad, Cap'n. The cabin boy who sailed[n]on your ship.",
    "box": "msg",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:13",
    "jp": "おぉおぉ、お主か。[n]大きくなったものであるな。",
-   "en": "",
+   "en": "Oh, oh, it is you! My, how you have grown.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:16",
    "jp": "許してください！！！",
-   "en": "",
+   "en": "Please forgive me!!!",
    "box": "shout",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:18",
    "jp": "何を謝ることがある。[n]懐かしい再会ではないか、いや[n]我輩は亡霊ではあるが。",
-   "en": "",
+   "en": "Forgive what? This is a fond reunion.[n]Though I am, after all, dead.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:20",
    "jp": "違うんです。[n]俺なんです！！",
-   "en": "",
+   "en": "No, you don't get it. It was me!!",
    "box": "shout",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:21",
    "jp": "お嬢さんに、[n]船長のことを教えたのは！！！",
-   "en": "",
+   "en": "I'm the one who told the young miss[n]about you, Cap'n!!!",
    "box": "shout",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:23",
    "jp": "どういうことであるか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:25",
    "jp": "悔しかった。船長がどれだけ[n]凄いのか、誰も知らない！！",
-   "en": "",
+   "en": "I couldn't stand it. Nobody knows how[n]great you were, Cap'n!!",
    "box": "shout",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:26",
    "jp": "船長は自分の家族にさえも[n]何も言ってなかったじゃないですか。",
-   "en": "",
+   "en": "You never even told your own[n]family a thing!",
    "box": "msg",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:27",
    "jp": "だから、俺は！！！",
-   "en": "",
+   "en": "So I...!!!",
    "box": "shout",
    "speaker": "マッド"
   },
   {
    "id": "scn259:3:29",
    "jp": "全く、[n]余計なことをしてくれたであるな。",
-   "en": "",
+   "en": "Good grief. You might have minded your[n]own business.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:30",
    "jp": "我輩は、誰のためでもなく[n]我輩のために海賊を行っていた。",
-   "en": "",
+   "en": "I was a pirate for no one's[n]sake but my own.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:31",
    "jp": "その罪は我輩の誇りなのである。[n]それは誰も背負えるものではない。",
-   "en": "",
+   "en": "That crime is my pride. It is not for[n]anyone else to bear.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:32",
    "jp": "例え、我輩の娘であってもだ。",
-   "en": "",
+   "en": "Not even for my own daughter.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:35",
    "jp": "勝手なこと言ってくれるじゃない。",
-   "en": "",
+   "en": "Well, listen to you, saying[n]whatever you like.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:37",
    "jp": "起こしてしまったであるか。[n]そして、聞いていたのであるな。",
-   "en": "",
+   "en": "So we woke you. And you heard us.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:39",
    "jp": "そこまでやわな鍛えかたしてないよ。[n]それに、あたしはあんたの娘だよ。",
-   "en": "",
+   "en": "I'm tougher than that. I am your[n]daughter, y'know.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:41",
    "jp": "そこで、我輩の娘であることを[n]引き合いに出されても困るのだが。",
-   "en": "",
+   "en": "I am not sure what being my daughter[n]has to do with it.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:43",
    "jp": "あたしはずっと、あんたが[n]ママとあたしを捨てたって思ってた。",
-   "en": "",
+   "en": "All this time I thought you'd dumped[n]Mama and me.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:45",
    "jp": "思うしかないじゃないのさ。[n]いつも家にいない、年に数回[n]姿を見かけるだけ。",
-   "en": "",
+   "en": "What else could I think? You were[n]never home. I'd catch sight of you a[n]few times a year.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:46",
    "jp": "そして、気が付いたらもう、[n]姿を見ることさえなくなってた。",
-   "en": "",
+   "en": "And before I knew it, I didn't even get to[n]see you at all.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:48",
    "jp": "だから、嬉しかったんだよ。[n]マッドからパパが何をやっていたかを[n]聞いた時。",
-   "en": "",
+   "en": "So I was happy, when Mad told me what[n]you'd been doing, Papa.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:50",
    "jp": "そして、広めたくなったのさ。[n]海賊デッドランがどれほど[n]すごい奴だったのかって。",
-   "en": "",
+   "en": "And I wanted everyone to hear it. Just[n]how amazing the pirate Deadran was.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:53",
    "jp": "まったく、思い込みの[n]激しい子になったものだ。",
-   "en": "",
+   "en": "Good grief, what a headstrong child you[n]have become.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:55",
    "jp": "先程も言ったが、我輩が[n]海賊であることは、我輩の罪であり、[n]誇りなのである。",
-   "en": "",
+   "en": "As I said before, being a pirate is my[n]crime and my pride.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:57",
    "jp": "だから、ネーネ。お前には[n]違う道を選んで欲しいのである。",
-   "en": "",
+   "en": "That is why I want you to choose a[n]different path, Nene.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:58",
    "jp": "我輩の名を出すようなことは[n]して欲しくないのであるよ。",
-   "en": "",
+   "en": "I do not want you going about[n]using my name.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:60",
    "jp": "……わかったよ。[n]パパの名前を使うのはやめる。",
-   "en": "",
+   "en": "...All right. I'll stop using your name, Papa.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:62",
    "jp": "おぉ、わかってくれたであるか。",
-   "en": "",
+   "en": "Oh, you understand!",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:65",
    "jp": "でも、あたしは[n]盗賊をやめないよ。",
-   "en": "",
+   "en": "But I'm not gonna stop being a bandit.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:67",
    "jp": "あたしが盗賊であることは[n]あたしの罪であり誇り。",
-   "en": "",
+   "en": "Being a bandit is my crime and my pride.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:68",
    "jp": "例えパパでも、否定はさせない。",
-   "en": "",
+   "en": "Not even you get to tell me[n]it's wrong, Papa.",
    "box": "msg",
    "speaker": "ネーネ"
   },
   {
    "id": "scn259:3:70",
    "jp": "ぬ、ぬぬぬぬ……。",
-   "en": "",
+   "en": "Hm, hmmmm...",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:72",
    "jp": "仕方ないのである。",
-   "en": "",
+   "en": "Then there is nothing for it.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:74",
    "jp": "では、自分に恥じることのない。[n]立派な盗賊になるのであるぞ。",
-   "en": "",
+   "en": "See that you become a fine bandit, one[n]who need never be ashamed of herself.",
    "box": "msg",
    "speaker": "デッドラン"
   },
   {
    "id": "scn259:3:76",
    "jp": "当然。[n]あたしを誰だと思ってるんだい。",
-   "en": "",
+   "en": "Of course I will. Who d'you think I am?",
    "box": "msg",
    "speaker": "ネーネ"
   }

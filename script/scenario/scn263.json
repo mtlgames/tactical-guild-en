@@ -3,308 +3,308 @@
   {
    "id": "scn263:1:3",
    "jp": "ふん、口ほどにもないな。",
-   "en": "",
+   "en": "Hmph. All talk.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:1:5",
    "jp": "くそっ、僕はカムヤル草を[n]手に入れないといけないのに……。",
-   "en": "",
+   "en": "Damn, and I have to get that[n]Kamuyal herb...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:1:7",
    "jp": "…ん？　[n]貴様、神木が目的ではないのか？",
-   "en": "",
+   "en": "...Hm? Is it not the sacred tree[n]you are after?",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:1:9",
    "jp": "いえ。僕達の目的は[n]神木のそばにあるという[n]この森の薬草を…。",
-   "en": "",
+   "en": "No. We came for the herbs of this[n]forest, the ones that grow beside the[n]sacred tree...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:1:11",
    "jp": "何を言っている。[n]薬草ならば、ここまで来ずとも[n]この森の至る所に生えているだろう。",
-   "en": "",
+   "en": "What are you saying? Those herbs grow[n]all over the forest. You need not come[n]this far for them.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:2:4",
    "jp": "よし、ここまでくれば。",
-   "en": "",
+   "en": "Good, now that we've come this far...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:2:6",
    "jp": "くっ、不覚。[n]だが……神木はやらせんぞ…。",
-   "en": "",
+   "en": "Ngh, I was careless. But... you will not[n]have the sacred tree...",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:2:8",
    "jp": "神木？[n]なんの話ですか？",
-   "en": "",
+   "en": "The sacred tree? What are you[n]talking about?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:2:10",
    "jp": "貴様ら……[n]神木が目的ではないのか……？",
-   "en": "",
+   "en": "You... are not after the sacred tree...?",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:2:12",
    "jp": "いぇ、僕達はただ、[n]この森の薬草を採りに……。",
-   "en": "",
+   "en": "No, we only came to pick the herbs[n]of this forest...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:2:14",
    "jp": "何を言っている。[n]薬草ならば、ここまで来ずとも[n]この森の至る所に生えているだろう。",
-   "en": "",
+   "en": "What are you saying? Those herbs grow[n]all over the forest. You need not come[n]this far for them.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:2:16",
    "jp": "えっ、でも僕は確かに、[n]神木の近くに生えているって…[n]どういうことですか。",
-   "en": "",
+   "en": "Huh? But I was told they grow near the[n]sacred tree... What's going on?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:4",
    "jp": "種明かしが必要かい？[n]お二人さん。",
-   "en": "",
+   "en": "Need someone to give the trick[n]away, you two?",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:6",
    "jp": "ソニアさん。[n]どうしてここに……。",
-   "en": "",
+   "en": "Sonia-san. What are you doing here...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:8",
    "jp": "貴様は！！[n]また、懲りずに現われたか！！",
-   "en": "",
+   "en": "You!! You never learn, do you!?",
    "box": "shout",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:10",
    "jp": "はっ、今さら意気込んだって[n]もう遅いよ！！",
-   "en": "",
+   "en": "Hah, it's too late to get all fired up now!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:12",
    "jp": "『フレイムブラスト』！！",
-   "en": "",
+   "en": "'Flame Blast'!!",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:16",
    "jp": "何をするんですか！！",
-   "en": "",
+   "en": "What are you doing!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:18",
    "jp": "まだ、気付かないのかい。[n]どこまでも、お気楽な奴だねぇ。",
-   "en": "",
+   "en": "Still haven't caught on? My, my, what a[n]happy-go-lucky boy you are.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:20",
    "jp": "つまり、こういうことさ。",
-   "en": "",
+   "en": "Here's how it is, see.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:22",
    "jp": "あんたは、このあたし、[n]無貌のソニアに、そこの邪魔な男の[n]足止めとして利用されたのさ。",
-   "en": "",
+   "en": "I, Sonia the Faceless, used you to keep[n]that pesky man there busy.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:24",
    "jp": "さぁ、目的は済んだよ。[n]さっさとずらからせてもらうよ。",
-   "en": "",
+   "en": "Well, my work here's done. I'll be making[n]myself scarce.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:26",
    "jp": "くっ、よくも神木を！！[n]貴様ら、絶対に逃さぬぞ！！",
-   "en": "",
+   "en": "Ngh, how dare you harm the sacred tree!![n]You will not escape me, any of you!!",
    "box": "shout",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:28",
    "jp": "そんな暇があるのかい？[n]大事な神木が、全部燃えちまうよ。",
-   "en": "",
+   "en": "Sure you've got time for that? Your[n]precious sacred tree's going to burn[n]to the ground.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:30",
    "jp": "じゃあね。[n]もう、会うこともないと思うけど、[n]助かったよ。",
-   "en": "",
+   "en": "Ta-ta. Don't suppose we'll meet again, but[n]you were a big help.",
    "box": "msg",
    "speaker": "ソニア"
   },
   {
    "id": "scn263:3:34",
    "jp": "くそっ、僕は利用されていたのか…[n]このままじゃ、この木が…[n]どうすれば…。",
-   "en": "",
+   "en": "Damn, so she was using me... At this rate,[n]the tree will... What do I do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:40",
    "jp": "『ブリザード』！！",
-   "en": "",
+   "en": "'Blizzard'!!",
    "box": "shout",
    "speaker": "魔法使い"
   },
   {
    "id": "scn263:3:44",
    "jp": "『ブリザード』！！",
-   "en": "",
+   "en": "'Blizzard'!!",
    "box": "shout",
    "speaker": "魔法使い"
   },
   {
    "id": "scn263:3:50",
    "jp": "おぉ、火が消えて行く。",
-   "en": "",
+   "en": "Oh, the fire is going out.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:54",
    "jp": "あっ、%sさん。[n]なんとか間に合ったようですね。",
-   "en": "",
+   "en": "Oh, %s-san! It looks like we[n]made it in time.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:56",
    "jp": "貴様らは……。",
-   "en": "",
+   "en": "Who are you people...?",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:58",
    "jp": "冒険者ギルドのものです。",
-   "en": "",
+   "en": "We're from the Adventurers' Guild.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:61",
    "jp": "すみません、私達のせいで、[n]こんなことになってしまって…。",
-   "en": "",
+   "en": "I'm so sorry. It's our fault that[n]this happened...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:63",
    "jp": "どういうことですか。",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:65",
    "jp": "あの後、少し気になって[n]調べたのですけど……。",
-   "en": "",
+   "en": "Something bothered me after you left, so[n]I looked into it...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:66",
    "jp": "あの依頼を引き受けた担当者が[n]ギルドにいなかったんです。",
-   "en": "",
+   "en": "And the clerk who took on that request[n]turned out not to exist in our guild.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:67",
    "jp": "それで念のためギルド長に[n]報告したら、すぐに救援に向かえと。",
-   "en": "",
+   "en": "I told the guild master, just to be[n]safe, and was ordered to go to[n]your aid at once.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:69",
    "jp": "そうだったんですか……。",
-   "en": "",
+   "en": "So that's what happened...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn263:3:71",
    "jp": "すみません。[n]私がもっと早く着いていれば…。",
-   "en": "",
+   "en": "I'm so sorry. If only I'd gotten[n]here sooner...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:73",
    "jp": "謝る必要はない。[n]お主達のおかげで神木は守られた。",
-   "en": "",
+   "en": "You need not apologize. The sacred tree[n]was saved, thanks to you.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:74",
    "jp": "礼を言うのはむしろ私の方だ。",
-   "en": "",
+   "en": "It is I who should be thanking you.",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:75",
    "jp": "私が隙をみせなければ、[n]神木に傷をつけるようなことには…。",
-   "en": "",
+   "en": "Had I not let down my guard, the sacred[n]tree would never have been harmed...",
    "box": "msg",
    "speaker": "ディエゴ"
   },
   {
    "id": "scn263:3:77",
    "jp": "そう言ってもらえると助かります。",
-   "en": "",
+   "en": "It's a relief to hear you say that.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn263:3:79",
    "jp": "さぁ、もう行くがいい。[n]ここは人が来る所ではない。",
-   "en": "",
+   "en": "Now, go. This is no place for people.",
    "box": "msg",
    "speaker": "ディエゴ"
   }

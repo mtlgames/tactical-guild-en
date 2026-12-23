@@ -3,210 +3,210 @@
   {
    "id": "confirm:0",
    "jp": "攻撃します。[n]よろしいですか？",
-   "en": "",
+   "en": "Attack?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:3",
    "jp": "待機を行います。[n]よろしいですか？",
-   "en": "",
+   "en": "Wait here?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:6",
    "jp": "クエストを開始します。[n]よろしいですか？",
-   "en": "",
+   "en": "Start the quest?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:9",
    "jp": "ターンを終了します。[n]よろしいですか？",
-   "en": "",
+   "en": "End the turn?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:12",
    "jp": "中断データを保存します。[n]よろしいですか？",
-   "en": "",
+   "en": "Suspend the game and save it?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:15",
    "jp": "スキルを使用します。[n]よろしいですか？",
-   "en": "",
+   "en": "Use the skill?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:18",
    "jp": "道具を使用します。[n]よろしいですか？",
-   "en": "",
+   "en": "Use the item?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:21",
    "jp": "購入します。[n]よろしいですか？",
-   "en": "",
+   "en": "Buy this?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:24",
    "jp": "売却します。[n]よろしいですか？",
-   "en": "",
+   "en": "Sell this?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:27",
    "jp": "このクエストを[n]受けますか？",
-   "en": "",
+   "en": "Take on this quest?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:30",
    "jp": "雇用します。[n]よろしいですか？",
-   "en": "",
+   "en": "Hire this unit?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:33",
    "jp": "装備を変更しますか？",
-   "en": "",
+   "en": "Change equipment?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:35",
    "jp": "ジョブを変更しますか？",
-   "en": "",
+   "en": "Change jobs?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:37",
    "jp": "解雇しますか？",
-   "en": "",
+   "en": "Dismiss this unit?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:39",
    "jp": "セーブしますか？",
-   "en": "",
+   "en": "Save the game?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:41",
    "jp": "ロードしますか？",
-   "en": "",
+   "en": "Load the game?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:43",
    "jp": "タイトルに戻りますか？",
-   "en": "",
+   "en": "Return to the title screen?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:45",
    "jp": "この名前でよろしいですか？",
-   "en": "",
+   "en": "Is this name all right?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:47",
    "jp": "%sに移動します。[n]よろしいですか？",
-   "en": "",
+   "en": "Go to %s?",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:50",
    "jp": "このルームを作成しますか？",
-   "en": "",
+   "en": "Create this room?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:52",
    "jp": "このルームに入りますか？",
-   "en": "",
+   "en": "Enter this room?",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:54",
    "jp": "%sを[n]手に入れた",
-   "en": "",
+   "en": "Obtained[n]%s.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:57",
    "jp": "まことに申し訳ありませんが、[n]データを読めませんでした。[n]接触不良の可能性も考えられますので、[n]お手数ですが一度電源をOFFにしていただき、[n]カードを差し込み直した後、[n]再度電源をONにしていただけますでしょうか。[n]これに懲りずに今後とも、[n]「タクティカルギルド」を[n]よろしくお願いいたします。[n]本日はどうもありがとうございました。",
-   "en": "",
+   "en": "We are very sorry, but the data[n]could not be read.[n]The card may not be connected properly. Please[n]turn the power off, insert the card again, and[n]then turn the power back on.[n]We hope you will bear with us and keep[n]enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
    "box": "card_error",
    "rows": 10
   },
   {
    "id": "confirm:68",
    "jp": "まことに申し訳ありませんが、[n]データを書き込めませんでした。[n]接触不良の可能性も考えられますので、[n]お手数ですが一度電源をOFFにしていただき、[n]カードを差し込み直した後、[n]再度電源をONにしていただけますでしょうか。[n]これに懲りずに今後とも、[n]「タクティカルギルド」を[n]よろしくお願いいたします。[n]本日はどうもありがとうございました。",
-   "en": "",
+   "en": "We are very sorry, but the data[n]could not be written.[n]The card may not be connected properly. Please[n]turn the power off, insert the card again, and[n]then turn the power back on.[n]We hope you will bear with us and keep[n]enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
    "box": "card_error",
    "rows": 10
   },
   {
    "id": "confirm:79",
    "jp": "データ１が破損しています。[n]データ１を削除します。",
-   "en": "",
+   "en": "Data 1 is corrupted.[n]Data 1 will be deleted.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:84",
    "jp": "データ２が破損しています。[n]データ２を削除します。",
-   "en": "",
+   "en": "Data 2 is corrupted.[n]Data 2 will be deleted.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:89",
    "jp": "中断データが破損しています。[n]中断データを削除します。",
-   "en": "",
+   "en": "The suspended game is corrupted.[n]It will be deleted.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:94",
    "jp": "共通データが破損しています。[n]共通データを初期化します。",
-   "en": "",
+   "en": "The shared data is corrupted.[n]It will be initialized.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:99",
    "jp": "これ以上雇用できません。",
-   "en": "",
+   "en": "You cannot hire any more units.",
    "box": "confirm",
    "rows": 1
   },
   {
    "id": "confirm:101",
    "jp": "使用できないスキルが[n]外れました。",
-   "en": "",
+   "en": "Skills that cannot be used[n]were removed.",
    "box": "confirm",
    "rows": 2
   }

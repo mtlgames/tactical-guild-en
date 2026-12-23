@@ -26,6 +26,7 @@ id<TAB>English as plain sentences, every id once, same order. The line breaks ar
 that repeat an earlier one get its English (twins).
 """
 import csv
+import functools
 import hashlib
 import json
 import re
@@ -280,10 +281,12 @@ def kind(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
-    for m in re.finditer(re.escape(term), jp):
-        a, b = m.start(), m.end()
+    a = jp.find(term)  # no re: with over 512 terms its cache overflows and every call compiles again
+    while a >= 0:
+        b = a + len(term)
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
             return True
+        a = jp.find(term, b)
     return False
 
 
@@ -365,7 +368,8 @@ def problems(entry, en, terms):
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens) and (
+                entry["id"], jps[0]) not in slips():
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
@@ -383,6 +387,16 @@ def problems(entry, en, terms):
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
     return out + width_problems(entry, en) + stub(en, jp)
+
+
+@functools.cache
+def slips():
+    """{(id, JP form)}: lines where the Japanese names the wrong thing (script/slips.txt: id, form, reason; tabs), so the
+    glossary check leaves that form alone there."""
+    rows = [x.split("\t") for x in (SCRIPT / "slips.txt").read_text(encoding="utf-8").splitlines() if x and x[0] != "#"]
+    if any(len(r) != 3 for r in rows):
+        raise SystemExit("slips.txt: id, form and reason, with tabs")
+    return {(r[0], r[1]) for r in rows}
 
 
 def free(token):
@@ -735,15 +749,17 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, passed = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(with_twins(rows, entries), overwrite)
+        if not bad:
+            passed |= rows
+    if cmd == "merge" and passed:  # one write for all batches: each merge reads and writes the whole script
+        merge(with_twins(passed, entries), overwrite)
     return 1 if failed else 0
 
 

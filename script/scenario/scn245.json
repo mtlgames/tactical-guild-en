@@ -3,91 +3,91 @@
   {
    "id": "scn245:0:7",
    "jp": "お久しぶりです。[n]セルビオさん。",
-   "en": "",
+   "en": "It's been a while, Servio-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn245:0:9",
    "jp": "うむ。",
-   "en": "",
+   "en": "Indeed.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:11",
    "jp": "わざわざ、すまぬな。[n]今日はこの方の護衛を[n]お願いしたい。",
-   "en": "",
+   "en": "I am sorry to call you all this way. Today I[n]would ask you to escort this lady.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:13",
    "jp": "はじめまして、%s様。[n]お話は、セルビオ様より聞いて[n]おります。",
-   "en": "",
+   "en": "How do you do, %s-sama?[n]Servio-sama has told me about you.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn245:0:15",
    "jp": "私は、シャーマンをつとめさせて[n]頂いております。[n]クシュナと申します。",
-   "en": "",
+   "en": "I have the honor of serving as a shaman.[n]My name is Kushna.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn245:0:17",
    "jp": "シャーマン？",
-   "en": "",
+   "en": "A shaman?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn245:0:19",
    "jp": "シャーマンとは、私達の中で、[n]神と心を通わすことのできる者達[n]のことを言う。",
-   "en": "",
+   "en": "Among our people, a shaman is one who[n]can commune with the gods.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:20",
    "jp": "彼女は、シャーマン達の中でも[n]特に力が強く、特別な力を[n]持っている。",
-   "en": "",
+   "en": "Even among shamans her power is great,[n]and she has a special gift.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:21",
    "jp": "お主達にはこの方を、[n]ある遺跡まで護衛して頂きたい。",
-   "en": "",
+   "en": "I would like you and your party to escort[n]her to a certain ruin.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:23",
    "jp": "わかりました。[n]任せて下さい。",
-   "en": "",
+   "en": "Understood. Leave it to us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn245:0:25",
    "jp": "すまない。[n]本来であれば、これは私か守人の[n]役目であるのだが………。",
-   "en": "",
+   "en": "I am sorry. By rights this duty should fall[n]to me, or to her guardian...",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:27",
    "jp": "仕方ありません。[n]セルビオ様には里の警備という[n]重大な役目があります。",
-   "en": "",
+   "en": "Please do not apologize. You have[n]the grave duty of guarding the[n]village, Servio-sama.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn245:0:28",
    "jp": "それに、これは私事でもあります。[n]セルビオ様に迷惑をかけるわけには[n]いきません。",
-   "en": "",
+   "en": "Besides, this is a personal matter. I must[n]not trouble you with it, Servio-sama.",
    "box": "msg",
    "speaker": "クシュナ"
   },
@@ -101,49 +101,49 @@
   {
    "id": "scn245:0:31",
    "jp": "%s殿。[n]この方は今、ある魔剣士に[n]狙われている。",
-   "en": "",
+   "en": "%s-dono. A certain Spellsword is[n]hunting this lady.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:33",
    "jp": "魔剣士にですか？",
-   "en": "",
+   "en": "A Spellsword?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn245:0:35",
    "jp": "はい………。[n]ですが、それはあの人の意思では[n]ありません。",
-   "en": "",
+   "en": "Yes... But he does not do it of his own will.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn245:0:37",
    "jp": "全ては、私を狙う者の仕業。[n]私は遺跡へ行き、あの人にかけられた[n]呪いを解かなければなりません。",
-   "en": "",
+   "en": "It is all the work of the one who wants[n]me. I must go to the ruin and lift the[n]curses laid on him.",
    "box": "msg",
    "speaker": "クシュナ"
   },
   {
    "id": "scn245:0:39",
    "jp": "魔剣士には、支配と不死の二種類の[n]呪いがかけられている。",
-   "en": "",
+   "en": "Two curses were laid on the Spellsword:[n]one of control, one of undeath.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:40",
    "jp": "一筋縄ではいかぬ相手だとは思うが[n]%s殿。この方の護衛、[n]よろしくお願いする。",
-   "en": "",
+   "en": "He will be no easy foe, %s-dono.[n]I entrust this lady to your protection.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn245:0:42",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   }

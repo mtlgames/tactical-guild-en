@@ -3,576 +3,576 @@
   {
    "id": "scn008:0:9",
    "jp": "それでは、説明をはじめますね。",
-   "en": "",
+   "en": "Then I will begin the explanation.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:10",
    "jp": "下画面に、%sさんが[n]立っているのが見えますか。",
-   "en": "",
+   "en": "Can you see yourself standing on the[n]lower screen, %s-san?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:11",
    "jp": "そこが、私達が現在いる町[n]ベルベラードです。",
-   "en": "",
+   "en": "That is Belberard, the town we are in[n]at the moment.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:12",
    "jp": "ここから、どこへ行くのか[n]行き先を選んで私達は[n]移動していきます。",
-   "en": "",
+   "en": "From here, we choose where to go and[n]travel there.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:13",
    "jp": "他にも、Xボタンを押してメニューを[n]開けば、セーブやロード。[n]設定の変更が行えます。",
-   "en": "",
+   "en": "You can also press the X Button to open[n]the menu, where you can save, load or[n]change the settings.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:14",
    "jp": "セーブは、現在の状態を保存します。",
-   "en": "",
+   "en": "Save stores the current state[n]of your game.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:15",
    "jp": "クエストの出撃前にもセーブを行え[n]ますが、せっかく2つまでセーブが[n]残せるのですから、",
-   "en": "",
+   "en": "You can also save before you deploy[n]for a quest, but since you can keep up[n]to two saves,",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:16",
    "jp": "ここでのセーブも残しておいた[n]方がいいですよ。",
-   "en": "",
+   "en": "it is a good idea to leave one here as well.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:17",
    "jp": "ロードは、現在の状態を破棄して、[n]セーブした状態に巻き戻します。",
-   "en": "",
+   "en": "Load discards the current state and[n]takes you back to the state you saved.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:18",
    "jp": "何か失敗してしまった時にでも[n]使えばいいですね。",
-   "en": "",
+   "en": "You might use it when something has gone[n]wrong, for instance.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:19",
    "jp": "設定では、難易度などの色々な[n]設定を変更することができます。",
-   "en": "",
+   "en": "In Settings, you can change various[n]things, such as the difficulty.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:20",
    "jp": "敵が強いと思ったり、弱いと感じたら[n]難易度を変更するといいですよ。",
-   "en": "",
+   "en": "If you feel that the enemies are too[n]strong or too weak, try changing[n]the difficulty.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:22",
    "jp": "ただし、戦闘中に難易度を[n]変更することはできませんから[n]気を付けて下さい。",
-   "en": "",
+   "en": "However, please note that you cannot[n]change the difficulty during a battle.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:24",
    "jp": "タイトルを選択すると、現在の状態を[n]破棄してタイトルに戻ります。",
-   "en": "",
+   "en": "If you choose Title, the current[n]state is discarded and you return to[n]the title screen.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:25",
    "jp": "それでは、次は街で出来ることの[n]説明を行います。",
-   "en": "",
+   "en": "Next, I will explain what you[n]can do in town.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:33",
    "jp": "街では拠点、ギルド、武器屋、[n]スキル屋へ行くことが出来ます。",
-   "en": "",
+   "en": "In town, you can go to the base, the[n]Guild, the Weapon Shop and the Skill Shop.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:34",
    "jp": "拠点では部隊の編成や[n]次の目的地の確認が行えます。",
-   "en": "",
+   "en": "At the base, you can arrange the party[n]and check where we are going next.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:35",
    "jp": "ギルドでは、依頼を受けたり、[n]新しい部隊員の雇用が行えます。",
-   "en": "",
+   "en": "At the Guild, you can take on requests[n]and hire new party members.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:36",
    "jp": "武器屋では、武器や防具[n]道具の売買が行えます。",
-   "en": "",
+   "en": "At the Weapon Shop, you can buy and sell[n]weapons, armor and items.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:37",
    "jp": "スキル屋では、技や魔法の[n]売買が行えます。",
-   "en": "",
+   "en": "At the Skill Shop, you can buy and sell[n]skills and magic.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:38",
    "jp": "それでは、[n]まず何処へ行きましょうか。",
-   "en": "",
+   "en": "Now, where shall we go first?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:39:0",
    "jp": "拠点",
-   "en": "",
+   "en": "The base",
    "box": "choice"
   },
   {
    "id": "scn008:0:39:1",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "choice"
   },
   {
    "id": "scn008:0:39:2",
    "jp": "お店",
-   "en": "",
+   "en": "The shops",
    "box": "choice"
   },
   {
    "id": "scn008:0:41",
    "jp": "拠点ですね。",
-   "en": "",
+   "en": "The base, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:45",
    "jp": "ギルドですね。",
-   "en": "",
+   "en": "The Guild, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:0:49",
    "jp": "お店ですね。",
-   "en": "",
+   "en": "The shops, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:8",
    "jp": "ここが拠点になります。",
-   "en": "",
+   "en": "This is our base.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:9",
    "jp": "上画面には、現在の目的や[n]所持金等が表示されています。",
-   "en": "",
+   "en": "The upper screen shows things such[n]as our current goal and how much[n]money we have.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:10",
    "jp": "下画面には、現在部隊にいる人や[n]コマンドが表示されます。",
-   "en": "",
+   "en": "The lower screen shows the people now in[n]the party and the commands.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:11",
    "jp": "重要なコマンドとしてまずは[n]情報と道具の二つがあります。",
-   "en": "",
+   "en": "The first important commands are these[n]two: Info and Items.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:12",
    "jp": "道具のコマンドでは、[n]持っている道具の一覧が表示され、[n]所持品の確認が可能です。",
-   "en": "",
+   "en": "The Items command shows a list of the[n]items you have, so you can check[n]your belongings.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:13",
    "jp": "情報のコマンドを押すと、[n]次は情報を表示するユニットを[n]選択します。",
-   "en": "",
+   "en": "When you press the Info command, you[n]next select the unit whose information[n]you want to see.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:14",
    "jp": "ユニットを選択すると、情報の他に[n]装備、転職、解雇のコマンドが[n]表示されます。",
-   "en": "",
+   "en": "Once you select a unit, you will see the[n]commands Equip, New Job and Dismiss, as[n]well as the info.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:15",
    "jp": "装備では、武器や防具、[n]技や道具の変更が可能です。",
-   "en": "",
+   "en": "With Equip, you can change weapons,[n]armor, skills and items.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:16",
    "jp": "転職では、[n]職業の変更が行えます。",
-   "en": "",
+   "en": "With New Job, you can change a unit's job.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:17",
    "jp": "職業によって、得意な武器や地形、[n]固有の能力等がありますが、[n]それ以上に重要なことは、",
-   "en": "",
+   "en": "Each job has its own favored weapons[n]and terrain, unique abilities and so on.[n]But more importantly,",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:18",
    "jp": "職業によって、[n]成長する能力が変わることです。",
-   "en": "",
+   "en": "the job determines which stats will grow.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:19",
    "jp": "人にはそれぞれに、[n]成長しやすい能力がありますが、[n]それ以上に職業が大きく影響します。",
-   "en": "",
+   "en": "Each person has stats that grow[n]easily, but the job has an even[n]greater influence.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:20",
    "jp": "ウィザードなら、INTやMENが[n]ナイトなら、STRやVITの成長が[n]よくなります。",
-   "en": "",
+   "en": "For a Wizard, INT and MEN grow well. For a[n]Knight, it is STR and VIT.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:21",
    "jp": "ですから、職業選びは[n]慎重に行ってください。",
-   "en": "",
+   "en": "So please choose jobs with care.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:22",
    "jp": "解雇では、ユニットに部隊を[n]抜けてもらうことになります。",
-   "en": "",
+   "en": "With Dismiss, you ask a unit to[n]leave the party.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:23",
    "jp": "部隊で雇える人は12人まで[n]ですので人を選ぶ時は良く考えて、[n]選んで下さいね。",
-   "en": "",
+   "en": "The party can only employ up to 12[n]people, so please think carefully when[n]you choose them.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:1:24",
    "jp": "以上が、拠点の説明となります。",
-   "en": "",
+   "en": "That is all there is to explain[n]about the base.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:2:8",
    "jp": "ここがギルドです。",
-   "en": "",
+   "en": "This is the Guild.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:2:10",
    "jp": "いらっしゃいませ。",
-   "en": "",
+   "en": "Welcome!",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:12",
    "jp": "お久しぶりです。[n]申し訳ありませんが、ギルドの説明を[n]お願いしてもいいですか。",
-   "en": "",
+   "en": "It has been a while. I am sorry to[n]trouble you, but could you explain[n]the Guild to us?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:2:14",
    "jp": "はい。[n]わかりました。",
-   "en": "",
+   "en": "Yes, of course.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:15",
    "jp": "ギルドでは、冒険者の方へは[n]依頼と雇用の仲介を行っています。",
-   "en": "",
+   "en": "The Guild acts as a go-between[n]for adventurers, for both[n]requests and hiring.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:16",
    "jp": "依頼は、ギルドに来ている依頼で、[n]%sさん達に紹介します。[n]気にいった依頼を選んで下さいね。",
-   "en": "",
+   "en": "We introduce the requests that come in[n]to you and your party, %s-san.[n]Please choose any you like!",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:18",
    "jp": "あっ、でも、紹介料が払えないと[n]依頼を紹介できないので気を付けて[n]下さいね。",
-   "en": "",
+   "en": "Oh, but please be careful. If you can't[n]pay the referral fee, we can't introduce[n]a request to you.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:20",
    "jp": "依頼人の方の都合もありますので[n]時間が立つと、受けられなくなる[n]依頼もありますので、",
-   "en": "",
+   "en": "Our clients have their own schedules, so[n]some requests will no longer be available[n]as time passes.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:21",
    "jp": "気にいった依頼がありましたら[n]早めに受けるようにして下さい。",
-   "en": "",
+   "en": "If there's a request you like, please try[n]to take it early.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:22",
    "jp": "雇用では、部隊に入りたがっている[n]冒険者の紹介を行っています。",
-   "en": "",
+   "en": "Under Hire, we introduce adventurers[n]who would like to join a party.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:23",
    "jp": "色々な職業の方がいますので、[n]気にいった人を選んで下さいね。",
-   "en": "",
+   "en": "There are people with all sorts of jobs,[n]so please choose anyone you like.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:24",
    "jp": "一応その人にも、名前はありますけど[n]呼びやすい名前を付けてくれても[n]かまいませんよ。",
-   "en": "",
+   "en": "They do have names of their own, of[n]course, but you're welcome to give them[n]one that's easier to call.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:25",
    "jp": "依頼の紹介と、部隊員の斡旋[n]この二つが、ギルドの主な業務に[n]なりますね。",
-   "en": "",
+   "en": "Introducing requests and finding[n]party members: those two are the[n]Guild's main services.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:2:26",
    "jp": "以上でギルドの説明は終わりです。",
-   "en": "",
+   "en": "And that's all for the[n]explanation of the Guild.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn008:3:8",
    "jp": "ここがお店になります。",
-   "en": "",
+   "en": "This is the shop.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:3:10",
    "jp": "いらっしゃい。",
-   "en": "",
+   "en": "Welcome.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:12",
    "jp": "お久しぶりです。[n]申し訳ありませんが、お店の[n]説明をお願いしていいですか。",
-   "en": "",
+   "en": "It has been a while. I am sorry to[n]trouble you, but could you explain the[n]shops to us?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:3:14",
    "jp": "おう、任せな。",
-   "en": "",
+   "en": "Sure, leave it to me.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:15",
    "jp": "店にはまず大きく分けて、[n]武器屋とスキル屋の二つがある。",
-   "en": "",
+   "en": "There are two main kinds of shop: the[n]Weapon Shop and the Skill Shop.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:16",
    "jp": "基本的に、買えるもの以外には[n]違いはないな。",
-   "en": "",
+   "en": "Basically, the only difference is what[n]you can buy.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:17",
    "jp": "売る場合は、どちらの店で売っても[n]大丈夫だ。",
-   "en": "",
+   "en": "If you're selling, either shop will do.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:18",
    "jp": "武器屋では、[n]武器と防具、それと道具を[n]扱っている。",
-   "en": "",
+   "en": "The Weapon Shop deals in weapons and[n]armor, and items too.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:19",
    "jp": "スキル屋では、[n]技と魔法を扱っている。",
-   "en": "",
+   "en": "The Skill Shop deals in skills and magic.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:20",
    "jp": "何が売っているかは[n]買いに来てからのお楽しみだ。",
-   "en": "",
+   "en": "As for what's in stock, that's a surprise[n]for when you come to buy.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:3:21",
    "jp": "以上が店についての説明だ。",
-   "en": "",
+   "en": "And that's all there is to say[n]about the shops.",
    "box": "msg",
    "speaker": "店長"
   },
   {
    "id": "scn008:4:7",
    "jp": "それでは、次は[n]どこへ行きましょうか。",
-   "en": "",
+   "en": "Now, where shall we go next?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:4:11:0",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "choice"
   },
   {
    "id": "scn008:4:11:1",
    "jp": "お店",
-   "en": "",
+   "en": "The shops",
    "box": "choice"
   },
   {
    "id": "scn008:4:11:2",
    "jp": "もう大丈夫です。",
-   "en": "",
+   "en": "I'm fine now, thank you.",
    "box": "choice"
   },
   {
    "id": "scn008:4:12:0",
    "jp": "拠点",
-   "en": "",
+   "en": "The base",
    "box": "choice"
   },
   {
    "id": "scn008:4:12:1",
    "jp": "お店",
-   "en": "",
+   "en": "The shops",
    "box": "choice"
   },
   {
    "id": "scn008:4:12:2",
    "jp": "もう大丈夫です。",
-   "en": "",
+   "en": "I'm fine now, thank you.",
    "box": "choice"
   },
   {
    "id": "scn008:4:13:0",
    "jp": "拠点",
-   "en": "",
+   "en": "The base",
    "box": "choice"
   },
   {
    "id": "scn008:4:13:1",
    "jp": "ギルド",
-   "en": "",
+   "en": "The Guild",
    "box": "choice"
   },
   {
    "id": "scn008:4:13:2",
    "jp": "もう大丈夫です。",
-   "en": "",
+   "en": "I'm fine now, thank you.",
    "box": "choice"
   },
   {
    "id": "scn008:4:15",
    "jp": "拠点ですね。",
-   "en": "",
+   "en": "The base, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:4:19",
    "jp": "ギルドですね。",
-   "en": "",
+   "en": "The Guild, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:4:23",
    "jp": "お店ですね。",
-   "en": "",
+   "en": "The shops, then.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:4:27",
    "jp": "わかりました。",
-   "en": "",
+   "en": "Very well.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn008:5:1",
    "jp": "それでは、これから[n]よろしくお願いしますね。",
-   "en": "",
+   "en": "Well then, I look forward to[n]working with you.",
    "box": "msg",
    "speaker": "フィンチ"
   }

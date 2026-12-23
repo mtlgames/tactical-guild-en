@@ -3,266 +3,266 @@
   {
    "id": "scn140:1:1",
    "jp": "……それで…[n]こうなっちまったって訳か。",
-   "en": "",
+   "en": "...And that's... how it ended up[n]like this, huh?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:1:3",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:1:5",
    "jp": "まったく……%sが[n]ちゃんと守らないから[n]こうなるのよ。",
-   "en": "",
+   "en": "Honestly... This is what happens when you[n]don't guard it properly, %s.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:1:7",
    "jp": "まぁ、なっちまったもんは[n]しゃあねぇか。[n]ごくろうだったな。",
-   "en": "",
+   "en": "Well, what's done is done. Can't be helped.[n]Thanks for your trouble.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:1:8",
    "jp": "でも、まぁ、契約は契約だ。[n]報酬は渡せねぇぞ。",
-   "en": "",
+   "en": "Still, a contract's a contract. You[n]ain't getting paid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:1:10",
    "jp": "はい。",
-   "en": "",
+   "en": "Yes, sir.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:1:12",
    "jp": "まったく、とんだ無駄骨ね。",
-   "en": "",
+   "en": "Honestly, what a complete[n]waste of effort.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:1:14",
    "jp": "…でもまぁ…ちょっとは楽しかったし[n]別にいいか…",
-   "en": "",
+   "en": "...But, well... it was a little bit fun, so I[n]don't really mind...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:1:16",
    "jp": "ん？[n]お嬢、何か言ったか？",
-   "en": "",
+   "en": "Hm? You say something, missy?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:1:18",
    "jp": "…何も言ってない！",
-   "en": "",
+   "en": "...I didn't say anything!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:1",
    "jp": "こいつは……[n]……でかいな。",
-   "en": "",
+   "en": "This thing's......... big.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:3",
    "jp": "どう？立派なもんでしょ。[n]けっこう高かったんだからね。[n]ちゃんと感謝してよね。",
-   "en": "",
+   "en": "Well? Magnificent, isn't it? It wasn't[n]cheap, you know, so be properly grateful.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:5",
    "jp": "あぁ、坊主に、お嬢。[n]ありがとうな。",
-   "en": "",
+   "en": "Yeah. Kid, missy. Thanks.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:7",
    "jp": "まぁ……フィンチの奴も[n]花とか好きそうだし。[n]問題ねぇか。",
-   "en": "",
+   "en": "Well... Finch seems the type to like flowers.[n]Guess it'll do.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:9",
    "jp": "あっ、やっぱり。[n]副隊長へのプレゼント[n]だったんですね。",
-   "en": "",
+   "en": "Ah, I knew it. The present was for the[n]Vice-Captain.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:11",
    "jp": "聞こえちまったか。[n]まあな。",
-   "en": "",
+   "en": "Heard that, did you? Yeah, it is.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:12",
    "jp": "毎回俺ばっかりがプレゼント[n]貰ってるのってのも[n]悪いからな。",
-   "en": "",
+   "en": "Don't feel right if I'm the one getting[n]presents every time.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:13",
    "jp": "たまには俺からも返してやろう[n]と思ってな。",
-   "en": "",
+   "en": "Figured I'd give her something[n]back for once.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:15",
    "jp": "ところで、フィンチってどんな[n]プレゼントをくれるの？",
-   "en": "",
+   "en": "By the way, what kind of presents does[n]Finch give you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:17",
    "jp": "ん～、…そういや[n]あいつのプレゼントも毎回花だな。",
-   "en": "",
+   "en": "Uhh... Come to think of it, it's[n]always flowers.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:18",
    "jp": "あぁ、ちょうど、前にもらった[n]花がそこに飾ってある。",
-   "en": "",
+   "en": "Yeah, the last one she gave me's sitting[n]right over there.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:20",
    "jp": "この花って……。",
-   "en": "",
+   "en": "That flower is...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:22",
    "jp": "あぁ、キキョウって言ってな。[n]東の島国の花なんだってよ。",
-   "en": "",
+   "en": "Yeah, it's called a bellflower. Comes[n]from some island country in the[n]east, she says.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:24",
    "jp": "そう……[n]それじゃあ、%s。[n]行きましょうか。",
-   "en": "",
+   "en": "I see... Well then,[n]%s. Shall we go?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:28",
    "jp": "ん？[n]もう行っちまうのか？[n]今日は、ありがとうな。",
-   "en": "",
+   "en": "Hm? Off already? Well, thanks for today.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn140:2:30",
    "jp": "それでは、失礼します。",
-   "en": "",
+   "en": "Then please excuse us.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:39",
    "jp": "急にどうしたの？",
-   "en": "",
+   "en": "What was that all about?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:41",
    "jp": "もう、おなか一杯って感じよ。[n]全く……。",
-   "en": "",
+   "en": "I've had about as much sweetness as I[n]can stomach. Honestly...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:42",
    "jp": "%sは、[n]さっきの花の花言葉知ってる？",
-   "en": "",
+   "en": "%s, do you know what that[n]flower means in the language of flowers?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:44",
    "jp": "知らないけど…[n]リアは知ってるんだよね？",
-   "en": "",
+   "en": "No... But you do, don't you, Lia?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:46",
    "jp": "これでも、学士だからね。[n]それで、さっきの花。[n]キキョウの花の花言葉だけど。",
-   "en": "",
+   "en": "I am a Scholar, after all. Now, that[n]flower. In the language of flowers, a[n]bellflower means",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:47",
    "jp": "『変わらぬ愛』よ。",
-   "en": "",
+   "en": "'unchanging love'.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:49",
    "jp": "それって…。",
-   "en": "",
+   "en": "Then that means...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:51",
    "jp": "まぁ、そういうことよ…。",
-   "en": "",
+   "en": "Well, that's how it is...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:53",
    "jp": "…でも…少し羨ましいかな…[n]わたしも……いつか……",
-   "en": "",
+   "en": "...But... I'm a little jealous... Maybe[n]someday... I'll...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:55",
    "jp": "あれ、リア。[n]今なにか言った？",
-   "en": "",
+   "en": "Huh? Lia, did you say[n]something just now?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn140:2:57",
    "jp": "別に、なんでもないわ。",
-   "en": "",
+   "en": "It's nothing. Really.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn140:2:59",
    "jp": "けど…そうね。[n]あなたじゃ役不足って話よ。",
-   "en": "",
+   "en": "But... let's see. I said you're not[n]up to the part.",
    "box": "msg",
    "speaker": "リア"
   },

@@ -3,35 +3,35 @@
   {
    "id": "scn179:1:6",
    "jp": "逃げられましたか……。",
-   "en": "",
+   "en": "It got away from us...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn179:2:11",
    "jp": "このゴーレムの進行方向は[n]あちらでしたね……。",
-   "en": "",
+   "en": "This golem was heading that[n]way, wasn't it...?",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn179:2:13",
    "jp": "ということは……この先に隊長が…。",
-   "en": "",
+   "en": "Which means... the Captain is up ahead...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn179:3:1",
    "jp": "%sさん。[n]ここは、お願いします。[n]先に行きます。",
-   "en": "",
+   "en": "%s-san. Please take care of[n]things here. I am going on ahead.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn179:3:6",
    "jp": "あっ、待って下さいよ！！",
-   "en": "",
+   "en": "Ah, please wait!!",
    "box": "shout",
    "speaker": "(hero)"
   }

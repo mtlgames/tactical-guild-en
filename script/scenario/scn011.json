@@ -3,105 +3,105 @@
   {
    "id": "scn011:7:6",
    "jp": "おっ、いたな。[n]あいつらが、あの時の盗賊団か。",
-   "en": "",
+   "en": "Oh, there they are. So that's the bandit[n]gang from before, huh?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:7:11",
    "jp": "くそっ、どうなってやがる。[n]次から次へと、よりにもよって[n]こんな時に。",
-   "en": "",
+   "en": "Damn it, what's going on? One after[n]another they come, and now of all times.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:7:12",
    "jp": "だけどな、俺たちはこんな所で[n]捕まるわけにはいかねぇんだよ。",
-   "en": "",
+   "en": "But we can't afford to get caught in a[n]place like this.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:7:17",
    "jp": "何か様子がおかしくないですか？",
-   "en": "",
+   "en": "Doesn't something seem[n]strange about them?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:7:19",
    "jp": "なに、怖気づいたの？[n]なら、今のうちに逃げ出したら？",
-   "en": "",
+   "en": "What, getting cold feet? Then why not[n]run away while you can?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:7:20",
    "jp": "どうせ明日から[n]あなたの居場所なんてないんだし。",
-   "en": "",
+   "en": "There won't be a place for you here after[n]tomorrow anyway.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:7:22",
    "jp": "どうやら、お嬢の頭の中じゃ[n]既に、追い出し確定済みらしいな。",
-   "en": "",
+   "en": "Looks like in missy's head, you're already[n]as good as kicked out.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:7:24",
    "jp": "面白そうに言わないで下さい。",
-   "en": "",
+   "en": "Please don't say that like[n]you're enjoying it.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:7:26",
    "jp": "さっ、行くわよ！！",
-   "en": "",
+   "en": "Come on, let's go!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn011:7:30",
    "jp": "あ、一人で前に出ると危ないよ。",
-   "en": "",
+   "en": "Ah, it's dangerous to go out[n]in front alone!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:6",
    "jp": "ふん、楽勝ね。",
-   "en": "",
+   "en": "Hmph. Too easy.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:8",
    "jp": "そいつはどうかな。",
-   "en": "",
+   "en": "I wouldn't be so sure.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:11:19",
    "jp": "囲まれた？！[n]伏兵なんて、卑怯なことを…。",
-   "en": "",
+   "en": "We're surrounded?! An ambush? That's[n]a dirty trick...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:21",
    "jp": "悪く思うなよ。[n]なりふり構っていられる状況[n]じゃないからな。",
-   "en": "",
+   "en": "Don't think too badly of us. We're in no[n]position to care how it looks.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:11:25",
    "jp": "仲間の仇！！！",
-   "en": "",
+   "en": "This is for my pals!!!",
    "box": "shout",
    "speaker": "盗賊",
    "closes": 30
@@ -109,7 +109,7 @@
   {
    "id": "scn011:11:28",
    "jp": "やめろ！！",
-   "en": "",
+   "en": "Stop!!",
    "box": "shout",
    "speaker": "(hero)",
    "closes": 30
@@ -117,392 +117,392 @@
   {
    "id": "scn011:11:37",
    "jp": "ぎゃぁぁ！！",
-   "en": "",
+   "en": "Gyaaah!!",
    "box": "shout",
    "speaker": "盗賊"
   },
   {
    "id": "scn011:11:39",
    "jp": "あなた…どうして…。",
-   "en": "",
+   "en": "You... Why...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:41",
    "jp": "言ったよね。[n]一人で前に出ると危ないって。",
-   "en": "",
+   "en": "I told you, didn't I? It's dangerous to go[n]out in front alone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:48",
    "jp": "うっ！",
-   "en": "",
+   "en": "Ugh!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:50",
    "jp": "怪我してるじゃない。[n]…わたしなんか庇うから……。",
-   "en": "",
+   "en": "You're hurt! ...Because you had to go[n]and protect me...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:52",
    "jp": "大丈夫だよ。[n]これくらい、たいしたことないし。",
-   "en": "",
+   "en": "I'm all right. It's nothing much.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:54",
    "jp": "馬鹿じゃないの！！[n]わたしとあなたは勝負してるのよ！[n]あなたを追い出そうとしてるのよ！？",
-   "en": "",
+   "en": "Are you stupid!? You and I are in a[n]contest! I'm trying to drive you[n]out, you know!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:55",
    "jp": "なのに、なんでわたしをかばうの！",
-   "en": "",
+   "en": "So why would you protect me!?",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:57",
    "jp": "だって、仲間じゃないか。",
-   "en": "",
+   "en": "Because we're comrades, aren't we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:59",
    "jp": "……仲間……。",
-   "en": "",
+   "en": "...Comrades...",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:61",
    "jp": "うん。リアさんに[n]怪我がなくてよかった。",
-   "en": "",
+   "en": "Yeah. I'm glad you weren't hurt, Lia-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:63",
    "jp": "………。[n]リア…でいいわよ。",
-   "en": "",
+   "en": "......Lia... is fine.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:65",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:67",
    "jp": "わたしの事は……リアでいいわ。[n]さんとか付けられるの、慣れてないし[n]他人行儀な感じがして嫌なの。",
-   "en": "",
+   "en": "Just call me... Lia. I'm not used to[n]being called \"-san\", and it feels so[n]distant. I don't like it.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:69",
    "jp": "えっ？[n]それって……。",
-   "en": "",
+   "en": "Huh? Does that mean...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:11:71",
    "jp": "ほら、%s！！[n]ぼ～っとしてないで構えなさい。[n]次が来るわよ！",
-   "en": "",
+   "en": "Come on, %s!! Don't just stand[n]there gaping, get ready. Here come[n]the next ones!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn011:11:73",
    "jp": "あっ、うん。[n]わかったよ、リア。",
-   "en": "",
+   "en": "Ah, right. Got it, Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:12:9",
    "jp": "一人で前に出ると危ないよ。",
-   "en": "",
+   "en": "It's dangerous to go out in front alone.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:12:11",
    "jp": "この程度で、危険なんて[n]言ってるようじゃ。",
-   "en": "",
+   "en": "If you call something like this dangerous,[n]you're hopeless.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:12:13",
    "jp": "けど、みんなで連携して[n]戦わないと……。",
-   "en": "",
+   "en": "But we have to work together[n]when we fight...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:12:15",
    "jp": "ロイから戦闘中の指示を[n]任されてるらしいけど、わたしは[n]そんなこと認めた覚えはない。",
-   "en": "",
+   "en": "I hear Roy put you in charge during[n]battle, but I don't remember ever[n]agreeing to that.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:12:16",
    "jp": "わたしはわたしで[n]勝手にやらせてもらうわ。",
-   "en": "",
+   "en": "I'll do things my own way.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:13:9",
    "jp": "あれ？[n]リア。僕の指示を聞いてくれるの？",
-   "en": "",
+   "en": "Huh? Lia, you're going to[n]follow my orders?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:13:11",
    "jp": "一人で前に出ると危ないんでしょ。",
-   "en": "",
+   "en": "It's dangerous to go out in front[n]alone, isn't it?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:13:13",
    "jp": "うん。[n]ありがとう。",
-   "en": "",
+   "en": "Yeah. Thank you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:13:15",
    "jp": "なっ、なんで、[n]あなたがお礼を言うのよ。",
-   "en": "",
+   "en": "Wh-Why are you the one[n]saying thank you?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:13:17",
    "jp": "な、仲間なんだから[n]協力するのは当たり前じゃない。",
-   "en": "",
+   "en": "W-We're comrades, so of course we work[n]together. Obviously.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:13:19",
    "jp": "うん。[n]そうだね。",
-   "en": "",
+   "en": "Yeah. You're right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:14:11",
    "jp": "ふぅ、どうやら[n]なんとかなったみたいだな。",
-   "en": "",
+   "en": "Phew. Looks like it all worked[n]out somehow.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:14:13",
    "jp": "まるで、こうなることを[n]狙ってたみたいな言い方ですね。",
-   "en": "",
+   "en": "You make it sound as if you had been[n]aiming for this all along.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn011:14:15",
    "jp": "ん～？[n]当然狙ってたぜ。",
-   "en": "",
+   "en": "Hmm? 'Course I was.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:14:16",
    "jp": "あの坊主は、良い奴だからな。[n]良い奴を嫌い続けるってのは[n]難しいもんだぜ。",
-   "en": "",
+   "en": "That kid's a good guy, see. And it's a[n]tough job to keep on hating a good guy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:14:18",
    "jp": "そうですね。",
-   "en": "",
+   "en": "That is true.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn011:14:20",
    "jp": "ですが、二人のことはこれで良い[n]として…少し様子がおかしいですね。",
-   "en": "",
+   "en": "However, while those two are settled...[n]something is a little odd here.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn011:14:22",
    "jp": "あぁ、案外これは……[n]担がされたかもしれねぇな。",
-   "en": "",
+   "en": "Yeah. Could be somebody's gone and...[n]played us for fools.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:15:9",
    "jp": "もうやめて下さい。[n]大人しく降伏してください。",
-   "en": "",
+   "en": "Please stop this. Please[n]surrender quietly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:15:11",
    "jp": "くそっ、ガキが[n]知った風なことを、言いやがる。",
-   "en": "",
+   "en": "Damn it. You're just a brat, so don't talk[n]like you know anything.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:15:12",
    "jp": "俺達は、最初からこうなることを[n]覚悟していた。",
-   "en": "",
+   "en": "We were ready for it to end this way[n]from the start.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:15:13",
    "jp": "今さら、てめぇの命を惜しんで[n]引けるような立場じゃねぇんだよ。",
-   "en": "",
+   "en": "We ain't in a position to back down now[n]just 'cause we value our own lives.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:15:15",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn011:15:17",
    "jp": "戦いの中で悠長に[n]話し込んでいていいのか？",
-   "en": "",
+   "en": "You sure you've got time for a nice long[n]chat in the middle of a fight?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:15:19",
    "jp": "おら、いくぞ！！",
-   "en": "",
+   "en": "Here I come!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:16:9",
    "jp": "盗賊のくせに、さっきはよくも[n]伏兵なんて卑怯な真似を[n]してくれたわね。",
-   "en": "",
+   "en": "For a mere bandit, you had some nerve,[n]pulling a dirty trick like that ambush.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:16:11",
    "jp": "戦いに卑怯もくそもねぇ。[n]どんな手を使ってでも勝たなきゃ[n]意味がねぇんだよ。",
-   "en": "",
+   "en": "Ain't no such thing as a dirty fight.[n]Whatever it takes, it means nothing if[n]you don't win.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:16:13",
    "jp": "同感ね。",
-   "en": "",
+   "en": "I agree.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:16:14",
    "jp": "でも、卑怯な手を使った挙句、[n]負けるなんて惨めな思いをしないで[n]済むかもしれないわよ？",
-   "en": "",
+   "en": "But you know, I may just spare you[n]the misery of using dirty tricks and[n]losing anyway.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn011:16:16",
    "jp": "心遣いありがとよ。[n]けど、そいつは無駄な心配って[n]奴だな。",
-   "en": "",
+   "en": "Thanks for your concern. But you're[n]worrying for nothing.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:17:9",
    "jp": "お前は……まさか、[n]豪腕のロイか。",
-   "en": "",
+   "en": "You're... No way. Roy the Strongarm?",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:17:11",
    "jp": "さてな。[n]自分で名乗った覚えはねぇから[n]よくわからねぇな。",
-   "en": "",
+   "en": "Who knows? Never called myself that, so I[n]couldn't really tell you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:17:12",
    "jp": "だがまぁ、何度かそう呼ばれた[n]覚えはなくもないな。",
-   "en": "",
+   "en": "But, well, I can't say nobody's ever[n]called me that.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:17:13",
    "jp": "で、仮に俺がそうだと言ったら、[n]お前らは大人しく[n]捕まってくれんのか？",
-   "en": "",
+   "en": "So, supposing I said I was, would you lot[n]come along quietly?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:17:15",
    "jp": "いや、お前を倒せば。[n]高い報酬を得られると思ってな。",
-   "en": "",
+   "en": "No. I was thinking there'd be a fat reward[n]for taking you down.",
    "box": "msg",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:17:17",
    "jp": "やれやれ、有名人も[n]困ったもんだな。",
-   "en": "",
+   "en": "Good grief. It's rough being famous.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:17:19",
    "jp": "お前を倒した報酬で、[n]こんな生活から抜け出してやるぜ！",
-   "en": "",
+   "en": "With the reward for beating you, I'm[n]getting us out of this life!",
    "box": "shout",
    "speaker": "ジャンゴ"
   },
   {
    "id": "scn011:17:21",
    "jp": "おい、ちょっと待て。[n]1つ確認したいことがあるんだが、",
-   "en": "",
+   "en": "Hey, hold on a second. There's one thing[n]I wanna check...",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn011:17:23",
    "jp": "問答無用！！",
-   "en": "",
+   "en": "Enough talk!!",
    "box": "shout",
    "speaker": "ジャンゴ"
   }

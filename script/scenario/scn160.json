@@ -3,112 +3,112 @@
   {
    "id": "scn160:1:1",
    "jp": "ありがとう。[n]お陰でこうやってイングリッドを[n]助け出せた。",
-   "en": "",
+   "en": "Thank you. Thanks to you two, we[n]got Ingrid back.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:3",
    "jp": "私からも、お礼を言います。[n]ありがとうございます。",
-   "en": "",
+   "en": "You have my thanks as well. Thank[n]you very much.",
    "box": "msg",
    "speaker": "イングリッド"
   },
   {
    "id": "scn160:1:5",
    "jp": "いきなりで悪いが、俺はこれから[n]シュタイナーを探しに行かないと[n]いけない。",
-   "en": "",
+   "en": "Sorry to rush off, but I have to go and[n]look for Steiner now.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:7",
    "jp": "はい。[n]頑張って下さい。",
-   "en": "",
+   "en": "Right. Good luck.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn160:1:9",
    "jp": "悪いな。",
-   "en": "",
+   "en": "Sorry about this.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:11",
    "jp": "何か知りたいことが合ったら[n]遠慮なく言ってくれ。",
-   "en": "",
+   "en": "If there's ever anything you want to[n]know, don't hesitate to ask.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:13",
    "jp": "最速、最新で、間違いのない情報を[n]用意してやるからよ。",
-   "en": "",
+   "en": "I'll get you the fastest, the newest, the[n]most reliable information there is.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:15",
    "jp": "そんなこと言っていていいの？[n]急ぐんだよね。[n]早く行かないとダメだよ。",
-   "en": "",
+   "en": "Should you be standing here saying[n]that? You're in a hurry, right? You[n]gotta go quick!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn160:1:17",
    "jp": "あぁ。ありがとよ。[n]絶対にこの恩はそのうち返すからよ。[n]今だけは……許してくれ。",
-   "en": "",
+   "en": "Yeah. Thanks. I'll pay you back for[n]this one day, I swear. Just for[n]now... forgive me.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:19",
    "jp": "じゃあな！！",
-   "en": "",
+   "en": "See you!!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn160:1:23",
    "jp": "行っちゃったね。",
-   "en": "",
+   "en": "There he goes.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn160:1:25",
    "jp": "%s。[n]次は僕たちの番だよ。",
-   "en": "",
+   "en": "%s. Next, it's our turn.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn160:1:26",
    "jp": "絶対にリア達をつかまえて、[n]ちゃんと話を聞こう。",
-   "en": "",
+   "en": "We're gonna catch Lia and the[n]others, no matter what, and hear[n]what they have to say.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn160:1:27",
    "jp": "きっと、シュタイナーみたいに、[n]リアもわかってくれるよ。",
-   "en": "",
+   "en": "I bet Lia will understand too, just[n]like Steiner did.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn160:1:29",
    "jp": "そうだね。[n]うん、絶対にうまくいく。[n]頑張ろう、ナツ。",
-   "en": "",
+   "en": "You're right. Yeah, it'll work out, I'm sure[n]of it. Let's do our best, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn160:1:31",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah!",
    "box": "msg",
    "speaker": "ナツ"
   }

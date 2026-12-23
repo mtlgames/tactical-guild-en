@@ -3,147 +3,147 @@
   {
    "id": "scn226:3:6",
    "jp": "すみません。[n]お嬢様。こんなことをしてしまって。",
-   "en": "",
+   "en": "I am sorry, Miss, that I had to do[n]such a thing.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:8",
    "jp": "すまないと思っているなら、[n]早く開放して下さい。",
-   "en": "",
+   "en": "If you're sorry, then please let me[n]go right now.",
    "box": "msg",
    "speaker": "クラーラ"
   },
   {
    "id": "scn226:3:10",
    "jp": "リカルド坊ちゃまが来れば[n]すぐにでも開放してさしあげますよ。",
-   "en": "",
+   "en": "As soon as Young Master Ricardo[n]arrives, I will release you at once.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:12",
    "jp": "お兄ちゃんは、絶対に[n]あなた達なんかに負けないんだから！",
-   "en": "",
+   "en": "My brother will never, ever lose to[n]people like you!",
    "box": "shout",
    "speaker": "クラーラ"
   },
   {
    "id": "scn226:3:14",
    "jp": "お嬢様。過剰な期待を持ちすぎると[n]後の失望がより大きくなりますよ。",
-   "en": "",
+   "en": "Miss, if you raise your hopes too[n]high, the disappointment afterward[n]will only be greater.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:20",
    "jp": "その心配は必要ない。[n]オイラは必ず、妹を助け出して[n]みせるのだからな。",
-   "en": "",
+   "en": "You needn't worry about that. I'll save my[n]sister, whatever it takes.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn226:3:24",
    "jp": "これはこれは、リカルド坊ちゃま。[n]どう助けるというのですか。",
-   "en": "",
+   "en": "Well, well, Young Master Ricardo. And how[n]do you propose to save her?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:25",
    "jp": "お嬢様が大事であるならば、[n]大人しく私と一緒に来て下さい。",
-   "en": "",
+   "en": "If your sister is dear to you, please come[n]with me quietly.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:27",
    "jp": "お兄ちゃんダメ！！",
-   "en": "",
+   "en": "Brother, don't!!",
    "box": "shout",
    "speaker": "クラーラ"
   },
   {
    "id": "scn226:3:29",
    "jp": "この卑怯者め。[n]そのようなことをして恥ずかしく[n]ないのか。",
-   "en": "",
+   "en": "You coward. Aren't you ashamed to do a[n]thing like this?",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn226:3:31",
    "jp": "はい。[n]少しも恥ずかしくありません。",
-   "en": "",
+   "en": "No. I am not ashamed in the least.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:32",
    "jp": "私にとっての恥とは、目的を[n]達成できないことだけですから。",
-   "en": "",
+   "en": "To me, the only shame lies in failing to[n]achieve my purpose.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:34",
    "jp": "さすがは、親父の片腕と[n]呼ばれるだけのことはあるな。",
-   "en": "",
+   "en": "I see why they call you my old[n]man's right hand.",
    "box": "msg",
    "speaker": "リカルド"
   },
   {
    "id": "scn226:3:36",
    "jp": "だけど、オイラを甘く見たな。",
-   "en": "",
+   "en": "But you've underestimated me!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn226:3:45",
    "jp": "クラーラちゃん。[n]助けに来たよ。",
-   "en": "",
+   "en": "Clara-chan, we're here to save you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn226:3:47",
    "jp": "%sさん！！",
-   "en": "",
+   "en": "%s-san!!",
    "box": "shout",
    "speaker": "クラーラ"
   },
   {
    "id": "scn226:3:52",
    "jp": "なるほど、考えましたね。",
-   "en": "",
+   "en": "I see. That was well thought out.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:54",
    "jp": "妹は返してもらったぞ！[n]さっさと、親父の下へ帰るがいい！",
-   "en": "",
+   "en": "I've got my sister back! Now run along[n]home to my old man!",
    "box": "shout",
    "speaker": "リカルド"
   },
   {
    "id": "scn226:3:56",
    "jp": "ですが、私の目的は[n]お嬢様ではありません。",
-   "en": "",
+   "en": "The young lady, however, is not[n]what I came for.",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:60",
    "jp": "リカルド坊ちゃまさえ確保できれば[n]問題ありませんので、[n]では、覚悟はよろしいですか。",
-   "en": "",
+   "en": "As long as I secure Young Master[n]Ricardo, there is no problem. Now then,[n]are you prepared?",
    "box": "msg",
    "speaker": "ロベルト"
   },
   {
    "id": "scn226:3:65",
    "jp": "%sさん。[n]私はもう大丈夫です。[n]お兄ちゃんをお願いします。",
-   "en": "",
+   "en": "%s-san, I'm all right now. Please[n]take care of my brother.",
    "box": "msg",
    "speaker": "クラーラ"
   }

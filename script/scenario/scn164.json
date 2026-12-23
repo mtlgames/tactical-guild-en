@@ -3,112 +3,112 @@
   {
    "id": "scn164:1:1",
    "jp": "剣が直ってよかったですね。",
-   "en": "",
+   "en": "I'm glad your sword got fixed.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn164:1:3",
    "jp": "はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "Yes. Thank you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:5",
    "jp": "一時はどうなることかと[n]思いましたが…。",
-   "en": "",
+   "en": "For a time, I did not know what would[n]become of it...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:7",
    "jp": "鍛冶屋でも聞いたけど…[n]やっぱり大事な剣なんだね。",
-   "en": "",
+   "en": "I asked you this at the smith's too,[n]but... that sword really is important[n]to you, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn164:1:9",
    "jp": "そう……ですね。",
-   "en": "",
+   "en": "Yes... I suppose it is.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:11",
    "jp": "これは、私が騎士の誓いを[n]立てた時に使った物なんです。",
-   "en": "",
+   "en": "This is the sword I used when I swore my[n]oath as a knight.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:12",
    "jp": "私が、力なき人々の剣となることを[n]誓った証のようなもので、",
-   "en": "",
+   "en": "It is like a proof of my vow to become the[n]sword of those who have no power,",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:13",
    "jp": "この剣を見ていると、その時の[n]気持ちが思い出せるような気がして…",
-   "en": "",
+   "en": "and when I look at it, I feel as if I can[n]remember what was in my heart that day...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:15",
    "jp": "剣自体の価値とか威力でいうなら[n]どこにでもある、普通の剣なのですが",
-   "en": "",
+   "en": "In terms of value or strength, it is[n]an ordinary sword, the kind one can[n]find anywhere.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:17",
    "jp": "私にとっては……[n]思い入れのある、大事な剣です。",
-   "en": "",
+   "en": "But to me... it is an important sword,[n]full of memories.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:19",
    "jp": "そうだったんですか。なら、[n]これで僕も少しはロゼッタさんに[n]少しは恩を返せたかな。",
-   "en": "",
+   "en": "So that's why. Then maybe I've been able[n]to repay you a little, Rosetta-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn164:1:21",
    "jp": "そんな。[n]少しなんてとんでもないです。",
-   "en": "",
+   "en": "Oh, no. It is far more than a little.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:23",
    "jp": "これは……今度は私が[n]恩返しをしないといけませんね。",
-   "en": "",
+   "en": "Now... it is my turn to repay you, is it not?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn164:1:25",
    "jp": "それだと、ずっと終わりそうにない[n]気がするよ。",
-   "en": "",
+   "en": "I get the feeling that would never end.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn164:1:27",
    "jp": "でも……いいかもしれないね。[n]そういうお互いがお互いに恩返しを[n]し続けるのってさ。",
-   "en": "",
+   "en": "But... maybe that's not so bad. The two of[n]us repaying each other, on and on.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn164:1:29",
    "jp": "……そうですね。[n]それは、とても良いことだと[n]思います。",
-   "en": "",
+   "en": "...You are right. I think that would be a[n]very good thing.",
    "box": "msg",
    "speaker": "ロゼッタ"
   }

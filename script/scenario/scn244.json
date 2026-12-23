@@ -3,105 +3,105 @@
   {
    "id": "scn244:0:6",
    "jp": "送ってくれて、[n]ありがとうございます。",
-   "en": "",
+   "en": "Thank you for seeing me back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:8",
    "jp": "気にすることは無い。",
-   "en": "",
+   "en": "Think nothing of it.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:9",
    "jp": "お主は成仏できずに迷っていた[n]ポポムタを連れて来てくれた。[n]この程度では返せぬ程の恩がある。",
-   "en": "",
+   "en": "You brought us Popomuta, who was lost[n]and could not pass on. This hardly begins[n]to repay you.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:11",
    "jp": "あなたは、あの魔物とは[n]どういう関係なのですか。",
-   "en": "",
+   "en": "What were you to that[n]monster, if I may ask?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:14",
    "jp": "私は、神に仕える世捨て人だ。[n]私達の流儀では、魔物もまた崇める[n]べき神そのもの。",
-   "en": "",
+   "en": "I am a hermit who serves the gods.[n]By our ways, monsters too are[n]gods, to be revered.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:16",
    "jp": "魔物がですか？",
-   "en": "",
+   "en": "Monsters are?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:18",
    "jp": "火、水、風、土。世界にある全ての[n]ものには神が宿る。ならば、[n]魔物に宿らぬ道理はあるまい。",
-   "en": "",
+   "en": "Fire, water, wind, earth: a god dwells in[n]all things. Why then should none dwell[n]in monsters?",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:19",
    "jp": "現に、お主は触れたであろう。[n]魔法などでは説明することの[n]できぬ神秘に。",
-   "en": "",
+   "en": "You have touched it yourself, have you[n]not? A mystery that no magic can explain.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:21",
    "jp": "それは……まぁ……[n]まさか、幽霊が実在してたなんて。",
-   "en": "",
+   "en": "Well... I suppose so... I never thought[n]ghosts were real.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:23",
    "jp": "神に仕えるため、人の世を捨てた。[n]私達の流儀に従えば[n]魔物は決して敵ではない。",
-   "en": "",
+   "en": "I left the world of men to serve the[n]gods. By our ways, monsters are[n]never the enemy.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:26",
    "jp": "さて、私はこれで帰るとしよう。[n]ポポムタのこと、改めて礼を言う。",
-   "en": "",
+   "en": "Now, I shall take my leave. Once more,[n]thank you for what you did for Popomuta.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:28",
    "jp": "あの、このヘルムを持って[n]行かなくていいんですか。",
-   "en": "",
+   "en": "Um, don't you want to take this[n]helm with you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:30",
    "jp": "構わぬ。[n]それに、お主が使っていた方が[n]彼らも喜ぶであろう。",
-   "en": "",
+   "en": "Keep it. They too would be happier if you[n]were the one to use it.",
    "box": "msg",
    "speaker": "セルビオ"
   },
   {
    "id": "scn244:0:32",
    "jp": "わかりました。[n]それでは、またどこかで。",
-   "en": "",
+   "en": "All right. I hope we meet again somewhere.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn244:0:34",
    "jp": "あぁ、機会があればまた会おう。",
-   "en": "",
+   "en": "Yes. If the chance arises, we shall.",
    "box": "msg",
    "speaker": "セルビオ"
   }

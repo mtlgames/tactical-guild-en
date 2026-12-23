@@ -3,1344 +3,1344 @@
   {
    "id": "scn101:3:11",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn101:3:13",
    "jp": "なんだこりゃ。",
-   "en": "",
+   "en": "What the hell is this?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:3:16",
    "jp": "やぁやぁ、これはよく来たね。",
-   "en": "",
+   "en": "Well, well. So good of you to come.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:18",
    "jp": "ここまでこれたってことは、[n]当然あの人形を倒してきたんだろう？",
-   "en": "",
+   "en": "If you made it this far, then I take it[n]you've beaten that puppet?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:20",
    "jp": "どうだい。[n]面白い趣向だったろう。",
-   "en": "",
+   "en": "How was it? An amusing little[n]show, wasn't it?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:22",
    "jp": "ふざけるな！！[n]ナツをなんだと思ってるんだ！！",
-   "en": "",
+   "en": "This isn't a joke!! What do you[n]think Natsu is!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:3:24",
    "jp": "何って、ただの人形じゃないか。[n]馬鹿なのかい？　君は。",
-   "en": "",
+   "en": "What? Just a puppet, obviously. Are[n]you an idiot?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:26",
    "jp": "%s。[n]ボクなら大丈夫だから、[n]落ち着いて……。",
-   "en": "",
+   "en": "%s. I'm okay, so calm down...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:28",
    "jp": "おいおい、なんで人形がそこに[n]いるんだよ……。",
-   "en": "",
+   "en": "Oh, come on, what's the puppet doing[n]over there...?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:30",
    "jp": "ほら、僕がマスターだろ。[n]お前の居場所はこっちだよ。",
-   "en": "",
+   "en": "Look, I'm your Master, aren't I? Your[n]place is over here.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:32",
    "jp": "無駄だよ。[n]ボクはもう支配されたりなんて[n]しない。",
-   "en": "",
+   "en": "It's no use. Nobody's gonna[n]control me anymore.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:34",
    "jp": "ボクの居場所はここ、[n]%s達の所だよ。",
-   "en": "",
+   "en": "My place is here. It's with %s[n]and everybody.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:36",
    "jp": "人形の分際で……。",
-   "en": "",
+   "en": "You're only a puppet, and you dare...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:38",
    "jp": "てめぇら……こいつはなんの真似だ。[n]いったいなにを企んでいる。",
-   "en": "",
+   "en": "You bastards... What's all this about?[n]What the hell are you plotting?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:3:44",
    "jp": "ん、あぁこれかい。[n]素晴らしいだろう。",
-   "en": "",
+   "en": "Hm? Oh, this? Wonderful, isn't it?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:46",
    "jp": "君達がもたもたしてる間に[n]こんなに大きくなったんだ。",
-   "en": "",
+   "en": "While you lot were dawdling, it[n]grew this big.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:48",
    "jp": "これは、レティアート、[n]神の飢えの力さ。",
-   "en": "",
+   "en": "This is the power of a Letiart, the[n]Hunger of God.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:50",
    "jp": "あと少しで完全に開放される。[n]そして、それをこの僕が取り込む。",
-   "en": "",
+   "en": "Just a little more and it will be fully[n]released. And then I'll absorb it.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:51",
    "jp": "どうだい。素晴らしいだろ。[n]この力を手に入れた僕がどうなるのか[n]楽しみだよ。",
-   "en": "",
+   "en": "Well? Wonderful, isn't it? I can't wait to[n]see what I become with this power.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:53",
    "jp": "まさしく、神にも等しい力を[n]手に入れるんだからね。",
-   "en": "",
+   "en": "After all, I'll be gaining power that truly[n]equals a god's.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:56",
    "jp": "例えば、この力を街に使ったら[n]どうなるだろうね。",
-   "en": "",
+   "en": "For example, what do you think would[n]happen if I used this power on the city?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:58",
    "jp": "支配のレティアートって呼ばれる[n]くらいだからねぇ。",
-   "en": "",
+   "en": "They do call it the Letiart of[n]Dominion, you know.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:60",
    "jp": "きっと、そこの人形のように[n]みんな僕に従順な下僕になって[n]くれるんじゃないかな？",
-   "en": "",
+   "en": "I'm sure they'd all become my obedient[n]servants, just like that puppet there.[n]Don't you think?",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:62",
    "jp": "てめぇら！！[n]騎士団の目的は、民を守ることじゃ[n]なかったのかよ！",
-   "en": "",
+   "en": "You bastards!! Weren't the Knights[n]supposed to protect the people!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:3:64",
    "jp": "無論だ。",
-   "en": "",
+   "en": "Of course.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:3:66",
    "jp": "だがこれは、[n]より多くの民を守るため必要なこと。",
-   "en": "",
+   "en": "But this is necessary in order to protect[n]more of the people.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:3:68",
    "jp": "支配こそが民への救いであり、[n]守るための最大の手段となる。",
-   "en": "",
+   "en": "Dominion is the people's salvation, and[n]the greatest means of protecting them.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:3:70",
    "jp": "そうさ。[n]だからこの僕が支配してやるんだよ。",
-   "en": "",
+   "en": "That's right. So I'm going to do them the[n]favor of ruling them.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:72",
    "jp": "平民ってのは、偉い貴族様に[n]支配されていれば幸せなんだよ。",
-   "en": "",
+   "en": "Commoners are happy as long as[n]some high and mighty noble is ruling[n]them, you see.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:77",
    "jp": "そんなことない！！[n]支配されて幸せなことなんてないよ！",
-   "en": "",
+   "en": "That's not true!! Nobody's[n]happy being ruled!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:79",
    "jp": "ボクは苦しかったよ。[n]無理やり戦わされて、苦しかった。[n]そんなの救いなんかじゃないよ。",
-   "en": "",
+   "en": "It hurt. They made me fight when I didn't[n]want to, and it hurt. That's not salvation.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:81",
    "jp": "アートは、ボク達は、そんなことの[n]ために作られたんじゃない！！",
-   "en": "",
+   "en": "Arts, and us Guardians, we weren't made[n]for stuff like that!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:3:83",
    "jp": "ほざくな、人形ふぜいが！！",
-   "en": "",
+   "en": "Silence, you mere puppet!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:3:85",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn101:3:87",
    "jp": "さぁ、もうすぐだよ。[n]もうすぐ僕は神になる。",
-   "en": "",
+   "en": "Now, it won't be long. Soon I will be a god.",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:3:89",
    "jp": "僕は、あなた達を許せない。",
-   "en": "",
+   "en": "I can't forgive you people.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:3:91",
    "jp": "あなた達がどうしてこんなことを[n]しているのか……僕は知らない。",
-   "en": "",
+   "en": "Why you're doing all this... I don't know.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:3:93",
    "jp": "けれど、あなた達はナツを泣かせた。[n]そして、もっと多くの人をナツと同じ[n]目に合わせようとしている……。",
-   "en": "",
+   "en": "But you made Natsu cry. And you're[n]trying to put many more people through[n]what she went through...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:3:97",
    "jp": "僕は、絶対にそれを許さない！",
-   "en": "",
+   "en": "I will never forgive that!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:3:101",
    "jp": "俗物が。来るがよい。",
-   "en": "",
+   "en": "Vulgar fools. Come, then.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:3:104",
    "jp": "ふん、剣の錆としてくれるわ。",
-   "en": "",
+   "en": "Hmph. I shall make you rust on my blade.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:10:9",
    "jp": "ぐっ、やるな。[n]だが……少し遅かったな。",
-   "en": "",
+   "en": "Ngh, not bad. However... you are a[n]little too late.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:10:11",
    "jp": "な、まさか！！",
-   "en": "",
+   "en": "What? It can't be!!",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:12:9",
    "jp": "どうした…[n]そんなものか？",
-   "en": "",
+   "en": "What is wrong...? Is that all you have?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:12:11",
    "jp": "くっ、なんて強さだ。",
-   "en": "",
+   "en": "Ngh, he's so strong.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:13:24",
    "jp": "さぁ、頃合だよ。[n]よ～く、見ておくんだね。[n]僕が神になる姿を！！",
-   "en": "",
+   "en": "Now, it's time. Watch closely, all of you.[n]Watch me become a god!!",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:13:27",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn101:13:38",
    "jp": "ぐあぁぁぁあああぁぁぁぁ！！！",
-   "en": "",
+   "en": "Gaaaaaaaaaaaagh!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:13:40",
    "jp": "これは……",
-   "en": "",
+   "en": "This is...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:13:42",
    "jp": "失敗……したのか？",
-   "en": "",
+   "en": "Did it... fail?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:13:44",
    "jp": "ううん…違う。[n]…失敗なんかじゃないよ…。",
-   "en": "",
+   "en": "Uh-uh... No. ...It didn't fail...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:47",
    "jp": "[n]うぉぉぉぉぉぉぉ",
-   "en": "",
+   "en": "[n]Uoooooooooh!",
    "box": "shout",
    "speaker": ""
   },
   {
    "id": "scn101:13:54",
    "jp": "き、貴様！！[n]何をする！！",
-   "en": "",
+   "en": "Wh-What are you doing, you wretch!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:13:56",
    "jp": "………腹が……[n]…腹が……減った…[n]に…にぃ……肉…。",
-   "en": "",
+   "en": "...Hungry... so... hungry... M... Mee... Meat...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:13:58",
    "jp": "なっ…ぐああぁぁ！！！",
-   "en": "",
+   "en": "Wha... Gaaaaagh!!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:13:66",
    "jp": "まじかよ。[n]あの、ヴァーラのオヤジを[n]取り込みやがっただと。",
-   "en": "",
+   "en": "You're kidding. He swallowed up old man[n]Vaara, of all people?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:13:68",
    "jp": "ですが、まだ……[n]食い足りないようですね。",
-   "en": "",
+   "en": "It seems, however... that he has not[n]eaten his fill yet.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:13:70",
    "jp": "あの人……神の飢えの意識と[n]同調してる……。",
-   "en": "",
+   "en": "He's... in sync with the will of the[n]Hunger of God...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:72",
    "jp": "どういうこと？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:13:74",
    "jp": "レティアートは、[n]特別なアートなんだよ…。",
-   "en": "",
+   "en": "Letiarts are special Arts...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:76",
    "jp": "中にあるのは力だけじゃない…。[n]強い…凄く強い想いが一緒にある。",
-   "en": "",
+   "en": "There's not just power inside... There's[n]feelings in there too, strong... really[n]strong ones.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:78",
    "jp": "あの人は……力と一緒に[n]想いも取り込んで……[n]逆に取り込まれたんだと思う。",
-   "en": "",
+   "en": "He... took in the feelings with the power...[n]and I think they took him in instead.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:80",
    "jp": "もう……欲望に取り付かれた[n]魔物みたいなもの。",
-   "en": "",
+   "en": "Now... he's like a monster that's[n]nothing but hunger.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:82",
    "jp": "うぁぁっぁ、うぅぁ……",
-   "en": "",
+   "en": "Uaaah, uuuagh...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:13:84",
    "jp": "どうやら、次の食事に俺たちを[n]狙ってるようだぜ。",
-   "en": "",
+   "en": "Looks like he's got his eye on us for[n]his next meal.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:13:86",
    "jp": "%s…あいつを倒そう。[n]あいつを倒さないと…",
-   "en": "",
+   "en": "%s... let's beat him. If we[n]don't beat him...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:87",
    "jp": "この街…ううん。[n]世界があいつに食べ尽くされちゃう。",
-   "en": "",
+   "en": "This city... no, the whole world's gonna[n]get eaten up.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:13:89",
    "jp": "うん。あいつを倒さないと、[n]バドレーネの時以上の惨劇が[n]繰り返される。",
-   "en": "",
+   "en": "Yes. If we don't beat him, it'll be a tragedy[n]even worse than Badrene.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:13:91",
    "jp": "……肉…肉ぅ！！！！[n]る…るぅ…『るぅこぉら』…",
-   "en": "",
+   "en": "...Meat... Meeeat!!! L... Luuu...[n]'Luuukooraaa'...",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:13:105",
    "jp": "みんな！！[n]来るよ！！",
-   "en": "",
+   "en": "Everyone!! Here he comes!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:16:28",
    "jp": "ちっ、切っても切っても、[n]次から次に再生しやがる。",
-   "en": "",
+   "en": "Tch. Cut him, cut him again, and he just[n]keeps growing back.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:16:30",
    "jp": "キリがないよね。[n]ホントにさ。",
-   "en": "",
+   "en": "There's just no end to it. For real.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:16:32",
    "jp": "けど…引けませんね。[n]こいつがもし、街に出れば…。",
-   "en": "",
+   "en": "But... we cannot withdraw. If this thing[n]were to get out into the city...",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:16:34",
    "jp": "うん。[n]大変なことになるよ。",
-   "en": "",
+   "en": "Yeah. It'd be really bad.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:16:36",
    "jp": "でも…どうしたら…。",
-   "en": "",
+   "en": "But... what can we do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:16:41",
    "jp": "%s！！！[n]後ろ！　危ない！",
-   "en": "",
+   "en": "%s!!! Behind you! Watch out!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:16:43",
    "jp": "『ブリザード』！！",
-   "en": "",
+   "en": "'Blizzard'!!",
    "box": "shout",
    "speaker": "？？？"
   },
   {
    "id": "scn101:16:48",
    "jp": "ぎゃぁひぃぃあぁぁ！！！",
-   "en": "",
+   "en": "Gyaaahiiiaaagh!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:16:54",
    "jp": "……肉…肉ぅ！！！！[n]る…るぅ…『るぅこぉら』…",
-   "en": "",
+   "en": "...Meat... Meeeat!!! L... Luuu...[n]'Luuukooraaa'...",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:21:13",
    "jp": "どうやら、[n]グッドタイミングのようね。",
-   "en": "",
+   "en": "My timing couldn't be better, it seems.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:15",
    "jp": "けど、何この化け物。[n]騎士団は、こんな化け物飼ってたの？",
-   "en": "",
+   "en": "But what is this monster? Were the[n]Knights keeping a thing like that?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:17",
    "jp": "いや、こいつは、フロイだ。[n]神の飢えとかいうのを取り込んで[n]こうなっちまった。",
-   "en": "",
+   "en": "Nah, that's Floy. He took in that Hunger[n]of God thing and ended up like this.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:18",
    "jp": "厄介なことに、いくら攻撃しても[n]すぐに再生しやがる。",
-   "en": "",
+   "en": "Trouble is, no matter how much we hit him,[n]he grows right back.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:20",
    "jp": "再生するんだ。[n]だったら、再生できない程強力な[n]一撃を加えたらいいんじゃない？",
-   "en": "",
+   "en": "So he regenerates. Then why not land a[n]blow so powerful he can't regenerate?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:22",
    "jp": "簡単に言ってくれるなぁ。お嬢は。",
-   "en": "",
+   "en": "You make it sound easy, missy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:24",
    "jp": "そう？　簡単だと思うけど？[n]みんなにも心当たりあるんじゃない？",
-   "en": "",
+   "en": "Do I? I think it is easy. Doesn't anything[n]come to mind, everyone?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:26",
    "jp": "どういうこと？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:21:28",
    "jp": "あなたが、忘れててどうするのよ。[n]ナツ。あなたがずっと探してた[n]大事なものは何？",
-   "en": "",
+   "en": "How can YOU forget, Natsu? What is[n]that treasure you've been looking[n]for all this time?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:30",
    "jp": "そうか！！　[n]あの時の、森でフロイさんが[n]使っていたアート！！",
-   "en": "",
+   "en": "Of course!! That Art Floy-san used back[n]then, in the forest!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:21:32",
    "jp": "なるほどな。[n]だが、それにしても、今そいつが[n]どこにあるか……。",
-   "en": "",
+   "en": "I get it. But even so, where's[n]that thing now...?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:34",
    "jp": "そんなの。[n]あいつが持ってるんじゃないの？",
-   "en": "",
+   "en": "Oh, that. Doesn't he have it on him?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:35",
    "jp": "フロイの性格を考えて、[n]あいつがあのアートを手放すと思う？",
-   "en": "",
+   "en": "Knowing what Floy's like, do you think he'd[n]ever let go of that Art?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:37",
    "jp": "あの性格なら、[n]絶対に手放さないね。",
-   "en": "",
+   "en": "With that personality? No way[n]he'd let go of it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:21:39",
    "jp": "ですが、厄介ですね。[n]倒すべき相手を倒せる道具を、[n]持ってるのがその相手自身。",
-   "en": "",
+   "en": "That is awkward, though. The tool that[n]can defeat our enemy is in the hands of[n]that very enemy.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:21:41",
    "jp": "そんなの、簡単簡単。[n]つまり、盗んじゃえばいいんでしょ。[n]お姉さんの出番だね。",
-   "en": "",
+   "en": "Easy, easy! So we just steal it, right?[n]Sounds like big sis's time to shine.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:21:43",
    "jp": "決まりだな。",
-   "en": "",
+   "en": "That settles it.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:46",
    "jp": "待って！！",
-   "en": "",
+   "en": "Wait!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:21:49",
    "jp": "お願い。アシュナ。[n]その役目……ボクにやらせて欲しい。",
-   "en": "",
+   "en": "Please, Ashna. That job... I want you[n]to let me do it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:21:51",
    "jp": "ナツちゃん。[n]これは、危険な役目なんだよ？[n]慣れてるお姉さんがやらないと。",
-   "en": "",
+   "en": "Natsu-chan, this is a dangerous job,[n]you know? Better leave it to big sis.[n]I'm used to it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:21:53",
    "jp": "うん。アシュナの言うことわかるよ。[n]でも……あれはボクの……。",
-   "en": "",
+   "en": "Yeah. I get what you're saying, Ashna.[n]But... that's my...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:21:56",
    "jp": "……アシュナさん。[n]僕からもお願いします。",
-   "en": "",
+   "en": "...Ashna-san. I'm asking you too. Please.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:21:58",
    "jp": "元々ナツの旅は、あのアートを[n]取り返すために始まりました。",
-   "en": "",
+   "en": "Natsu's journey began because she[n]wanted to get that Art back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:21:60",
    "jp": "だから、この役目は、[n]ナツが適任だって思うんです。",
-   "en": "",
+   "en": "So I think Natsu is the right[n]one for this job.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:21:62",
    "jp": "そっか、なら仕方ないね。[n]それじゃあ、お姉さん達は全力で[n]ナツちゃんのサポートだね。",
-   "en": "",
+   "en": "I see. Guess there's no arguing with that![n]Then big sis and the rest'll back[n]Natsu-chan up all the way.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:21:64",
    "jp": "まぁ、俺達がサポートするんだ[n]誰が行っても成功は間違いねぇぜ。",
-   "en": "",
+   "en": "Well, with us backing 'em up, it's a sure[n]thing no matter who goes.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:21:66",
    "jp": "ナツお願いね。",
-   "en": "",
+   "en": "We're counting on you, Natsu.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:21:68",
    "jp": "みんな！！　ありがとう！！",
-   "en": "",
+   "en": "Everybody!! Thank you!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:22:9",
    "jp": "%s……。[n]…大丈夫？",
-   "en": "",
+   "en": "%s... Are you... okay?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:22:11",
    "jp": "大丈夫って？[n]何が？",
-   "en": "",
+   "en": "Okay? What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:22:13",
    "jp": "だって…%s。[n]すごい……怖い顔してるよ。",
-   "en": "",
+   "en": "'Cause... %s, you've got... a really[n]scary face on.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:22:15",
    "jp": "%sには笑っていて欲しい。[n]%sにはそんな顔……[n]……似合わないよ。",
-   "en": "",
+   "en": "I want you to smile, %s. A face[n]like that... doesn't suit you.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:22:17",
    "jp": "…そうだね。[n]僕もそう思うよ。",
-   "en": "",
+   "en": "...You're right. I think so too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:22:19",
    "jp": "けど、今日だけは……[n]今はだけは……僕を見ないでほしい。",
-   "en": "",
+   "en": "But just for today... just for now... please[n]don't look at me.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:22:21",
    "jp": "あいつだけは…[n]絶対に許しちゃいけないって[n]…そう思うから。",
-   "en": "",
+   "en": "Because him... him alone, I must never[n]forgive... That's what I feel.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:22:23",
    "jp": "……うん。わかった。[n]でも……今日だけだからね。",
-   "en": "",
+   "en": "...Okay. I get it. But... just for[n]today, all right?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:22:25",
    "jp": "ありがとう。ナツ。",
-   "en": "",
+   "en": "Thank you, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:9",
    "jp": "強ぇな。坊主は。",
-   "en": "",
+   "en": "You're strong, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:11",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:13",
    "jp": "坊主だけじゃねぇ。[n]お嬢も、ちっこいのも、俺なんかより[n]よっぽど強ぇな。",
-   "en": "",
+   "en": "Not just you, kid. The missy, short stuff...[n]you're all a hell of a lot stronger than me.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:15",
    "jp": "どうしたんですか？[n]いきなりそんなこと言って？",
-   "en": "",
+   "en": "What's wrong? Why are you saying that all[n]of a sudden?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:17",
    "jp": "俺は昔、騎士団にいた。[n]けれど、俺は騎士団のやり方を、[n]現実って奴を見せつけられた時、",
-   "en": "",
+   "en": "I was with the Knights, way back. But[n]when I got shown how they do things, got[n]shown reality,",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:19",
    "jp": "俺は、騎士団を否定し仲間も…[n]…家も……全てを捨てて逃げ出した。",
-   "en": "",
+   "en": "I turned my back on the Knights. My[n]comrades... my family... I threw it all[n]away and ran.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:21",
    "jp": "俺は、あの時、諦めずに[n]騎士団を変えるために戦うべき[n]だったのかもしれねぇな。",
-   "en": "",
+   "en": "Maybe I shouldn't have given up back[n]then. Maybe I should've fought to[n]change the Knights.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:23",
    "jp": "……それが、隊長が騎士団と[n]戦う理由なんですか？",
-   "en": "",
+   "en": "...Is that why you're fighting the[n]Knights, Captain?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:25",
    "jp": "後悔しねぇように好き勝手[n]生きたつもりが、上手くいかねぇな。",
-   "en": "",
+   "en": "Meant to live how I pleased so I'd have no[n]regrets. Doesn't work out that way, huh?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:27",
    "jp": "こんなこと言うと、[n]偉そうかもしれないけど、",
-   "en": "",
+   "en": "Um, this might sound arrogant of me, but...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:29",
    "jp": "まだ、遅くないと思いますよ。[n]だって今、僕達は騎士団を[n]止められる所にいるじゃないですか。",
-   "en": "",
+   "en": "I don't think it's too late yet. After[n]all, we're here now, where we can[n]stop the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:23:31",
    "jp": "なるほど、その通りだ。[n]あぁ、確かにまだ遅くはねぇな。",
-   "en": "",
+   "en": "Huh. Right you are. Yeah, it sure[n]ain't too late yet.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:23:33",
    "jp": "それじゃ、あのクソガキのフロイと、[n]ヴァーラの頑固親父の目を[n]しっかり覚まさせてやるか。",
-   "en": "",
+   "en": "Then let's go give that brat Floy[n]and that stubborn old man Vaara a[n]real wake-up call.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:24:9",
    "jp": "まさか、貴様のような、[n]小僧に邪魔をされようとはな。",
-   "en": "",
+   "en": "To think that a mere boy like you would[n]stand in my way.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:24:11",
    "jp": "前に遺跡で、一度だけ、[n]お会いしましたよね。",
-   "en": "",
+   "en": "We met once before, didn't[n]we? In the ruins.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:24:13",
    "jp": "僕達を助けてくれた[n]あなたが、どうしてこんなことを。",
-   "en": "",
+   "en": "You helped us then. So why would you do[n]something like this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:24:15",
    "jp": "私は何も変わらぬ。",
-   "en": "",
+   "en": "I have not changed in the least.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:24:17",
    "jp": "遺跡で貴様らを助けるのも[n]今ここで、貴様らを討つのも[n]全ては、民を守るため！！",
-   "en": "",
+   "en": "Aiding you in the ruins, striking you[n]down here and now: all of it is to[n]protect the people!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:24:19",
    "jp": "そのためならば、どんなことをも[n]すると私は決めたのだ！！[n]我が剣の錆となれ！！",
-   "en": "",
+   "en": "For that, I resolved to stop at nothing!![n]Become rust on my blade!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:25:9",
    "jp": "どうして！　",
-   "en": "",
+   "en": "Why!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:11",
    "jp": "わかんないよ。[n]どうして支配されるのが[n]救いになるっていうの！！",
-   "en": "",
+   "en": "I don't get it. Why would being ruled[n]save anybody!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:13",
    "jp": "民は弱い。[n]弱いから迷い…疑い…道を誤り…[n]そして…傷つく。",
-   "en": "",
+   "en": "The people are weak. Because they are[n]weak, they waver... they doubt... they go[n]astray... and are hurt.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:25:15",
    "jp": "故に、絶対なる統率者が[n]全ての民を管理すれば、[n]民が傷つくことはなくなる。",
-   "en": "",
+   "en": "Therefore, if an absolute leader[n]governs all the people, they will never[n]be hurt again.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:25:17",
    "jp": "全然、わかんないよ！！",
-   "en": "",
+   "en": "I don't get it at all!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:19",
    "jp": "ボクは弱いよ。[n]でも、強くなれるよ。",
-   "en": "",
+   "en": "I'm weak. But I can get strong.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:21",
    "jp": "好きな人といたら！[n]%sといたら強くなれる！",
-   "en": "",
+   "en": "If I'm with somebody I love! If I'm with[n]%s, I can get strong!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:25:23",
    "jp": "人形如きが、[n]愛を語るか…。",
-   "en": "",
+   "en": "A mere puppet speaks of love...?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:25:25",
    "jp": "知ったふうな口を聞くな！！",
-   "en": "",
+   "en": "Do not speak as if you understood!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:9",
    "jp": "よぉ、ヴァーラ団長。[n]借りを返しにきたぜ。",
-   "en": "",
+   "en": "Hey there, Commander Vaara. Came to[n]settle what I owe you.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:26:11",
    "jp": "貴様か。[n]12年ぶりになるか。",
-   "en": "",
+   "en": "You. It must be twelve years.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:13",
    "jp": "あぁ、騎士団は、相変わらず[n]腐ってやがるみたいじゃねぇか。",
-   "en": "",
+   "en": "Yeah. And I see the Knights are as[n]rotten as ever.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:26:15",
    "jp": "腐っているか……[n]……確かにな。",
-   "en": "",
+   "en": "Rotten, you say... Indeed they are.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:17",
    "jp": "だが、それがどうした？",
-   "en": "",
+   "en": "But what of it?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:19",
    "jp": "腐ったものには腐ったものなりの[n]使い方というものがある。",
-   "en": "",
+   "en": "Even what is rotten has its uses, if one[n]knows how to employ it.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:21",
    "jp": "どういうことだ。",
-   "en": "",
+   "en": "What's that supposed to mean?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:26:23",
    "jp": "私が、答えると思うか？",
-   "en": "",
+   "en": "Do you believe I will answer that?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn101:26:25",
    "jp": "なら、答えたくなるように[n]してやるぜ！！",
-   "en": "",
+   "en": "Then I'll make you want to answer!!",
    "box": "shout",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:27:9",
    "jp": "フロイさん………。",
-   "en": "",
+   "en": "Floy-san...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:27:11",
    "jp": "…るぅぅ…あぁが…にぃ…",
-   "en": "",
+   "en": "...Luuu... aaagh... meee...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:27:13",
    "jp": "僕はあなたを許さない。",
-   "en": "",
+   "en": "I won't forgive you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:27:15",
    "jp": "……けど、今のあなたに対しては[n]怒りをぶつける気はありません。",
-   "en": "",
+   "en": "...But the way you are now, I'm not going[n]to take my anger out on you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:27:17",
    "jp": "あなたを、倒します。",
-   "en": "",
+   "en": "I'm going to defeat you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:28:9",
    "jp": "苦しいの？[n]辛いの？",
-   "en": "",
+   "en": "Does it hurt? Is it hard?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:28:11",
    "jp": "…ぅぅぅ…いぃぃい…あぅ……",
-   "en": "",
+   "en": "...Uuuh... iiiih... auuh...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:28:13",
    "jp": "ごめんなさい。[n]何言ってるかわかんないよ。",
-   "en": "",
+   "en": "I'm sorry. I dunno what you're saying.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:28:15",
    "jp": "でもね……自分がいなくなっちゃう。[n]自分以外の何かに、身体を取られる[n]その苦しみは、ボクにもわかるよ。",
-   "en": "",
+   "en": "But you know... you stop being you, and[n]something else takes your body. I know[n]how much that hurts too.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:28:17",
    "jp": "いくよ。",
-   "en": "",
+   "en": "Here I come.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn101:29:9",
    "jp": "団長よ。[n]呆気ない終わり方だったな。",
-   "en": "",
+   "en": "Well, Commander. That was a damn[n]sorry way to go.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:29:11",
    "jp": "ぐうぅあ……おォ…ろぃ……。",
-   "en": "",
+   "en": "Guuuaah... ooh... Roooy...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:29:13",
    "jp": "てめぇは、初めて会った時から[n]ひねくれたガキだったよな。フロイ。",
-   "en": "",
+   "en": "You were a twisted brat from the[n]day we met, Floy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:29:15",
    "jp": "まさか、最後の最後で[n]人間やめちまうとは思わなかったぜ。",
-   "en": "",
+   "en": "Never thought you'd go and quit being[n]human at the very end, though.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:29:17",
    "jp": "うぅぅぉ、あああああああ！！！",
-   "en": "",
+   "en": "Uuuooh, aaaaaaaaaah!!!",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:29:19",
    "jp": "今、楽にしてやるよ。クソガキ。",
-   "en": "",
+   "en": "I'll put you out of your misery now, brat.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn101:30:9",
    "jp": "たとえ、あなたがどのような[n]姿に変わろうとも。",
-   "en": "",
+   "en": "Whatever form you may have taken,",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:30:10",
    "jp": "あなたが犯した罪は[n]変わりません。",
-   "en": "",
+   "en": "the crimes you have committed[n]do not change.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:30:12",
    "jp": "すぅぅぅい……くぅぅぉぉおお……",
-   "en": "",
+   "en": "Suuuuh... eeeeat... ooooh...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:30:14",
    "jp": "本来なら、あなたには[n]その姿がお似合いなのですが。",
-   "en": "",
+   "en": "Frankly, that form suits you rather well.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:30:16",
    "jp": "あなたが人を襲う以上は[n]放置する訳には行きませんね。",
-   "en": "",
+   "en": "But as long as you attack people, I'm[n]afraid we cannot leave you be.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:30:18",
    "jp": "ここであなたを倒します。",
-   "en": "",
+   "en": "We will defeat you here.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn101:31:9",
    "jp": "うっわぁ～～。[n]もう本当にぐちょぐちょの[n]ねとねとだね。",
-   "en": "",
+   "en": "Eeeew! He's seriously all squishy[n]and slimy, huh?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:31:11",
    "jp": "おぉぉぉぉ………",
-   "en": "",
+   "en": "Ooooooh...",
    "box": "msg",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:31:13",
    "jp": "お姉さん。こういうの生理的に[n]キツイから本当は勘弁なんだけど…。",
-   "en": "",
+   "en": "Stuff like this makes big sis's skin crawl,[n]so I'd really rather pass...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:31:15",
    "jp": "けど、そうも言ってられないん[n]だよね。",
-   "en": "",
+   "en": "But I kinda can't say that right now.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:31:17",
    "jp": "お姉さんも食べられたくないしね。",
-   "en": "",
+   "en": "Big sis doesn't wanna get eaten either.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:31:19",
    "jp": "それじゃあ、ちゃちゃっと[n]駆除しちゃおうかな。",
-   "en": "",
+   "en": "Sooo, time for a quick little bit of[n]pest control!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn101:32:9",
    "jp": "リア。もう大丈夫なんだね。",
-   "en": "",
+   "en": "Lia. You're all right now, aren't you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:32:11",
    "jp": "通りすがりの[n]お節介な人のおかげでね。",
-   "en": "",
+   "en": "Thanks to a certain passing busybody.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:32:13",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:32:15",
    "jp": "こっちの話よ。[n]気にしないで。",
-   "en": "",
+   "en": "Never mind. Just talking to myself.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:32:17",
    "jp": "それよりも、[n]絶対成功させて、終わらせるわよ。",
-   "en": "",
+   "en": "More importantly, we're going to make this[n]work and end it, no matter what.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:32:19",
    "jp": "そうだね。[n]頑張ろう。",
-   "en": "",
+   "en": "You're right. Let's do our best.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn101:33:9",
    "jp": "あの人の仇！！[n]覚悟しなさい！！",
-   "en": "",
+   "en": "This is for her!! Prepare yourself!!",
    "box": "shout",
    "speaker": "リア"
   },
   {
    "id": "scn101:33:11",
    "jp": "て言いたかったんだけど、[n]すっかりそんな雰囲気じゃ[n]なくなちゃったわね。",
-   "en": "",
+   "en": "...is what I wanted to say, but the mood[n]for that is completely gone.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:33:13",
    "jp": "あうぅぃぃあぁ…",
-   "en": "",
+   "en": "Auuuiiiaah...",
    "box": "shout",
    "speaker": "フロイ"
   },
   {
    "id": "scn101:33:15",
    "jp": "相手が、これじゃあ。[n]虚しいだけだしね。",
-   "en": "",
+   "en": "With an opponent like this, it would[n]just be empty.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn101:33:17",
    "jp": "何があったかは知らないけど[n]さっさと消えなさい！　この化け物！",
-   "en": "",
+   "en": "I don't know what happened to you, but[n]hurry up and disappear! You monster!",
    "box": "shout",
    "speaker": "リア"
   }

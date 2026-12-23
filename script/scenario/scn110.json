@@ -3,630 +3,630 @@
   {
    "id": "scn110:3:9",
    "jp": "…これは…………酷い。",
-   "en": "",
+   "en": "...This is... horrible.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:11",
    "jp": "遅かったか。",
-   "en": "",
+   "en": "We're too late.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:13",
    "jp": "私達が…もっと早く…[n]…着いていれば……もっと早く！！",
-   "en": "",
+   "en": "If only... we had come... sooner... If only we[n]had come sooner!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:15",
    "jp": "ロゼッタさん。[n]落ち着いて下さい。",
-   "en": "",
+   "en": "Rosetta-san. Please, calm down.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:19",
    "jp": "その者の言うとおりだ。",
-   "en": "",
+   "en": "The boy is right.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:20",
    "jp": "焦っていては、[n]見えるものも見えなくなる。",
-   "en": "",
+   "en": "Haste blinds you to what is in plain sight.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:22",
    "jp": "そう教えたはずだぞ。ロゼッタ。",
-   "en": "",
+   "en": "So I taught you, Rosetta.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:24",
    "jp": "ヴァーラ様！！[n]これはいったいどういうことですか？",
-   "en": "",
+   "en": "Vaara-sama!! What is the meaning of this?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:26",
    "jp": "すまぬ。",
-   "en": "",
+   "en": "Forgive me.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:28",
    "jp": "我等が駆けつけた時には[n]この有様だった。",
-   "en": "",
+   "en": "It was already like this when we arrived.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:30",
    "jp": "そんな………。",
-   "en": "",
+   "en": "No...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:32",
    "jp": "そうです。ダールは！！[n]ダールはどうなりました！",
-   "en": "",
+   "en": "But what of Dahl!? What has[n]become of Dahl!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:33",
    "jp": "彼は、一人で先にこの村に[n]来ていたはずです！！",
-   "en": "",
+   "en": "He should have come to this village[n]ahead of us, alone!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:35",
    "jp": "我々が来た時には……[n]…ならばもう……。",
-   "en": "",
+   "en": "By the time we came... Then he[n]must already be...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:37",
    "jp": "そんな……[n]くっ、ダール……。",
-   "en": "",
+   "en": "No... Ngh, Dahl...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:38",
    "jp": "へぇ～そうだったんスか。[n]そいつは、初耳っスね。",
-   "en": "",
+   "en": "Oh yeah? Is that how it went? Well, that's[n]news to me, y'know.",
    "box": "msg",
    "speaker": "？？？"
   },
   {
    "id": "scn110:3:43",
    "jp": "お前は……。",
-   "en": "",
+   "en": "You...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:45",
    "jp": "ダール！！[n]無事だったのですね。",
-   "en": "",
+   "en": "Dahl!! You are safe!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:47",
    "jp": "あんまり無事じゃないっスけどね。",
-   "en": "",
+   "en": "Wouldn't exactly call it safe, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:49",
    "jp": "それよりも団長。[n]どういうつもりっスか！？",
-   "en": "",
+   "en": "Forget that, Commander! What're[n]you playing at!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:50",
    "jp": "なんで騎士団は[n]オレの村を襲ったんスか！？",
-   "en": "",
+   "en": "Why'd the Knights attack my village!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:52",
    "jp": "えっ！？",
-   "en": "",
+   "en": "What!?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:54",
    "jp": "なんでオレを[n]殺そうとしたんスか！？",
-   "en": "",
+   "en": "Why'd you try to kill me!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:55",
    "jp": "答えて欲しいっスよ！[n]団長！！！",
-   "en": "",
+   "en": "You gotta answer me! Commander!!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:57",
    "jp": "よく……私の前に姿を[n]現すことが出来たな。裏切り者。",
-   "en": "",
+   "en": "You dare... to show yourself[n]before me, traitor?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:59",
    "jp": "なっ！！[n]いきなり何を言い出すんスか！！",
-   "en": "",
+   "en": "Wha—!? What're you saying, all[n]of a sudden!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:61",
    "jp": "せめて、ロゼッタには貴様が[n]騎士らしく戦い散ったと伝えて[n]やろうと思ったが……。",
-   "en": "",
+   "en": "I had meant to tell Rosetta, at least,[n]that you fell fighting as a knight should...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:63",
    "jp": "どうやら、言わねばならぬようだな。",
-   "en": "",
+   "en": "But it seems that I must speak the truth.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:65",
    "jp": "貴様が、襲撃犯と内通し、騎士団の[n]情報を売るだけではあきたらず、[n]この村を焼き滅ぼしたこと！！",
-   "en": "",
+   "en": "You sold the Knights' secrets to the[n]raiders! And not content with that, you[n]burned this village!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:67",
    "jp": "ど、どうして、オレが自分の[n]村を襲わなきゃいけないんスか！！",
-   "en": "",
+   "en": "Wh-Why would I ever attack[n]my own village!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:69",
    "jp": "情報は、この村を経由し[n]やり取りをしていた。",
-   "en": "",
+   "en": "The information was passed along by way[n]of this village.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:71",
    "jp": "故郷への手紙ならば、[n]他の者から怪しまれることもない。",
-   "en": "",
+   "en": "No one would think twice about letters to[n]one's hometown.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:73",
    "jp": "既に必要な情報を売り渡した[n]お前は、わずかな証拠すら残しては[n]おけぬと村を焼き滅ぼした。",
-   "en": "",
+   "en": "With all your secrets sold, you burned[n]the village so that not a shred of proof[n]would remain.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:75",
    "jp": "違うっス！！！[n]オレはそんなことしてないっス！！",
-   "en": "",
+   "en": "That's wrong!!! I never did[n]anything like that!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:79",
    "jp": "全くだな。即興で上手いものだ。[n]騎士より役者の方が向いている[n]のではないか。",
-   "en": "",
+   "en": "Quite so. Well improvised. Would you not[n]make a better actor than a knight?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:3:81",
    "jp": "あなたはシキ！！",
-   "en": "",
+   "en": "You... Shiki!!",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:83",
    "jp": "どうして……あなたがここに……。",
-   "en": "",
+   "en": "Why... are you here...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:85",
    "jp": "裏切り者と、襲撃犯が[n]かばい合うか……。",
-   "en": "",
+   "en": "So the traitor and the raider cover[n]for each other...",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:87",
    "jp": "ダール………[n]まさか本当に…。",
-   "en": "",
+   "en": "Dahl... You could not really have...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:89",
    "jp": "違う。オレ達じゃないっス。[n]信じられないかもしれないっスけど[n]この村を焼いたのは騎士団っス！",
-   "en": "",
+   "en": "No! It wasn't us! Might be hard to[n]believe, but it was the Knights who[n]burned this village!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:90",
    "jp": "シキさんは、捕まっていたオレを[n]助けてくれただけっス！！",
-   "en": "",
+   "en": "They had me locked up, and all Shiki-san[n]did was save me!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:92",
    "jp": "白々しいな。",
-   "en": "",
+   "en": "What a shameless act.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:94",
    "jp": "私か…それとも…あの裏切り者か？[n]ロゼッタ。貴様はどちらを信じる。",
-   "en": "",
+   "en": "Myself... or that traitor? Which of us do[n]you believe, Rosetta?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:96",
    "jp": "わ…私は……わからない。",
-   "en": "",
+   "en": "I... I... do not know.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn110:3:98",
    "jp": "そういうことだ。[n]さぁ、引導を渡してくれる。",
-   "en": "",
+   "en": "There you have it. Now, I will put[n]an end to you.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:101",
    "jp": "待って下さい！！",
-   "en": "",
+   "en": "Please wait!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:105",
    "jp": "ん、貴様は？",
-   "en": "",
+   "en": "Hm? And who are you?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:107",
    "jp": "…僕は…ダールさんとは[n]少しの間ですが一緒にいました。[n]シキさんとも面識があります。",
-   "en": "",
+   "en": "...I... I've traveled with Dahl-san, if only for[n]a little while. I've met Shiki-san, too.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:109",
    "jp": "だから、2人が村を滅ぼす[n]なんて酷いことをする人じゃ[n]ないことはわかります。",
-   "en": "",
+   "en": "So I know those two aren't the kind[n]who'd do something as awful as[n]destroying a village.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:111",
    "jp": "%sさん。[n]オレ達を信じてくれるんスか！？",
-   "en": "",
+   "en": "%s-san! You believe us!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:3:113",
    "jp": "何か誤解が[n]あるのではないでしょうか？",
-   "en": "",
+   "en": "I think there must be some[n]misunderstanding.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:114",
    "jp": "落ち着いて話し合えば……。",
-   "en": "",
+   "en": "If we all calm down and talk it over...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:3:116",
    "jp": "なるほどな。",
-   "en": "",
+   "en": "I see.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:117",
    "jp": "つまり、貴様達は[n]ダールをかばうという訳だな。",
-   "en": "",
+   "en": "In other words, you are all shielding Dahl.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:120",
    "jp": "ならば……[n]もろともに成敗してくれるわ！！",
-   "en": "",
+   "en": "Then... I shall strike you down[n]along with him!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:3:122",
    "jp": "ちょっと！！[n]なんでそういう結論になるのよ！！",
-   "en": "",
+   "en": "Hey!! How do you get THAT out of[n]what he said!?",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn110:3:124",
    "jp": "問答無用！！",
-   "en": "",
+   "en": "Enough talk!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:8:9",
    "jp": "すみません%sさん。[n]オレのせいでこんなことになって。",
-   "en": "",
+   "en": "Sorry, %s-san. It's my fault you[n]got dragged into this.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:8:11",
    "jp": "この村を襲ったのは[n]ダールさんじゃないんですよね？",
-   "en": "",
+   "en": "It wasn't you who attacked this village,[n]was it, Dahl-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:8:13",
    "jp": "絶対に違うっス！！[n]さっきの話は団長のでっち上げっス。",
-   "en": "",
+   "en": "No way, never!! The Commander made that[n]whole story up, y'know!",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:8:15",
    "jp": "なら、気にしないで下さい。[n]それよりも、ダールさんが無事で[n]よかったです。",
-   "en": "",
+   "en": "Then don't worry about it. I'm just glad[n]you're safe, Dahl-san.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:8:17",
    "jp": "%sさん。[n]ありがとうっス。",
-   "en": "",
+   "en": "%s-san... Thanks, I mean it.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:9:9",
    "jp": "シキさん。お久しぶりです。",
-   "en": "",
+   "en": "Shiki-san. It's been a while.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:9:11",
    "jp": "汝か……[n]汝とは妙な場所でばかり、出会うな。",
-   "en": "",
+   "en": "You... We only ever meet in strange[n]places, you and I.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:9:13",
    "jp": "言われてみれば……[n]そうですね。",
-   "en": "",
+   "en": "Now that you mention it... that's true.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:9:15",
    "jp": "汝は余程、揉め事に[n]好かれているのだろうな。",
-   "en": "",
+   "en": "Trouble must be very fond of you.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:9:17",
    "jp": "なら、それは、シキさんも[n]同じ事なんじゃないんですか？",
-   "en": "",
+   "en": "Then, um, doesn't that mean it's fond of[n]you too, Shiki-san?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:9:19",
    "jp": "かもしれぬな。",
-   "en": "",
+   "en": "Perhaps.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:10:9",
    "jp": "待って下さい。ヴァーラさん。[n]話を聞いてください！！",
-   "en": "",
+   "en": "Please wait, Vaara-san! Listen to us!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:10:11",
    "jp": "ほう、この私を更なる虚言で[n]惑わそうというか、小ざかしいな。",
-   "en": "",
+   "en": "Oh? You would confuse me with yet more[n]lies? Impudent.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:10:13",
    "jp": "虚言なんて……。[n]僕はただ、ダールのさんの言うことを[n]信じて欲しいだけで……。",
-   "en": "",
+   "en": "They're not lies... I just want you to[n]believe what Dahl-san's telling you...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:10:15",
    "jp": "ほう。ならば、私が嘘をついている[n]と言いたいのだな。",
-   "en": "",
+   "en": "Oh? Then you mean to say that I am the[n]one who is lying.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:10:17",
    "jp": "それは……。",
-   "en": "",
+   "en": "That's...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:10:19",
    "jp": "迷ったか。所詮貴様の意思など[n]その程度だということだ。",
-   "en": "",
+   "en": "You waver. So that is all your[n]will amounts to.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:10:21",
    "jp": "やはり、そのような者の言葉、[n]聞くに価せぬわ！！",
-   "en": "",
+   "en": "As I thought, the words of such a man[n]are not worth hearing!!",
    "box": "shout",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:10:23",
    "jp": "くそッ……僕はどうしたら……。",
-   "en": "",
+   "en": "Damn it... What should I do...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn110:11:9",
    "jp": "団長……本気なんスよね。",
-   "en": "",
+   "en": "Commander... You're serious[n]about this, huh?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:11:11",
    "jp": "そういう貴様は、正気か？[n]この私に勝てると思っているのか。",
-   "en": "",
+   "en": "And are you sane? Do you think that you[n]can defeat me?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:11:13",
    "jp": "団長。オレは怒ってるんスよ。",
-   "en": "",
+   "en": "Commander. I'm angry, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:11:15",
    "jp": "怒りにより、冷静な判断が[n]できない……そういうことか。",
-   "en": "",
+   "en": "Your anger robs you of cool[n]judgment... Is that it?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:11:17",
    "jp": "なんでそうやって平然と[n]嘘が言えるんスか！！",
-   "en": "",
+   "en": "How can you stand there and lie with a[n]straight face!?",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:11:19",
    "jp": "オレは団長のこと……[n]…本当に……すごい人だって…[n]尊敬していたのに……。",
-   "en": "",
+   "en": "Commander, I... I really... thought you were[n]amazing... I respected you...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn110:11:21",
    "jp": "くっそぉぉぉぉ！！！！",
-   "en": "",
+   "en": "Damn it aaaall!!!",
    "box": "shout",
    "speaker": "ダール"
   },
   {
    "id": "scn110:12:9",
    "jp": "汝が、騎士団のトップか。",
-   "en": "",
+   "en": "So you are the one at the head[n]of the Knights.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:12:11",
    "jp": "その紋様……なるほど、[n]貴様が……シキか。",
-   "en": "",
+   "en": "Those markings... I see. Then[n]you... are Shiki.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:12:13",
    "jp": "我を知っているのか？",
-   "en": "",
+   "en": "You know of me?",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:12:15",
    "jp": "我が一族の、記録に[n]貴様のことも残っていたのでな。",
-   "en": "",
+   "en": "The records of my family make[n]mention of you.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:12:17",
    "jp": "……その話。[n]詳しく聞かせてもらおうか。",
-   "en": "",
+   "en": "...That tale. I will hear it in full.",
    "box": "msg",
    "speaker": "シキ"
   },
   {
    "id": "scn110:12:19",
    "jp": "知りたくば、力づくで来るがいい。[n]見せてもらおうか、貴様らの力が[n]どれ程のものなのかを。",
-   "en": "",
+   "en": "If you would know, take it by force. Show[n]me how much strength you people have.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn110:12:21",
    "jp": "先に後悔せよ。[n]死んでからでは、遅いからな。",
-   "en": "",
+   "en": "Do your regretting now. Once you are[n]dead, it will be too late.",
    "box": "msg",
    "speaker": "シキ"
   }

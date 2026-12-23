@@ -3,280 +3,280 @@
   {
    "id": "scn061:0:8",
    "jp": "また………逃げられたか。",
-   "en": "",
+   "en": "They got away... again.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:11",
    "jp": "リア…。",
-   "en": "",
+   "en": "Lia...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:13",
    "jp": "仕方ありません。[n]彼らの方が上手でした。",
-   "en": "",
+   "en": "There was nothing more we could do. They[n]were better than us.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:15",
    "jp": "ロゼッタさん。[n]あのフロイという人は[n]大丈夫なんですか？",
-   "en": "",
+   "en": "Rosetta-san. Is that man, Floy, going[n]to be all right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:17",
    "jp": "まだ、わかりません。[n]医者は大丈夫だとは言って[n]いましたが……。",
-   "en": "",
+   "en": "I do not know yet. The doctor did say[n]that he would be, but...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:20",
    "jp": "ロゼッタ。ここで何があったの？[n]まさか、偶然居合わせただけとか[n]言わないでしょうね。",
-   "en": "",
+   "en": "Rosetta, what happened here? Don't tell[n]me you just happened to be around.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:22",
    "jp": "私は、あなた達と別れた後、[n]チェルシー村へと急ぎました。",
-   "en": "",
+   "en": "After I parted from you, I hurried to[n]Chelsea Village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:24",
    "jp": "…ですが、私が着いた時には[n]村は…既に…。",
-   "en": "",
+   "en": "...But by the time I arrived, the village[n]was... already...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:26",
    "jp": "騎士団より、襲撃犯追撃の命を受け。[n]この街に来たのですが……",
-   "en": "",
+   "en": "The Knights ordered me to pursue[n]the attackers. That is why I came to[n]this city, but...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:28",
    "jp": "街につくと、すぐに私達は魔物の[n]奇襲を受けました。[n]後は、お2人も知ってのとおりです。",
-   "en": "",
+   "en": "as soon as we arrived, monsters[n]ambushed us. The rest, you both know.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:29",
    "jp": "リアさん。[n]私からも質問があります。",
-   "en": "",
+   "en": "Lia-san. I have a question for you as well.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:30",
    "jp": "先程の方は何者ですか？[n]フロイはあなたの親だと[n]言っていましたが。",
-   "en": "",
+   "en": "Who was that woman earlier? Floy said[n]that she was your parent.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:32",
    "jp": "シキは彼女に従っていたようですが、[n]あの2人はどういう関係なんですか？",
-   "en": "",
+   "en": "Shiki appeared to be following her[n]orders. What is the relationship[n]between those two?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:34",
    "jp": "……そうね。[n]さすがに、黙ってるわけにも[n]いかないか。",
-   "en": "",
+   "en": "...Right. I guess I can't very well keep[n]quiet about it now.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:36",
    "jp": "あの女は、ノーラ=ウィスタナ。[n]わたしの親ということになってるわ。",
-   "en": "",
+   "en": "That woman is Nora Wistana. She's[n]supposed to be my parent.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:38",
    "jp": "親っていっても血も繋がってないし、[n]4年前にいきなり姿を消して、それ[n]以来、一度も会ってない。",
-   "en": "",
+   "en": "Not by blood, though. She suddenly[n]vanished four years ago, and I hadn't[n]seen her since.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:40",
    "jp": "なんでシキと一緒にいたのか？",
-   "en": "",
+   "en": "Why was she with Shiki?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:42",
    "jp": "そんなの……[n]わたしの方が知りたいわよ。",
-   "en": "",
+   "en": "That's... what I'd like to know.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:44",
    "jp": "そうですか。",
-   "en": "",
+   "en": "I see.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:46",
    "jp": "ロゼッタさん。そう言えば、[n]ダールさんはどうしたんですか？[n]一緒じゃないみたいだけど？",
-   "en": "",
+   "en": "By the way, Rosetta-san, what about[n]Dahl-san? He doesn't seem to be with you.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:48",
    "jp": "彼は……",
-   "en": "",
+   "en": "He is...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:51",
    "jp": "…死にました。",
-   "en": "",
+   "en": "...He is dead.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:53",
    "jp": "どういうことですか…？",
-   "en": "",
+   "en": "What do you mean...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:55",
    "jp": "……彼はあの村の出身でした。",
-   "en": "",
+   "en": "...He was from that village.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:56",
    "jp": "%sさん達との話の後…[n]ダールの部屋に行くと、既に彼の姿は[n]ありませんでした。",
-   "en": "",
+   "en": "After our talk with you,[n]%s-san... I went to Dahl's room,[n]but he was already gone.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:58",
    "jp": "ダールは1人先に村に向かい。[n]命を落としたと……。",
-   "en": "",
+   "en": "Dahl went on to the village ahead[n]of us, alone. I was told that he lost[n]his life there...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:60",
    "jp": "そんな……[n]ダールさんが…死んだなんて…。",
-   "en": "",
+   "en": "No... Dahl-san is... dead...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:63",
    "jp": "リアさん。[n]先に謝っておきます。",
-   "en": "",
+   "en": "Lia-san. Let me apologize to[n]you in advance.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:64",
    "jp": "私達騎士団は、あなたの親である[n]彼女を、討伐しなければなりません。",
-   "en": "",
+   "en": "We, the Knights, must hunt down that[n]woman, your parent.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:65",
    "jp": "今日のことが、王都に伝われば[n]すぐにでも、国より正式に討伐の命が[n]下されると思います。",
-   "en": "",
+   "en": "Once word of today reaches the[n]capital, I expect the kingdom will[n]formally order it at once.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:67",
    "jp": "…そっか。",
-   "en": "",
+   "en": "...Oh.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:69",
    "jp": "あはは、当然だよね。[n]こんな派手なこと…したら。[n]当然…そうなるか。",
-   "en": "",
+   "en": "Ahaha, well, obviously. You do[n]something this big, and... obviously...[n]that's what happens.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:71",
    "jp": "すみません。",
-   "en": "",
+   "en": "I am sorry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:73",
    "jp": "謝らなくてもいいわよ。",
-   "en": "",
+   "en": "You don't have to apologize.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:75",
    "jp": "ほら、騎士ってこういう時って、[n]色々忙しいんでしょ？[n]行かなくていいの？",
-   "en": "",
+   "en": "Come on, aren't knights supposed to[n]be busy at times like this? Shouldn't[n]you get going?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:76",
    "jp": "復旧の準備とか、怪我人の手当てとか[n]面倒な事後処理があるんでしょ。",
-   "en": "",
+   "en": "There's rebuilding to prepare, and[n]wounded to treat, and all that tedious[n]cleaning up, right?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:78",
    "jp": "すみません。",
-   "en": "",
+   "en": "I am sorry.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn061:0:82",
    "jp": "……リア。",
-   "en": "",
+   "en": "...Lia.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn061:0:84",
    "jp": "%s。[n]あなたもそんな顔しないで[n]わたしは大丈夫だから。",
-   "en": "",
+   "en": "%s, don't you make that face,[n]either. I'm fine.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn061:0:85",
    "jp": "さっ、わたし達はわたし達で、[n]ノーラの手がかりを探しましょう。",
-   "en": "",
+   "en": "Come on. Let's do our part and look for[n]clues about Nora.",
    "box": "msg",
    "speaker": "リア"
   }

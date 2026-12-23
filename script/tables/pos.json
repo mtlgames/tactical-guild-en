@@ -9,7 +9,7 @@
   {
    "id": "pos000:desc",
    "jp": "海洋都市ベルベラード[n]新大陸に存在する唯一の港町。[n]交易が盛んな反面、問題も多く[n]その対応のために冒険者ギルド[n]が作られたという歴史を持つ。",
-   "en": "",
+   "en": "Belberard, City of the Sea[n]The only port town on the new[n]continent. Its trade thrives, but so do[n]its troubles, and the Adventurers' Guild[n]was founded to deal with them.",
    "box": "pos_desc"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "pos001:desc",
    "jp": "王都アルンヘレム[n]王城を始めとし騎士団の本部等[n]国の重要機関が集中する都市。[n]王城では年に1度、闘技大会が[n]行われ、その時期にはなると[n]国中の民が王都を訪れる。",
-   "en": "",
+   "en": "Arnhelem, the Royal Capital[n]Home to the royal castle, the Knights'[n]headquarters and other vital bodies.[n]Once a year the castle holds a[n]tournament, and people from all over[n]the kingdom visit the capital.",
    "box": "pos_desc"
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "pos002:desc",
    "jp": "自由都市バドレーネ[n]商人ギルドが納める自治都市。[n]商人ギルドの名の元、公然と[n]非合法な取引が行われる。[n]闘技場を始めとした様々な[n]娯楽施設が存在する。",
-   "en": "",
+   "en": "Badrene, the Free City[n]A self-governing city ruled by the[n]Merchants' Guild, in whose name[n]illegal deals are made in the open. It[n]has an arena and many other places[n]of amusement.",
    "box": "pos_desc"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "pos003:desc",
    "jp": "魔法都市ヴァイス[n]レムリア山にある遺跡の上に[n]作られた研究都市。[n]国唯一の学習機関である学園を[n]目当てに多くの学者や研究者が[n]集まる。",
-   "en": "",
+   "en": "Weiss, the City of Magic[n]A city of research built atop the ruins[n]on Mt. Lemuria. Many scholars and[n]researchers gather here for the[n]Academy, the only place of learning in[n]the kingdom.",
    "box": "pos_desc"
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "pos004:desc",
    "jp": "フィズレット村[n]山裾にある小さな村。[n]遺跡へと行く冒険者の[n]宿場としても利用される。",
-   "en": "",
+   "en": "Fizlet Village[n]A small village at the foot of a mountain.[n]It also serves as an inn town for[n]adventurers on their way to the ruins.",
    "box": "pos_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "pos005:desc",
    "jp": "森の中の屋敷[n]近隣の村人には、ある貴族の[n]別荘と言われているらしいが…",
-   "en": "",
+   "en": "Mansion in the Woods[n]The people of the nearby village say it[n]is some noble's second home, but...",
    "box": "pos_desc"
   },
   {
@@ -81,7 +81,7 @@
   {
    "id": "pos006:desc",
    "jp": "チェルシー村[n]セウス平原南部にある農村。[n]ベルベラートとアルンヘレムを[n]繋ぐ街道からも離れており、[n]外から訪れる者もいない。",
-   "en": "",
+   "en": "Chelsea Village[n]A farming village in the south of the[n]Seus Plains. It lies far from the road[n]between Belberard and Arnhelem, and[n]no one ever visits from outside.",
    "box": "pos_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "pos007:desc",
    "jp": "郊外の屋敷[n]昔はこの地方の領主の屋敷[n]として使われていたが、[n]今では誰に使われることもなく[n]ただ荒れるだけ。",
-   "en": "",
+   "en": "Suburban Mansion[n]Long ago the lord of this region lived[n]here. Now no one uses it, and it is simply[n]falling to ruin.",
    "box": "pos_desc"
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "pos008:desc",
    "jp": "カルネア遺跡[n]規模の割に新しい発見がなく[n]調査を放棄された遺跡。[n]今も、遺跡に潜む魔物や罠は[n]そのままの形で残っている。",
-   "en": "",
+   "en": "Carnea Ruins[n]Ruins whose study was abandoned, as[n]they held few new finds for their size.[n]The monsters and traps that lurk[n]inside remain just as they were.",
    "box": "pos_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "pos009:desc",
    "jp": "ラッセル遺跡[n]何十回にも及ぶ調査が行われ[n]枯れた遺跡と言われているが、[n]遺跡を守るかのように出現する[n]魔物が枯れることはない。",
-   "en": "",
+   "en": "Russell Ruins[n]After dozens of surveys these ruins[n]are said to have run dry, but the[n]monsters that appear as if to guard[n]them never do.",
    "box": "pos_desc"
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "pos010:desc",
    "jp": "レクガレイド遺跡[n]小規模ながらも、内部には[n]数多くの罠や魔物が潜み。[n]発見されている遺跡の中でも[n]最難関の遺跡と呼ばれている。",
-   "en": "",
+   "en": "Rekgareid Ruins[n]Small as they are, these ruins hide[n]countless traps and monsters. They[n]are called the most difficult of all the[n]ruins found so far.",
    "box": "pos_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "pos011:desc",
    "jp": "カーネバンク遺跡[n]発見されている遺跡の中で[n]1、2を争う大規模な遺跡。[n]新たな発見を夢見る[n]冒険隊の後は絶えない。",
-   "en": "",
+   "en": "Carnebank Ruins[n]Among the very largest ruins found so[n]far. There is no end to the parties that[n]come here dreaming of new discoveries.",
    "box": "pos_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "pos012:desc",
    "jp": "ラーネバイト遺跡[n]ツィエラ森林の奥地に眠る[n]謎の遺跡。[n]その奥に何があるのか、[n]誰も知らない。",
-   "en": "",
+   "en": "Larnebite Ruins[n]Mysterious ruins that sleep deep in the[n]Ziera Forest. No one knows what lies in[n]their depths.",
    "box": "pos_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "pos013:desc",
    "jp": "セウス平原[n]新大陸中部に広がる平原。[n]強力な魔物は生息していないが[n]旅人や商人を狙う、[n]盗賊に気をつける必要がある。",
-   "en": "",
+   "en": "Seus Plains[n]Plains that stretch across the middle[n]of the new continent. No strong[n]monsters live here, but travelers and[n]merchants must beware of bandits.",
    "box": "pos_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "pos014:desc",
    "jp": "クシナ森林[n]大陸の北部と南部を[n]二分するように広がる森林。[n]野生の魔物が生息しており、[n]森を抜けるには危険が伴う。",
-   "en": "",
+   "en": "Kushina Forest[n]A forest that spreads as if to split the[n]continent into north and south. Wild[n]monsters live here, and passing[n]through is dangerous.",
    "box": "pos_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "pos015:desc",
    "jp": "クラウン平原[n]新大陸南部に広がる平原。[n]豊富な水源の影響か、[n]他の平原よりも強力な魔物が[n]生息している。",
-   "en": "",
+   "en": "Crown Plains[n]Plains that stretch across the south[n]of the new continent. Perhaps because[n]water is so plentiful, the monsters here[n]are stronger than on other plains.",
    "box": "pos_desc"
   },
   {
@@ -201,7 +201,7 @@
   {
    "id": "pos016:desc",
    "jp": "ツィエラ森林[n]深くどこまでも広がる大森林。[n]その奥には、まだ多くの遺跡が[n]眠っていると言われており、[n]未知への入口と呼ばれている。",
-   "en": "",
+   "en": "Ziera Forest[n]A vast, deep forest without end. Many[n]more ruins are said to sleep in its[n]depths, and people call it the gateway[n]to the unknown.",
    "box": "pos_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "pos017:desc",
    "jp": "アース平原[n]レムリア山へと続く唯一の山道[n]があり、山道には遺跡の残骸が[n]そのままの形で残されている。",
-   "en": "",
+   "en": "Earth Plains[n]The only mountain path to Mt. Lemuria[n]starts here. Along the path, the[n]remains of ruins have been left just[n]as they were.",
    "box": "pos_desc"
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "pos018:desc",
    "jp": "コアトル森林[n]王都の近くに広がる森林[n]強力な魔物が生息しておらず、[n]若い騎士や、冒険者が[n]修行の場所として訪れる。",
-   "en": "",
+   "en": "Coatl Forest[n]A forest that spreads out near the[n]capital. No strong monsters live here,[n]so young knights and adventurers[n]come to train.",
    "box": "pos_desc"
   }
  ]

@@ -3,70 +3,70 @@
   {
    "id": "scn196:1:6",
    "jp": "くっそ～やられちまったぜ。[n]これじゃ、しばらく何もできないぜ。",
-   "en": "",
+   "en": "Damn iiit, they got us good. I won't be able[n]to do a thing for a while now.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:1:8",
    "jp": "すみません。",
-   "en": "",
+   "en": "I'm sorry.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn196:1:10",
    "jp": "いや。気にするこたぁねぇ。[n]兄ちゃんは頑張ってくれた[n]じゃねぇかよ。",
-   "en": "",
+   "en": "Nah, don't you fret. You did your best for[n]me, didn't you, lad?",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:1:12",
    "jp": "ですけど、[n]僕のせいで、大事な荷物が……。",
-   "en": "",
+   "en": "But because of me, your precious cargo...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn196:1:14",
    "jp": "まぁ、取引先には多少迷惑を[n]掛けちまったのは痛いが、[n]この程度じゃ俺は諦めねぇよ。",
-   "en": "",
+   "en": "Well, it hurts that I've put my customers[n]out a bit, but it'll take more than this to[n]make me quit.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:1:16",
    "jp": "まぁ、また何かあったら懲りずに[n]頼みを聞いてくれよ。[n]じゃあな。",
-   "en": "",
+   "en": "Well, don't let it put you off. Lend[n]me a hand again if something[n]comes up. See you.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:2:5",
    "jp": "ありがとよ。お陰で無事に荷物を[n]届けることができたぜ。",
-   "en": "",
+   "en": "Thanks, lad! You got my cargo there[n]safe and sound.",
    "box": "shout",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:2:7",
    "jp": "ですけど、マルティーニを[n]逃がしてしまいました。",
-   "en": "",
+   "en": "But I let Martini get away.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn196:2:9",
    "jp": "気にするなって、それに俺が[n]頼んだのは護衛の依頼だろ。[n]十分役目を果たしたじゃねぇか。",
-   "en": "",
+   "en": "Don't you fret. Besides, I hired you as an[n]escort, didn't I? You've done your job[n]and then some.",
    "box": "msg",
    "speaker": "バルザック"
   },
   {
    "id": "scn196:2:11",
    "jp": "それじゃあ、また何かあったら[n]よろしく頼むぜ。",
-   "en": "",
+   "en": "See you, then. I'll be counting on you[n]again if something comes up.",
    "box": "msg",
    "speaker": "バルザック"
   }

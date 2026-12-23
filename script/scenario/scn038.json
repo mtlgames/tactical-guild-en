@@ -3,329 +3,329 @@
   {
    "id": "scn038:0:8",
    "jp": "…………。[n]う～ん…。",
-   "en": "",
+   "en": "...... Mmmm...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:10",
    "jp": "そう言えば、アシュナさん。[n]この子のことを知っていたみたい[n]ですけど、この子は？",
-   "en": "",
+   "en": "By the way, Ashna-san, you seemed to[n]know this girl. Who is she?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:12",
    "jp": "う～んとですねぇ。[n]あたしも詳しくは知らないんだけど、",
-   "en": "",
+   "en": "Wellll, let's see. I don't know all that[n]much myself, but...",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:14",
    "jp": "ほら%s君達と、[n]初めてあった遺跡あるじゃない。[n]その奥の隠し部屋にいた子なのよ。",
-   "en": "",
+   "en": "You remember the ruins where I first met[n]you guys, %s-kun? She was in a[n]hidden room at the back.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:16",
    "jp": "なんでかは知らないんだけど、[n]その部屋に在ったアートを[n]守っててね。",
-   "en": "",
+   "en": "Dunno why, but she was guarding the Art[n]that was in that room.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:18",
    "jp": "渡せ、嫌、力づくだ！って感じで[n]戦闘になったんだけど、[n]多勢に無勢って趣味じゃないから。",
-   "en": "",
+   "en": "It was like, \"Give it!\" \"No!\" \"By force, then!\"[n]and they fought. But ganging up on[n]people just isn't my thing.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:20",
    "jp": "この子ナツちゃんって言うんだけど。[n]お姉さん盗賊団を裏切って、[n]ナツちゃんに加勢したのよ。",
-   "en": "",
+   "en": "So your big sis betrayed her bandit[n]gang and took this girl's side.[n]Natsu-chan's, that is.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:22",
    "jp": "でも、結局アートは取られるし、[n]シキっち達を追いかけてるうちに[n]ナツちゃんとははぐれるし、",
-   "en": "",
+   "en": "But they got the Art in the end, and I[n]lost Natsu-chan while we were chasing[n]Shiki-poo's bunch.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:23",
    "jp": "変なスイッチ踏んだら魔物が[n]出てくるしで、散々だったけどね。",
-   "en": "",
+   "en": "Then I stepped on some weird switch[n]and monsters came pouring out. Just[n]awful, I tell you.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:25",
    "jp": "わたし達とあったのはその時ね。",
-   "en": "",
+   "en": "And that's when you met us.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:27",
    "jp": "その通り。",
-   "en": "",
+   "en": "Bingo.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:31",
    "jp": "只今戻りました。",
-   "en": "",
+   "en": "I have returned.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:33",
    "jp": "あっ、ロゼッタさん。[n]何かわかりました？",
-   "en": "",
+   "en": "Ah, Rosetta-san. Did you find[n]anything out?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:35",
    "jp": "いえ、騎士団でも、何も情報を[n]掴めていないとのことです。",
-   "en": "",
+   "en": "No. The Knights have not been able to[n]learn anything, either.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:37",
    "jp": "それで、彼女は？",
-   "en": "",
+   "en": "And how is she?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:39",
    "jp": "相変わらず、目覚めていないよ。",
-   "en": "",
+   "en": "She still hasn't woken up.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:42",
    "jp": "ここ…どこ…？[n]お兄さん……誰…？",
-   "en": "",
+   "en": "Where... is this...? Mister... who're you...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:44",
    "jp": "あ、やっと目をさましたね。[n]僕は%s。",
-   "en": "",
+   "en": "Ah, you're finally awake. I'm %s.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:46",
    "jp": "君の名前は？",
-   "en": "",
+   "en": "What's your name?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:48",
    "jp": "ボクの名前…？",
-   "en": "",
+   "en": "My name...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:50",
    "jp": "名前………わかんない。",
-   "en": "",
+   "en": "My name... Dunno.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:52",
    "jp": "ナツちゃん？[n]覚えていないの？",
-   "en": "",
+   "en": "Natsu-chan? Don't you remember?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:54",
    "jp": "…ナツ？",
-   "en": "",
+   "en": "...Natsu?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:56",
    "jp": "それが、ボクの名前なの？",
-   "en": "",
+   "en": "Is that my name?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:58",
    "jp": "ねぇ、どうしてあなたは、[n]あの遺跡にいたの？",
-   "en": "",
+   "en": "Tell me, why were you in those ruins?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:60",
    "jp": "…遺跡……。",
-   "en": "",
+   "en": "...Ruins...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:62",
    "jp": "あれ……ボク。[n]なんでここにいるの？",
-   "en": "",
+   "en": "Huh...? How come I'm here?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:64",
    "jp": "魔物に襲われている所を[n]私達が救助したのですが、[n]覚えていないのですか？",
-   "en": "",
+   "en": "Monsters were attacking you, and we[n]rescued you. Do you not remember?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:66",
    "jp": "………？[n]わかんない。",
-   "en": "",
+   "en": "...? Dunno.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:68",
    "jp": "でも……そうだ。[n]……探さなきゃ。",
-   "en": "",
+   "en": "But... oh yeah. ...I gotta look.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:70",
    "jp": "ボクの大事なもの探さなきゃ。",
-   "en": "",
+   "en": "I gotta look for my treasure.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:72",
    "jp": "……誰かがボクの大事なものを[n]持って行ったんだよ。",
-   "en": "",
+   "en": "...Somebody took my treasure away.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:74",
    "jp": "だから、ボクはそれを[n]取り返さなきゃいけないの。",
-   "en": "",
+   "en": "So I gotta get it back.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:76",
    "jp": "そう……ですか。",
-   "en": "",
+   "en": "I... see.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:78",
    "jp": "…手がかりなしね。",
-   "en": "",
+   "en": "...No leads, then.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:80",
    "jp": "皆さん。ちょっと。",
-   "en": "",
+   "en": "Everyone. A word, please.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:89",
    "jp": "これは、話に聞く記憶喪失と[n]いうものではないでしょうか？",
-   "en": "",
+   "en": "Could this be what they call amnesia?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:91",
    "jp": "どうかしら。[n]誤魔化しているだけかも[n]しれないわよ。",
-   "en": "",
+   "en": "I wonder. She might just be covering[n]something up.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:93",
    "jp": "でも、芝居をしているよう[n]には見えなかったよ。",
-   "en": "",
+   "en": "But she didn't look to me like she was[n]putting on an act.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:95",
    "jp": "それで、あの子のこと、[n]これから、どうするの？",
-   "en": "",
+   "en": "So, what are we going to do[n]about her now?",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:97",
    "jp": "ねぇ、それなんだけどさ。[n]記憶が戻るまで、部隊に[n]置いてあげるっていうのはどうかな？",
-   "en": "",
+   "en": "Hey, about that. How about we let her[n]stay in the party till her memory[n]comes back?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn038:0:99",
    "jp": "何言ってるのよ。[n]そんなことできる訳ないでしょ！",
-   "en": "",
+   "en": "What are you talking about? Of course we[n]can't do that!",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:101",
    "jp": "僕は別に構わないよ。[n]一度助けた以上は、最後まで[n]責任を持つべきだと思うんだ。",
-   "en": "",
+   "en": "I don't mind. We've saved her once,[n]so I think we should take[n]responsibility to the end.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:103",
    "jp": "そうですね。",
-   "en": "",
+   "en": "I agree.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:104",
    "jp": "私が口を出すべきことでは[n]ないと思いますが、彼女を一人に[n]するのは少し心配です。",
-   "en": "",
+   "en": "It may not be my place to say so,[n]but I would be a little worried to[n]leave her on her own.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn038:0:106",
    "jp": "駄目かな？",
-   "en": "",
+   "en": "Can't we?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:108",
    "jp": "結果的に僕達は、彼女に助けられたん[n]だし、これくらいしてあげても[n]いいと思うんだけど……。",
-   "en": "",
+   "en": "In the end she was the one who[n]saved us, so I think this is the least[n]we can do for her...",
    "box": "msg",
    "speaker": "(hero)"
   },
@@ -339,91 +339,91 @@
   {
    "id": "scn038:0:114",
    "jp": "勝手にしなさい。",
-   "en": "",
+   "en": "Fine. Do what you want.",
    "box": "msg",
    "speaker": "リア"
   },
   {
    "id": "scn038:0:124",
    "jp": "…ボク…どうなるのかな？",
-   "en": "",
+   "en": "...What's... gonna happen to me?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:126",
    "jp": "1つ確認するよ。[n]ナツは何も覚えていないんだよね。[n]帰る場所とか、住んでいた場所とか",
-   "en": "",
+   "en": "Let me check one thing. Natsu, you don't[n]remember anything, right? Your home, or[n]where you lived.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:128",
    "jp": "………うん。[n]ごめんなさい。",
-   "en": "",
+   "en": "...Yeah. I'm sorry.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:130",
    "jp": "じゃあ、もう1つだけ。[n]ナツはさっき言っていた大事な物を、[n]取り返したいんだよね？",
-   "en": "",
+   "en": "Then just one more. That treasure[n]you talked about, Natsu. You want to[n]get it back, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:132",
    "jp": "うん。",
-   "en": "",
+   "en": "Yeah.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:134",
    "jp": "何故かはわからないけど[n]そうしなくちゃいけない気がするの。",
-   "en": "",
+   "en": "Dunno why, but I feel like I gotta.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:137",
    "jp": "じゃあさ。[n]僕達と一緒にいかないかな？",
-   "en": "",
+   "en": "Well then, why don't you come with us?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:139",
    "jp": "えっ？",
-   "en": "",
+   "en": "Huh?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:141",
    "jp": "どうかな、ナツが言う大事な物を[n]とりもどすの、僕も出来る限り[n]協力するから。",
-   "en": "",
+   "en": "How about it? I'll do everything I can to[n]help you get your treasure back, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:143",
    "jp": "いいの？[n]%s達と一緒にいていいの？[n]ボク迷惑をかけるかもしれないよ？",
-   "en": "",
+   "en": "Can I? Can I really stay with you,[n]%s? I might be a lot of[n]trouble, y'know?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn038:0:145",
    "jp": "いいよ。[n]ナツがよければだけどね。",
-   "en": "",
+   "en": "Of course. If you'd like to, Natsu.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn038:0:148",
    "jp": "%s。[n]ありがとう！！",
-   "en": "",
+   "en": "%s! Thank you!!",
    "box": "msg",
    "speaker": "ナツ"
   }

@@ -3,154 +3,154 @@
   {
    "id": "scn082:3:6",
    "jp": "あれは？",
-   "en": "",
+   "en": "What's that?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:3:10",
    "jp": "き、貴様ら！！[n]しっかりと俺様を守らねぇか！",
-   "en": "",
+   "en": "Y-You lot!! Protect me properly, damn it!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:3:12",
    "jp": "俺様にかすり傷一つ作らせて見ろ。[n]後でただじゃおかねぇからな！！",
-   "en": "",
+   "en": "If I get so much as a scratch, I'll make[n]you pay for it later!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:3:16",
    "jp": "あっ、あの人だよ！！[n]あの人が持っているのがアートだよ！",
-   "en": "",
+   "en": "Ah, it's him!! That thing he's[n]holding is the Art!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:3:18",
    "jp": "なら、まずは[n]あの人達を助けよう！",
-   "en": "",
+   "en": "Then let's help those people first!",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:13:25",
    "jp": "ここは僕達でおさえるから、[n]ナツはあの人のところへ。",
-   "en": "",
+   "en": "We'll hold them off here. Natsu,[n]you go to him.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:13:29",
    "jp": "うん。%s。[n]ありがとう。",
-   "en": "",
+   "en": "Okay. Thank you, %s.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:2",
    "jp": "おじさん。[n]その手に持っているアートを[n]ボクに貸して！",
-   "en": "",
+   "en": "Mister! That Art in your[n]hand, lend it to me!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:4",
    "jp": "はぁ？[n]何言ってやがるクソガキ。",
-   "en": "",
+   "en": "Huh? What are you on about,[n]you damn brat?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:6",
    "jp": "これは俺が高い金だして[n]手に入れた極上の玩具なんだよ。",
-   "en": "",
+   "en": "This is my toy. The very finest, and I paid[n]a fortune for it.",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:8",
    "jp": "今は、調子悪いみたいだがな、[n]なおったら、全員操って俺に逆らった[n]ことを思い知らせてやるぜ。",
-   "en": "",
+   "en": "It's acting up now, but once it's fixed, I'll[n]control the lot of 'em and make you sorry[n]you defied me!",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:10",
    "jp": "だからお前らは、それまでの間[n]俺様の盾になって、[n]時間を稼いでればいいんだよ！",
-   "en": "",
+   "en": "So until then, you just be my shields and[n]buy me some time!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:12",
    "jp": "ダメだよ！！",
-   "en": "",
+   "en": "No! You can't!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:14",
    "jp": "みんな……[n]無理矢理呼び出されて苦しんでる。[n]帰りたがってるだけなんだよ。",
-   "en": "",
+   "en": "They all... They got dragged here and[n]they're hurting. They just wanna go home.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:16",
    "jp": "ボクなら、それができる。[n]みんなを帰してあげられる。",
-   "en": "",
+   "en": "I can do that. I can send them all home.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:18",
    "jp": "だから、お願いだよ。おじさん。[n]そのアートをボクに貸して！",
-   "en": "",
+   "en": "So please, Mister. Please![n]Lend me that Art!",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:20",
    "jp": "訳のわからないことを……。[n]バカかお前は！！",
-   "en": "",
+   "en": "You're not making any sense... Are[n]you an idiot!?",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:22",
    "jp": "上手く説明できないけど、[n]時間がないんだよ！　早く！！",
-   "en": "",
+   "en": "I can't explain it right, but there's[n]no time! Hurry!!",
    "box": "shout",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:26",
    "jp": "話にならん！！",
-   "en": "",
+   "en": "I've heard enough!!",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:29",
    "jp": "おいお前ら、こいつを……",
-   "en": "",
+   "en": "Hey, you lot, take this brat and...",
    "box": "msg",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:31",
    "jp": "あ、危ない。アドラー様！[n]避けてください！！",
-   "en": "",
+   "en": "L-Look out! Adler-sama! Get[n]out of the way!!",
    "box": "shout",
    "speaker": "イングリッド"
   },
   {
    "id": "scn082:14:34",
    "jp": "[n]ガァァァァ！！！",
-   "en": "",
+   "en": "Graaaaah!!!",
    "box": "shout",
    "speaker": "魔物",
    "closes": 20
@@ -158,168 +158,168 @@
   {
    "id": "scn082:14:44",
    "jp": "がはっ！？",
-   "en": "",
+   "en": "Gah-hah!?",
    "box": "shout",
    "speaker": "アドラー"
   },
   {
    "id": "scn082:14:49",
    "jp": "アドラー様しっかりしてください。",
-   "en": "",
+   "en": "Adler-sama, please, hold on!",
    "box": "shout",
    "speaker": "イングリッド"
   },
   {
    "id": "scn082:14:51",
    "jp": "ここは僕達に任せて、[n]あなた達はその人を安全なところへ。",
-   "en": "",
+   "en": "We'll handle things here. Please get him[n]somewhere safe.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:53",
    "jp": "すまない。[n]助かる。",
-   "en": "",
+   "en": "Much obliged. You have our thanks.",
    "box": "shout",
    "speaker": "シュタイナー"
   },
   {
    "id": "scn082:14:62",
    "jp": "[n]ガァァァァ！！！",
-   "en": "",
+   "en": "Graaaaah!!!",
    "box": "shout",
    "speaker": "魔物"
   },
   {
    "id": "scn082:14:72",
    "jp": "あ～あ。[n]あの魔物……アート食べちゃったよ。",
-   "en": "",
+   "en": "Aw, man. That monster... just ate the Art.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn082:14:74",
    "jp": "ナツちゃん。[n]これで、止まったりとかは……[n]しないんだよね。やっぱり。",
-   "en": "",
+   "en": "Natsu-chan, does that mean it'll all stop[n]now, or... No. Didn't think so.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn082:14:76",
    "jp": "うん………。[n]まだ、あのアートは動いてる。",
-   "en": "",
+   "en": "Yeah... That Art's still going.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:78",
    "jp": "あのアートを止める以外に[n]この状況をなんとかする方法は[n]ないんだよね？",
-   "en": "",
+   "en": "So the only way to fix this is to stop[n]that Art, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:80",
    "jp": "ごめんなさい……。[n]本当はあるかもしれないけど…[n]……わかんない。",
-   "en": "",
+   "en": "I'm sorry... Maybe there's some other way,[n]but... I dunno.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:82",
    "jp": "…どうしよう……[n]どうやって止めたら……。",
-   "en": "",
+   "en": "...What do we do...? How do we stop it...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:84",
    "jp": "わかった。　",
-   "en": "",
+   "en": "All right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:86",
    "jp": "まずは、あいつを倒してアートを[n]取り戻そう。",
-   "en": "",
+   "en": "First, let's beat that monster and get[n]the Art back.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:88",
    "jp": "アートを取り戻したら、[n]なんとかなるんだよね？",
-   "en": "",
+   "en": "Once we have the Art, we can do[n]something, right?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:90",
    "jp": "うん。たぶんだけど……[n]止められると思う。",
-   "en": "",
+   "en": "Yeah. I'm not sure, but... I think[n]I can stop it.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:92",
    "jp": "%sは……[n]ボクを信じてくれるの？",
-   "en": "",
+   "en": "%s... do you believe me?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:14:94",
    "jp": "信じるよ。[n]当たり前じゃないか。",
-   "en": "",
+   "en": "I believe you. Of course I do.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:14:96",
    "jp": "それじゃあ、[n]サクッとあの魔物を退治[n]しちゃいましょ。",
-   "en": "",
+   "en": "Okaaay, then let's go take out that[n]monster, nice and quick!",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn082:19:10",
    "jp": "%s……[n]どうしよう……。",
-   "en": "",
+   "en": "%s... what do we do...?",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:19:11",
    "jp": "ボクがちゃんと、あの人を[n]説得できてたら、こんなことには…。",
-   "en": "",
+   "en": "If I'd talked him into it like I should've,[n]this wouldn't have...",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:19:13",
    "jp": "ナツ………。",
-   "en": "",
+   "en": "Natsu...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:19:15",
    "jp": "今は、この状況を[n]なんとかすることだけに集中しよう。",
-   "en": "",
+   "en": "For now, let's think only about getting[n]through this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn082:19:17",
    "jp": "……うん。[n]わかったよ。",
-   "en": "",
+   "en": "...Yeah. Okay.",
    "box": "msg",
    "speaker": "ナツ"
   },
   {
    "id": "scn082:19:19",
    "jp": "よし。それじゃあ行こう。",
-   "en": "",
+   "en": "Good. Then let's go.",
    "box": "msg",
    "speaker": "(hero)"
   }

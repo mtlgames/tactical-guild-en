@@ -3,168 +3,168 @@
   {
    "id": "scn161:1:2",
    "jp": "あっ、%sさん。[n]すみません、呼び出してしまって。",
-   "en": "",
+   "en": "Ah, %s-san. I am sorry to have[n]called you out here.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:4",
    "jp": "それはいいんですけど、[n]それより、鍛冶屋に行くって？",
-   "en": "",
+   "en": "I don't mind that, but you said we're going[n]to the smith?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:6",
    "jp": "この前の戦いで……愛用していた[n]剣が欠けてしまったので…",
-   "en": "",
+   "en": "In the last battle... the sword I always[n]use was chipped, so...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:8",
    "jp": "わかりました。[n]それじゃあ、行きましょうか。",
-   "en": "",
+   "en": "I see. Well then, shall we go?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:17",
    "jp": "悪いが、今は剣を研ぎなおす[n]ことはできない。",
-   "en": "",
+   "en": "Sorry, but I can't sharpen any[n]swords right now.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:19",
    "jp": "そんな…[n]どうしてですか。",
-   "en": "",
+   "en": "Oh no... Why not?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:21",
    "jp": "剣を研いでやりたいのは…[n]…山々なんだけどよ……",
-   "en": "",
+   "en": "I'd love to sharpen it for you...[n]believe me, but...",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:23",
    "jp": "その……必要な材料が尽きて[n]しまったんだよ。",
-   "en": "",
+   "en": "Well, uh... I'm all out of the[n]material I need for it.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:25",
    "jp": "そう……ですか。",
-   "en": "",
+   "en": "I... see.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:27",
    "jp": "それなら、次の材料が届くのは[n]いつになりますか？",
-   "en": "",
+   "en": "Then when will the next[n]batch of it arrive?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:29",
    "jp": "わからん。",
-   "en": "",
+   "en": "No idea.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:31",
    "jp": "どういうことですか！",
-   "en": "",
+   "en": "What do you mean, no idea!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:33",
    "jp": "%sさん。[n]いいのですよ。",
-   "en": "",
+   "en": "%s-san. It is all right.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:35",
    "jp": "材料がないのでしたら……[n]仕方がありません。[n]諦めましょう。",
-   "en": "",
+   "en": "If there is no material... then there is[n]nothing to be done. Let us give up.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:37",
    "jp": "ロゼッタさんはそれでいいんですか？[n]その剣は大事なものなんでしょう？",
-   "en": "",
+   "en": "Are you all right with that, Rosetta-san?[n]That sword is important to you, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn161:1:39",
    "jp": "……はい。[n]ですけど、大丈夫ですよ。[n]代わりの剣もあります。",
-   "en": "",
+   "en": "...Yes. But I will be fine. I have another[n]sword I can use.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:41",
    "jp": "いざとなれば、剣以外の[n]武器を使うこともできますし……。",
-   "en": "",
+   "en": "If need be, I can also use a weapon other[n]than a sword...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:43",
    "jp": "……ですから……。",
-   "en": "",
+   "en": "...And so...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:45",
    "jp": "………あ～その……なんだ。",
-   "en": "",
+   "en": "......Aah, well... How do I put this...",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:46",
    "jp": "実は……[n]なんとかならないこともないんだ。",
-   "en": "",
+   "en": "Truth is... there might be a way after all.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:48",
    "jp": "ですが、先程、次の材料が[n]いつ頃届くのかもわからないと。",
-   "en": "",
+   "en": "But you said just now that you do[n]not even know when the next[n]material will arrive.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn161:1:50",
    "jp": "いや、恥ずかしい話だが……[n]材料がなくなっちまったのは、",
-   "en": "",
+   "en": "Well, it's embarrassing, but... the reason[n]I'm out of the material",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:52",
    "jp": "別に、全部使っちまった[n]からじゃねぇんだよ。",
-   "en": "",
+   "en": "isn't 'cause I used it all up.",
    "box": "msg",
    "speaker": "鍛冶屋"
   },
   {
    "id": "scn161:1:54",
    "jp": "その……よ。[n]倉庫が開けられなく[n]なっちまったんだ。",
-   "en": "",
+   "en": "It's, uh... I can't get my storehouse[n]open anymore.",
    "box": "msg",
    "speaker": "鍛冶屋"
   }

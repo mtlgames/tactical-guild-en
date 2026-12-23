@@ -3,77 +3,77 @@
   {
    "id": "scn123:1:4",
    "jp": "くそっ、もうだめなのか……。",
-   "en": "",
+   "en": "Damn, is this the end of the line...?",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn123:1:12",
    "jp": "こっちだ！！",
-   "en": "",
+   "en": "Over here!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn123:1:14",
    "jp": "俺達の街を守れ！！",
-   "en": "",
+   "en": "Protect our town!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn123:1:16",
    "jp": "これは…。",
-   "en": "",
+   "en": "Is that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn123:1:18",
    "jp": "どうやら、自警団が駆けつけたよう[n]ですね。",
-   "en": "",
+   "en": "It would seem the town[n]watch has arrived.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn123:2:4",
    "jp": "ふぅ、なんとかなったっスね。",
-   "en": "",
+   "en": "Phew, we pulled through[n]somehow, y'know?",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn123:2:12",
    "jp": "こっちだ！！",
-   "en": "",
+   "en": "Over here!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn123:2:14",
    "jp": "俺達の街を守れ！！",
-   "en": "",
+   "en": "Protect our town!!",
    "box": "shout",
    "speaker": "自警団"
   },
   {
    "id": "scn123:2:16",
    "jp": "げっ、この声。[n]自警団のやつらだよ。",
-   "en": "",
+   "en": "Ack, those voices. It's the town watch.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn123:3:1",
    "jp": "後は彼等に任せて[n]私たちは、逃げましょう。",
-   "en": "",
+   "en": "Let us leave the rest to them and[n]make our escape.",
    "box": "msg",
    "speaker": "フィンチ"
   },
   {
    "id": "scn123:3:3",
    "jp": "だなっ。捕まったら面倒な[n]ことになりそうだ。",
-   "en": "",
+   "en": "Yeah. Gettin' caught'd be a real pain.",
    "box": "msg",
    "speaker": "ロイ"
   }

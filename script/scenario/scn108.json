@@ -3,63 +3,63 @@
   {
    "id": "scn108:3:11",
    "jp": "アシュナさん。[n]後ろです！！！",
-   "en": "",
+   "en": "Ashna-san! Behind you!!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:3:13",
    "jp": "よっと。[n]うりゃぁ！！！",
-   "en": "",
+   "en": "Hup! Hiyaaah!!!",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:3:23",
    "jp": "ぐぁ。",
-   "en": "",
+   "en": "Gah!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn108:3:25",
    "jp": "騎士っていうのも[n]思ったより荒っぽいね～。",
-   "en": "",
+   "en": "Knights sure play rougher[n]than I thought.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:3:27",
    "jp": "いきなり、宿に火を点けるなんて、[n]盗賊も真っ青って感じ。",
-   "en": "",
+   "en": "Setting fire to the inn out of the blue?[n]That'd put even bandits to shame.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:3:29",
    "jp": "急にどうして……。",
-   "en": "",
+   "en": "But why, all of a sudden...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:3:31",
    "jp": "僕達が、知らない内に[n]彼らを怒らせるようなことを[n]してしまったのでしょうか？",
-   "en": "",
+   "en": "Um... could we have done something to[n]anger them without knowing it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:3:33",
    "jp": "わかんないけど……[n]向こうはやる気みたいよ。",
-   "en": "",
+   "en": "Dunno, hon... but they sure look[n]ready for a fight.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:8:10",
    "jp": "火を放て！！",
-   "en": "",
+   "en": "Burn it!!",
    "box": "shout",
    "speaker": "騎士",
    "closes": 60
@@ -67,609 +67,609 @@
   {
    "id": "scn108:8:39",
    "jp": "そんな。[n]どうして、村を。",
-   "en": "",
+   "en": "No... Why the village?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:8:43",
    "jp": "どうか…お助けを…。",
-   "en": "",
+   "en": "Please... have mercy...",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:8:45",
    "jp": "できんな。",
-   "en": "",
+   "en": "Can't do that.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn108:8:47",
    "jp": "お前達には死んでもらわねば[n]ならんからな。",
-   "en": "",
+   "en": "We need you people dead, you see.",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn108:8:55",
    "jp": "ぎゃぁぁぁぁ！！",
-   "en": "",
+   "en": "Aaaaargh!!",
    "box": "shout",
    "speaker": "村人"
   },
   {
    "id": "scn108:8:59",
    "jp": "事故…ってわけじゃ[n]なさそうね。",
-   "en": "",
+   "en": "Doesn't look like... an accident, does it?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:8:61",
    "jp": "どうしてこんなことに…。",
-   "en": "",
+   "en": "How did it come to this...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:8:63",
    "jp": "けど…こんなこと[n]見過ごしておけない。",
-   "en": "",
+   "en": "But... I can't stand by and watch this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:8:64",
    "jp": "皆さん、僕達が騎士団を[n]食い止めます。",
-   "en": "",
+   "en": "Everyone, we'll hold off the Knights.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:8:72",
    "jp": "皆さんは、早く村の外へ！！",
-   "en": "",
+   "en": "Hurry, get out of the village!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:8:74",
    "jp": "あっ、ありがとうございます！！",
-   "en": "",
+   "en": "Th-Thank you so much!!",
    "box": "shout",
    "speaker": "村人"
   },
   {
    "id": "scn108:11:1",
    "jp": "ぎゃぁぁぁ！！",
-   "en": "",
+   "en": "Aaaargh!!",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:12:1",
    "jp": "お母さん……。",
-   "en": "",
+   "en": "Mommy...",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:13:0",
    "jp": "なんであたしがこんな目に。",
-   "en": "",
+   "en": "Why is this happening to me...?",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:14:0",
    "jp": "まだ、死にたくない……。",
-   "en": "",
+   "en": "I don't want to die yet...",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:15:0",
    "jp": "どうして…騎士団が…。",
-   "en": "",
+   "en": "Why... would the Knights...?",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:22:2",
    "jp": "ありがとうございます！！[n]この恩はいつか必ず！！",
-   "en": "",
+   "en": "Thank you so much!! I'll repay you for this[n]someday, I swear!!",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:23:2",
    "jp": "俺たちの村が…。[n]くっ……。",
-   "en": "",
+   "en": "Our village... Damn it...",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:24:2",
    "jp": "た、たすかったぁ。",
-   "en": "",
+   "en": "I-I'm saved...",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:25:2",
    "jp": "こ、ここまで来れば大丈夫ですよね。",
-   "en": "",
+   "en": "W-We should be safe out here, right?",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:26:2",
    "jp": "どうして騎士団が[n]村を……。",
-   "en": "",
+   "en": "Why would the Knights attack[n]our village...?",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:29:3",
    "jp": "%s君！！[n]大丈夫！！",
-   "en": "",
+   "en": "%s-kun!! Are you okay!?",
    "box": "shout",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:29:5",
    "jp": "大丈夫です。[n]このくらいなら……まだやれます。",
-   "en": "",
+   "en": "I'm all right. If this is all... I can still fight.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:30:3",
    "jp": "アシュナさん！！[n]大丈夫ですか！！",
-   "en": "",
+   "en": "Ashna-san!! Are you all right!?",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:30:5",
    "jp": "あははっ、ちょっとやばいかも。",
-   "en": "",
+   "en": "Ahaha... I might be in a wee bit of[n]trouble here.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:32:32",
    "jp": "死ね！！！",
-   "en": "",
+   "en": "Die!!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn108:32:41",
    "jp": "きゃぁぁぁ！！！",
-   "en": "",
+   "en": "Eeeeek!!!",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:33:6",
    "jp": "よし、任務完了だ。一旦退くぞ。[n]奴らの始末はヴァーラ様が直々に[n]行われるとのことだ。",
-   "en": "",
+   "en": "Good, mission complete. Fall back![n]Vaara-sama will finish them off in person.",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn108:33:8",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Sir!!",
    "box": "msg",
    "speaker": "騎士"
   },
   {
    "id": "scn108:34:7",
    "jp": "くそっ、一旦退くぞ。[n]体勢を立て直す。",
-   "en": "",
+   "en": "Damn it, fall back! We need to regroup!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn108:34:9",
    "jp": "はっ！！",
-   "en": "",
+   "en": "Sir!!",
    "box": "shout",
    "speaker": "騎士"
   },
   {
    "id": "scn108:35:4",
    "jp": "みなさん！[n]今のうちに逃げて下さい！！",
-   "en": "",
+   "en": "Everyone! Run, now, while you can!!",
    "box": "shout",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:35:6",
    "jp": "あっ、ありがとうございます。",
-   "en": "",
+   "en": "Th-Thank you.",
    "box": "msg",
    "speaker": "村人"
   },
   {
    "id": "scn108:36:30",
    "jp": "%sさん！！！[n]無事ですか！！",
-   "en": "",
+   "en": "%s-san!!! Are you safe!?",
    "box": "shout",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:36:32",
    "jp": "ロゼッタさん。[n]いったい騎士団で何が[n]あったんですか。",
-   "en": "",
+   "en": "Rosetta-san. What on earth happened[n]with the Knights?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:36:34",
    "jp": "…すみません。[n]私のせいです。",
-   "en": "",
+   "en": "...I am sorry. This is my fault.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:36:36",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:36:46",
    "jp": "知る必要はないな。[n]お前達はここで死ぬのだからな。",
-   "en": "",
+   "en": "You have no need to know. You are all[n]going to die here.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:36:48",
    "jp": "感謝するがよい。[n]この私の手で、冥府へ[n]送ってくれる。",
-   "en": "",
+   "en": "Be grateful. I will send you to the[n]underworld with my own hand.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:36:52",
    "jp": "すみません。[n]詳しい説明は、後からします。",
-   "en": "",
+   "en": "I am sorry. I will explain everything later.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:36:54",
    "jp": "今は逃げることを優先しましょう。",
-   "en": "",
+   "en": "For now, our escape must come first.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:36:56",
    "jp": "同感。",
-   "en": "",
+   "en": "Seconded.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:36:64",
    "jp": "それじゃ、あっちの方が[n]手薄になってるみたいだし、[n]あそこを突破しよっか。",
-   "en": "",
+   "en": "Well, looks like they're spread kinda[n]thin over there. Let's break[n]through that way.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:36:66",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:41:9",
    "jp": "やっぱり、騎士団の[n]噂って本当だったんだね。",
-   "en": "",
+   "en": "So those rumors about the Knights were[n]true after all.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:11",
    "jp": "どういうことですか？",
-   "en": "",
+   "en": "What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:41:13",
    "jp": "%s君はさ。[n]騎士団が、妙に恐れられてるって[n]感じたことはない？",
-   "en": "",
+   "en": "Say, %s-kun. Ever get the[n]feeling people are weirdly scared of[n]the Knights?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:15",
    "jp": "けっこう有名な、うわさ話。[n]お姉さんも本当だとは[n]思わなかったけどね。",
-   "en": "",
+   "en": "It's a pretty famous rumor. Not that your[n]big sis ever believed it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:17",
    "jp": "騎士や貴族に逆らう村は、[n]騎士団に襲撃される。[n]それが、普通の村でもね。",
-   "en": "",
+   "en": "Villages that defy knights or nobles[n]get raided by the Knights. Even[n]ordinary ones.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:19",
    "jp": "……そんなことが…。",
-   "en": "",
+   "en": "...They'd do something like that...?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:41:21",
    "jp": "えっ、けど、それじゃあ。[n]この村には、騎士団に襲われるだけの[n]理由があるってこと？",
-   "en": "",
+   "en": "Wait, but then... does this village[n]have some reason to be attacked[n]by the Knights?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:41:23",
    "jp": "それは……わからないけど…。[n]でも、実際に村が騎士団に襲われてる[n]のは事実よ。%s君。",
-   "en": "",
+   "en": "That... I dunno... But the Knights ARE[n]attacking it. That's a fact,[n]%s-kun.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:25",
    "jp": "関わらない方が……[n]…良いかもしれないよ。",
-   "en": "",
+   "en": "Maybe... you'd be better off[n]staying out of it.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:27",
    "jp": "……そうかもしれません……。[n]けど、僕にはこの状況を見過ごす[n]ことはできません。",
-   "en": "",
+   "en": "...Maybe so... But I can't look the other[n]way. Not from this.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:41:29",
    "jp": "なら、よし。[n]さっ、早く村の人達を[n]逃がしちゃいましょう。",
-   "en": "",
+   "en": "Then that's that! C'mon, let's get these[n]folks out of here, quick.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:41:31",
    "jp": "はい。",
-   "en": "",
+   "en": "Right.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:42:9",
    "jp": "ロゼッタさん。[n]どうして騎士団はこんなことを？",
-   "en": "",
+   "en": "Rosetta-san. Why would the[n]Knights do this?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:42:11",
    "jp": "わかりません……。",
-   "en": "",
+   "en": "I do not know...",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:42:13",
    "jp": "ヴァーラ様……[n]どうしてこんなことを……。",
-   "en": "",
+   "en": "Vaara-sama... Why would you do[n]such a thing...?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:42:15",
    "jp": "……ロゼッタさん。[n]とにかくここは危険です。",
-   "en": "",
+   "en": "...Rosetta-san. Anyway, it's[n]dangerous here.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:42:17",
    "jp": "早く、脱出しましょう。",
-   "en": "",
+   "en": "We have to get out, quickly.",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:42:19",
    "jp": "そうですね。援護します。[n]%sさん。",
-   "en": "",
+   "en": "You are right. I will cover you,[n]%s-san.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:43:9",
    "jp": "ねぇ、ロゼッタちゃん？[n]こっちに来ちゃっていいの？",
-   "en": "",
+   "en": "Hey, Rosetta-chan? You sure you should[n]be over here with us?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:43:11",
    "jp": "こっちに来るってことは、[n]騎士団を裏切るってことに[n]なるんじゃないの？",
-   "en": "",
+   "en": "Coming over to us means you're[n]betraying the Knights, doesn't it?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:43:13",
    "jp": "………はい。[n]そうなってしまうかもしれません。",
-   "en": "",
+   "en": "...Yes. It may well come to that.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:43:15",
    "jp": "ですが……騎士であるならば[n]このような時、彼らを止めるべきでは[n]ないでしょうか。",
-   "en": "",
+   "en": "But... at a time like this, should a true[n]knight not stop them?",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:43:17",
    "jp": "あははははっ。[n]ロゼッタちゃんが正しい。[n]うん、その方が騎士っぽいね。",
-   "en": "",
+   "en": "Ahahaha! You've got it right,[n]Rosetta-chan. Yep, that's way[n]more knightly.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:43:19",
    "jp": "はい。[n]ありがとうございます。",
-   "en": "",
+   "en": "Yes. Thank you.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:44:9",
    "jp": "僕達が何をしたって[n]言うんですか？",
-   "en": "",
+   "en": "What did we ever do to you?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:44:11",
    "jp": "逃げずに挑んで来るとは[n]良い度胸だ。冒険者。",
-   "en": "",
+   "en": "You come at me instead of fleeing. You[n]have nerve, adventurer.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:44:13",
    "jp": "だが、そのようなこと[n]貴様が知る必要はあるまい。[n]ここで死ぬのだからな。",
-   "en": "",
+   "en": "But you have no need to know that. You[n]are going to die here.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:44:15",
    "jp": "理由も知らずに[n]死ねって言うんですか！",
-   "en": "",
+   "en": "You're telling us to die without even[n]knowing why!?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn108:44:17",
    "jp": "知ったところで意味のないことだ。[n]貴様の自己満足に無駄な時間を[n]使うわけにはいかぬからな。",
-   "en": "",
+   "en": "Knowing would change nothing. I will not[n]waste time merely to satisfy you.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:45:9",
    "jp": "そこを退くのだ。[n]ロゼッタ。",
-   "en": "",
+   "en": "Stand aside, Rosetta.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:45:11",
    "jp": "できません。",
-   "en": "",
+   "en": "I cannot.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:45:13",
    "jp": "……邪魔をすると言うのだな。",
-   "en": "",
+   "en": "...Then you mean to stand in my way.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:45:15",
    "jp": "……はい。",
-   "en": "",
+   "en": "...Yes.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:45:17",
    "jp": "勝てるとでも、[n]思っているのか？",
-   "en": "",
+   "en": "Do you imagine that you can win?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:45:19",
    "jp": "いえ……ですが、[n]彼らが逃げる時間は作ってみせます。",
-   "en": "",
+   "en": "No... But I will buy them the time to escape.",
    "box": "msg",
    "speaker": "ロゼッタ"
   },
   {
    "id": "scn108:45:21",
    "jp": "ならば、受けきってみせよ！！",
-   "en": "",
+   "en": "Then withstand me, if you can!!",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:46:9",
    "jp": "騎士団って、[n]いつから盗賊の真似事を[n]するようになったのかな？",
-   "en": "",
+   "en": "Since when do the Knights go around[n]playing bandit?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:46:11",
    "jp": "こんなことをして、ただで済むと[n]思っているの？",
-   "en": "",
+   "en": "You do something like this and think you'll[n]just walk away?",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:46:13",
    "jp": "なんの話をしている？",
-   "en": "",
+   "en": "What are you talking about?",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:46:15",
    "jp": "騎士団が駆けつけた時には[n]チェルシー村は既に、盗賊団の[n]襲撃を受け壊滅していた。",
-   "en": "",
+   "en": "When the Knights arrived, bandits[n]had already raided Chelsea Village[n]and wiped it out.",
    "box": "msg",
    "speaker": "ヴァーラ"
   },
   {
    "id": "scn108:46:17",
    "jp": "面白い筋書きね。",
-   "en": "",
+   "en": "Cute little script you've got there.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:46:19",
    "jp": "そっか、騎士団って盗賊団[n]じゃなくて、詐欺師の集団って訳ね。",
-   "en": "",
+   "en": "Oh, I get it. The Knights aren't a gang of[n]bandits. They're a gang of con men.",
    "box": "msg",
    "speaker": "アシュナ"
   },
   {
    "id": "scn108:46:21",
    "jp": "では、ゆくぞ。",
-   "en": "",
+   "en": "Now, have at you.",
    "box": "msg",
    "speaker": "ヴァーラ"
   }

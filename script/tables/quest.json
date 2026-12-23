@@ -21,7 +21,7 @@
   {
    "id": "quest:0:desc",
    "jp": "誕生日プレゼントを[n]買いたいんだが、[n]怪我をしてしまって[n]いるだろう？[n]代わりに買ってきて[n]くれねぇか？",
-   "en": "",
+   "en": "I wanna buy a birthday[n]present, but I'm laid up[n]with this injury, see? Go[n]buy it for me, will ya?",
    "box": "quest_desc"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "quest:1:desc",
    "jp": "とっておきの情報が[n]あります。[n]お役に立つこと[n]間違いなし。[n]お安くしますが、[n]いかがですか？",
-   "en": "",
+   "en": "I have some very[n]special information. It is[n]sure to be of use to[n]you. I'll make it cheap,[n]so how about it?",
    "box": "quest_desc"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "quest:2:desc",
    "jp": "積もり積もった[n]恨みに今度こそ[n]決着をつけてやる！[n]特別ゲストも用意[n]しているからよ。[n]少しでも度胸が[n]あるなら受けて[n]みやがれ。",
-   "en": "",
+   "en": "We've got a pile of[n]grudges to settle, and[n]this time I'm finishing it![n]I've even got a special[n]guest lined up. If you've[n]got any guts at all,[n]come and take me on!",
    "box": "quest_desc"
   },
   {
@@ -93,7 +93,7 @@
   {
    "id": "quest:3:desc",
    "jp": "この前、おもしろい[n]お店見つけたの。[n]とっても料理が[n]美味しいんだよ。",
-   "en": "",
+   "en": "I found a fun place to[n]eat the other day![n]The food's really,[n]really yummy!",
    "box": "quest_desc"
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "quest:4:desc",
    "jp": "先日は街を救って[n]いただきありがとう[n]ございます。[n]急な依頼で申し訳[n]ありませんが、[n]アドラー様に会って[n]はもらえない[n]でしょうか？",
-   "en": "",
+   "en": "Thank you so much for[n]saving the city the[n]other day. I'm sorry to[n]ask this so suddenly,[n]but could you please go[n]and see Adler-sama?",
    "box": "quest_desc"
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "quest:5:desc",
    "jp": "すまない。[n]イングリッドの奴が[n]さらわれた。[n]あいつを助けるのに[n]協力して欲しい。",
-   "en": "",
+   "en": "Sorry about this.[n]Ingrid's been[n]kidnapped. I want your[n]help to get her back.",
    "box": "quest_desc"
   },
   {
@@ -165,7 +165,7 @@
   {
    "id": "quest:6:desc",
    "jp": "すみません。[n]この前の戦いで、[n]剣が刃こぼれして[n]しまいましたので、[n]鍛冶屋に行きたい[n]のですが、付き合っ[n]てもらえますか？",
-   "en": "",
+   "en": "Excuse me. My sword[n]was chipped in the last[n]battle, and I would like[n]to go to the blacksmith.[n]Would you come with me?",
    "box": "quest_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "quest:7:desc",
    "jp": "騎士インナ救出の[n]ため、盗賊討伐の[n]人員を募る。[n][n]我こそはと思う者は[n]騎士団まで連絡を。",
-   "en": "",
+   "en": "To rescue the knight[n]Inna, we are recruiting[n]people to strike down[n]the bandits.[n][n]All who feel equal to the[n]task, report to the[n]Knights.",
    "box": "quest_desc"
   },
   {
@@ -213,7 +213,7 @@
   {
    "id": "quest:8:desc",
    "jp": "村の近くの森に[n]凶暴な魔物が出て[n]森に入ることが[n]できません。[n]誰か、魔物を退治[n]して下さい。",
-   "en": "",
+   "en": "A ferocious monster[n]has appeared in the[n]forest near our village,[n]and we can't go in.[n]Somebody, please get[n]rid of the monster.",
    "box": "quest_desc"
   },
   {
@@ -237,7 +237,7 @@
   {
    "id": "quest:9:desc",
    "jp": "こう寝てばっかって[n]のは逆に体に悪い。[n]怪我もほぼ治ったし[n]ちょいと稽古を[n]つけてやる。[n][n]ただし、フィンチ[n]の奴には内緒だぜ。",
-   "en": "",
+   "en": "All this lyin' around is[n]bad for me. My wounds[n]are just about healed,[n]so I'll give you a little[n]training.[n][n]But not a word to[n]Finch, got it?",
    "box": "quest_desc"
   },
   {
@@ -261,7 +261,7 @@
   {
    "id": "quest:10:desc",
    "jp": "隊長がまた街を[n]抜け出そうと[n]しているとの話を[n]聞きました。[n]早く連れ戻さないと[n]いけません。[n]協力して頂け[n]ませんか？",
-   "en": "",
+   "en": "I hear the Captain is[n]trying to slip out of[n]the city again. He must[n]be brought back at[n]once. Would you lend[n]me your help?",
    "box": "quest_desc"
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "quest:11:desc",
    "jp": "ダール宛てに荷物が[n]届いているのですが[n]私は、騎士団への[n]定期連絡へ行かねば[n]なりません。[n]申し訳ないのですが[n]私の代わりに届けて[n]頂けませんか？",
-   "en": "",
+   "en": "A parcel has arrived[n]for Dahl, but I must go[n]and make my regular[n]report to the Knights. I[n]am sorry to ask, but[n]would you deliver it in[n]my place?",
    "box": "quest_desc"
   },
   {
@@ -309,7 +309,7 @@
   {
    "id": "quest:12:desc",
    "jp": "ちょっと、聞いてよ[n]あたしの名前を語る[n]奴が現われたのよ。[n]しかも、あたしの[n]秘技の数々が再現[n]されてるらしいし。[n]本物が誰か思い知ら[n]せてあげないとね。",
-   "en": "",
+   "en": "Hey, listen to this![n]Somebody's going[n]around using my name![n]And they're even[n]copying all my secret[n]moves! Guess I'll have[n]to teach 'em who the[n]real one is.",
    "box": "quest_desc"
   },
   {
@@ -333,7 +333,7 @@
   {
    "id": "quest:13:desc",
    "jp": "最近郊外の街道で[n]盗賊団による被害[n]が多発していて、[n]商売あがったりだ[n]なんとかして[n]もらえんか？[n]報酬はきっちり[n]払う。",
-   "en": "",
+   "en": "Bandits keep striking[n]on the road outside[n]the city, and it's ruining[n]my business. Can't you[n]do something about it,[n]lad? I'll pay you fair and[n]square.",
    "box": "quest_desc"
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "quest:14:desc",
    "jp": "助けて下さい！！[n]お兄ちゃんが、[n]連れて行かれ[n]そうなんです。[n]早くしないと、[n]お兄ちゃんが……。",
-   "en": "",
+   "en": "Please help!! They're[n]going to take my big[n]brother away. If you[n]don't hurry, my[n]brother will...",
    "box": "quest_desc"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "quest:15:desc",
    "jp": "娘の病気を治すため[n]にはカムヤルの森の[n]薬草がどうしても[n]必要なんです。[n]誰か私の代わりに[n]森の薬草を[n]採って来て下さい。",
-   "en": "",
+   "en": "To cure my daughter's[n]illness, I must have a[n]herb from the Kamuyal[n]forest. Somebody,[n]please go and pick the[n]herb for me.",
    "box": "quest_desc"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "quest:16:desc",
    "jp": "我輩は大天才[n]錬金術師フランケン[n]である。[n]我輩の偉大なる[n]研究の協力者を[n]大募集しているので[n]ある。",
-   "en": "",
+   "en": "I am the great genius,[n]the alchemist Franken![n]I hereby seek a great[n]many helpers for my[n]magnificent research!",
    "box": "quest_desc"
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "quest:17:desc",
    "jp": "娘の病気を治すため[n]にはカムヤルの森の[n]薬草がどうしても[n]必要なんです。[n]誰か私の代わりに[n]森の薬草を[n]採って来て下さい。",
-   "en": "",
+   "en": "To cure my daughter's[n]illness, I must have a[n]herb from the Kamuyal[n]forest. Somebody,[n]please go and pick the[n]herb for me.",
    "box": "quest_desc"
   },
   {
@@ -453,7 +453,7 @@
   {
    "id": "quest:18:desc",
    "jp": "わしの領地を荒らす[n]凶悪な盗賊団の[n]討伐を行うため[n]冒険者の募集を[n]行っておる。[n]報酬は弾むぞ。",
-   "en": "",
+   "en": "I'm hiring adventurers[n]to wipe out the vicious[n]bandits who are[n]ravaging my lands. The[n]pay will be handsome.",
    "box": "quest_desc"
   },
   {
@@ -477,7 +477,7 @@
   {
    "id": "quest:19:desc",
    "jp": "こんなことを頼める[n]義理じゃないことは[n]わかっている。[n]だが、村の危機だ。[n]ヘルマンの奴を[n]撃退するのに[n]協力して欲しい。",
-   "en": "",
+   "en": "I know I've got no right[n]to ask you this. But the[n]village is in danger. Help[n]us drive off that damn[n]Hermann.",
    "box": "quest_desc"
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "quest:20:desc",
    "jp": "オイラの妹が[n]さらわれてしまった[n]オイラ1人じゃ妹を[n]助けられない。[n]妹を助けるため[n]手を貸して欲しい。",
-   "en": "",
+   "en": "My little sister's been[n]kidnapped. I can't save[n]her all by myself. Please[n]lend me a hand and help[n]me save her.",
    "box": "quest_desc"
   },
   {
@@ -525,7 +525,7 @@
   {
    "id": "quest:21:desc",
    "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
-   "en": "",
+   "en": "I've got to get some[n]precious cargo to a[n]customer, but there[n]are bandits on the[n]road there. Won't[n]somebody come along[n]as a guard?",
    "box": "quest_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "quest:22:desc",
    "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
-   "en": "",
+   "en": "I've got to get some[n]precious cargo to a[n]customer, but there[n]are bandits on the[n]road there. Won't[n]somebody come along[n]as a guard?",
    "box": "quest_desc"
   },
   {
@@ -573,7 +573,7 @@
   {
    "id": "quest:23:desc",
    "jp": "我輩は大天才[n]錬金術師フランケン[n]である。[n]我輩の偉大なる[n]研究の協力者を[n]大募集しているので[n]ある。",
-   "en": "",
+   "en": "I am the great genius,[n]the alchemist Franken![n]I hereby seek a great[n]many helpers for my[n]magnificent research!",
    "box": "quest_desc"
   },
   {
@@ -597,7 +597,7 @@
   {
    "id": "quest:24:desc",
    "jp": "僕は君の持っている[n]ボーンヘルムの元に[n]なった魔物だけど、[n]もう一度お母さんに[n]会いたいんだ。[n]僕のお願い聞いて[n]くれないかな？",
-   "en": "",
+   "en": "I'm the monster that[n]your Bone Helm was[n]made from. I want to[n]see my mom one more[n]time. Won't you please[n]do this for me?",
    "box": "quest_desc"
   },
   {
@@ -621,7 +621,7 @@
   {
    "id": "quest:25:desc",
    "jp": "オイラの妹が[n]さらわれてしまった[n]オイラ1人じゃ妹を[n]助けられない。[n]妹を助けるため[n]手を貸して欲しい。",
-   "en": "",
+   "en": "My little sister's been[n]kidnapped. I can't save[n]her all by myself. Please[n]lend me a hand and help[n]me save her.",
    "box": "quest_desc"
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "quest:26:desc",
    "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
-   "en": "",
+   "en": "I've got to get some[n]precious cargo to a[n]customer, but there[n]are bandits on the[n]road there. Won't[n]somebody come along[n]as a guard?",
    "box": "quest_desc"
   },
   {
@@ -669,7 +669,7 @@
   {
    "id": "quest:27:desc",
    "jp": "大事な荷物を[n]客に届けなくちゃ[n]いけないのだが、[n]途中の街道には[n]盗賊団が出やがる。[n]誰か護衛を[n]してくれんか？",
-   "en": "",
+   "en": "I've got to get some[n]precious cargo to a[n]customer, but there[n]are bandits on the[n]road there. Won't[n]somebody come along[n]as a guard?",
    "box": "quest_desc"
   },
   {
@@ -693,7 +693,7 @@
   {
    "id": "quest:28:desc",
    "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
-   "en": "",
+   "en": "I beg of you. Please[n]lend me your help in[n]setting free Martini,[n]the bandit you[n]captured. I will explain[n]my reasons in full. So[n]please, I beg you...",
    "box": "quest_desc"
   },
   {
@@ -717,7 +717,7 @@
   {
    "id": "quest:29:desc",
    "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
-   "en": "",
+   "en": "I beg of you. Please[n]lend me your help in[n]setting free Martini,[n]the bandit you[n]captured. I will explain[n]my reasons in full. So[n]please, I beg you...",
    "box": "quest_desc"
   },
   {
@@ -741,7 +741,7 @@
   {
    "id": "quest:30:desc",
    "jp": "先日は申し訳[n]ありませんでした。[n]調査の結果を[n]ご報告したいので[n]一度来てもらえ[n]ますか？",
-   "en": "",
+   "en": "We are very sorry[n]about the other day.[n]We would like to report[n]what our inquiry has[n]found. Could you please[n]come and see us?",
    "box": "quest_desc"
   },
   {
@@ -765,7 +765,7 @@
   {
    "id": "quest:31:desc",
    "jp": "僕は君の持っている[n]ボーンヘルムの元に[n]なった魔物だけど、[n]もう一度お母さんに[n]会いたいんだ。[n]僕のお願い聞いて[n]くれないかな？",
-   "en": "",
+   "en": "I'm the monster that[n]your Bone Helm was[n]made from. I want to[n]see my mom one more[n]time. Won't you please[n]do this for me?",
    "box": "quest_desc"
   },
   {
@@ -789,7 +789,7 @@
   {
    "id": "quest:32:desc",
    "jp": "また、お主に我輩の[n]研究に協力して[n]欲しいのである。[n]今回は前回の失敗を[n]いかし準備は[n]万全である。[n]安心して協力して[n]ほしいのである。",
-   "en": "",
+   "en": "Once more I, the great[n]Franken, want your[n]help with my research! I[n]have learned from the[n]last failure, and my[n]preparations are[n]perfect! You may help[n]me with an easy mind!",
    "box": "quest_desc"
   },
   {
@@ -813,7 +813,7 @@
   {
    "id": "quest:33:desc",
    "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
-   "en": "",
+   "en": "I beg of you. Please[n]lend me your help in[n]setting free Martini,[n]the bandit you[n]captured. I will explain[n]my reasons in full. So[n]please, I beg you...",
    "box": "quest_desc"
   },
   {
@@ -837,7 +837,7 @@
   {
    "id": "quest:34:desc",
    "jp": "お願いします。[n]あなたが捕らえた[n]盗賊マルティーニを[n]逃がすため手を[n]貸してください。[n]理由はちゃんと[n]説明します。[n]ですからどうか…。",
-   "en": "",
+   "en": "I beg of you. Please[n]lend me your help in[n]setting free Martini,[n]the bandit you[n]captured. I will explain[n]my reasons in full. So[n]please, I beg you...",
    "box": "quest_desc"
   },
   {
@@ -861,7 +861,7 @@
   {
    "id": "quest:35:desc",
    "jp": "先日は申し訳[n]ありませんでした。[n]調査の結果を[n]ご報告したいので[n]一度来てもらえ[n]ますか？",
-   "en": "",
+   "en": "We are very sorry[n]about the other day.[n]We would like to report[n]what our inquiry has[n]found. Could you please[n]come and see us?",
    "box": "quest_desc"
   },
   {
@@ -885,7 +885,7 @@
   {
    "id": "quest:36:desc",
    "jp": "最近、我輩の名前を[n]語る盗賊団が現れて[n]おる。[n]陸の海賊などと自称[n]しておるが、少々[n]お灸を据えねば[n]いかんのである。[n]協力してほしい。",
-   "en": "",
+   "en": "Of late, a gang of[n]bandits has been going[n]about under my name.[n]Landlocked pirates,[n]they call themselves. I[n]am afraid they must be[n]taught a small lesson. I[n]would have your help.",
    "box": "quest_desc"
   },
   {
@@ -909,7 +909,7 @@
   {
    "id": "quest:37:desc",
    "jp": "また、お主に我輩の[n]研究に協力して[n]欲しいのである。[n]今回は前回の失敗を[n]いかし準備は[n]万全である。[n]安心して協力して[n]ほしいのである。",
-   "en": "",
+   "en": "Once more I, the great[n]Franken, want your[n]help with my research! I[n]have learned from the[n]last failure, and my[n]preparations are[n]perfect! You may help[n]me with an easy mind!",
    "box": "quest_desc"
   },
   {
@@ -933,7 +933,7 @@
   {
    "id": "quest:38:desc",
    "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourself the strongest![n]Why not take on the[n]colosseum? Win all five[n]rounds to be champion[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -957,7 +957,7 @@
   {
    "id": "quest:39:desc",
    "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest pair! Why not[n]take on the colosseum?[n]Win all five rounds to be[n]champions and earn a[n]prize to match the[n]difficulty!",
    "box": "quest_desc"
   },
   {
@@ -981,7 +981,7 @@
   {
    "id": "quest:40:desc",
    "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest team! Why[n]not take on the[n]colosseum? Win all five[n]rounds to be champions[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1005,7 +1005,7 @@
   {
    "id": "quest:41:desc",
    "jp": "ある方を遺跡まで[n]護衛して欲しい。[n]その方は、不死の[n]呪いを受けた魔剣士[n]に狙われている。[n]急ぎであるため[n]すぐに連絡が[n]欲しい。",
-   "en": "",
+   "en": "I wish you to escort a[n]certain person to[n]some ruins. A[n]Spellsword under a[n]curse of undeath is in[n]pursuit. The matter is[n]urgent. Please send[n]word at once.",
    "box": "quest_desc"
   },
   {
@@ -1029,7 +1029,7 @@
   {
    "id": "quest:42:desc",
    "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
-   "en": "",
+   "en": "I owe you big time for[n]all you've done to me.[n]We're gonna settle[n]this. Don't you dare[n]run away!",
    "box": "quest_desc"
   },
   {
@@ -1053,7 +1053,7 @@
   {
    "id": "quest:43:desc",
    "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
-   "en": "",
+   "en": "I owe you big time for[n]all you've done to me.[n]We're gonna settle[n]this. Don't you dare[n]run away!",
    "box": "quest_desc"
   },
   {
@@ -1077,7 +1077,7 @@
   {
    "id": "quest:44:desc",
    "jp": "これ以上親父の好き[n]なようにさせない。[n]オイラは親父と[n]直接話を付ける[n]ことにした。[n]オイラが親父と会う[n]まで、護衛をして[n]欲しい。",
-   "en": "",
+   "en": "I won't let my old man[n]do as he likes any[n]longer. I've decided to[n]have it out with him[n]face to face. I want[n]you to guard me until I[n]get to him.",
    "box": "quest_desc"
   },
   {
@@ -1101,7 +1101,7 @@
   {
    "id": "quest:45:desc",
    "jp": "ついに我輩の[n]偉大なる研究が[n]完成したのである。[n]協力のお礼に[n]お主には真っ先に[n]研究成果を見て[n]欲しいのである。",
-   "en": "",
+   "en": "At last, my magnificent[n]research is complete![n]To thank you for your[n]help, I want you to be[n]the very first to behold[n]its fruits!",
    "box": "quest_desc"
   },
   {
@@ -1125,7 +1125,7 @@
   {
    "id": "quest:46:desc",
    "jp": "クシュナ様の居場所[n]が判明した。[n]クシュナ様をお助け[n]するため、お主にも[n]協力して欲しい。",
-   "en": "",
+   "en": "We have learned[n]where Kushna-sama is.[n]To save her, I ask[n]that you too lend us[n]your help.",
    "box": "quest_desc"
   },
   {
@@ -1149,7 +1149,7 @@
   {
    "id": "quest:47:desc",
    "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourself the strongest![n]Why not take on the[n]colosseum? Win all five[n]rounds to be champion[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1173,7 +1173,7 @@
   {
    "id": "quest:48:desc",
    "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest pair! Why not[n]take on the colosseum?[n]Win all five rounds to be[n]champions and earn a[n]prize to match the[n]difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1197,7 +1197,7 @@
   {
    "id": "quest:49:desc",
    "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest team! Why[n]not take on the[n]colosseum? Win all five[n]rounds to be champions[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1221,7 +1221,7 @@
   {
    "id": "quest:50:desc",
    "jp": "ギルドについて、[n]そなたに協力して[n]欲しいことがある。[n]詳しいことは[n]会ってから説明する[n]のである。",
-   "en": "",
+   "en": "There is a matter[n]concerning the Guild in[n]which I would have your[n]help. I shall explain the[n]details when we meet.",
    "box": "quest_desc"
   },
   {
@@ -1245,7 +1245,7 @@
   {
    "id": "quest:51:desc",
    "jp": "クシュナ様を狙って[n]いた者の居場所が[n]判明した。[n]私達は決着を付ける[n]ためこちらから仕掛[n]けることにした。[n]お主にも協力を[n]お願いしたい。",
-   "en": "",
+   "en": "We have learned where[n]the one who was after[n]Kushna-sama is. To[n]settle this, we have[n]decided to strike first.[n]I ask that you too lend[n]us your help.",
    "box": "quest_desc"
   },
   {
@@ -1269,7 +1269,7 @@
   {
    "id": "quest:52:desc",
    "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
-   "en": "",
+   "en": "I owe you big time for[n]all you've done to me.[n]We're gonna settle[n]this. Don't you dare[n]run away!",
    "box": "quest_desc"
   },
   {
@@ -1293,7 +1293,7 @@
   {
    "id": "quest:53:desc",
    "jp": "てめぇには随分と[n]世話になったな。[n]決着を着けてやる。[n]逃げるんじゃねぇぞ",
-   "en": "",
+   "en": "I owe you big time for[n]all you've done to me.[n]We're gonna settle[n]this. Don't you dare[n]run away!",
    "box": "quest_desc"
   },
   {
@@ -1317,7 +1317,7 @@
   {
    "id": "quest:54:desc",
    "jp": "これ以上親父の好き[n]なようにさせない。[n]オイラは親父と[n]直接話を付ける[n]ことにした。[n]オイラが親父と会う[n]まで、護衛をして[n]欲しい。",
-   "en": "",
+   "en": "I won't let my old man[n]do as he likes any[n]longer. I've decided to[n]have it out with him[n]face to face. I want[n]you to guard me until I[n]get to him.",
    "box": "quest_desc"
   },
   {
@@ -1341,7 +1341,7 @@
   {
    "id": "quest:55:desc",
    "jp": "自らを最強と[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourself the strongest![n]Why not take on the[n]colosseum? Win all five[n]rounds to be champion[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1365,7 +1365,7 @@
   {
    "id": "quest:56:desc",
    "jp": "自らを最強のペアと[n]自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest pair! Why not[n]take on the colosseum?[n]Win all five rounds to be[n]champions and earn a[n]prize to match the[n]difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1389,7 +1389,7 @@
   {
    "id": "quest:57:desc",
    "jp": "自らを最強のチーム[n]と自負する貴方。[n]コロシアムに挑戦し[n]て見ませんか？[n]5回勝負を行い[n]見事優勝し、[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "You who believe[n]yourselves the[n]strongest team! Why[n]not take on the[n]colosseum? Win all five[n]rounds to be champions[n]and earn a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1413,7 +1413,7 @@
   {
    "id": "quest:58:desc",
    "jp": "クシュナ様の居場所[n]が判明した。[n]クシュナ様をお助け[n]するため、お主にも[n]協力して欲しい。",
-   "en": "",
+   "en": "We have learned[n]where Kushna-sama is.[n]To save her, I ask[n]that you too lend us[n]your help.",
    "box": "quest_desc"
   },
   {
@@ -1437,7 +1437,7 @@
   {
    "id": "quest:59:desc",
    "jp": "我輩のメアリーを[n]奪った不埒者の[n]居場所がわかったの[n]である。[n]当然、お主も協力[n]してくれるので[n]あろうな。",
-   "en": "",
+   "en": "I have found out where[n]the scoundrel who[n]stole my Mary is![n]Naturally, you will help[n]me too, will you not?",
    "box": "quest_desc"
   },
   {
@@ -1461,7 +1461,7 @@
   {
    "id": "quest:60:desc",
    "jp": "ギルドについて、[n]そなたに協力して[n]欲しいことがある。[n]詳しいことは[n]会ってから説明する[n]のである。",
-   "en": "",
+   "en": "There is a matter[n]concerning the Guild in[n]which I would have your[n]help. I shall explain the[n]details when we meet.",
    "box": "quest_desc"
   },
   {
@@ -1485,7 +1485,7 @@
   {
    "id": "quest:61:desc",
    "jp": "クシュナ様を狙って[n]いた者の居場所が[n]判明した。[n]私達は決着を付ける[n]ためこちらから仕掛[n]けることにした。[n]お主にも協力を[n]お願いしたい。",
-   "en": "",
+   "en": "We have learned where[n]the one who was after[n]Kushna-sama is. To[n]settle this, we have[n]decided to strike first.[n]I ask that you too lend[n]us your help.",
    "box": "quest_desc"
   },
   {
@@ -1509,7 +1509,7 @@
   {
    "id": "quest:62:desc",
    "jp": "貴方のための[n]特別勝負。[n]4人3チームで行う[n]バトルロイヤル。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "A special match, just[n]for you![n]A battle royal of three[n]teams of four. Be the[n]last ones standing, and[n]take home a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1533,7 +1533,7 @@
   {
    "id": "quest:63:desc",
    "jp": "貴方のための[n]特別勝負。[n]様々なオブジェクト[n]に囲まれた状況で[n]戦ってもらいます。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "A special match, just[n]for you![n]You will fight[n]surrounded by all kinds[n]of objects. Be the last[n]ones standing, and[n]take home a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1557,7 +1557,7 @@
   {
    "id": "quest:64:desc",
    "jp": "貴方のための[n]特別勝負。[n]封印状態で始まる[n]ハンディバトル。[n]見事勝ち残り[n]難易度に応じた賞品[n]を手に入れよう。",
-   "en": "",
+   "en": "A special match, just[n]for you![n]A handicap battle[n]where you start out[n]sealed. Be the last[n]ones standing, and[n]take home a prize to[n]match the difficulty!",
    "box": "quest_desc"
   },
   {
@@ -1581,7 +1581,7 @@
   {
    "id": "quest:65:desc",
    "jp": "貴方のための[n]特別勝負。[n]当方が用意した[n]特別ゲストとの[n]小細工無しの[n]真剣勝負。[n]賞品も当然ご用意[n]してあります。",
-   "en": "",
+   "en": "A special match, just[n]for you![n]A serious fight, with no[n]tricks, against the[n]special guests we have[n]lined up. Naturally,[n]there is a prize as well!",
    "box": "quest_desc"
   },
   {
@@ -1605,7 +1605,7 @@
   {
    "id": "quest:66:desc",
    "jp": "戦場[n]闘技場[n]勝利条件[n]敵の全滅[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "",
+   "en": "Battlefield[n]Arena[n]Victory[n]Defeat All Foes[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1629,7 +1629,7 @@
   {
    "id": "quest:67:desc",
    "jp": "戦場[n]森[n]勝利条件[n]フラッグの破壊[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "",
+   "en": "Battlefield[n]Forest[n]Victory[n]Break the Flag[n]Defeat All Foes[n]Defeat[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1653,7 +1653,7 @@
   {
    "id": "quest:68:desc",
    "jp": "戦場[n]街[n]勝利条件[n]10ターン防衛[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "",
+   "en": "Battlefield[n]Town[n]Victory[n]Defend for 10 Turns[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1677,7 +1677,7 @@
   {
    "id": "quest:69:desc",
    "jp": "戦場[n]遺跡[n]勝利条件[n]ゴールへの到達[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "",
+   "en": "Battlefield[n]Ruins[n]Victory[n]Reach the Goal[n]Defeat All Foes[n]Defeat[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1701,7 +1701,7 @@
   {
    "id": "quest:70:desc",
    "jp": "戦場[n]城内[n]勝利条件[n]BOSSの撃破[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "",
+   "en": "Battlefield[n]Castle[n]Victory[n]Defeat the Boss[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   }
  ]

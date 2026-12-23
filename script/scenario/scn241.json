@@ -3,119 +3,119 @@
   {
    "id": "scn241:0:7",
    "jp": "あれ、おかしいですね。[n]そんな依頼書を入れた覚えは……。",
-   "en": "",
+   "en": "Huh, that's odd. I don't remember putting[n]in a request like that...",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn241:0:9",
    "jp": "それはそうだよ。[n]僕が勝手にいれたんだから。",
-   "en": "",
+   "en": "Of course you don't. I put it in[n]there myself.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:11",
    "jp": "えっ、どういうこと。",
-   "en": "",
+   "en": "Huh? What do you mean?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn241:0:13",
    "jp": "すみません。[n]それは、私にもわかりません。",
-   "en": "",
+   "en": "I'm so sorry. I don't know either.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn241:0:15",
    "jp": "僕はどうしても、お母さんに[n]会いたいんだ。だから、僕の所有者で[n]ある君にこうしてお願いしてるんだ。",
-   "en": "",
+   "en": "I really, really want to see my mom. So[n]I'm asking you, since you're the one[n]who owns me.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:17",
    "jp": "え～と……あの、[n]この声聞こえませんか？",
-   "en": "",
+   "en": "Um... Excuse me, can't you[n]hear this voice?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn241:0:19",
    "jp": "えっ、はい、%sさんの声は[n]しっかり聞こえていますけど……[n]何か聞き漏らしてしまいましたか？",
-   "en": "",
+   "en": "Huh? Yes, I can hear you perfectly well,[n]%s-san... Um, did I miss[n]something you said?",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn241:0:21",
    "jp": "あ～、無駄だよ。[n]僕の声は君にしか聞こえないから。[n]それよりも、僕の頼みを聞いてよ。",
-   "en": "",
+   "en": "Oh, it's no use. You're the only one who[n]can hear me. Never mind that, just listen[n]to my request!",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:22",
    "jp": "頼みを聞いてくれたら[n]ちゃんと、報酬も払うよ。",
-   "en": "",
+   "en": "If you do what I ask, I'll pay you a[n]proper reward.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:23",
    "jp": "僕はどうしても、もう一度お母さんに[n]会いたいんだ。じゃないと、僕は[n]死んでも死にきれない。",
-   "en": "",
+   "en": "I really, really want to see my mom one[n]more time. If I don't, I can't rest in[n]peace, even dead.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:25",
    "jp": "まぁ、一応そのつもりだったから[n]それは別にいいけど…。",
-   "en": "",
+   "en": "Well, I was going to take the job anyway,[n]so I don't mind...",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn241:0:27",
    "jp": "よかった。[n]それじゃあ、案内するよ。[n]まずは、この街をでて……",
-   "en": "",
+   "en": "I'm so glad. Then I'll show you the way.[n]First, we leave this town, and then...",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:30",
    "jp": "あ、あの、%sさ～ん。",
-   "en": "",
+   "en": "U-Um, %s-saaan!",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn241:0:32",
    "jp": "はぁ、行ってしまいました。[n]どういうことなのでしょう。",
-   "en": "",
+   "en": "Sigh... There he goes. I wonder what that[n]was all about.",
    "box": "msg",
    "speaker": "受け付け"
   },
   {
    "id": "scn241:0:41",
    "jp": "え～と、ここでいいんですよね。",
-   "en": "",
+   "en": "Um... This is the right place, isn't it?",
    "box": "msg",
    "speaker": "(hero)"
   },
   {
    "id": "scn241:0:43",
    "jp": "そう。この先。[n]この先に、僕の懐かしい[n]ふるさとがあるんだ。",
-   "en": "",
+   "en": "Yes. Up ahead. My dear old home is[n]just up ahead.",
    "box": "msg",
    "speaker": "ポポムタ"
   },
   {
    "id": "scn241:0:45",
    "jp": "わかった。[n]それじゃあ、急ごう。",
-   "en": "",
+   "en": "All right. Then let's hurry.",
    "box": "msg",
    "speaker": "(hero)"
   }
