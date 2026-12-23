@@ -7,7 +7,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (from phase 2; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tactical_guild_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scene names: `tools/debug/scenes.tsv`; options: `docs/re/debug-tool.md`; menus and battles need `--frames 3600`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug_check.py [--rom ROM] [--only REGEX]` -> `work/states/<scene>.dst` + proof shot; without `--only`, every scene, the edited saves and the viewer (phase 2 check)
+- Viewer:   `python -X utf8 tools/debug/view.py ID.. [--rom ROM]` shows any string in the game's message box (`scn004:3`, `data/item/itemdata.dat:5:name`, `arm9:020B1840`; `--list` prints)
+- Saves:    `python -X utf8 tools/debug/save.py show|edit|base|cases ..` (chapter, money, items, names; CRC fixed)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

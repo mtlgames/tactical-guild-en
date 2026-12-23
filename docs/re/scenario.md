@@ -37,7 +37,29 @@ without moving anything, as long as commands are not added or removed.
 
 ## Other commands
 
-`0A` jump (u16 index). `0B` conditional jump: variable, value, one unknown byte, u16 index. `02` portrait. `18` loads a
-background by index from the names at 020A0CE0. `34` ends a step. The rest are not labelled; the codec keeps their bytes.
+| Op | Arguments | What |
+|---|---|---|
+| `02` | 4 | portrait |
+| `06` | flag, value, mode | event flag: 0 set, 1 add, 2 subtract. **Used by the warp** (mode 0) |
+| `0A` | u16 | jump |
+| `0B` | flag, value, compare, u16 | jump if: 0 equal, 1 at most, 2 at least, 3 not equal (read in the code) |
+| `0E` | difficulty, u16 | jump by difficulty (read) |
+| `0F` | unit id, leave, level | unit joins (leave = 0) or leaves. **Used by the warp** |
+| `18` | u8 | background, index into the names at 020A0CE0 |
+| `19` | u16, place | go to a scenario: 0 on the map, 1 in the talk scene, 2 in battle (0 and 1 **used by the warp**) |
+| `1A` | u16 | run a block (read) |
+| `1B` | stage | start a battle. **Used by the warp** |
+| `1C` | place | set flag 0x5A and go to the map (read) |
+| `1D`, `1E` | - | title screen; ending (staff roll, seen in all six endings) |
+| `22` | - | the opening event of a battle is over (read) |
+| `23` | u8 | end the battle: 0 cleared, 1 failed. **Used by the warp** (`winNN`, `loseNN`) |
+| `34` | - | **ends the event**: nothing after it runs |
 
-`scenario133` is the staff roll. `scenario004` holds the opening narration.
+The rest are not labelled; the codec keeps their bytes. A block whose first byte is 0 starts by itself.
+
+## Which scenario plays where
+
+- `data/stage/stageNNN.dat` names the scenario before the battle (u16 at 0x11) and after it (u16 at 0x13), little-endian.
+- Talk scene: 9, 15, 27, 40, 47, 57, 63, 68, 77, 86, 92, 97, 106, 114, 120, 125, 136. The others run on the map.
+- 4 opening narration and name entry; 133 staff roll; endings 74, 75, 103, 104, 131, 132.
+- `python -X utf8 tools/debug/view.py scnNNN` shows a scenario's messages in the game.

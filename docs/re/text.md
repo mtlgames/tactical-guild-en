@@ -35,7 +35,8 @@
   (plain 0202209C, shadow 02021EE4 and 02022158, 020222FC, 020223C0, number 02022564 through `%d`) all end in the string
   drawer **0x02062B90**, args: canvas, x, y, colour, then on the stack flags, string, two direction bytes.
 - The last two classes then queue a copy to VRAM with 0x0206348C (queue at 020D37C8, emptied by 0x0206342C).
-- Hooking 0x02062B90 should show every string the game draws, which is what phase 2's string log needs (guess).
+- **Verified in phase 2:** a hook on 0x02062B90 logs the strings drawn (pointer at [sp+4]); `--var TEXTLOG=1` with
+  `tools/debug/warp.lua`. The message box draws from its own copy, after sprintf: box object +2DC, three lines of 0x40.
 
 ## Free space
 

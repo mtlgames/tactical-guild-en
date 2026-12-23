@@ -17,6 +17,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [data-tables.md](data-tables.md) | `data/**/*.dat`: record sizes, stages, places, line files | layouts verified; growing a field is a guess |
 | [arm9-strings.md](arm9-strings.md) | strings in the ARM9: pointers, inline arrays, name entry | pointers verified; copy loops only spot-checked |
 | [graphics.md](graphics.md) | Nitro formats and the **graphics-text survey** | static survey complete; not yet matched to screens in play |
+| [savegame.md](savegame.md) | save file layout, game data and units in RAM, event flags | verified: edited saves load in the game |
+| [debug-tool.md](debug-tool.md) | warp, scene list, viewer, save editor; scene ids and state words | verified by `tools/debug_check.py` |
 
 Tools: `unpack.py` (files and ARM9 to `work/unpacked/`), `sjis_strings.py`, `nftr_info.py`, `fn.py` (ARM9 functions),
 `scenario.py`, `tables.py`, `nitro_gfx.py`, and `recon_check.py`, which re-tests what these notes claim.

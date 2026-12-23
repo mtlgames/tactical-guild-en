@@ -1,66 +1,67 @@
 -- Debug warp (docs/re/debug-tool.md): cold boot -> title -> start a new game, then turn the game's first scene change
 -- into the scene asked for. Where a party, flags or money are needed, the event file the game loads next is replaced
 -- in RAM by a small bootstrap event made of the game's own commands (join, set flag, start battle, go to scenario).
---   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1500 --sheet
--- Scene names: scnNNN (event scenario), stgNN (battle), or a named one in tools/debug/scene_defs.lua.
--- Options, each --var NAME=VALUE: LV (party level), GOD=1 (party HP pinned), TEXTLOG=1 (log every string drawn as
--- "TEXT <address> <string>"), BLOB='file' (bootstrap event built by tools/debug/view.py), KEYS='route' (extra input).
+--   emu.py ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 3000 --sheet
+-- Scene names: scnNNN (event scenario), stgNN (battle), winNN / loseNN (that battle's result), afterNN (the story scene
+-- after winning it), chNN (map in chapter NN), or a named one in tools/debug/scene_defs.lua. tools/debug/scenes.tsv
+-- lists them all.
+-- Options, each --var NAME=VALUE: LV (party level, default 30), GOD=1 (our battle units keep their HP), TEXTLOG=1 (log
+-- every string drawn as "TEXT <address> <string>"), BLOB='file' (event built by tools/debug/view.py instead of a
+-- scene), STEPS='a > 120 L300' (more input once the scene is up; shorthand in scene_defs.lua), STAY=1 (don't stop when
+-- the scene is reached).
 -- scene_states.py passes SCENE_FLAG=1 SCENE_VAL=1: "address" 1 is this script's own check result, 1 only while every
--- condition of the scene holds (scene object, scenario or stage number, screen state, text drawn). Lua 5.1.
+-- condition of the scene holds in the game's memory (scene object, scenario and stage number, screen state, windows).
+-- No condition is a text, so the same list works on the original and on every build. Lua 5.1.
 
-local r8, r16, r32 = memory.readbyte, memory.readword, memory.readdword
+local r8, r32 = memory.readbyte, memory.readdword
 local w8, w32 = memory.writebyte, memory.writedword
 local function reg(n) return memory.getregister("arm9.r" .. n) end
 local function setreg(n, v) memory.setregister("arm9.r" .. n, v) end
 
 local GAME, MANAGER = 0x020D17E0, 0x020D17E4 -- pointers: saved game data, scene manager
-local G_SCENARIO, G_STAGE, G_MONEY = 0x23458, 0x2345C, 0x23080
+local G_SCENARIO, G_STAGE = 0x23458, 0x2345C
 local GOTO_SCENE, NEWGAME_LR = 0x020506D0, 0x0208796C
 local LOAD_SCENARIO = 0x0207E7BC -- r1 = scenario number
 local LOAD_BLOCK = 0x0207EEE0 -- r0 = block object, r1 = the block's bytes in the file buffer
+local DRAW_STRING = 0x02062B90
+local EVENT_RUNNING = 0x15C + 0xC00 + 0x6078C -- map scene: number of the running event block, negative = none
 -- The JIT skips an exec hook the first time a piece of code runs, so the map is entered once with an event that does
 -- nothing (PRIME) and then again with HOST, whose load the hooks do see.
 local PRIME = 134
-local DRAW_STRING = 0x02062B90
 local HOST = 136 -- the largest scenario file, so any bootstrap event fits in its buffer
-local NAMES = { "battle", "map", "guild", "talk", "shop", "title", "logo", "credits" }
+local NAMES = { [0] = "-", "battle", "map", "shop", "talk", "base", "title", "logo", "credits" }
+local SETTLE = 90 -- frames a scene must hold before the run stops
 
 local DEFS = dofile(ROOT .. "tools/debug/scene_defs.lua")
-local def = nil
-if SCENE and SCENE ~= "" then
-  def = DEFS.get(SCENE)
-  if not def then error("warp.lua: no scene " .. SCENE) end
-end
+local def
+if SCENE and SCENE ~= "" then def = DEFS.get(SCENE) or error("warp.lua: no scene " .. SCENE) end
 
--- Bootstrap event: one block (type 0: starts by itself) of single commands.
+-- one event block (type 0: starts by itself) of whole commands
 local function event(cmds)
   return string.char(0, 0, 0, math.floor(#cmds / 256), #cmds % 256) .. table.concat(cmds)
 end
-local function read_blob(path)
-  local f = assert(io.open(ROOT .. path, "rb"))
-  local s = f:read("*a")
+
+local blob
+if BLOB then
+  local f = assert(io.open(BLOB:find(":") and BLOB or ROOT .. BLOB, "rb"))
+  blob = f:read("*a")
   f:close()
-  return s
+elseif def and def.event then
+  blob = event(def.event(LV))
 end
 
-local blob = nil
-if BLOB then blob = read_blob(BLOB) elseif def and def.event then blob = event(def.event(LV)) end
-
-local arrived, scenario, stageseen, drawn = false, -1, -1, {}
-local warped = def == nil and not BLOB
+local host = HOST -- the scenario whose file gets the next injected event
+local scenario = -1 -- number of the last scenario loaded
+local warped = not blob and not (def and not def.title)
 
 L.on_exec(GOTO_SCENE, function()
   if reg(1) ~= r32(r32(MANAGER) + 4) then L.log("GOTO " .. reg(1) .. " frame " .. L.frame) end
   if warped or reg(14) ~= NEWGAME_LR then return end
   warped = true
   local g = r32(GAME)
-  if blob then
-    w32(g + G_SCENARIO, PRIME)
-    setreg(1, 2)
-  else
-    w32(g + G_SCENARIO, def.scenario)
-    setreg(1, def.scene)
-  end
+  if def and def.setup then def.setup(g, w8, w32) end
+  w32(g + G_SCENARIO, PRIME)
+  setreg(1, 2)
   L.log("WARP " .. (SCENE or BLOB) .. " frame " .. L.frame)
 end)
 
@@ -70,15 +71,19 @@ L.on_exec(LOAD_SCENARIO, function()
 end)
 
 L.on_exec(LOAD_BLOCK, function()
-  if not (blob and warped) or scenario ~= HOST then return end
+  if not (blob and warped) or scenario ~= host then return end
   local a = reg(1)
   for i = 1, #blob do w8(a + i - 1, blob:byte(i)) end
   w32(reg(0) - 4, 1) -- the loader's block count: only this one
+  L.log("EVENT injected in scenario " .. scenario .. " at " .. string.format("%08X", a))
   blob = nil
-  L.log("EVENT injected at " .. string.format("%08X", a))
+  if def and def.battle_event and host == HOST then -- the battle's own opening event is replaced too
+    blob, host = event(def.battle_event), def.scenario
+  end
 end)
 
-if TEXTLOG or def and def.text then
+if TEXTLOG then
+  local seen = {}
   L.on_exec(DRAW_STRING, function()
     local a = r32(reg(13) + 4)
     if a < 0x02000000 or a >= 0x02400000 then return end
@@ -89,78 +94,124 @@ if TEXTLOG or def and def.text then
       b[#b + 1] = string.char(c)
     end
     local s = table.concat(b)
-    if TEXTLOG and s ~= "" and drawn[a] ~= s then L.log(string.format("TEXT %08X %s", a, s)) end
-    drawn[a] = s
-    if def and def.text and s:find(def.text, 1, true) then drawn.hit = true end
+    if s ~= "" and seen[a] ~= s then L.log(string.format("TEXT %08X %s", a, s)) end
+    seen[a] = s
   end)
 end
 
-local function current()
+local function pointer(p) return p >= 0x02000000 and p < 0x02400000 end
+local function current() -- scene id (0 while it changes), scene object
   local m = r32(MANAGER)
-  if m < 0x02000000 then return 0, 0 end
+  if not pointer(m) then return 0, 0 end
   local obj = r32(m)
-  if obj < 0x02000000 then return 0, 0 end
+  if not pointer(obj) then return 0, 0 end
   local vt = r32(obj)
   for i, v in pairs(DEFS.vtables) do if v == vt then return i, obj end end
-  return 0, obj
+  return 0, 0
+end
+local function fading() return r32(r32(MANAGER) + 12) ~= 0 end
+local function lit() -- neither screen mostly faded out (MASTER_BRIGHT, 16 = all the way): events fade on their own, and
+  return r8(0x0400006C) % 32 < 8 and r8(0x0400106C) % 32 < 8 -- some hold a message on a slightly dimmed screen
 end
 
--- every condition of the scene, checked on the game's own memory
+local function chain(obj, c) -- { offset.., value }: follow the pointers, compare the last word
+  local v = obj
+  for i = 1, #c - 1 do
+    if not pointer(v) then return false end
+    v = r32(v + c[i])
+  end
+  return v == c[#c]
+end
+
+-- no SCENE: an edited save (scene_states.py --sav-cases): 1 once a save has been loaded and its scene is on screen;
+-- the numbers the game holds are logged for tools/debug_check.py to compare with the file
+local loaded
+local function save_reached()
+  local id = current()
+  local g = r32(GAME)
+  if id < 1 or id > 5 or fading() or r32(g + 0xC) ~= 1 or not L.route_done() then return false end
+  if not loaded then
+    loaded = string.format("LOADED scene=%d chapter=%d route=%d place=%d scenario=%d stage=%d money=%d sword=%d hero=%d",
+      id, r8(g + 0x23086), r8(g + 0x23086 + 0x59), r8(g + 0x23086 + 0x5A), r32(g + G_SCENARIO), r8(g + G_STAGE),
+      r32(g + 0x23080), r8(g + 0x23106), r8(g + 0x470 + 0x976))
+    L.log(loaded)
+  end
+  return true
+end
+
+local hero
 local function reached()
+  if not SCENE then return save_reached() end
   if not def or not warped then return false end
   local id, obj = current()
-  if id ~= def.scene then return false end
-  local g = r32(GAME)
-  if def.scenario and scenario ~= def.scenario then return false end
-  if def.stage and r8(g + G_STAGE) ~= def.stage then return false end
-  if def.state and r32(obj + def.state[1]) ~= def.state[2] then return false end
-  if def.text and not drawn.hit then return false end
-  return r32(r32(MANAGER) + 12) == 0 -- no fade running
+  if id ~= def.scene or fading() or not lit() then return false end
+  if def.scenario and (scenario == def.scenario) == (def.after or false) then return false end
+  if def.stage and r8(r32(GAME) + G_STAGE) ~= def.stage then return false end
+  if def.duel and not (hero and DEFS.level(hero) == (LV or 30) + 1) then return false end
+  for _, c in ipairs(def.check or {}) do if not chain(obj, c) then return false end end
+  return true
 end
 
-local function press_route(s)
-  for step in s:gmatch("[^;]+") do
-    local n, spec = step:match("^%s*(%d+)%s+(%S+)%s*$")
-    L.press(spec, tonumber(n))
+local KEY = { u = "up", d = "down", ["<"] = "left", [">"] = "right", s = "start" }
+local function press(steps)
+  for t in steps:gmatch("%S+") do
+    if t:match("^%d+$") then L.press("-", tonumber(t))
+    elseif t:match("^L%d+$") then L.press("l", tonumber(t:sub(2))); L.press("-", 20)
+    else L.press(KEY[t] or t, 6); L.press("-", 45) end
   end
 end
 
-local lastid, last, wait, primed = -1, nil, 0, false
+local function goto_scene(id, event_file) -- what the game's own "go to scene" does, minus the current brightness
+  w32(r32(GAME) + G_SCENARIO, event_file)
+  local m = r32(MANAGER)
+  w32(m + 4, id)
+  w32(m + 12, 1)
+end
+
+local lastid, last, wait, held, primed, leaving, arrived = -1, nil, 0, 0, false, false, false
 L.on_frame(function(n)
   local id, obj = current()
   if id ~= lastid then
-    L.log("AT " .. (NAMES[id] or "?") .. " (" .. id .. ") frame " .. n)
+    L.log("AT " .. NAMES[id] .. " (" .. id .. ") frame " .. n)
     lastid = id
   end
   -- title: press A until "new game" goes through (a route file or --mash does it too)
   if not warped and not ROUTE and n > 200 and L.route_done() then L.press("a", 6); L.press("-", 26) end
   if warped and blob and id == 2 and not primed then -- second entry into the map, this time with HOST
     primed = true
-    local g, m = r32(GAME), r32(MANAGER)
-    w32(g + G_SCENARIO, HOST)
-    w32(m + 4, 2)
-    w32(m + 12, 1)
+    goto_scene(2, HOST)
   end
-  if warped and not blob and not arrived and def and id == def.scene and r32(r32(MANAGER) + 12) == 0 then
+  -- a scene no event opens (idle map, shops, base): change to it when the bootstrap event is over
+  if warped and not blob and def and def.via and not leaving then
+    if id == 2 and not fading() and r32(obj + EVENT_RUNNING) >= 0x80000000 then
+      leaving = true
+      goto_scene(def.scene, 0)
+      L.log("LEAVE for scene " .. def.scene .. " frame " .. n)
+    end
+    return
+  end
+  if warped and not blob and not arrived and id ~= 0 and not fading() and (not def or id == (def.from or def.scene)) then
     wait = wait + 1
     if wait == 60 then
       arrived = true
       L.log("ARRIVED frame " .. n)
-      if def.money then w32(r32(GAME) + G_MONEY, def.money) end
-      if def.keys then press_route(def.keys) end
-      if KEYS then press_route(KEYS) end
+      if def and def.steps then press(def.steps) end
+      if STEPS then press(STEPS) end
     end
   end
-  if GOD and arrived then DEFS.god(r32(GAME), r32, w32) end
-  if STATELOG and obj ~= 0 then
-    local s = r32(obj + STATELOG)
-    if s ~= drawn.state then L.log("STATE " .. s .. " frame " .. n); drawn.state = s end
+  if arrived and def and def.after and scenario == def.scenario and L.route_done() then
+    L.press("a", 6)
+    L.press("-", 34)
   end
+  if arrived and def and def.duel and not hero and chain(obj, { 0x37F8, 0, 0x020B2050 }) then hero = DEFS.duel(obj) end
+  if GOD and arrived and id == 1 then DEFS.god(obj) end
   if SCENE_FLAG then
     local ok = (reached() and 1 or 0) == SCENE_VAL
     if ok ~= last then
       L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
       last = ok
     end
+    held = ok and arrived and L.route_done() and held + 1 or 0
+    if held >= (def and def.hold or SETTLE) and not STAY then L.stop() end
   end
 end)
