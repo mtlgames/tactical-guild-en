@@ -13,6 +13,11 @@ translation quality. Return the report as your final message; the controller sav
 `[n]` is a line break set by the tool: don't judge where lines break. `%s` is the hero's name, `%%` a percent sign. The empty
 speaker is narration. In Japanese the hero is a polite boy. Blocks (`scn017:3:..`, `scn017:4:..`) can be alternatives.
 
+Names, labels and menu words (no speaker) stand as `>> id | box and its limit | JP`; ` / ` is a line break. A letter is about 5.3 px
+wide, a space 3, `%s` holds a name. The boxes are described in `docs/boxes.tsv`. Judge them as a player reads them on that screen:
+does the label still say what the Japanese says (a word dropped to fit is a finding), is it the glossary's term, do rows of one
+list differ from each other as the Japanese ones do, is the same thing called the same in every menu, name and description?
+
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning. Quote the JP and say
   what it means.

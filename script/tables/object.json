@@ -141,7 +141,7 @@
   {
    "id": "object:12:desc",
    "jp": "束縛のアート[n]不思議な力を[n]放っている。",
-   "en": "Art of Binding It[n]gives off a[n]mysterious power.",
+   "en": "Art of Binding[n]It gives off a[n]mysterious power.",
    "box": "object_desc"
   },
   {
@@ -153,7 +153,7 @@
   {
    "id": "object:13:desc",
    "jp": "束縛のアート[n]不思議な力を[n]放っている。",
-   "en": "Art of Binding It[n]gives off a[n]mysterious power.",
+   "en": "Art of Binding[n]It gives off a[n]mysterious power.",
    "box": "object_desc"
   },
   {
@@ -177,7 +177,7 @@
   {
    "id": "object:15:desc",
    "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
-   "en": "Art of Interception[n]Attacks nearby[n]units.",
+   "en": "Art of Interception[n]Attacks[n]nearby units.",
    "box": "object_desc"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "object:16:desc",
    "jp": "迎撃のアート[n]近くのユニットを[n]攻撃する。",
-   "en": "Art of Interception[n]Attacks nearby[n]units.",
+   "en": "Art of Interception[n]Attacks[n]nearby units.",
    "box": "object_desc"
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "object:28:name",
    "jp": "召喚機",
-   "en": "Summoner",
+   "en": "Summoning Device",
    "box": "object_name"
   },
   {
@@ -537,7 +537,7 @@
   {
    "id": "object:45:desc",
    "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
-   "en": "Even the slightest[n]knock, and... Area: 2[n]squares",
+   "en": "Even the slightest[n]knock, and...[n]Area: 2 squares",
    "box": "object_desc"
   },
   {
@@ -549,7 +549,7 @@
   {
    "id": "object:46:desc",
    "jp": "少しでも衝撃を[n]与えると……。[n]効果範囲2マス",
-   "en": "Even the slightest[n]knock, and... Area: 2[n]squares",
+   "en": "Even the slightest[n]knock, and...[n]Area: 2 squares",
    "box": "object_desc"
   },
   {

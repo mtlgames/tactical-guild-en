@@ -108,7 +108,7 @@
   {
    "id": "next:45",
    "jp": "郊外の屋敷[n]へ行こう。",
-   "en": "Let's go to the[n]Suburban Mansion.",
+   "en": "Let's go to the[n]Country Mansion.",
    "box": "next",
    "rows": 2
   },

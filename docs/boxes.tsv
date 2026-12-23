@@ -43,7 +43,7 @@ quest_label	px	97	work/qa/shots/boxes/quest_label.png	headings of the quest deta
 teamunit_name	px	160	work/qa/shots/boxes/room_row.png	ready-made versus teams, in the list of room_row after "1."; needs a second console	1
 category	px	100	work/qa/shots/boxes/category.png	heading of a list, centred on x 64, y 31	1
 list_head	px	106	work/qa/shots/boxes/list_head.png	heading of the guild's lists, x 40, y 30	1
-fee_head	px	60	work/qa/shots/boxes/fee_head.png	heading of the fees, x 180, y 30	1
+fee_head	px	61	work/qa/shots/boxes/fee_head.png	heading of the fees, x 180, y 30; the panel ends at x 242	1
 price_head	px	36	work/qa/shots/boxes/price_head.png	shop, x 138, next heading at 178	1
 count_head	px	34	work/qa/shots/boxes/count_head.png	shop, x 178, next heading at 216	1
 owned_head	px	25	work/qa/shots/boxes/price_head.png	shop, x 216, box ends at 242 (its marker is cut to four letters)	1

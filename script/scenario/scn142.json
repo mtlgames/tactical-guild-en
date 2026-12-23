@@ -46,7 +46,7 @@
   {
    "id": "scn142:3:34",
    "jp": "会いたかったぜ。[n]てめぇらから受けたあの屈辱[n]忘れた日はなかったぜ。",
-   "en": "I've been dying to see you. Not a day's[n]gone by that I forgot how you lot[n]humiliated me.",
+   "en": "I've been dyin' to see you. Not a day's[n]gone by that I forgot how you lot[n]humiliated me.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -74,7 +74,7 @@
   {
    "id": "scn142:3:40",
    "jp": "使えるものは何でも有効利用[n]するのが、オレ達盗賊だ。",
-   "en": "Us bandits put anything we can[n]use to good use.",
+   "en": "Us bandits put anythin' we can[n]use to good use.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -270,7 +270,7 @@
   {
    "id": "scn142:6:9",
    "jp": "ちょこまかと逃げ回って[n]くれたみてぇだが……[n]そろそろ終わりにしてやるぜ！",
-   "en": "You've done plenty of scurrying around...[n]but it's about time I put an end to it!",
+   "en": "You've done plenty of scurryin' around...[n]but it's about time I put an end to it!",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -466,7 +466,7 @@
   {
    "id": "scn142:12:9",
    "jp": "ようやく見つけたぞ。[n]会いたかったぜ。",
-   "en": "Finally found you. I've been[n]dying to see you.",
+   "en": "Finally found you. I've been[n]dyin' to see you.",
    "box": "msg",
    "speaker": "ゼバラット"
   },

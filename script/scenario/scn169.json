@@ -24,14 +24,14 @@
   {
    "id": "scn169:1:7",
    "jp": "オレが村の中で直接何か[n]することはできないっスから。",
-   "en": "Can't go into the village and do anything[n]for 'em myself.",
+   "en": "Can't go into the village and do anythin'[n]for 'em myself.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn169:1:9",
    "jp": "こうやって間接的にでも[n]村の復興の手伝いができるのが[n]嬉しくて仕方がないっスよ。",
-   "en": "So being able to help rebuild it, even in a[n]roundabout way like this, makes me so[n]happy I can't stand it.",
+   "en": "So bein' able to help rebuild it, even in a[n]roundabout way like this, makes me so[n]happy I can't stand it.",
    "box": "msg",
    "speaker": "ダール"
   },

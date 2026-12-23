@@ -24,7 +24,7 @@
   {
    "id": "scn104:0:19",
    "jp": "はぁ～、天井がなくなったっス。[n]これは後片付けが大変そうっスね～。",
-   "en": "Phew... The ceiling's gone, y'know. Gonna[n]be a heck of a job cleaning this up.",
+   "en": "Phew... The ceiling's gone, y'know. Gonna[n]be a heck of a job cleanin' this up.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -87,7 +87,7 @@
   {
    "id": "scn104:0:38",
    "jp": "大変だったんスよ。[n]自警団を誤魔化すの。",
-   "en": "It was real tough, y'know! Pulling the wool[n]over the town watch's eyes.",
+   "en": "It was real tough, y'know! Pullin' the wool[n]over the town watch's eyes.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -136,7 +136,7 @@
   {
    "id": "scn104:0:51",
    "jp": "皆さんのこと信じていたっスからね。[n]他にも、ロゼッタさんとか他の騎士を[n]説得したりとか色々大変だったスよ。",
-   "en": "I believed in you all, y'know! Had my hands[n]full winning over Rosetta-san and the[n]other knights, too.",
+   "en": "I believed in you all, y'know! Had my hands[n]full winnin' over Rosetta-san and the[n]other knights, too.",
    "box": "msg",
    "speaker": "ダール"
   },

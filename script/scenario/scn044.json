@@ -297,14 +297,14 @@
   {
    "id": "scn044:1:37",
    "jp": "ほ～う。[n]盗賊専門の盗賊が言うと言葉の重みが[n]違うな。",
-   "en": "Ohhh? Words sure carry a[n]different weight comin' from a thief[n]who robs thieves.",
+   "en": "Ohhh? Words sure carry a[n]different weight coming from a thief[n]who robs thieves.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn044:1:39",
    "jp": "そういやぁ。[n]最初に会ったのは、盗みに失敗して[n]追われていた時だったな。",
-   "en": "Come to think of it, when we first[n]met, you'd botched a theft and they[n]were chasin' you.",
+   "en": "Come to think of it, when we first[n]met, you'd botched a theft and they[n]were chasing you.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -367,7 +367,7 @@
   {
    "id": "scn044:1:57",
    "jp": "まったく。[n]どうせそんな所だと思ってたぜ。",
-   "en": "Sheesh. Figured it was somethin' like that.",
+   "en": "Sheesh. Figured it was[n]something like that.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -395,7 +395,7 @@
   {
    "id": "scn044:1:64",
    "jp": "坊主。[n]ちょっと話がある、来てくれねぇか？",
-   "en": "Kid. Got somethin' to talk to you about.[n]Come with me a sec?",
+   "en": "Kid. Got something to talk to you about.[n]Come with me a sec?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -430,7 +430,7 @@
   {
    "id": "scn044:1:81",
    "jp": "お前らに、情けねぇ所は[n]見せられねぇしな。",
-   "en": "And I can't let you guys see me[n]lookin' pathetic.",
+   "en": "And I can't let you guys see me[n]looking pathetic.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -451,7 +451,7 @@
   {
    "id": "scn044:1:86",
    "jp": "そう暗い顔すんなよ、坊主。[n]人も増えたみたいだし、[n]結構上手くやってんだろ。",
-   "en": "Don't look so gloomy, kid. You got more[n]people now, and you're doin' pretty[n]well, ain't you?",
+   "en": "Don't look so gloomy, kid. You got more[n]people now, and you're doing pretty[n]well, ain't you?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -465,7 +465,7 @@
   {
    "id": "scn044:1:90",
    "jp": "う～む…別にお前がこのまま[n]隊長になっても問題ねぇと思うん[n]だけどな。",
-   "en": "Hmmm... I don't see any problem with you[n]just stayin' on as captain, though.",
+   "en": "Hmmm... I don't see any problem with you[n]just staying on as captain, though.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -486,7 +486,7 @@
   {
    "id": "scn044:1:95",
    "jp": "まぁ、なるようになるだろ。[n]お嬢のことだ、そこまで[n]心配する必要はねぇよ。",
-   "en": "Eh, it'll work itself out. This is missy we're[n]talkin' about. No need to worry that much.",
+   "en": "Eh, it'll work itself out. This is missy[n]we're talking about. No need to[n]worry that much.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -507,7 +507,7 @@
   {
    "id": "scn044:1:101",
    "jp": "それじゃあな。坊主。[n]今度会うときには、もっと[n]しゃきっとしてろよ。",
-   "en": "See ya, kid. Next time we meet, you'd[n]better be standin' up straighter.",
+   "en": "See ya, kid. Next time we meet, you'd[n]better be standing up straighter.",
    "box": "msg",
    "speaker": "ロイ"
   },

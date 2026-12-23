@@ -17,21 +17,21 @@
   {
    "id": "scn112:0:11",
    "jp": "騎士団から手紙が届いたんスよ。[n]それは、村が盗賊団の襲撃を受け[n]ているって内容だったっス。",
-   "en": "Got a letter from the Knights. Said[n]bandits were raiding my village.",
+   "en": "Got a letter from the Knights. Said[n]bandits were raidin' my village.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:13",
    "jp": "オレは急いで、村に駆けつけたっス。[n]でも…それが罠だったっス。",
-   "en": "I went tearing off to the village. But...[n]it was a trap.",
+   "en": "I went tearin' off to the village. But...[n]it was a trap.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn112:0:15",
    "jp": "村に着くと、ヴァーラ団長が[n]オレを待っていたっス。",
-   "en": "When I got there, Commander Vaara was[n]waiting for me.",
+   "en": "When I got there, Commander Vaara was[n]waitin' for me.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -59,7 +59,7 @@
   {
    "id": "scn112:0:25",
    "jp": "仕方ないっスよ。[n]一人で突っ走ったオレが[n]馬鹿だっただけっスから。",
-   "en": "Ain't your fault, y'know. I was just a fool[n]for charging off on my own.",
+   "en": "Ain't your fault, y'know. I was just a fool[n]for chargin' off on my own.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -136,7 +136,7 @@
   {
    "id": "scn112:0:45",
    "jp": "それに、団長も決して家の格が低い[n]わけじゃないっスよ。",
-   "en": "And it's not like the Commander's family is[n]lowly or anything, y'know.",
+   "en": "And it's not like the Commander's family is[n]lowly or anythin', y'know.",
    "box": "msg",
    "speaker": "ダール"
   },

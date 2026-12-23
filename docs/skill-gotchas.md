@@ -39,3 +39,6 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` §Review: after the story fixes, a recheck that gives the reviewer only the changed lines (was/now) beside the chapter file took a fraction of a second full pass and found the one Critical those fixes had caused.
 - `assets/batches.py`: lines of punctuation only ("…………。", "%s！！") count as nothing to translate, so they stay in Japanese glyphs in the build. Give them ASCII marks.
 - `scripts/qa_gate.py` story verdicts: reviewers may drop a common prefix of the ids (268:0:33 for scn268:0:33); say "ids exactly as in the file" in the prompt.
+- `references/translation.md` §Review: "every pairs file has a report" does not prove that everything was reviewed: 1,239 texts (names, menu labels) stood in no pairs file. Compare the script with what the pairs and chapter files show, by id and present English (`review.py unread` here).
+- `references/translation.md` §Review: a story pass per chapter can't see a voice that changes between chapters. Decide dialect markers (dropped g's) per speaker and lint them.
+- `references/graphics.md`: a symmetric logo restored by mirroring still has holes where the letters covered both sides. Stretch the visible part of the shape on into the hole, and clear white that is further from the art than its glow.

@@ -24,7 +24,7 @@
   {
    "id": "scn170:3:15",
    "jp": "毎日、毎日、騎士になるんだって[n]この辺を走り回っていたっス。",
-   "en": "Day in, day out, I ran around here,[n]saying I was gonna be a knight.",
+   "en": "Day in, day out, I ran around here, sayin'[n]I was gonna be a knight.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -80,7 +80,7 @@
   {
    "id": "scn170:3:35",
    "jp": "そんな理由で………。[n]絶対に、そんなことは[n]させないっスよ！！",
-   "en": "Just for that...? No way I'm[n]letting you do it!!",
+   "en": "Just for that...? No way I'm[n]lettin' you do it!!",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -521,7 +521,7 @@
   {
    "id": "scn170:10:9",
    "jp": "インナさん！！[n]ここから先は絶対に[n]通さないっスよ！！",
-   "en": "Inna-san!! You're not getting one[n]step past here!!",
+   "en": "Inna-san!! You're not gettin' one[n]step past here!!",
    "box": "shout",
    "speaker": "ダール"
   },

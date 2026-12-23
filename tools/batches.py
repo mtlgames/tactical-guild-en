@@ -12,7 +12,7 @@
                                                           fix_b012.tsv for b012.txt; `--since none` turns it off)
     python -X utf8 tools/batches.py lint                  whole script: check, and every JP line has English or a
                                                           script/keep_jp.txt line "id reason" (the one-command check)
-    python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
+    python -X utf8 tools/batches.py pairs bNNN|ID ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
@@ -291,8 +291,9 @@ def has_term(jp, term):
     return False
 
 
-def glossary():
-    """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables. The
+def glossary(new=None):
+    """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables, and the names in
+    the tables (new: {id: English} about to be written, so that a renamed item is checked against its new name). The
     "## Phrasing (from play)" table (| Avoid | Prefer | why | from |, humanqa.py rule) gives ([], [prefer], avoid):
     no JP form, so its Avoid applies to every line."""
     rows = []
@@ -312,14 +313,14 @@ def glossary():
             # commas too: "Bran, Plann" read as one form never matched, so the Avoid check passed silently
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
             rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
-    return rows + table_terms({j for jps, _, _ in rows for j in jps})
+    return rows + table_terms({j for jps, _, _ in rows for j in jps}, new or {})
 
 
 NAMED = {"weapon_name", "protector_name", "item_name", "skill_name", "object_name", "pos_name"}
 COMMON = {"ジャスティス", "クラウン", "スクリーム"}  # words that need not mean the item
 
 
-def table_terms(known):
+def table_terms(known, new):
     """The translated names of items, skills and places as glossary rows, so that dialogue uses the same ones. Short names
     (ヒール, メイス) are common words and stay out."""
     names = {}
@@ -327,8 +328,24 @@ def table_terms(known):
         doc = SCRIPT / f"tables/{path}.json"
         for e in json.loads(doc.read_text(encoding="utf-8"))[ENTRIES] if doc.exists() else ():
             if e["box"] in NAMED and e.get("en") and len(e["jp"]) >= 4 and e["jp"] not in known | COMMON:
-                names.setdefault(e["jp"], e["en"])
+                names.setdefault(e["jp"], new.get(e["id"], e["en"]))
     return [([j], [en], []) for j, en in names.items()]
+
+
+DROPS_G = {"ダール", "ゼバラット"}  # docs/style-reference.md: "goin'", "nothin'"; ロイ never does
+SALESMAN = {"scn042:3:142"}  # Zebarat before he shows his real face
+NO_SUFFIX = re.compile(r"(thing|ring|king|bring|sing|sting|swing|wing|string|spring|ceiling)$", re.I)
+
+
+def voice(entry, en):
+    """Whose g's are dropped: a marker that has to be the same in every scene of a speaker"""
+    who, words = entry.get("speaker"), en.replace(NEWLINE, " ")
+    if who == "ロイ" and (cut := re.findall(r"\b[A-Za-z]{2,}in'(?!\w)", words)):
+        return [f"voice: Roy keeps his g's: {cut}"]
+    if who in DROPS_G and entry["id"] not in SALESMAN:
+        full = [w for w in re.findall(r"\b[A-Za-z]+ing\b", words) if not NO_SUFFIX.match(w)]
+        return [f"voice: {who} drops his g's: {full}"] if full else []
+    return []
 
 
 def problems(entry, en, terms):
@@ -336,7 +353,7 @@ def problems(entry, en, terms):
     jp = entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
-    out = []
+    out = voice(entry, en)
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
@@ -500,9 +517,10 @@ def read_out(batch, entries):
 
 
 def with_twins(rows, entries):
-    """The rows and the same English for the entries that repeat one of them"""
+    """The (shaped) rows and the same English for the entries that repeat one of them: the box is the same too, and shaping
+    a second time would lose the breaks that must stay"""
     rows = dict(rows)
-    return rows | {k: shape(entries[k], rows[first]) for k, first in twins(entries).items() if first in rows and k not in rows}
+    return rows | {k: rows[first] for k, first in twins(entries).items() if first in rows and k not in rows}
 
 
 def check_batch(batch, entries, terms):
@@ -593,9 +611,13 @@ def reviewed(name):
 
 
 def pairs(names, out, lang2=None):
-    """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context."""
+    """Reviewer pairs file: `>> id | speaker or box and its limit | JP` / EN for each entry of the batches or ids in names,
+    neighbours within 2 lines as context."""
     want, new, all_ = set(), {}, index()
     for b in names:
+        if b in all_:
+            want.add(b)
+            continue
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         new.update(read_out(b, all_))
     text, entries_by_key = [], {}
@@ -609,7 +631,8 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e.get('speaker') or e['box']} | {one_line(e)}")
+            text.append(f"{'>>' if k in want else '  '} {k} | "
+                        f"{e.get('speaker') or e['box'] + ' ' + limit_label(e)} | {one_line(e)}")
             text.append(f"   {one_line_en(new.get(k, e.get('en', '')), e)}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
@@ -729,7 +752,7 @@ def main(argv):
                 print(f"{len(old)} rows skipped, English changed since {since} was reviewed (review them again; "
                       "--since none writes them anyway):")
                 print("\n".join(f"  {i}" for i, _ in old))
-        entries, terms_ = index(), glossary()
+        entries, terms_ = index(), glossary(dict(rows))
         rows = shaped(rows, entries)
         bad = [f"{i}: {p}: {en!r}" for i, en in rows
                for p in (problems(entries[i], en, terms_) if i in entries else ["unknown id"])]

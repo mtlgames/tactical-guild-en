@@ -45,7 +45,7 @@
   {
    "id": "scn124:0:20",
    "jp": "まぁ、仕方ねぇだろう。いきなり、[n]あのちっこいのが操られてるって[n]言われて…誰が信じられるんだ。",
-   "en": "Well, can't blame you. Somebody tells you[n]outta nowhere that short stuff's bein'[n]controlled... Who'd buy that?",
+   "en": "Well, can't blame you. Somebody tells you[n]outta nowhere that short stuff's being[n]controlled... Who'd buy that?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -234,7 +234,7 @@
   {
    "id": "scn124:0:71",
    "jp": "ヴァーラのオヤジの精鋭部隊は[n]全く動いていない。おそらく、[n]温存しているんだろうな。",
-   "en": "Old man Vaara's elite troops haven't[n]budged an inch. I'd say he's savin' 'em up.",
+   "en": "Old man Vaara's elite troops haven't[n]budged an inch. I'd say he's holding[n]'em in reserve.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -276,7 +276,7 @@
   {
    "id": "scn124:0:83",
    "jp": "騎士団と近衛隊の戦闘の中、[n]必ず2人の警備が手薄になる[n]時が来るはずだ。",
-   "en": "While the Knights are fightin' the Royal[n]Guard, there's bound to be a moment[n]when those two are poorly guarded.",
+   "en": "While the Knights are fighting the Royal[n]Guard, there's bound to be a moment[n]when those two are poorly guarded.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -626,7 +626,7 @@
   {
    "id": "scn124:0:207",
    "jp": "勝算はあるのか？",
-   "en": "You got any chance of winnin'?",
+   "en": "You got any chance of winning?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -647,7 +647,7 @@
   {
    "id": "scn124:0:212",
    "jp": "今度はお前がノーラの代わりに[n]盾になって死ぬのか？[n]ただの犬死だぞ。",
-   "en": "You gonna be the shield this time and die[n]like Nora did? You'd be dyin' for nothin'.",
+   "en": "You gonna be the shield this time and die[n]like Nora did? You'd be dying for nothing.",
    "box": "msg",
    "speaker": "ロイ"
   },

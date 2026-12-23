@@ -38,7 +38,7 @@
   {
    "id": "scn048:1:7",
    "jp": "お前達を手伝ってやろうと思ってな。[n]わざわざここで待っていたんだ。",
-   "en": "Figured we'd lend you a hand. Been waitin'[n]here specially for you.",
+   "en": "Figured we'd lend you a hand. Been[n]waiting here specially for you.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -80,7 +80,7 @@
   {
    "id": "scn048:1:19",
    "jp": "そこで、俺達が助っ人として[n]一緒に行ってやろうと[n]待っていたってわけだ。",
-   "en": "So we've been waitin' here to go in with[n]you, as backup.",
+   "en": "So we've been waiting here to go in with[n]you, as backup.",
    "box": "msg",
    "speaker": "ロイ"
   },

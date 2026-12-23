@@ -129,7 +129,7 @@
   {
    "id": "scn147:3:24",
    "jp": "おい。[n]どういうことだ。",
-   "en": "Oi. What's going on here?",
+   "en": "Oi. What's goin' on here?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -178,7 +178,7 @@
   {
    "id": "scn147:3:35",
    "jp": "当たり前だろうが！！[n]このまま、何もせずに引き下がれる[n]わけねぇだろ！！",
-   "en": "'Course I do! You think I can just slink off[n]without doing a thing!?",
+   "en": "'Course I do! You think I can just slink off[n]without doin' a thing!?",
    "box": "shout",
    "speaker": "ゼバラット"
   },
@@ -192,7 +192,7 @@
   {
    "id": "scn147:3:46",
    "jp": "なっ、てめぇ。[n]何考えている！？",
-   "en": "Wha... Hey, you. What d'you think[n]you're doing!?",
+   "en": "Wha... Hey, you. What d'you think[n]you're doin'!?",
    "box": "msg",
    "speaker": "ゼバラット"
   },

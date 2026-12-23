@@ -3,7 +3,7 @@
   {
    "id": "scn049:3:4",
    "jp": "たぁ、疲れたぜ。[n]たく、罠だらけの魔物だらけ[n]じゃねぇかよ。",
-   "en": "Hah, I'm beat. Damn place is nothin' but[n]traps and monsters.",
+   "en": "Hah, I'm beat. Damn place is nothing but[n]traps and monsters.",
    "box": "msg",
    "speaker": "？？？"
   },
@@ -52,7 +52,7 @@
   {
    "id": "scn049:3:22",
    "jp": "まぁ、そんなところだな。[n]今の雇い主の頼みで、[n]こいつを取りにな。",
-   "en": "Heh, somethin' like that. Our current[n]employer asked us to fetch this thing.",
+   "en": "Heh, something like that. Our current[n]employer asked us to fetch this thing.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -129,7 +129,7 @@
   {
    "id": "scn049:3:42",
    "jp": "しかしよ。フィンチ。[n]お嬢がここまで頼むのに[n]断るってのもだな……。",
-   "en": "C'mon, Finch. Missy's beggin' me here. How[n]am I supposed to say no to...",
+   "en": "C'mon, Finch. Missy's begging me here. How[n]am I supposed to say no to...",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -199,7 +199,7 @@
   {
    "id": "scn049:3:62",
    "jp": "面白いじゃねぇか。お嬢。[n]やれるもんなら、やってみろ。",
-   "en": "Now this is gettin' fun. Go on, missy.[n]Let's see you try.",
+   "en": "Now this is getting fun. Go on, missy.[n]Let's see you try.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -311,7 +311,7 @@
   {
    "id": "scn049:9:13",
    "jp": "こいつは少し、やりすぎ[n]なんじゃねぇか。",
-   "en": "But ain't this takin' it a bit too far?",
+   "en": "But ain't this taking it a bit too far?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -346,7 +346,7 @@
   {
    "id": "scn049:10:9",
    "jp": "坊主。元気そうだな。[n]しかし、相変わらずお嬢の尻に[n]敷かれてるようだな。",
-   "en": "Lookin' well, kid. Still right under missy's[n]thumb, though, I see.",
+   "en": "Looking well, kid. Still right under missy's[n]thumb, though, I see.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -360,7 +360,7 @@
   {
    "id": "scn049:10:13",
    "jp": "い、言ってくれるじゃねぇか。[n]よ～し、今ので坊主が俺を[n]どう見ていたのか、よ～くわかった。",
-   "en": "Y-You've got some mouth on you! All right,[n]now I know exactly how you've been[n]seein' me, kid!",
+   "en": "Y-You've got some mouth on you! All[n]right, now I know exactly what you[n]think of me, kid!",
    "box": "shout",
    "speaker": "ロイ"
   },

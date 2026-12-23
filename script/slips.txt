@@ -1,3 +1,5 @@
-# Lines where the Japanese itself names the wrong thing: id, the glossary's Japanese form, reason (tabs between).
+# Lines where the Japanese itself names the wrong thing, or a glossary word means another thing: id, the glossary's Japanese form, reason (tabs between).
 scn096:0:124	プラッツ	slip of the source: the Knowledge of God is Breis, and the scene is about Breis
 scn072:23:12	シキ	slip of the source: Shiki speaks of reviving Shin; the English says Shin
+stage047:unit9	素体	the blank body of a shape-changing golem, not the host Shin speaks of
+stage048:unit15	素体	the blank body of a shape-changing golem, not the host Shin speaks of

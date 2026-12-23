@@ -63,7 +63,7 @@
   {
    "id": "jobskill:10:name",
    "jp": "ZOC発生[n]低確率で復活",
-   "en": "Exerts ZOC[n]Slight Revival Odds",
+   "en": "Exerts ZOC[n]Low Revival Chance",
    "box": "jobskill_name"
   },
   {
@@ -75,7 +75,7 @@
   {
    "id": "jobskill:12:name",
    "jp": "遠距離攻撃回避",
-   "en": "Evades Ranged",
+   "en": "Ranged Evasion",
    "box": "jobskill_name"
   },
   {
@@ -123,7 +123,7 @@
   {
    "id": "jobskill:20:name",
    "jp": "状態異常無効[n]確率で復活",
-   "en": "Status Immunity[n]May Revive",
+   "en": "Status Immunity[n]Revival Chance",
    "box": "jobskill_name"
   },
   {
@@ -135,7 +135,7 @@
   {
    "id": "jobskill:22:name",
    "jp": "遠距離攻撃回避[n]障害物無視",
-   "en": "Evades Ranged[n]Ignores Obstacles",
+   "en": "Ranged Evasion[n]Ignores Obstacles",
    "box": "jobskill_name"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "jobskill:32:name",
    "jp": "状態異常無効[n]ダメージ半減",
-   "en": "Status Immunity[n]Halves Damage",
+   "en": "Status Immunity[n]Takes Half Damage",
    "box": "jobskill_name"
   },
   {

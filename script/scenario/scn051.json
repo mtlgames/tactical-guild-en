@@ -52,7 +52,7 @@
   {
    "id": "scn051:9:9",
    "jp": "坊主。しっかりお嬢の相手をしてる[n]みたいじゃねぇか。安心したぜ。",
-   "en": "Looks like you've been takin' good care[n]of missy, kid. That's a relief.",
+   "en": "Looks like you've been taking good care[n]of missy, kid. That's a relief.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -108,7 +108,7 @@
   {
    "id": "scn051:9:25",
    "jp": "ん、まぁ、こっちの話だ。[n]気にするな。",
-   "en": "Hm? Nah, just talkin' to myself. Don't[n]worry about it.",
+   "en": "Hm? Nah, just talking to myself. Don't[n]worry about it.",
    "box": "msg",
    "speaker": "ロイ"
   },

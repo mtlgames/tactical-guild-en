@@ -385,33 +385,69 @@ class Logo:
         self.char[self.at:self.at + self.tiles * 64] = b"".join(seen).ljust(self.tiles * 64, b"\0")
 
 
-def logo(files, text):
-    """The katakana goes: the wings are symmetric, so what it covered comes from the other side, the rest turns white.
-    The English takes the row-by-row blue of the original letters, with their grey rim and black edge."""
-    lg = Logo(files)
+ROOT_X, ROOT_Y = (46, 86), (84, 110)  # where the katakana hid the root of the big lower feather, on both sides
+
+
+def wings(lg):
+    """The logo without the katakana. The wings are symmetric, so what it covered comes from the other side. The root of
+    the big lower feather was covered on both: there its visible part goes on towards the middle, rising. The white glow
+    stays only within 4 px of a feather."""
     old = lg.picture()
     px, pal, empty = old.load(), lg.pal, old.getpixel((0, 0))
 
-    def wing(v):
-        r, _g, b = pal[v]
-        return v != empty and (r - b >= 40 or min(pal[v]) >= 236)
+    def white(v):
+        return v != empty and min(pal[v]) >= 225
 
+    def feather(v):  # not the brown fringe where the black edge of the letters met a feather
+        return v != empty and pal[v][0] >= 200 and pal[v][0] - pal[v][2] >= 24
+
+    im, (x0, y0, x1, y1) = old.copy(), KATAKANA
+    holes = set()
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            if px[x, y] != empty and not feather(px[x, y]):
+                m = px[255 - x, y]
+                im.putpixel((x, y), m if feather(m) else px[x, y] if white(px[x, y]) else empty)
+                if not feather(m) and not white(px[x, y]):
+                    holes.add((x, y))
+    known = im.copy()
+    for x, y in holes:
+        u = min(x, 255 - x) - ROOT_X[0]
+        if 0 <= u <= ROOT_X[1] - ROOT_X[0] and ROOT_Y[0] <= y <= ROOT_Y[1]:
+            v = known.getpixel((ROOT_X[0] - u // 3, min(y + u // 4, ROOT_Y[1])))
+            if feather(v):
+                im.putpixel((x, y), v)
+    glow = Image.new("L", im.size)
+    glow.putdata([255 if feather(v) else 0 for v in im.tobytes()])
+    glow = glow.filter(ImageFilter.MaxFilter(9))
+    paper = max(set(px[x, y] for x in range(256) for y in range(y0, y1) if px[x, y] != empty), key=lambda v: min(pal[v]))
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            if (x, y) in holes and im.getpixel((x, y)) == empty and glow.getpixel((x, y)):
+                im.putpixel((x, y), paper)
+            elif white(im.getpixel((x, y))) and not glow.getpixel((x, y)):
+                im.putpixel((x, y), empty)
+    return im
+
+
+def enclosed(mask):
+    """The spots of a mask's background that the mask closes in on all sides"""
+    out = mask.point(lambda v: 255 if v else 0)
+    ImageDraw.floodfill(out, (0, 0), 255)
+    return ImageChops.invert(out)
+
+
+def logo(files, text):
+    """The English goes in front of the wings. It takes the row-by-row blue of the original letters, with their grey rim
+    and black edge."""
+    lg = Logo(files)
+    old, im = lg.picture(), wings(lg)
+    px, pal, empty = old.load(), lg.pal, old.getpixel((0, 0))
     counts = old.histogram()
     used = [v for v in range(256) if counts[v]]
     near = lambda c: min(used, key=lambda v: sum((a - b) ** 2 for a, b in zip(pal[v], c)))  # noqa: E731
-    white, black, rim = near((255, 255, 255)), near((0, 0, 16)), near((206, 206, 214))
-    im, (x0, y0, x1, y1) = old.copy(), KATAKANA
-    feather = Image.new("L", old.size)  # within 5 px of a coloured feather: its white glow reaches that far
-    feather.putdata([255 if wing(v) and min(pal[v]) < 200 else 0 for v in old.tobytes()])
-    feather = ImageChops.lighter(feather, feather.transpose(Image.Transpose.FLIP_LEFT_RIGHT)).filter(
-        ImageFilter.MaxFilter(17)).filter(ImageFilter.MinFilter(9))
-    for y in range(y0, y1):
-        line = [x for x in range(256) if wing(px[x, y])]
-        for x in range(x0, x1):
-            if px[x, y] != empty and not wing(px[x, y]):
-                m = px[255 - x, y]
-                near_wing = feather.getpixel((x, y)) and line and min(line) < x < max(line)
-                im.putpixel((x, y), m if wing(m) else white if near_wing else empty)
+    black, rim = near((0, 0, 16)), near((206, 206, 214))
+    y0, y1 = KATAKANA[1::2]
     blue = {}
     for y in range(y0, y1):
         row = [v for x in range(256) if (v := px[x, y]) != empty and pal[v][2] - pal[v][0] >= 50]
@@ -427,9 +463,10 @@ def logo(files, text):
         block.paste(255, at, m)
     # black edge of 4 px, with the gaps between the letters closed
     edge = block.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.MinFilter(7))
-    ink(im, edge, (0, 0), black)
-    for y in range(256):  # holes that the katakana covered, between two letters
-        row = [x for x in range(256) if edge.getpixel((x, y))]
+    ink(im, ImageChops.lighter(edge, enclosed(edge)), (0, 0), black)
+    row = []
+    for y in range(y1):  # holes that the katakana covered, between two letters or just below them
+        row = [x for x in range(256) if edge.getpixel((x, y))] or row
         for x in range(row[0], row[-1]) if row else ():
             if im.getpixel((x, y)) == empty and px[x, y] != empty:
                 im.putpixel((x, y), black)

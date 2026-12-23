@@ -31,7 +31,7 @@
   {
    "id": "scn132:0:20",
    "jp": "あのオヤジは……[n]それだけのことをしたんだ。[n]仕方ねぇさ。",
-   "en": "That old man... had it comin', after what he[n]did. That's just how it is.",
+   "en": "That old man... had it coming, after what[n]he did. That's just how it is.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -101,7 +101,7 @@
   {
    "id": "scn132:0:43",
    "jp": "そうだな。[n]武装した集団が、ゾロゾロと[n]騎士団に入って行くわな。",
-   "en": "Let's see. A gang of armed folks goes[n]troopin' into the Knights' headquarters.",
+   "en": "Let's see. A gang of armed folks goes[n]trooping into the Knights' headquarters.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -157,14 +157,14 @@
   {
    "id": "scn132:0:70",
    "jp": "追うのはいいが、[n]追われるのはまっぴらだ。",
-   "en": "I don't mind doin' the chasin', but I'll be[n]damned if I'm gonna be chased.",
+   "en": "I don't mind doing the chasing, but I'll be[n]damned if I'm gonna be chased.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn132:0:72",
    "jp": "犯罪者にゃなりたかねぇ。[n]強行突破だ！！　逃げるぞ！！",
-   "en": "I ain't endin' up a criminal. We're bustin'[n]through!! Run for it!!",
+   "en": "I ain't ending up a criminal. We're busting[n]through!! Run for it!!",
    "box": "shout",
    "speaker": "ロイ"
   },

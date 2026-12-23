@@ -3,9 +3,11 @@
 usage: python -X utf8 tools/phase6_check.py
 1 text      every Japanese entry has English, 0 problems (`batches.py lint`), every line fits (`boxes_tsv.py check`)
 2 graphics  every row of the survey is redrawn or marked kept Japanese (`gfx.py check`)
-3 reviews   every pairs file in work/review/ has a finished report of the review agent, and no Critical or Important row of
-            it is still open: the English of that id has changed since, or docs/waived.tsv names it with a reason
-4 story     every chapter, written again from the present script, has a current story verdict ok or fixed (qa_gate.py)
+3 reviews   every pairs file in work/review/ has a finished report of the review agent, and a reviewer has read or proposed
+            the present English of every Japanese entry (`review.py unread`): text left out of the pairs files fails, and
+            so does any later change. No Critical or Important row is open: the English of that id is the proposal or
+            has changed (and was read again), or docs/waived.tsv names it with a reason
+4 story    every chapter, written again from the present script, has a current story verdict ok or fixed (qa_gate.py)
 """
 import subprocess
 import sys
@@ -27,29 +29,24 @@ def run(*cmd):
     return r.returncode == 0, lines[-1][:160] if lines else "no output"
 
 
-def plain(text):
-    return " ".join(text.replace("[n]", " ").replace("\\n", " ").split())
-
-
 def reviews():
+    plain = review.plain
     english = {i: e.get("en") or "" for _p, _d, es in batches.docs() for e in es for i in (batches.entry_key(e), e["id"])}
     waived = {x.split("\t")[0] for x in WAIVED.read_text(encoding="utf-8").splitlines()} if WAIVED.exists() else set()
-    pairs = [p for p in sorted((ROOT / "work" / "review").glob("r*.txt"))]
-    bad, rows = [], 0
-    for p in pairs:
-        report = p.with_suffix(".report.md")
-        text = report.read_text(encoding="utf-8") if report.exists() else ""
-        if "### Assessment" not in text:
-            bad.append(f"{p.name}: no report")
-        shown = p.read_text(encoding="utf-8").splitlines()
-        before = {x[3:].split(" | ")[0]: shown[i + 1] for i, x in enumerate(shown[:-1]) if x.startswith(">> ")}
-        for m in filter(None, map(review.ROW.match, text.splitlines())):
+    files = sorted(review.PAIRS.glob("r*.txt"))
+    bad, rows = [f"{p.name}: no report" for p in files if not review.finished(p)], 0
+    if left := review.unread():
+        bad.append(f"{len(left)} texts no reviewer has read (review.py unread): {left[:4]}")
+    for p in files:
+        before = {head[3:].split(" | ")[0]: plain(en) for head, en in review.pairs(p).items()}
+        for m in filter(None, map(review.ROW.match, review.finished(p).splitlines())):
             if m[2] in "CI":
                 rows += 1
                 now = plain(english.get(m[1], ""))
-                if m[1] not in waived and now != plain(m[4]) and now == plain(before.get(m[1], "")):
+                if m[1] not in waived and now != plain(m[4].strip("`")) and now == before.get(m[1]):
                     bad.append(f"{p.name}: {m[1]} is as it was reviewed: {m[3][:80]}")
-    return bool(pairs) and not bad, "; ".join(bad[:5]) or f"{len(pairs)} reports, {rows} Critical or Important rows, all dealt with"
+    done = f"{len(files)} reports, {rows} Critical or Important rows, all dealt with; no text unread"
+    return bool(files) and not bad, "; ".join(bad[:5]) or done
 
 
 def story():

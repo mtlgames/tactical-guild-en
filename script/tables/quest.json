@@ -237,7 +237,7 @@
   {
    "id": "quest:9:desc",
    "jp": "こう寝てばっかって[n]のは逆に体に悪い。[n]怪我もほぼ治ったし[n]ちょいと稽古を[n]つけてやる。[n][n]ただし、フィンチ[n]の奴には内緒だぜ。",
-   "en": "All this lyin' around is[n]bad for me. My wounds[n]are just about healed,[n]so I'll give you a little[n]training.[n][n]But not a word to[n]Finch, got it?",
+   "en": "All this lying around is[n]bad for me. My wounds[n]are just about healed,[n]so I'll give you a little[n]training.[n][n]But not a word to[n]Finch, got it?",
    "box": "quest_desc"
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "quest:21:title",
    "jp": "盗賊団からの護衛",
-   "en": "Escort Duty",
+   "en": "Escort vs. Bandits",
    "box": "quest_title"
   },
   {
@@ -531,7 +531,7 @@
   {
    "id": "quest:22:title",
    "jp": "盗賊団からの護衛",
-   "en": "Escort Duty",
+   "en": "Escort vs. Bandits",
    "box": "quest_title"
   },
   {
@@ -627,7 +627,7 @@
   {
    "id": "quest:26:title",
    "jp": "盗賊団からの護衛",
-   "en": "Escort Duty",
+   "en": "Escort vs. Bandits",
    "box": "quest_title"
   },
   {
@@ -651,7 +651,7 @@
   {
    "id": "quest:27:title",
    "jp": "盗賊団からの護衛",
-   "en": "Escort Duty",
+   "en": "Escort vs. Bandits",
    "box": "quest_title"
   },
   {
@@ -1107,7 +1107,7 @@
   {
    "id": "quest:46:title",
    "jp": "巫女と魔剣士",
-   "en": "Her Spellsword",
+   "en": "Shaman, Spellsword",
    "box": "quest_title"
   },
   {
@@ -1395,7 +1395,7 @@
   {
    "id": "quest:58:title",
    "jp": "巫女と魔剣士",
-   "en": "Her Spellsword",
+   "en": "Shaman, Spellsword",
    "box": "quest_title"
   },
   {
@@ -1605,7 +1605,7 @@
   {
    "id": "quest:66:desc",
    "jp": "戦場[n]闘技場[n]勝利条件[n]敵の全滅[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Arena[n]Victory[n]Defeat All Foes[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Arena[n]Victory Condition[n]Defeat All Foes[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1629,7 +1629,7 @@
   {
    "id": "quest:67:desc",
    "jp": "戦場[n]森[n]勝利条件[n]フラッグの破壊[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Forest[n]Victory[n]Break the Flag[n]Defeat All Foes[n]Defeat[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Forest[n]Victory Condition[n]Break the Flag[n]Defeat All Foes[n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1653,7 +1653,7 @@
   {
    "id": "quest:68:desc",
    "jp": "戦場[n]街[n]勝利条件[n]10ターン防衛[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Town[n]Victory[n]Defend for 10 Turns[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Town[n]Victory Condition[n]Defend for 10 Turns[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1677,7 +1677,7 @@
   {
    "id": "quest:69:desc",
    "jp": "戦場[n]遺跡[n]勝利条件[n]ゴールへの到達[n]敵の全滅[n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Ruins[n]Victory[n]Reach the Goal[n]Defeat All Foes[n]Defeat[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Ruins[n]Victory Condition[n]Reach the Goal[n]Defeat All Foes[n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   },
   {
@@ -1701,7 +1701,7 @@
   {
    "id": "quest:70:desc",
    "jp": "戦場[n]城内[n]勝利条件[n]BOSSの撃破[n][n]敗北条件[n]味方の全滅[n]友軍の全滅",
-   "en": "Battlefield[n]Castle[n]Victory[n]Defeat the Boss[n][n]Defeat[n]Your Party Falls[n]All Allies Fall",
+   "en": "Battlefield[n]Castle[n]Victory Condition[n]Defeat the Boss[n][n]Defeat Condition[n]Your Party Falls[n]All Allies Fall",
    "box": "quest_desc"
   }
  ]

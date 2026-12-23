@@ -493,7 +493,7 @@
   {
    "id": "scn129:3:192",
    "jp": "冗談じゃねぇぞ。[n]あんなのまともに喰らったら……。",
-   "en": "You gotta be kiddin' me. If one of those[n]hits us head-on...",
+   "en": "You gotta be kidding me. If one of those[n]hits us head-on...",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -528,7 +528,7 @@
   {
    "id": "scn129:3:202",
    "jp": "もう、神様きどりかよ。[n]あのオヤジ。",
-   "en": "Already playin' god, is he? That old man.",
+   "en": "Already playing god, is he? That old man.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -1332,7 +1332,7 @@
   {
    "id": "scn129:21:19",
    "jp": "あんたは気付いていないだけだ。[n]絶対にあるはずなんだよ。[n]人間なんてそんなものだ。",
-   "en": "You just ain't noticed it. There's gotta be[n]somethin' that changed you, too. That's[n]how people are.",
+   "en": "You just ain't noticed it. There's gotta be[n]something that changed you, too. That's[n]how people are.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -1353,7 +1353,7 @@
   {
    "id": "scn129:21:25",
    "jp": "あぁ、もう何もきかねぇ。[n]ヴァーラ団長。あんたは敵だ。[n]だから………倒す。",
-   "en": "Yeah, I'm done askin'. Commander[n]Vaara. You're the enemy. So......... I'm[n]takin' you down.",
+   "en": "Yeah, I'm done asking. Commander[n]Vaara. You're the enemy. So......... I'm[n]taking you down.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -1591,7 +1591,7 @@
   {
    "id": "scn129:27:13",
    "jp": "死んでまで、[n]苦しまなきゃならねぇなんてな。",
-   "en": "Havin' to suffer even after you're dead...",
+   "en": "Having to suffer even after you're dead...",
    "box": "msg",
    "speaker": "ロイ"
   },

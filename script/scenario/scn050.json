@@ -3,7 +3,7 @@
   {
    "id": "scn050:1:9",
    "jp": "じゃあな。お嬢に、坊主。[n]一足先に失礼するぜ。",
-   "en": "So long, missy, kid. We'll be headin' out[n]ahead of you.",
+   "en": "So long, missy, kid. We'll be heading out[n]ahead of you.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -129,7 +129,7 @@
   {
    "id": "scn050:3:27",
    "jp": "なっ、ノーラ！！[n]お前なんで、出てきてんだよ！",
-   "en": "Wha— Nora!! What the hell are you[n]doin' out here!?",
+   "en": "Wha— Nora!! What the hell are you[n]doing out here!?",
    "box": "shout",
    "speaker": "ロイ"
   },

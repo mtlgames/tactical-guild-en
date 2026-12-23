@@ -156,7 +156,7 @@
   {
    "id": "arm9:020B1AD4",
    "jp": "勝利条件",
-   "en": "Victory",
+   "en": "Victory Condition",
    "box": "condition",
    "ptrs": [
     "020475FC"
@@ -264,7 +264,7 @@
   {
    "id": "arm9:020B1B64",
    "jp": "敗北条件",
-   "en": "Defeat",
+   "en": "Defeat Condition",
    "box": "condition",
    "ptrs": [
     "0204762C"
@@ -282,7 +282,7 @@
   {
    "id": "arm9:020B1B7C",
    "jp": "%s撤退",
-   "en": "%s Falls",
+   "en": "Lose %s",
    "box": "condition",
    "ptrs": [
     "02047634"
@@ -579,7 +579,7 @@
   {
    "id": "arm9:020B1D24",
    "jp": "範囲　 単体",
-   "en": "Area: Single",
+   "en": "Area Single",
    "box": "detail",
    "ptrs": [
     "020485D8"
@@ -597,7 +597,7 @@
   {
    "id": "arm9:020B1D40",
    "jp": "間合い %s",
-   "en": "Range %s",
+   "en": "Reach %s",
    "box": "detail",
    "ptrs": [
     "020485E4"
@@ -669,7 +669,7 @@
   {
    "id": "arm9:020B1DB0",
    "jp": "範囲　 単体",
-   "en": "Area: Single",
+   "en": "Area Single",
    "box": "detail",
    "ptrs": [
     "020497CC"
@@ -687,7 +687,7 @@
   {
    "id": "arm9:020B1DCC",
    "jp": "間合い %s",
-   "en": "Range %s",
+   "en": "Reach %s",
    "box": "detail",
    "ptrs": [
     "020497D8"

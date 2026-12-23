@@ -45,7 +45,7 @@
   {
    "id": "stage007:name",
    "jp": "少女と盗掘犯？",
-   "en": "Girl or Looter?",
+   "en": "Girl and Looter?",
    "box": "stage_name"
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "stage009:object10",
    "jp": "ブラ",
-   "en": "Bra",
+   "en": "Brasal",
    "box": "stage_object"
   },
   {
@@ -381,7 +381,7 @@
   {
    "id": "stage044:name",
    "jp": "盗賊団からの護衛",
-   "en": "Escort Duty",
+   "en": "Escort vs. Bandits",
    "box": "stage_name"
   },
   {
@@ -405,7 +405,7 @@
   {
    "id": "stage047:unit9",
    "jp": "素体",
-   "en": "Host Golem",
+   "en": "Blank Golem",
    "box": "stage_unit"
   },
   {
@@ -417,7 +417,7 @@
   {
    "id": "stage048:unit15",
    "jp": "素体",
-   "en": "Host Golem",
+   "en": "Blank Golem",
    "box": "stage_unit"
   },
   {
@@ -489,7 +489,7 @@
   {
    "id": "stage059:name",
    "jp": "巫女と魔剣士",
-   "en": "Her Spellsword",
+   "en": "Shaman, Spellsword",
    "box": "stage_name"
   },
   {

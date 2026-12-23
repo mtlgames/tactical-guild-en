@@ -10,7 +10,7 @@
   {
    "id": "scn146:3:10",
    "jp": "だが、奇跡がそう何度も続くなんて[n]思うんじゃねぇぞ。",
-   "en": "But don't you go thinking miracles just[n]keep on happening.",
+   "en": "But don't you go thinkin' miracles just[n]keep on happenin'.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -129,7 +129,7 @@
   {
    "id": "scn146:3:45",
    "jp": "おい、勝手に何をやっている。[n]話がちがうじゃねぇか。",
-   "en": "Oi, what d'you think you're doing? This[n]ain't what we agreed.",
+   "en": "Oi, what d'you think you're doin'? This[n]ain't what we agreed.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -150,7 +150,7 @@
   {
    "id": "scn146:3:50",
    "jp": "ふざけるなよ。[n]そいつらは、俺の獲物だ。[n]勝手な真似するんじゃねぇ。",
-   "en": "Don't screw with me. That lot's my prey.[n]Don't you go doing as you please.",
+   "en": "Don't screw with me. That lot's my prey.[n]Don't you go doin' as you please.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -171,14 +171,14 @@
   {
    "id": "scn146:3:55",
    "jp": "余計な真似だと？[n]誰が高い金払って[n]お前を雇っていると思っていやがる。",
-   "en": "Meddle!? Who d'you think is paying[n]through the nose to hire you?",
+   "en": "Meddle!? Who d'you think is payin' through[n]the nose to hire you?",
    "box": "msg",
    "speaker": "ゼバラット"
   },
   {
    "id": "scn146:3:56",
    "jp": "契約破棄なら金を返しやがれ。",
-   "en": "If you're breaking the contract, gimme[n]my money back.",
+   "en": "If you're breakin' the contract, gimme[n]my money back.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -395,7 +395,7 @@
   {
    "id": "scn146:9:9",
    "jp": "くそっ、てめぇらと[n]出会ってからはケチがつきまくりだ。",
-   "en": "Damn it! Nothing but rotten luck ever[n]since I ran into you lot.",
+   "en": "Damn it! Nothin' but rotten luck ever[n]since I ran into you lot.",
    "box": "msg",
    "speaker": "ゼバラット"
   },
@@ -451,7 +451,7 @@
   {
    "id": "scn146:10:15",
    "jp": "全然ちげぇよ！！！[n]恨みでだ！！[n]ふざけたこと言ってんじゃねぇ！！",
-   "en": "Not even close! 'Cause I hate your guts![n]Quit talking crap!",
+   "en": "Not even close! 'Cause I hate your guts![n]Quit talkin' crap!",
    "box": "shout",
    "speaker": "ゼバラット"
   },

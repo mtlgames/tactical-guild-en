@@ -115,7 +115,7 @@
   {
    "id": "scn107:1:38",
    "jp": "うぅ……腹が減ったっス。",
-   "en": "Urgh... I'm starving, y'know...",
+   "en": "Urgh... I'm starvin', y'know...",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -136,7 +136,7 @@
   {
    "id": "scn107:1:44",
    "jp": "……なんの用っスか。[n]オレをこんな所に閉じ込めて[n]何考えてんですか。",
-   "en": "...Whaddya want? What're you playing at,[n]locking me up in here?",
+   "en": "...Whaddya want? What're you playin' at,[n]lockin' me up in here?",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -234,7 +234,7 @@
   {
    "id": "scn107:1:73",
    "jp": "何を考えているっスか！！[n]オレの村に何をする気っスか！！",
-   "en": "What're you planning!? What're you gonna[n]do to my village!?",
+   "en": "What're you plannin'!? What're you gonna[n]do to my village!?",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -255,7 +255,7 @@
   {
    "id": "scn107:1:79",
    "jp": "待つっスよ！[n]オレの村に何かしたら、[n]絶対に許さないっスよ！！！",
-   "en": "Hold it! You do anything to my village and[n]I'll never forgive you, y'hear!?",
+   "en": "Hold it! You do anythin' to my village and[n]I'll never forgive you, y'hear!?",
    "box": "shout",
    "speaker": "ダール"
   },

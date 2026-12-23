@@ -12,17 +12,17 @@ speaker must be recognisable without the name plate. A message is one box: at mo
 | Natsu, old self (022, 089) | キミ, 障害は排除する | no contractions, no subject: "Damage confirmed. No impairment." |
 | Natsu, cursed (099-100) | her usual sweet voice | same words and warmth, monstrous content; don't make her sound evil |
 | Rosetta | 私, です/ます always | full sentences, no contractions: "I cannot.", "It is my duty as a knight."; broken fragments when shaken |
-| Roy | 俺, ねぇ, だろ, 坊主 | "kid", "ain't", "gonna", dropped subjects: "Can't be helped.", "Deal.", "Quit whining." |
+| Roy | 俺, ねぇ, だろ, 坊主 | "kid", "ain't", "gonna", dropped subjects: "Can't be helped.", "Deal.", "Quit whining."; keeps his g's: "something", "going", never "somethin'" |
 | Finch | 私, です/ます even in a fight | dry, exact, polite: "I will shoot you.", "The usual, I'm afraid."; most dangerous when gentle |
 | Ashna | お姉さん, あたし, ～ | "Hiya!", "Leave it to big sis!", "kinda", stretched words: "Suuure"; plain and hard when angry |
-| Dahl | オレ, ～っス | "Yessir!", "gotta", "y'know", "sure thing", dropped subjects; loud, sincere, never slick |
+| Dahl | オレ, ～っス | "Yessir!", "gotta", "y'know", "sure thing", dropped subjects, always drops his g's: "goin'", "nothin'"; loud, sincere, never slick |
 | Shiki | 我, 汝, ～ぬ | no contractions, short verdicts, old-fashioned by syntax: "I have no quarrel with you."; "you", never "thou"; before scn042 15:17 no he/she |
 | Shin | 我, お前 | as Shiki but talkative, dry: "Gods are meddlers. Did you not know?" |
 | Nora | 私, です/ます, あらあら | "Oh my.", "Now, now.", "Would you be so kind?"; threats phrased as favours; never shouts |
 | Vaara | 私, 貴様, ～ぬ | orders and absolutes, no contractions: "Stand down.", "Know your place.", "So be it." |
 | Floy | 僕, 君, ～だよね | bored and smirking: "Oh, please.", "Lucky me."; snaps in one line to "Just die already!" |
 | Inna | 私/僕, 君, courtly | light irony: "Now, now", "I'm afraid"; as an enemy icy and correct |
-| Zebarat | あなた..ですか, then てめぇ | smooth salesman, then snarling: "You lot", "Damn it!"; ever whinier |
+| Zebarat | あなた..ですか, then てめぇ | smooth salesman, then snarling: "You lot", "Damn it!"; ever whinier; drops his g's ("talkin' crap") except while he plays the salesman (scn042:3:142) |
 | Django | 俺, ねぇ | rough but sober: "Ain't no such thing as a dirty fight." |
 | Adler | 俺様, 貴様; later 俺 | showman: "Step right up!", abuse: "Shut it, brat."; later blunt, talks in prices |
 | Martini | マルティーニ様 | "The great Martini", exits with a flourish |

@@ -45,7 +45,7 @@
   {
    "id": "scn122:2:30",
    "jp": "ちっ、面倒なことになったな。[n]どうする。お嬢",
-   "en": "Tch, now it's gettin' messy. What do[n]we do, missy?",
+   "en": "Tch, now it's getting messy. What do[n]we do, missy?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -419,14 +419,14 @@
   {
    "id": "scn122:12:130",
    "jp": "ちっ、坊主。騎士の嬢ちゃん。[n]一時休戦だ。",
-   "en": "Tch. Kid. Miss Knight. We're callin' a truce.",
+   "en": "Tch. Kid. Miss Knight. We're calling a truce.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn122:12:131",
    "jp": "あの、魔物をなんとか[n]しちまわねぇと、お嬢があぶねぇ。",
-   "en": "If we don't do somethin' about those[n]monsters, missy's in trouble.",
+   "en": "If we don't do something about those[n]monsters, missy's in trouble.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -860,7 +860,7 @@
   {
    "id": "scn122:20:19",
    "jp": "ん、あぁ、俺はそもそも[n]その貴族って奴の時点で柄じゃ[n]なかったからな。",
-   "en": "Hm? Well, I was never cut out for bein' a[n]noble in the first place.",
+   "en": "Hm? Well, I was never cut out for being a[n]noble in the first place.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -895,7 +895,7 @@
   {
    "id": "scn122:20:29",
    "jp": "それじゃあ、[n]そろそろ行くぞ！",
-   "en": "All right, time to get goin'!",
+   "en": "All right, enough talk. Here I come!",
    "box": "shout",
    "speaker": "ロイ"
   },
@@ -916,14 +916,14 @@
   {
    "id": "scn122:21:13",
    "jp": "謝るのは後でいい。[n]上手く説明できなかった[n]俺達にも非がある。",
-   "en": "Save the apologies for later. We did a[n]lousy job of explainin', so it's on us too.",
+   "en": "Save the apologies for later. We did a[n]lousy job of explaining, so it's on us too.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn122:21:15",
    "jp": "今はまず、この状況を[n]なんとかしねぇとな。",
-   "en": "Right now, we gotta do somethin'[n]about this mess.",
+   "en": "Right now, we gotta do something[n]about this mess.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -937,7 +937,7 @@
   {
    "id": "scn122:21:19",
    "jp": "こうして、一緒にやるのは[n]久しぶりだが頼りにしてるぞ。坊主。",
-   "en": "Been a while since we fought side by side[n]like this. I'm countin' on you, kid.",
+   "en": "Been a while since we fought side by side[n]like this. I'm counting on you, kid.",
    "box": "msg",
    "speaker": "ロイ"
   },

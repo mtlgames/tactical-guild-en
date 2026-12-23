@@ -136,7 +136,7 @@
   {
    "id": "scn110:3:49",
    "jp": "それよりも団長。[n]どういうつもりっスか！？",
-   "en": "Forget that, Commander! What're[n]you playing at!?",
+   "en": "Forget that, Commander! What're[n]you playin' at!?",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -178,7 +178,7 @@
   {
    "id": "scn110:3:59",
    "jp": "なっ！！[n]いきなり何を言い出すんスか！！",
-   "en": "Wha—!? What're you saying, all[n]of a sudden!?",
+   "en": "Wha—!? What're you sayin', all[n]of a sudden!?",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -234,7 +234,7 @@
   {
    "id": "scn110:3:75",
    "jp": "違うっス！！！[n]オレはそんなことしてないっス！！",
-   "en": "That's wrong!!! I never did[n]anything like that!!",
+   "en": "That's not true!!! I never did[n]anythin' like that!!",
    "box": "shout",
    "speaker": "ダール"
   },
@@ -570,7 +570,7 @@
   {
    "id": "scn110:11:19",
    "jp": "オレは団長のこと……[n]…本当に……すごい人だって…[n]尊敬していたのに……。",
-   "en": "Commander, I... I really... thought you were[n]amazing... I respected you...",
+   "en": "Commander, I... I really... thought the world[n]of you... I respected you...",
    "box": "msg",
    "speaker": "ダール"
   },

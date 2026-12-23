@@ -836,7 +836,7 @@
   {
    "id": "scn100:0:336",
    "jp": "大丈夫っス。[n]ちゃんと足もあるし、[n]生きてるっスよ。",
-   "en": "It's all good! I'm no ghost, y'know! Still[n]breathing, see?",
+   "en": "It's all good! I'm no ghost, y'know! Still[n]breathin', see?",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -920,7 +920,7 @@
   {
    "id": "scn100:0:363",
    "jp": "大丈夫っスよ。[n]後始末は、全部俺がやるっスから[n]シキさんは心配要らないっスよ。",
-   "en": "It's all good! I'll do all the cleaning up[n]after, y'know, so don't you worry about a[n]thing, Shiki-san!",
+   "en": "It's all good! I'll do all the cleanin' up[n]after, y'know, so don't you worry about a[n]thing, Shiki-san!",
    "box": "msg",
    "speaker": "ダール"
   },

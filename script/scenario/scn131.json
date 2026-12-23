@@ -185,7 +185,7 @@
   {
    "id": "scn131:0:75",
    "jp": "さて、それじゃあ俺達も[n]行くとするか。しばらくは、[n]仕事に困りそうにないな。",
-   "en": "Well then, guess we'd better get goin'[n]too. Don't look like we'll be short of[n]work for a while.",
+   "en": "Well then, guess we'd better get going[n]too. Don't look like we'll be short of[n]work for a while.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -248,7 +248,7 @@
   {
    "id": "scn131:0:92",
    "jp": "おい、お前らの隊長はあんなこと[n]言ってるが、いいのか？",
-   "en": "Hey, you lot, hear what your captain's[n]sayin'? You all right with that?",
+   "en": "Hey, you lot, hear what your captain's[n]saying? You all right with that?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -290,7 +290,7 @@
   {
    "id": "scn131:0:104",
    "jp": "仕方ねぇな。わかったよ坊主。[n]隊のことは安心しろ。俺が隊長に[n]復帰して面倒みてやるよ。",
-   "en": "Can't be helped. All right, kid. Don't worry[n]about the party. I'll go back to bein'[n]Captain and look after 'em.",
+   "en": "Can't be helped. All right, kid. Don't worry[n]about the party. I'll go back to being[n]Captain and look after 'em.",
    "box": "msg",
    "speaker": "ロイ"
   },

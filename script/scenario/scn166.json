@@ -290,21 +290,21 @@
   {
    "id": "scn166:7:14",
    "jp": "わかってるっスよ。[n]ただのオレの勘違いっス。",
-   "en": "I know, I know. Just my mind playing[n]tricks on me.",
+   "en": "I know, I know. Just my mind playin'[n]tricks on me.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:16",
    "jp": "けど……時々思ってしまうんスよ。[n]あの時の出来事は……悪い夢だった[n]んじゃないかって……。",
-   "en": "But... sometimes I can't help thinking...[n]maybe what happened back then... was[n]just a bad dream...",
+   "en": "But... sometimes I can't help thinkin'...[n]maybe what happened back then... was[n]just a bad dream...",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:7:17",
    "jp": "思ってしまうんスよ。",
-   "en": "Can't help thinking it, y'know.",
+   "en": "Can't help thinkin' it, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -549,14 +549,14 @@
   {
    "id": "scn166:10:18",
    "jp": "はい。ちゃんとやっているっス。[n]崖の上から岩が転がる仕掛けを[n]作って、落ちてくる岩を打ち砕く。",
-   "en": "Yessir! Been doing it right! Rigged up[n]rocks to roll off a cliff, and I smash 'em as[n]they come down.",
+   "en": "Yessir! Been doin' it right! Rigged up[n]rocks to roll off a cliff, and I smash 'em as[n]they come down.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn166:10:20",
    "jp": "ちゃんとやってるんすけど……[n]なかなか……。",
-   "en": "Been doing it just like you said, but...[n]it's not really...",
+   "en": "Been doin' it just like you said, but...[n]it's not really...",
    "box": "msg",
    "speaker": "ダール"
   },

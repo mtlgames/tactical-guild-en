@@ -52,14 +52,14 @@
   {
    "id": "scn184:1:16",
    "jp": "いいっスよ。[n]村からってことは、野菜か何かだと[n]思うっス。",
-   "en": "No sweat! If it's from the village, it's gotta[n]be vegetables or something.",
+   "en": "No sweat! If it's from the village, it's gotta[n]be vegetables or somethin'.",
    "box": "msg",
    "speaker": "ダール"
   },
   {
    "id": "scn184:1:17",
    "jp": "それに、いくら魔物だと言っても[n]殺さずに済むならその方がいいって[n]思うっス。",
-   "en": "And even if it's a monster, if we can get[n]by without killing it, I figure that's[n]better, y'know.",
+   "en": "And even if it's a monster, if we can get[n]by without killin' it, I figure that's[n]better, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -143,7 +143,7 @@
   {
    "id": "scn184:1:38",
    "jp": "今のオレがやってることは、[n]オレが憬れた騎士の姿から[n]離れていないっスから。",
-   "en": "What I'm doing now isn't any different from[n]the kind of knight I looked up to, y'know.",
+   "en": "What I'm doin' now hasn't strayed from[n]the kind of knight I looked up to, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },

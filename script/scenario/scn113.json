@@ -52,7 +52,7 @@
   {
    "id": "scn113:0:21",
    "jp": "成果無しっスね。[n]本当にあるんスかね。[n]そんな組織？",
-   "en": "Got nothing here either. You sure there's[n]really a group like that?",
+   "en": "Got nothin' here either. You sure there's[n]really a group like that?",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -66,7 +66,7 @@
   {
    "id": "scn113:0:25",
    "jp": "そういうわけじゃないっスけど……。[n]こうも手かがりがないと[n]疑ってしまうっスよ。",
-   "en": "It's not that... But with no leads at all,[n]you gotta start wondering, y'know.",
+   "en": "It's not that... But with no leads at all,[n]you gotta start wonderin', y'know.",
    "box": "msg",
    "speaker": "ダール"
   },

@@ -556,7 +556,7 @@
   {
    "id": "scn127:16:13",
    "jp": "あなた達を助けに来た[n]訳じゃないからね。",
-   "en": "We did not come here to help you.",
+   "en": "It's not like we came here to help you.",
    "box": "msg",
    "speaker": "リア"
   },
@@ -731,7 +731,7 @@
   {
    "id": "scn127:20:13",
    "jp": "俺は助けに来るつもりなんざ[n]少しもなかったからな。",
-   "en": "Me, I never had the slightest intention of[n]comin' to help.",
+   "en": "Me, I never had the slightest intention of[n]coming to help.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -780,14 +780,14 @@
   {
    "id": "scn127:20:27",
    "jp": "少なくとも、坊主とお嬢は、[n]騎士の嬢ちゃんの何かを認めて[n]いると思うぜ。",
-   "en": "If you ask me, the kid and missy both see[n]somethin' in you, Miss Knight.",
+   "en": "If you ask me, the kid and missy both see[n]something in you, Miss Knight.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:29",
    "jp": "まぁ、こいつは受け売りだから、[n]俺が言っても説得力ねぇかも[n]しれねぇけどな。",
-   "en": "Well, I got that off somebody else, so[n]maybe it don't sound too convincin'[n]comin' from me.",
+   "en": "Well, I got that off somebody else, so[n]maybe it don't sound too convincing[n]coming from me.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -808,7 +808,7 @@
   {
    "id": "scn127:20:35",
    "jp": "大丈夫だよ。[n]まったく、騎士の嬢ちゃんを見てると[n]昔の自分を思い出すぜ。",
-   "en": "You'll be fine. Damn, lookin' at you,[n]Miss Knight, takes me right back to[n]my own old days.",
+   "en": "You'll be fine. Damn, looking at you,[n]Miss Knight, takes me right back to my[n]own old days.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -822,14 +822,14 @@
   {
    "id": "scn127:20:39",
    "jp": "まだ、戦いは続いてる。[n]あのクソガキの次は、団長だ。[n]こんな所で負けられねぇ。",
-   "en": "The fight ain't over yet. After that[n]brat comes the Commander. We can't[n]go losin' here.",
+   "en": "The fight ain't over yet. After that[n]brat comes the Commander. We can't[n]go losing here.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:20:41",
    "jp": "いつまでも、ぼけっとしてるなって[n]ことだ。",
-   "en": "What I'm sayin' is, quit standin'[n]around in a daze.",
+   "en": "What I'm saying is, quit standing[n]around in a daze.",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -1039,7 +1039,7 @@
   {
    "id": "scn127:23:13",
    "jp": "なぁ、フロイよ。[n]貴族なんて、すがりつく程いいもの[n]なのか。",
-   "en": "Say, Floy. Is bein' a noble really so great[n]that you gotta cling to it?",
+   "en": "Say, Floy. Is being a noble really so great[n]that you gotta cling to it?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -1074,14 +1074,14 @@
   {
    "id": "scn127:23:23",
    "jp": "あぁ、わからねぇな。[n]お気に入りの玩具がなくなったって[n]泣いてるだけのガキの寝言なんざ。",
-   "en": "Nope, sure don't. Not the babblin' of a[n]brat who's just cryin' 'cause he lost his[n]favorite toy.",
+   "en": "Nope, sure don't. Not the babbling of a[n]brat who's just crying 'cause he lost his[n]favorite toy.",
    "box": "msg",
    "speaker": "ロイ"
   },
   {
    "id": "scn127:23:24",
    "jp": "てめぇだけが、被害者づらして[n]寝言ほざいてんじゃねぇぞ！！",
-   "en": "Quit babblin' like you're the[n]only victim here!!",
+   "en": "Quit babbling like you're the[n]only victim here!!",
    "box": "shout",
    "speaker": "ロイ"
   },

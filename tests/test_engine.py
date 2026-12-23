@@ -85,6 +85,12 @@ def test_width_gate_catches_what_does_not_fit():
 
 
 @needs_rom
+def test_the_gate_counts_the_widest_terrain_name():
+    names = [en for _i, g, _j, en in boxes_tsv.rows() if g == "chip_name"]
+    assert max(engine.text_width(x) for x in names) <= boxes_tsv.FIELD_PX["得意地形"]
+
+
+@needs_rom
 def test_what_the_message_box_types_has_no_tokens():
     g = gt.Game.load()
     dead = "So this is how my story ends.[n]I never thought it would be[n]you who beat me."

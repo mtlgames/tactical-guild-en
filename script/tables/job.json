@@ -549,7 +549,7 @@
   {
    "id": "job:45:desc",
    "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
-   "en": "A monster that leaps[n]the sky, soaring the[n]heavens after prey.",
+   "en": "A monster of the sky.[n]Soars the heavens in[n]search of prey.",
    "box": "job_desc"
   },
   {
@@ -561,7 +561,7 @@
   {
    "id": "job:46:desc",
    "jp": "空を跳ぶ魔物[n]獲物を狙い[n]大空を駆る",
-   "en": "A monster that leaps[n]the sky, soaring the[n]heavens after prey.",
+   "en": "A monster of the sky.[n]Soars the heavens in[n]search of prey.",
    "box": "job_desc"
   },
   {
@@ -639,7 +639,7 @@
   {
    "id": "job:53:name",
    "jp": "堕ちし魔王",
-   "en": "Fallen King",
+   "en": "Fallen Overlord",
    "box": "job_name"
   },
   {

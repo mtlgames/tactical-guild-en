@@ -82,7 +82,7 @@
   {
    "id": "scn053:3:49",
    "jp": "お前こそ……どういうつもりだ。",
-   "en": "You're one to talk... What the hell are[n]you playin' at?",
+   "en": "You're one to talk... What the hell are[n]you playing at?",
    "box": "msg",
    "speaker": "ロイ"
   },
@@ -384,7 +384,7 @@
   {
    "id": "scn053:10:13",
    "jp": "何も知らない坊主が、口を挟んで[n]いい問題じゃねぇんだよ！！",
-   "en": "This ain't somethin' a kid who knows[n]nothin' gets to stick his nose into!!",
+   "en": "This ain't something a kid who knows[n]nothing gets to stick his nose into!!",
    "box": "shout",
    "speaker": "ロイ"
   },
@@ -405,7 +405,7 @@
   {
    "id": "scn053:10:19",
    "jp": "おら、グダグダ言ってねぇで、[n]さっさと来いよ。坊主！！",
-   "en": "Hey, quit yappin' and come at[n]me already, kid!!",
+   "en": "Hey, quit yapping and come at[n]me already, kid!!",
    "box": "shout",
    "speaker": "ロイ"
   },

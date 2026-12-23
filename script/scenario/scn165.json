@@ -73,7 +73,7 @@
   {
    "id": "scn165:1:20",
    "jp": "といっても、団長と仲が悪いという[n]わけじゃないっスよ。",
-   "en": "Not that he's on bad terms with the[n]Commander or anything, y'know.",
+   "en": "Not that he's on bad terms with the[n]Commander or anythin', y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -129,7 +129,7 @@
   {
    "id": "scn165:1:34",
    "jp": "そうっスね。[n]インナさんなら、きっと協力して[n]くれるっスよ。",
-   "en": "Yeah, good thinking. Inna-san'll help us[n]out, I just know it.",
+   "en": "Yeah, good thinkin'. Inna-san'll help us[n]out, I just know it.",
    "box": "msg",
    "speaker": "ダール"
   },

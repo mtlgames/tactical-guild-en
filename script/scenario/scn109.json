@@ -185,7 +185,7 @@
   {
    "id": "scn109:3:72",
    "jp": "いやぁ～すまないッスね。[n]うちのクズが迷惑を[n]かけてしまったっス。",
-   "en": "Whew, sorry 'bout that! Our[n]resident scumbag's been giving you[n]trouble, y'know.",
+   "en": "Whew, sorry 'bout that! Our resident[n]scumbag's been givin' you trouble, y'know.",
    "box": "msg",
    "speaker": "ダール"
   },
@@ -206,7 +206,7 @@
   {
    "id": "scn109:3:80",
    "jp": "いったいこれはどういうことっスか！[n]どうして騎士団がオレの村を[n]襲っているんスか！",
-   "en": "What's goin' on here!? Why're the Knights[n]attacking my village!?",
+   "en": "What's goin' on here!? Why're the Knights[n]attackin' my village!?",
    "box": "shout",
    "speaker": "ダール"
   },

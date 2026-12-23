@@ -87,13 +87,13 @@
   {
    "id": "pos007:name",
    "jp": "郊外の屋敷",
-   "en": "Suburban Mansion",
+   "en": "Country Mansion",
    "box": "pos_name"
   },
   {
    "id": "pos007:desc",
    "jp": "郊外の屋敷[n]昔はこの地方の領主の屋敷[n]として使われていたが、[n]今では誰に使われることもなく[n]ただ荒れるだけ。",
-   "en": "Suburban Mansion[n]Long ago the lord of this region lived[n]here. Now no one uses it, and it is simply[n]falling to ruin.",
+   "en": "Country Mansion[n]Long ago the lord of this region lived[n]here. Now no one uses it, and it is simply[n]falling to ruin.",
    "box": "pos_desc"
   },
   {
