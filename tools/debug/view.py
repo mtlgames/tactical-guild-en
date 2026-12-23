@@ -157,7 +157,8 @@ def blob(rom, cmds):
     return bytes(3) + (len(cmds) + 1).to_bytes(2, "big") + body + bytes([END])
 
 
-def run(path, rom, out, part):
+def run(path, rom, out, part, hero=None):
+    """hero: a name to put into %s instead of the one the game starts with"""
     k, items = part
     d = out / "_run" / str(k)
     shutil.rmtree(d, ignore_errors=True)
@@ -166,7 +167,7 @@ def run(path, rom, out, part):
     cmd = [sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", str(path), "--out", str(d),
            "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(ROOT / "tools/debug/view.lua"),
            "--var", f"BLOB='{(d / 'event.bin').as_posix()}'", "--var", f"PAGES={len(items)}",
-           "--frames", str(1200 + 420 * len(items))]
+           "--frames", str(1200 + 420 * len(items)), *(["--var", f"HERO='{hero}'"] if hero else [])]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf8", errors="replace", cwd=ROOT)
     log = (d / "log.txt").read_bytes() if (d / "log.txt").exists() else b""
     drawn = {}

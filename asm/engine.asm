@@ -53,8 +53,18 @@ CELL_OK     equ 0x47
 .org 0x0207F874
     add     r9, r9, #2
 
+; --- list headings: English is wider or narrower than the kanji, so each starts elsewhere to keep the same middle ---------
+.org 0x0206D9D8             ; shop: Count (was B2h)
+    mov     r2, #0xB0
+.org 0x0206D9F0             ; shop: Own (was D8h)
+    mov     r2, #0xDB
+.org 0x020728F8             ; guild: Referral Fee (was B4h)
+    mov     r2, #0xA8
+.org 0x020734F0             ; guild: Hiring Fee (was B4h)
+    mov     r2, #0xAE
+
 ; --- name entry ---------------------------------------------------------------------------------------------------------
-.org 0x02091160             ; draw the typed name
+.org 0x02091160            ; draw the typed name
     bl      kb_draw_name
 .org 0x02091724             ; touch: ten 10-pixel letters instead of six 16-pixel ones
     mov     r7, #0x51
@@ -413,9 +423,12 @@ kb_draw_name:
     cmp     r12, #0
     beq     @@done
     str     r12, [sp, #8]
+    ldr     r2, =advance    ; in the middle of its cell of 10 px, over the middle of the cursor bar
+    ldrb    r2, [r2, r12]
+    rsb     r2, r2, #11
+    add     r2, r6, r2, lsr #1
     mov     r0, r4
     add     r1, sp, #8
-    mov     r2, r6
     mov     r3, r7
     bl      0x02022814
     add     r6, r6, #10

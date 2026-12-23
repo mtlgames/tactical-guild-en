@@ -115,21 +115,21 @@
   {
    "id": "arm9:0209E900",
    "jp": "ST回復",
-   "en": "Cure Status",
+   "en": "Cleanse",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209E910",
    "jp": "ST強化",
-   "en": "Boost Stats",
+   "en": "Stats Up",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209E920",
    "jp": "ST弱体",
-   "en": "Lower Stats",
+   "en": "Stats Down",
    "box": "effect",
    "slot": 16
   },
@@ -234,7 +234,7 @@
   {
    "id": "arm9:0209EA10",
    "jp": "魔法貫通",
-   "en": "Magic Pierce",
+   "en": "Spell Pierce",
    "box": "effect",
    "slot": 16
   },
@@ -283,21 +283,21 @@
   {
    "id": "arm9:0209EA80",
    "jp": "ST回復",
-   "en": "Cure Status",
+   "en": "Cleanse",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209EA90",
    "jp": "ST強化",
-   "en": "Boost Stats",
+   "en": "Stats Up",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209EAA0",
    "jp": "ST弱体",
-   "en": "Lower Stats",
+   "en": "Stats Down",
    "box": "effect",
    "slot": 16
   },
@@ -402,7 +402,7 @@
   {
    "id": "arm9:0209EB90",
    "jp": "魔法貫通",
-   "en": "Magic Pierce",
+   "en": "Spell Pierce",
    "box": "effect",
    "slot": 16
   },
@@ -801,21 +801,21 @@
   {
    "id": "arm9:0209FB24",
    "jp": "ST回復",
-   "en": "Cure Status",
+   "en": "Cleanse",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209FB34",
    "jp": "ST強化",
-   "en": "Boost Stats",
+   "en": "Stats Up",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209FB44",
    "jp": "ST弱体",
-   "en": "Lower Stats",
+   "en": "Stats Down",
    "box": "effect",
    "slot": 16
   },
@@ -920,7 +920,7 @@
   {
    "id": "arm9:0209FC34",
    "jp": "魔法貫通",
-   "en": "Magic Pierce",
+   "en": "Spell Pierce",
    "box": "effect",
    "slot": 16
   },
@@ -1095,21 +1095,21 @@
   {
    "id": "arm9:0209FF20",
    "jp": "ST回復",
-   "en": "Cure Status",
+   "en": "Cleanse",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209FF30",
    "jp": "ST強化",
-   "en": "Boost Stats",
+   "en": "Stats Up",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:0209FF40",
    "jp": "ST弱体",
-   "en": "Lower Stats",
+   "en": "Stats Down",
    "box": "effect",
    "slot": 16
   },
@@ -1214,7 +1214,7 @@
   {
    "id": "arm9:020A0030",
    "jp": "魔法貫通",
-   "en": "Magic Pierce",
+   "en": "Spell Pierce",
    "box": "effect",
    "slot": 16
   },
@@ -1263,21 +1263,21 @@
   {
    "id": "arm9:020A00A0",
    "jp": "ST回復",
-   "en": "Cure Status",
+   "en": "Cleanse",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:020A00B0",
    "jp": "ST強化",
-   "en": "Boost Stats",
+   "en": "Stats Up",
    "box": "effect",
    "slot": 16
   },
   {
    "id": "arm9:020A00C0",
    "jp": "ST弱体",
-   "en": "Lower Stats",
+   "en": "Stats Down",
    "box": "effect",
    "slot": 16
   },
@@ -1382,7 +1382,7 @@
   {
    "id": "arm9:020A01B0",
    "jp": "魔法貫通",
-   "en": "Magic Pierce",
+   "en": "Spell Pierce",
    "box": "effect",
    "slot": 16
   },

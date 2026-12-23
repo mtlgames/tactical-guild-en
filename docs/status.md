@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next (phases 0 to 7 are done). The build is fully in English and passes the smoke test.
+- **Phase:** 9. Release is next (phases 0 to 8 are done). The build is fully in English, and every screen of it has been looked at.
 - **Done:** phase 0 (repo, hooks, emulator, xdelta3). Phase 1: `docs/re/` and the graphics-text survey, re-tested by `tools/recon_check.py`. Phase 2: the debug tool, below. Phase 3: identity build (`tools/repack.py`). Phase 4: all text in `script/` (13,304 entries). Phase 5: engine and boxes (`docs/re/engine.md`). Phase 6: translation, below.
 - **Debug tool (`docs/re/debug-tool.md`):** `tools/debug_check.py` reaches every scene in `tools/debug/scenes.tsv` from a cold boot, loads five edited saves and shows strings in the message box. With `--rom build/..` it runs on the English build. No check compares text.
 - **What phase 6 gave** (`tools/phase6_check.py` proves it; it needs the local reports and verdicts in `work/`):
@@ -13,8 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `script/slips.txt`: lines where the Japanese names the wrong thing. `script/plates.tsv`: seven messages that stand under the wrong name in the original; the English build corrects the name plate.
   - `batches.py fix` gives a new line to later lines with the same Japanese too and prints their ids: check them, one such copy broke a joke.
 - **What phase 7 gave:** `tools/phase7_check.py` (about 35 s: all tests, `romcheck.py`, `phase6_check.py`, polish list). `tools/romcheck.py` builds, reopens the ROM, reads all 16,028 text places back, puts the Japanese back in and compares with the dump: only texts, drawn labels, the font and the hooks of `asm/engine.asm` differ. It looks at bytes, not at the screen: whether a text is drawn well is phase 8.
-- **Next (phase 8):** set its `check`, tour the scenes, visual-QA verdicts, stress saves, text coverage (SKILL.md, phase 8). A new row in `docs/polish.md` must be ticked again, or phase 7's check fails.
-- **For phase 8, not seen in the game yet:** the plates "Opponent's turn", "Hard" and "Deploy", the quest banner "Quest Start". Seen and fine: logo, title and versus buttons, map, shops, base, guild, battle commands, Quest Clear, Quest Failed. The slot rule `――――――――` in lists is still the Japanese dash. Messages with `closes` shut by themselves: check that the English can be read in time.
+- **What phase 8 gave** (`tools/phase8_check.py` proves it; it needs the pictures and verdicts in `work/qa/`):
+  - `tools/tour.py` shoots every scene, menu path, stage and message with this build, the marker build and the original. The review agent (read-only, briefs in `docs/visual-qa-brief.md`) judges every sheet; `qa_gate.py` keeps the verdicts.
+  - Text coverage: `docs/text_unshown.tsv` names the 42 strings no screen of the game draws, each with its reason. All 77 drawn labels were found on a screen (`tools/labels_seen.py`); Hard, "Opponent's turn" and part of the defend buttons by swapping sprite cells (`CELLS`), because their screens need a cleared save or a second console.
+  - Found and fixed: a raw `%s.` on every quest reward, headings and value columns of the shops, the reading time of messages that close by themselves, the `&` key, the minus sign, clipped or crowded plates, a few wordings.
+- **Next (phase 9):** the release chain and the agent playtest (SKILL.md, phase 9). After any change to text, font or code: rebuild (also `--markers`), `tour.py run` for en and markers, `sheets`, `cover`, `init`, then a review of what `qa_gate.py todo` lists. A new row in `docs/polish.md` must be ticked, or phase 7's check fails.
+- **Known and left:** the slot rule `――――――――` in lists is still the Japanese dash. `item:12:desc` (Full Magic) breaks early, "around," alone on its second line: `batches.py fix` wraps it back, so change the JSON by hand if the text is touched again.
 - **Game facts:** Success, 2008-08-28, simulation RPG, 1-2 players with DS Download Play. The story branches on choices, quests taken and battle results, splits into one route per heroine midway, and has several endings (https://www.nintendo.co.jp/ds/software/yyqj/index.html). There is no game over screen. Unit names are stored in the save, so a Japanese save keeps Japanese names under the patch.
 - **Unknown:** heap left late in the largest battles (all 94 start with the finished script); versus screens with a real second player.
 - **Open bugs:** none.

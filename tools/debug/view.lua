@@ -20,6 +20,9 @@ local function pointer(p) return p >= 0x02000000 and p < 0x02400000 end
 
 local page, held, leaving = 0, 0, false
 L.on_frame(function()
+  if HERO then -- the hero's name for %s, up to 11 bytes
+    for i = 1, #HERO + 1 do memory.writebyte(r32(0x020D17E0) + 0x1700 + i - 1, HERO:byte(i) or 0) end
+  end
   local m = r32(MANAGER)
   local o = pointer(m) and r32(m) or 0
   if not pointer(o) or r32(o) ~= MAP or r32(m + 12) ~= 0 then return end
@@ -27,8 +30,12 @@ L.on_frame(function()
   local choice = pointer(win)
   local full = choice or (pointer(box) and r32(box + 0xC) == 1 and r32(box + 0x3A4) == 3)
   if not full then held, leaving = 0, false; return end
+  local kind = "message"
+  if choice then -- with its labels: another choice can follow at once
+    for i = 0, 5 do kind = kind .. "/" .. str(win + 0x19 + i * 0x40) end
+  end
   if leaving then
-    if leaving ~= (choice and "choice" or "message") then held, leaving = 0, false -- the next page is up already
+    if leaving ~= kind then held, leaving = 0, false -- the next page is up already
     elseif L.route_done() then L.press("a", 4); L.press("-", 12) end
     return
   end
@@ -40,6 +47,6 @@ L.on_frame(function()
     local s = choice and str(win + 0x19 + i * 0x40) or str(box + 0x2DC + i * 0x40)
     if s ~= "" then L.log("PAGE " .. page .. " " .. s) end
   end
-  leaving = choice and "choice" or "message"
+  leaving = kind
   if page == PAGES then L.stop() end
 end)

@@ -543,7 +543,7 @@
   {
    "id": "arm9:020B1CEC",
    "jp": "威力　 %d",
-   "en": "Power %d",
+   "en": "Power[t37]%d",
    "box": "detail",
    "ptrs": [
     "020485C4"
@@ -570,7 +570,7 @@
   {
    "id": "arm9:020B1D18",
    "jp": "消費MP %d",
-   "en": "MP Cost %d",
+   "en": "Cost[t37]%d MP",
    "box": "detail",
    "ptrs": [
     "020485D4"
@@ -579,7 +579,7 @@
   {
    "id": "arm9:020B1D24",
    "jp": "範囲　 単体",
-   "en": "Area Single",
+   "en": "Area[t37]Single",
    "box": "detail",
    "ptrs": [
     "020485D8"
@@ -588,7 +588,7 @@
   {
    "id": "arm9:020B1D30",
    "jp": "範囲　 %d-%d",
-   "en": "Area %d-%d",
+   "en": "Area[t37]%d-%d",
    "box": "detail",
    "ptrs": [
     "020485DC"
@@ -597,7 +597,7 @@
   {
    "id": "arm9:020B1D40",
    "jp": "間合い %s",
-   "en": "Reach %s",
+   "en": "Reach[t37]%s",
    "box": "detail",
    "ptrs": [
     "020485E4"
@@ -606,7 +606,7 @@
   {
    "id": "arm9:020B1D4C",
    "jp": "対象　 %s",
-   "en": "Target %s",
+   "en": "Target[t37]%s",
    "box": "detail",
    "ptrs": [
     "020485EC"
@@ -615,7 +615,7 @@
   {
    "id": "arm9:020B1D58",
    "jp": "効果　 %s",
-   "en": "Effect %s",
+   "en": "Effect[t37]%s",
    "box": "detail",
    "ptrs": [
     "020485F4"
@@ -624,7 +624,7 @@
   {
    "id": "arm9:020B1D64",
    "jp": "威力　 %d",
-   "en": "Power %d",
+   "en": "Power[t37]%d",
    "box": "detail",
    "ptrs": [
     "020485F8"
@@ -651,7 +651,7 @@
   {
    "id": "arm9:020B1D90",
    "jp": "種別　 非消耗品",
-   "en": "Type: Reusable",
+   "en": "Type[t37]Reusable",
    "box": "detail",
    "ptrs": [
     "020497C4"
@@ -660,7 +660,7 @@
   {
    "id": "arm9:020B1DA0",
    "jp": "種別　 消耗品",
-   "en": "Type: Consumable",
+   "en": "Type[t37]Consumable",
    "box": "detail",
    "ptrs": [
     "020497C8"
@@ -669,7 +669,7 @@
   {
    "id": "arm9:020B1DB0",
    "jp": "範囲　 単体",
-   "en": "Area Single",
+   "en": "Area[t37]Single",
    "box": "detail",
    "ptrs": [
     "020497CC"
@@ -678,7 +678,7 @@
   {
    "id": "arm9:020B1DBC",
    "jp": "範囲　 %d-%d",
-   "en": "Area %d-%d",
+   "en": "Area[t37]%d-%d",
    "box": "detail",
    "ptrs": [
     "020497D0"
@@ -687,7 +687,7 @@
   {
    "id": "arm9:020B1DCC",
    "jp": "間合い %s",
-   "en": "Reach %s",
+   "en": "Reach[t37]%s",
    "box": "detail",
    "ptrs": [
     "020497D8"
@@ -696,7 +696,7 @@
   {
    "id": "arm9:020B1DD8",
    "jp": "対象　 %s",
-   "en": "Target %s",
+   "en": "Target[t37]%s",
    "box": "detail",
    "ptrs": [
     "020497E0"
@@ -705,7 +705,7 @@
   {
    "id": "arm9:020B1DE4",
    "jp": "効果　 %s",
-   "en": "Effect %s",
+   "en": "Effect[t37]%s",
    "box": "detail",
    "ptrs": [
     "020497E8"
@@ -777,7 +777,7 @@
   {
    "id": "arm9:020B1EC8",
    "jp": "回避補正　――",
-   "en": "Evasion --",
+   "en": "Evasion[t46]--",
    "box": "terrain",
    "ptrs": [
     "0204A084"
@@ -786,7 +786,7 @@
   {
    "id": "arm9:020B1ED8",
    "jp": "防御補正　――",
-   "en": "Defense --",
+   "en": "Defense[t46]--",
    "box": "terrain",
    "ptrs": [
     "0204A088"
@@ -795,7 +795,7 @@
   {
    "id": "arm9:020B1EE8",
    "jp": "回避補正　%2d%",
-   "en": "Evasion %2d%",
+   "en": "Evasion[t46]%2d%",
    "box": "terrain",
    "ptrs": [
     "0204A08C"
@@ -804,7 +804,7 @@
   {
    "id": "arm9:020B1EF8",
    "jp": "防御補正　%2d%",
-   "en": "Defense %2d%",
+   "en": "Defense[t46]%2d%",
    "box": "terrain",
    "ptrs": [
     "0204A090"

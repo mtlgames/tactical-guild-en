@@ -35,7 +35,8 @@ Name 18 bytes, u8, u16 x, u16 y, 4 bytes, then text at 0x1B: one 24-byte line an
 
 ## Stages: `data/stage/*` (94 files, parser 02057640)
 
-Name 16 bytes; at 0x32 a count byte and that many bytes; then units and objects, each list led by a count byte.
+Name 16 bytes; at 0x21 and 0x29 the two goals (victory, defeat), 4 bytes each: kind (line of `condition`) and argument;
+at 0x32 a count byte and that many bytes; then units and objects, each list led by a count byte.
 - Unit: id, length byte + name (up to 31), u8, then for three difficulties 4 bytes + (2 bytes if the third byte is
   below 3, else 28).
 - Object: id, length byte + name, 36 bytes.

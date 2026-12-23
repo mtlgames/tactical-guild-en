@@ -32,6 +32,7 @@ import json
 import re
 import sys
 from collections import Counter
+from itertools import zip_longest
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -52,7 +53,7 @@ BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+FREE = {"[n]", *(f"[t{n}]" for n in range(100))}  # [t37]: go on at pixel 37 of the line (engine.py). layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"%\d*[sd]"  # a name or number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "様": "-sama", "ちゃん": "-chan", "くん": "-kun", "君": "-kun", "殿": "-dono"}
@@ -261,7 +262,7 @@ def story(synopsis):
     return out
 
 
-EXTRA = "—é♪★"  # beside ASCII; the font has more, but nothing in the script needs it
+EXTRA = "—éü＇♪★"  # beside ASCII; the font has more, but nothing in the script needs it
 
 
 def encodable(char):
@@ -380,6 +381,14 @@ def problems(entry, en, terms):
     if entry.get("box") not in boxes_tsv.FORMATTED + boxes_tsv.PLAIN and (
             fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
+    # line files: the game fetches and fills each line by itself, so a field on another line stays a raw %s on screen
+    if entry.get("id", "").startswith(("confirm:", "help:", "next:", "dead:")):
+        per_line = [[[c[-1] for c in PRINTF.findall(x)] for x in t.split(NEWLINE)] for t in (jp, en)]
+        if [x for x in zip_longest(*per_line, fillvalue=[]) if x[0] != x[1]]:
+            out.append(f"printf conversions on other lines than in the JP: {per_line[0]} {per_line[1]}")
+        # a reward in money writes line 1 itself and takes only line 2 from the file (confirm:54)
+        if entry["id"] == "confirm:54" and len(per_line[1]) != 2:
+            out.append("must be two lines, the value alone on the first")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)

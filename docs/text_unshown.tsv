@@ -1,0 +1,42 @@
+banner:0	the cartridge title (Japanese slot): the console's own menu shows it, no game screen does; romcheck reads it back
+banner:1	the cartridge title (English slot): the console's own menu shows it, no game screen does; romcheck reads it back
+banner:2	the cartridge title (French slot): the console's own menu shows it, no game screen does; romcheck reads it back
+banner:3	the cartridge title (German slot): the console's own menu shows it, no game screen does; romcheck reads it back
+banner:4	the cartridge title (Italian slot): the console's own menu shows it, no game screen does; romcheck reads it back
+banner:5	the cartridge title (Spanish slot): the console's own menu shows it, no game screen does; romcheck reads it back
+arm9:020BAAAC	the game's name in the Download Play menu of a second console: that console's own menu shows it
+arm9:020BAAC0	the description in the Download Play menu of a second console: that console's own menu shows it
+stage009:object10	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:1:name is "Treasure Chest")
+stage009:object11	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:1:name is "Treasure Chest")
+stage009:object12	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:1:name is "Treasure Chest")
+stage009:object13	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:1:name is "Treasure Chest")
+stage009:object15	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:14:name is "Hartina")
+stage009:unit13	stage names are drawn only on 89-92, whose first unit has one; here it is unit:86:name "Thief" (an actor of the stage's events)
+stage012:object10	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:11:name is "Ogstor")
+stage017:object10	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:58:name is "Setek")
+stage019:object10	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:58:name is "Setek")
+stage024:unit28	stage names are drawn only on 89-92, whose first unit has one; here it is unit:9:name "Shiki" (an actor of the stage's events)
+stage026:unit23	stage names are drawn only on 89-92, whose first unit has one; here it is unit:5:name "Roy" (an actor of the stage's events)
+stage034:unit14	stage names are drawn only on 89-92, whose first unit has one; here it is unit:27:name "Ingrid" (an actor of the stage's events)
+stage037:object13	a prop of the stage's events; no run of the 94 stages draws an object name from the stage file (object:8:name is "Iron Bars")
+stage039:unit12	stage names are drawn only on 89-92, whose first unit has one; here it is unit:6:name "Finch" (an actor of the stage's events)
+stage039:unit13	stage names are drawn only on 89-92, whose first unit has one; here it is unit:32:name "New Golem" (an actor of the stage's events)
+stage047:unit9	stage names are drawn only on 89-92, whose first unit has one; here it is unit:32:name "New Golem" (an actor of the stage's events)
+stage048:unit15	stage names are drawn only on 89-92, whose first unit has one; here it is unit:32:name "New Golem" (an actor of the stage's events)
+stage058:unit18	stage names are drawn only on 89-92, whose first unit has one; here it is unit:59:name "Lunai" (an actor of the stage's events)
+stage061:unit10	stage names are drawn only on 89-92, whose first unit has one; here it is unit:57:name "Receptionist" (an actor of the stage's events)
+stage061:unit11	stage names are drawn only on 89-92, whose first unit has one; here it is unit:82:name "Wizard" (an actor of the stage's events)
+stage062:unit16	stage names are drawn only on 89-92, whose first unit has one; here it is unit:86:name "Thief" (an actor of the stage's events)
+stage063:unit15	stage names are drawn only on 89-92, whose first unit has one; here it is unit:86:name "Thief" (an actor of the stage's events)
+stage063:unit16	stage names are drawn only on 89-92, whose first unit has one; here it is unit:80:name "Soldier" (an actor of the stage's events)
+stage093:unit1	stage names are drawn only on 89-92, whose first unit has one; here it is unit:78:name "Knight" (the original's stage 93 does the same, seen beside it)
+stage093:unit10	stage names are drawn only on 89-92, whose first unit has one; here it is unit:87:name "Thief" (the original's stage 93 does the same, seen beside it)
+stage093:unit11	stage names are drawn only on 89-92, whose first unit has one; here it is unit:89:name "Priest" (the original's stage 93 does the same, seen beside it)
+stage093:unit2	stage names are drawn only on 89-92, whose first unit has one; here it is unit:79:name "Knight" (the original's stage 93 does the same, seen beside it)
+stage093:unit3	stage names are drawn only on 89-92, whose first unit has one; here it is unit:81:name "Soldier" (the original's stage 93 does the same, seen beside it)
+stage093:unit4	stage names are drawn only on 89-92, whose first unit has one; here it is unit:80:name "Soldier" (the original's stage 93 does the same, seen beside it)
+stage093:unit5	stage names are drawn only on 89-92, whose first unit has one; here it is unit:82:name "Wizard" (the original's stage 93 does the same, seen beside it)
+stage093:unit6	stage names are drawn only on 89-92, whose first unit has one; here it is unit:83:name "Witch" (the original's stage 93 does the same, seen beside it)
+stage093:unit7	stage names are drawn only on 89-92, whose first unit has one; here it is unit:84:name "Hunter" (the original's stage 93 does the same, seen beside it)
+stage093:unit8	stage names are drawn only on 89-92, whose first unit has one; here it is unit:85:name "Hunter" (the original's stage 93 does the same, seen beside it)
+stage093:unit9	stage names are drawn only on 89-92, whose first unit has one; here it is unit:86:name "Thief" (the original's stage 93 does the same, seen beside it)

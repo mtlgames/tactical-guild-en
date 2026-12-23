@@ -87,11 +87,14 @@ def reopened(orig, rom):
     return g
 
 
-def read(g, speakers):
-    """-> {id: (raw lines, speaker)}. speakers: the original's ARM9, whose names script/ uses."""
+def read(g, speakers, timers):
+    """-> {id: (raw lines, speaker)}; timers gets {id: frames} of the messages that close by themselves.
+    speakers: the original's ARM9, whose names script/ uses."""
     out, code = {}, g.arm9
 
     def visit(ident, lines, facts):
+        if "closes" in facts:
+            timers[ident] = facts["closes"]
         out[ident] = [engine.expand(code, x) if "enc" not in facts else x for x in lines], facts.get("speaker")
     g = copy.deepcopy(g)
     g.arm9 = bytearray(speakers)
@@ -114,7 +117,8 @@ def texts(orig, g):
     gt_orig = copy.deepcopy(orig)
     for w in gt.WALKERS:
         w(gt_orig, lambda i, lines, facts: before.update({i: (list(lines), facts)}))
-    got, bad = read(g, orig.arm9), []
+    timers = {}
+    got, bad = read(g, orig.arm9, timers), []
     if set(got) != set(before):
         bad.append(f"{len(set(got) ^ set(before))} text places appeared or vanished")
     for i, (lines, facts) in before.items():
@@ -127,6 +131,9 @@ def texts(orig, g):
             bad.append(f"{i}: reads {now}, script/ has {want}")
         if speaker != plates.get(i, facts.get("speaker")):
             bad.append(f"{i}: name plate {speaker!r}")
+        closes = facts.get("closes")
+        if timers.get(i) != (gt.reading_time(english[i], closes) if closes and i in english else closes):
+            bad.append(f"{i}: closes after {timers.get(i)} frames")
     if left := set(english) - set(before):
         bad.append(f"English for places the game doesn't have: {sorted(left)[:4]}")
     return bad, f"{len(before)} places read back, {len(english)} in English, {len(plates)} name plates corrected"
@@ -134,16 +141,18 @@ def texts(orig, g):
 
 def rest(orig, g, hook):
     """Put the Japanese back into the built game and look at what still differs."""
-    japanese, speakers = {}, {}
+    japanese, speakers, timers = {}, {}, {}
 
     def note(ident, lines, facts):
         japanese[ident] = list(lines)
+        if "closes" in facts:
+            timers[ident] = facts["closes"]
         speakers[ident] = facts.get("speaker")
     for w in gt.WALKERS:
         w(copy.deepcopy(orig), note)
     g, code = copy.deepcopy(g), g.arm9
     g.line_out = orig.line
-    g.plates = {i: speakers[i] for i in gt.plates()}
+    g.plates, g.timers = {i: speakers[i] for i in gt.plates()}, timers
     g.arm9 = bytearray(orig.arm9)  # speaker numbers come from the original's names
     gt.walk_scenario(g, lambda i, _l, _f: japanese[i])
     g.arm9 = bytearray(code)

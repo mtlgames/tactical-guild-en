@@ -10,10 +10,15 @@ Everything runs on the original ROM and on any build, from a cold boot, without 
 | An edited save | `python -X utf8 tools/debug/save.py edit work/saves/base.dsv out.dsv chapter=9 money=1` (`docs/re/savegame.md`) |
 
 Scene names: `scnNNN` story scenario, `stgNN` battle NN, `winNN`/`loseNN` its result banner, `afterNN` the scene after
-winning it, `chNN` the map in chapter NN, `endingNN`, and the menus by name. Options (`--var`): `LV`, `GOD=1`, `TEXTLOG=1`,
+winning it, `chNN` the map in chapter NN, `placeN` the map with the cursor's place N open, `endingNN`, and the menus by name. Options (`--var`): `LV`, `GOD=1`, `TEXTLOG=1`,
 `STEPS='a > 120 L300'` (more input after arrival), `STAY=1` (keep running), `TEXTLOG=2` (also x, y and flags of each
 string), `SCREEN=n` (below), `RAM=frame` (main memory to `ram.bin`), in the header of `tools/debug/warp.lua`.
-`tools/boxscan.py` runs the whole list, and the longer paths in `tools/debug/steps.tsv`, for the text log.
+For QA: `STEPSHOT=1` (a picture after every input), `STRESS=1` (ten-letter name, full purse and bags), `CELLS='21>33'`
+(another sprite cell: labels whose screen needs a second console). In `STEPS`, `[0-29 a @names:#]` is a loop and
+`@names:5` puts entry 5 of a table into the box on screen (`D.swap` in `scene_defs.lua`).
+`tools/boxscan.py` runs the whole list, and the longer paths in `tools/debug/steps.tsv`, for the text log;
+`tools/tour.py` runs the same list for pictures (phase 8). Turn and quest banners wait for A: a run that stops pressing
+stays on them, which looks like a hang.
 States with proof shots land in `work/states/`.
 
 ## How the warp works

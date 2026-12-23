@@ -10,3 +10,4 @@ Minor notes of the reviewers. Phase 7 passes only when every box is ticked: fixe
 - [x] scn257:0:49: "no questions asked" was too glib for Deadran. Fixed as proposed.
 - [x] scn290:4:15: the list read as if the jellyfish were the challenger. Fixed as proposed.
 - [x] scn184:1:38: compared an action with a person, and so did the proposal. Now "With what I'm doin' now, I haven't strayed from the kind of knight I looked up to, y'know."
+- [x] arm9:020B1EE8, 020B1EF8, 020B1EC8, 020B1ED8: "Bonus" is dropped from the terrain panel's Evasion and Defense. Left: the panel shows the terrain's name and picture right above, and the short labels keep the values in one column.

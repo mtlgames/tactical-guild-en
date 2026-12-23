@@ -41,8 +41,20 @@ the pool is 33 KB.
 - Function 0x0207D6C4. The original counted 6 px a byte; `typed_x` adds up the widths instead. `type_more` types two
   letters per frame, because English has about twice as many letters as the Japanese.
 - Text x 26, three lines. The book icon covers x 232-248 in the third line, so 204 px is the limit for all three.
-- Messages with `closes` in `script/` shut by themselves after that many frames. Not measured yet with English: keep
-  them short and look at them in phase 8.
+- Messages with `closes` in `script/` shut by themselves that many frames after the last letter. The build raises the
+  number so the English can be read at 20 letters a second (`reading_time` in `tools/gametext.py`), never below the
+  original's.
+
+## Columns
+
+- Glyph 0xA1 is a blank 1 px wide (`thin` in `tbl/font_en.txt`). `[t37]` in `script/` goes on at pixel 37 of the line:
+  `encode()` in `tools/engine.py` fills up with 3 px spaces and thin ones. Only fixed text may stand before it, no `%s`.
+- Hyphen and minus are two glyphs: `-` in `script/` becomes 0xA2 (4 px), and 0x2D, which printf writes, is 6 px like a
+  digit, so " 5" and "-5" end in the same column. 0xA3 is ü. `＇` in the keyboard rows is the 12 px wide ’.
+- A quest reward in money writes "10000G" itself and takes only the second line of `confirm:54`: keep it on two lines
+  with the `%s` on the first (`batches.py lint` checks it).
+- Headings the code puts at a fixed x are moved in `asm/engine.asm`: Count (0x0206D9D8), Own (0x0206D9F0), Referral Fee
+  (0x020728F8), Hiring Fee (0x020734F0).
 
 ## Name entry
 

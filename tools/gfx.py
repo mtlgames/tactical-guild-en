@@ -45,14 +45,16 @@ def letters():
     return out
 
 
-def pixel_text(text):
-    """-> L mask, 10 rows high"""
+def pixel_text(text, tight=False):
+    """-> L mask, 10 rows high. tight: the narrow forms of letters that have one"""
     f = letters()
+    if tight:
+        f = {k: f.get(k + " narrow", v) for k, v in f.items()}
     if set(text) - set(f) - {" "}:
         raise GfxError(f"no plate letter for {sorted(set(text) - set(f))} in {text!r}")
     cols = []
     for ch in text:
-        cols += [""] * 2 if ch == " " else [*map("".join, zip(*f[ch])), ""]
+        cols += [""] * 3 if ch == " " else [*map("".join, zip(*f[ch])), ""]
     im = Image.new("L", (len(cols) - 1, 10))
     for x, c in enumerate(cols):
         for y, v in enumerate(c):
@@ -175,8 +177,10 @@ class Set:
         """Tiles that no other cell uses"""
         return {o[5] for o in self.objs[cells[0]] if self.users[o[5]] <= set(cells)}
 
-    def put(self, cells, im):
-        """Write a picture into the tiles that only these cells have, then draw them again and compare."""
+    def put(self, cells, im, under=None):
+        """Write a picture into the tiles that only these cells have, then draw them again and compare. Where it equals
+        `under`, what the other tiles of the cell show, the tiles become transparent: a cell that shares them may have
+        something else there."""
         x0, y0, _w, _h = self.box(cells[0])
         for _q, x, y, ow, oh, t, hf, vf in self.objs[cells[0]]:
             if t in self.own(cells):
@@ -184,7 +188,9 @@ class Set:
                     raise GfxError(f"{self.name} {cells}: flipped tile")
                 for j in range(oh):
                     for i in range(ow):
-                        self.set(t, ow, i, j, im.getpixel((x - x0 + i, y - y0 + j)))
+                        p = x - x0 + i, y - y0 + j
+                        v = im.getpixel(p)
+                        self.set(t, ow, i, j, 0 if under and v == under.getpixel(p) else v)
         diff = ImageChops.difference(self.draw(cells[0]), im).getbbox()
         if diff:
             raise GfxError(f"{self.name} {cells}: the text leaves its window (or a tile is shared): {diff}")
@@ -210,8 +216,9 @@ def bare(pictures, area):
     for y in range(y0, y1):
         row = [[v for p in pictures if (v := p.getpixel((x, y))) in PAPER] for x in range(x0, x1)]
         flat = [v for c in row for v in c]
-        for x, c in enumerate(row, x0):
-            im.putpixel((x, y), max(set(c or flat), key=(c or flat).count))
+        new = [max(set(c or flat), key=(c or flat).count) for c in row]
+        for x, v in enumerate(new, x0):  # a colour that stands alone in its row is the rim of a stroke all labels share
+            im.putpixel((x, y), v if new.count(v) > 2 else max(set(new), key=new.count))
     return im
 
 
@@ -222,10 +229,12 @@ def plates(s, rows, area):
         im = s.draw(cells[0])
         im.paste(under.crop(area), area[:2])
         m = pixel_text(text)
+        if m.width + 2 > area[2] - area[0]:
+            m = pixel_text(text, tight=True)
         x = area[0] + (area[2] - area[0] - m.width) // 2
         if m.width + 1 > area[2] - area[0]:  # the outline may touch the dark line of the frame on one side
             raise GfxError(f"{s.name} {text!r}: {m.width + 1} px, the plate holds {area[2] - area[0]}")
-        y = area[1] + (4 if set(text) & set("gpqy") else 5)
+        y = area[1] + 5  # one baseline for all: the plates stand side by side
         ink(im, grown(m, 2, "3", (0, 1)), (x - 2, y - 2), EDGE)
         ink(im, m, (x, y), INK)
         s.put(cells, im)
@@ -236,6 +245,7 @@ def title(s, rows, _area):
     for cells, text in rows:
         own = s.own(cells)
         im = s.draw(cells[0], own)
+        plate = im.copy()
         x0 = s.box(cells[0])[0]
         windows = [(o[1] - x0, o[1] - x0 + o[3]) for o in s.objs[cells[0]] if o[5] in own]
         lo, hi = min(a for a, _b in windows), max(b for _a, b in windows)
@@ -246,12 +256,12 @@ def title(s, rows, _area):
                 break
         else:
             raise GfxError(f"{text!r}: {m.width + 5} px, its window holds {hi - lo}")
-        at = lo + (hi - lo - m.width - 1) // 2, 21 - base
+        at = min(max(80 - (m.width + 1) // 2, lo + 2), hi - m.width - 3), 21 - base  # the middle of the plate
         ink(im, grown(m, 3, "3", (1, 1), (1, 1)), (at[0] - 3, at[1] - 3), EDGE)
         low = ImageChops.subtract(m, moved(m, -1, -1))  # pixels at a right or lower rim
         ink(im, m, at, lambda x, y: 0xB if y + at[1] > 16 else 3)
         ink(im, low, at, 8)
-        s.put(cells, im)
+        s.put(cells, im, plate)
 
 
 BANNER = [0xA] * 5 + [8] * 3 + [7] * 3 + [8] * 3 + [0xA] * 20  # letter colours from the top row down
@@ -275,7 +285,9 @@ def banners(s, rows, _area):
     def write(tiles, word, right):
         im = Image.new("L", (sum(w for _t, w in tiles), 32), 0xC)
         m, base = font_text(word, DISPLAY, 28, 0.72, 1)
-        lettering(im, m, (im.width - 7 - m.width if right else 4, 24 - base), base - 21)
+        # the space between the words stands right of the middle: "Quest" is the longer word of Start and Clear
+        x = im.width - right - m.width if right else min(8, im.width - 3 - m.width)
+        lettering(im, m, (x, 24 - base), base - 21)
         at = 0
         for tile, w in tiles:
             for y in range(32):
@@ -283,9 +295,9 @@ def banners(s, rows, _area):
                     s.set(tile, w, x, y, im.getpixel((at + x, y)))
             at += w
 
-    write([(218, 64), (226, 64)], "Quest", True)
+    write([(218, 64), (226, 64)], "Quest", 3)
     for (cell,), text in rows:
-        write(words[cell], text.split()[1], False)
+        write(words[cell], text.split()[1], 0)
         todo = list(places[cell])
         for k, o in enumerate(s.objs[cell]):
             x = next((p for p in todo if p[0] == o[5]), None)
@@ -332,8 +344,9 @@ def keys(s, rows, _area):
     for (_cells, text), tile in zip(rows, (189, 191)):
         im = Image.new("L", (32, 16), 5)
         m = pixel_text(text)
-        ink(im, moved(grown(m, 1), 1, 1), (2, 1), 3)
-        ink(im, m, (3, 2), 4)
+        x = (33 - m.width) // 2
+        ink(im, moved(grown(m, 1), 1, 1), (x - 1, 1), 3)
+        ink(im, m, (x, 2), 4)
         for y in range(16):
             for x in range(32):
                 s.set(tile, 32, x, y, im.getpixel((x, y)))

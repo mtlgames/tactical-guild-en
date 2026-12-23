@@ -169,6 +169,7 @@ class Game:
         self.pointed = pointed(self.arm9)
         self.line = self.line_out = scenario.line_size(self.arm9)  # bytes per scenario line: as read, as written
         self.plates = {}  # {message id: speaker}: script/plates.tsv while English goes in
+        self.timers = {}  # {message id: frames} for messages that close by themselves, where not as in the original
         self.pool = None  # engine.Pool while English goes in: takes what is too long for its place
 
     @classmethod
@@ -234,6 +235,8 @@ def walk_scenario(g, visit):
                     new = visit(ident, used(lines), facts)
                     if ident in g.plates:
                         tail = tail[:6] + bytes([names.index(g.plates[ident])]) + tail[7:]
+                    if ident in g.timers:
+                        tail = tail[:3] + struct.pack(">h", g.timers[ident]) + tail[5:]
                     # no tokens here: the message box types its own copy byte by byte
                     cmds[c] = (off, op, b"".join(fields(ident, lines if new is None else new, 3)) + tail)
                 elif op == scenario.CHOICE:
@@ -447,6 +450,8 @@ def insert_english(g, texts):
         if ident not in texts:
             return None
         left.discard(ident)
+        if "closes" in facts:
+            g.timers[ident] = reading_time(texts[ident], facts["closes"])
         try:
             return [x.encode(facts["enc"]) if "enc" in facts else engine.encode(x) for x in texts[ident].split(BREAK)]
         except (UnicodeEncodeError, engine.EngineError) as e:
@@ -460,6 +465,13 @@ def insert_english(g, texts):
     if left:
         raise TextError(f"unknown ids: {sorted(left)[:5]} ({len(left)})")
     return g.pool
+
+
+def reading_time(text, closes):
+    """Frames an English message stays up once it is typed out, for one that closes by itself: 20 letters a second,
+    counted from its first letter (the box types two a frame), and never less than the original's `closes`."""
+    letters = len(" ".join(text.replace(BREAK, " ").split()))
+    return max(closes, letters * 60 // 20 - letters // 2)
 
 
 def plates():

@@ -44,3 +44,9 @@ One line each: the reference file it belongs in, then the fact.
 - `references/graphics.md`: a symmetric logo restored by mirroring still has holes where the letters covered both sides. Stretch the visible part of the shape on into the hole, and clear white that is further from the art than its glow.
 - `references/pipeline.md` §Checks: `romdiff.py` can't judge a ROM with a file system and packed code. What worked on NDS: reopen the build, read every text back, put the Japanese back in with the same writer and compare with the dump; hook spans come from assembling onto an all-00 and an all-FF image (`tools/romcheck.py`).
 - `references/pipeline.md` §Checks: the "hook swallows a branch target" test reports the dead tail of a loop that a hook jumps over; treat code behind a hook's closing forward jump as dead up to the first place something else leads to.
+- `references/emulator-qa.md` §Tours: a banner that waits for a button looks like a hang; press A through it and check the original before calling it a freeze.
+- `references/emulator-qa.md` §Tours: shots saved with 255 colours are up to about 48 off per channel: compare label pixels with that tolerance, not 20.
+- `scripts/qa_gate.py`: a verdict written before `init` first registers the changed sheet counts as old for good, because rewriting the same content keeps its first date. Run `init` before the review, or put the hash of what was read into the note.
+- `assets/batches.py` lint: conversions are compared per text, not per line. A line file whose lines are fetched and filled one by one showed a raw "%s." on every quest reward: compare them line by line.
+- `references/pipeline.md` §Marker: a message box can take only one line of a two-line text and write the other itself (money rewards). Shoot the reward screen, not only the string viewer.
+- `references/platform-nds.md`: in a proportional font the hyphen and printf's minus need different widths; give the text's hyphen its own code.

@@ -10,7 +10,7 @@ translation quality. Return the report as your final message; the controller sav
 - `glossary.md` (rulings at the top), `docs/style-reference.md` (voices), and the `docs/story/*.md` file named in your dispatch
   (plot, who is who, jokes to keep, slips of the source). Where a story file spells a name differently, the glossary wins.
 
-`[n]` is a line break set by the tool: don't judge where lines break. `%s` is the hero's name, `%%` a percent sign. The empty
+`[n]` is a line break set by the tool: don't judge where lines break. `[t37]` puts what follows into a value column at pixel 37, so "Power[t37]%d" shows as a label with its value in a column. `%s` is the hero's name, `%%` a percent sign. The empty
 speaker is narration. In Japanese the hero is a polite boy. Blocks (`scn017:3:..`, `scn017:4:..`) can be alternatives.
 
 Names, labels and menu words (no speaker) stand as `>> id | box and its limit | JP`; ` / ` is a line break. A letter is about 5.3 px

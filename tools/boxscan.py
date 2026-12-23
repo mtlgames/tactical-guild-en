@@ -51,7 +51,7 @@ def run(rom, only, jobs):
 def steps(rom, only, jobs):
     """The paths of tools/debug/steps.tsv, a shot every 40 frames -> _run/<name>/"""
     def one(row):
-        name, scene, keys, frames = row
+        name, scene, keys, frames, *_options = row
         scene, _, screen = scene.partition("@")
         d = OUT / "_run" / name
         shutil.rmtree(d, ignore_errors=True)

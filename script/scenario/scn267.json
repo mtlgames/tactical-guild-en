@@ -38,14 +38,14 @@
   {
    "id": "scn267:1:38",
    "jp": "なっ、何者だい。あんた達は！！",
-   "en": "Wha-- Who are you people!?",
+   "en": "Wha— Who are you people!?",
    "box": "shout",
    "speaker": "ソニア"
   },
   {
    "id": "scn267:1:41",
    "jp": "王国、近衛……[n]もとい、謎の男2号だ。",
-   "en": "Royal Gua-- I mean, Mystery Man No. 2.",
+   "en": "Royal Gua— I mean, Mystery Man No. 2.",
    "box": "msg",
    "speaker": "謎の男2号"
   },
@@ -115,7 +115,7 @@
   {
    "id": "scn267:3:9",
    "jp": "なっ、待つのである。[n]貴様ら、敵に背を向けるか！！",
-   "en": "Wha-- Wait! Do you turn your backs[n]on your foe!?",
+   "en": "Wha— Wait! Do you turn your backs[n]on your foe!?",
    "box": "shout",
    "speaker": "謎の男"
   },

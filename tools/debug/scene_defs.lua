@@ -171,6 +171,8 @@ function D.get(name)
              battle_event = { outcome(true), END } } -- warp.lua presses A through the banner and the rewards
   elseif how == "ch" and n >= 1 and n <= 14 then -- the map in that chapter
     return { scene = MAP, via = true, setup = stock, event = chapter(n), check = { { 0x2B4, 0 } } }
+  elseif how == "place" and n <= 18 then -- the map with the marker on that place, its name and description above
+    return { scene = MAP, via = true, setup = stock, event = chapter(5, n), check = { { 0x2B4, 0 } } }
   elseif how == "scn" then
     local talk = TALKS[n]
     return { scene = talk and TALK or MAP, scenario = n, event = with_party(nil, goto_scenario(n, talk and 1 or 0)) }
@@ -204,7 +206,76 @@ function D.duel(o)
   memory.writeword(foe + 0x98C, 1)
   return me
 end
-function D.level(u) return memory.readbyte(u + 0x976) end
+
+-- @table:N:K in STEPS: record N of a data table in RAM gets the contents of record K, so any entry can be looked at in
+-- the panel where the game shows N. @quests:N:K and @jobs:N:K do it to the open list's row N. @names:K gives the
+-- party the names of units K..K+19, @goal:K sets the base's goal, @objects:K the objects of a running battle, @terrain:N:K
+-- the name of its terrain N.
+local TABLES = { quest = { 0x30, 0xDF }, unit = { 0x34, 0x35 }, chip = { 0x38, 0x0E }, item = { 0x3C, 0x6D },
+  skill = { 0x40, 0x70 }, protector = { 0x44, 0x67 }, weapon = { 0x48, 0x6D }, job = { 0x4C, 0x5D },
+  jobskill = { 0x50, 0x36 }, object = { 0x18, 0x47 } } -- pointer's place behind 020D17E8, record size (data-tables.md)
+local LIVE = {
+  quests = { table = "quest", at = { 0x66E6D, 0x67CC5, 0x68985 }, size = 0x198,
+             fields = { { 0x0D, 0, 16, 1 }, { 0x1D, 0x20, 12, 1 }, { 0x2D, 0x53, 16, 2 }, { 0x4D, 0x93, 18, 8 } } },
+  jobs = { table = "job", at = { 0x8DD0, 0xA030 }, size = 0xE0, fields = { { 0, 0, 12, 1 }, { 0x27, 0x20, 18, 3 } } },
+}
+local pristine, terrain = {}, nil
+function D.swap(token)
+  local r8, w8, r32 = memory.readbyte, memory.writebyte, memory.readdword
+  local g = r32(0x020D17E0)
+  local kind, a, b = token:match("^@(%a+):(%d+):?(%d*)$")
+  a, b = tonumber(a), tonumber(b)
+  local function record(name, n) return r32(0x020D17E8 + TABLES[name][1]) + n * TABLES[name][2] end
+  if kind == "names" then
+    for i = 0, 19 do
+      for k = 0, 11 do w8(g + 0x1700 + i * 0x13DC + k, r8(record("unit", a + i) + k)) end
+    end
+  elseif kind == "goal" then w8(g + 0x23086 + 0x76, a)
+  elseif kind == "objects" then -- the live objects of a battle, copied from the table when it began: name, three lines
+    local scene, from = r32(r32(0x020D17E4)), record("object", a)
+    for i = 0, 4 do
+      local o = r32(scene + 0x6A250 + 4 * i)
+      if o >= 0x02000000 and o < 0x02400000 then
+        for k = 0, 16 do w8(o + 0x8DC + k, r8(from + k)) end
+        for line = 0, 2 do
+          for k = 0, 17 do w8(o + 0x8FC + 32 * line + k, r8(from + 0x11 + 18 * line + k)) end
+        end
+      end
+    end
+  elseif LIVE[kind] then -- the guild's quests, the jobs to choose from: copied when their scene opened, in several lists
+    local live = LIVE[kind]
+    local from = record(live.table, b)
+    for _, base in ipairs(live.at) do
+      for _, f in ipairs(live.fields) do -- { offset in the file, offset in the copy, bytes, lines }
+        for line = 0, f[4] - 1 do
+          for k = 0, f[3] - 1 do
+            w8(r32(r32(0x020D17E4)) + base + a * live.size + f[2] + 32 * line + k, r8(from + f[1] + f[3] * line + k))
+          end
+        end
+      end
+    end
+  elseif kind == "terrain" then -- likewise, two copies: terrain a gets the name of terrain b
+    local scene = r32(r32(0x020D17E4))
+    if not terrain then -- the second copy is on the heap, so its place differs between builds: look for terrains 1 and 2
+      terrain = { scene + 0x96816 }
+      local function same(p, n)
+        for k = 0, 5 do if r8(p + 0x30 * n + k) ~= r8(record("chip", n) + k) then return false end end
+        return true
+      end
+      for p = scene + 0xAA000, scene + 0xAB000 do if same(p, 1) and same(p, 2) then terrain[2] = p end end
+    end
+    for _, copy in ipairs(terrain) do
+      for k = 0, 5 do w8(copy + 0x30 * a + k, r8(record("chip", b) + k)) end
+    end
+  else
+    for i = 0, TABLES[kind][2] - 1 do -- record a itself may have been overwritten: keep its first contents
+      pristine[a .. kind .. i] = pristine[a .. kind .. i] or r8(record(kind, a) + i)
+      w8(record(kind, a) + i, a == b and pristine[a .. kind .. i] or r8(record(kind, b) + i))
+    end
+  end
+end
+
+function D.level(u)return memory.readbyte(u + 0x976) end
 -- GOD=1: our units' HP back to 999 every frame
 function D.god(o)
   for _, u in ipairs(units(o, memory.readdword)) do

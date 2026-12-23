@@ -10,7 +10,9 @@
 -- built by tools/debug/view.py instead of a scene), STEPS='a > 120 L300' (more input once the scene is up; shorthand in
 -- scene_defs.lua), STAY=1 (don't stop when the scene is reached), SCREEN=12 (on the title: the next change of
 -- screen, made with STEPS, puts up that one, for a look at the versus menus; list in docs/re/debug-tool.md),
--- RAM=1500 (write main memory to ram.bin in that frame).
+-- RAM=1500 (write main memory to ram.bin in that frame), STEPSHOT=1 (a picture s<n>.png after every input of STEPS, and
+-- stop after the last: tools/tour.py), STRESS=1 (ten-letter hero name, full purse, 31 of everything), CELLS='21>33 22>34'
+-- (draw sprite cell 33 where the game draws 21: shows a drawn label whose screen needs a second console).
 -- scene_states.py passes SCENE_FLAG=1 SCENE_VAL=1: "address" 1 is this script's own check result, 1 only while every
 -- condition of the scene holds in the game's memory (scene object, scenario and stage number, screen state, windows).
 -- No condition is a text, so the same list works on the original and on every build. Lua 5.1.
@@ -55,6 +57,29 @@ end
 local host = HOST -- the scenario whose file gets the next injected event
 local scenario = -1 -- number of the last scenario loaded
 local warped = not blob and not (def and not def.title)
+
+if CELLS then
+  local other = {}
+  for a, b in CELLS:gmatch("(%d+)>(%d+)") do other[tonumber(a)] = tonumber(b) end
+  L.on_exec(0x0205D0FC, function() -- r0 = cell bank, r1 = number of the cell to show
+    if other[reg(1)] then setreg(1, other[reg(1)]) end
+  end)
+  -- animations (the quest banners) find their cells through the bank's own table: copy the entries in the loaded file
+  L.on_frame(function(n)
+    if n % 60 ~= 0 or n < 300 then return end
+    for at = 0x02100000, 0x023F0000, 4 do
+      if r32(at) == 0x4E434552 and r32(at + 0x10) == 0x4345424B then -- "RECN" .. "KBEC"
+        local cells, wide = memory.readword(at + 0x18), r8(at + 0x1A) % 2 == 1
+        local size = wide and 16 or 8
+        for a, b in pairs(other) do
+          if b < cells then
+            for i = 0, size - 4, 4 do w32(at + 0x30 + a * size + i, r32(at + 0x30 + b * size + i)) end
+          end
+        end
+      end
+    end
+  end)
+end
 
 L.on_exec(GOTO_SCENE, function()
   if reg(1) ~= r32(r32(MANAGER) + 4) then L.log("GOTO " .. reg(1) .. " frame " .. L.frame) end
@@ -163,12 +188,53 @@ local function reached()
 end
 
 local KEY = { u = "up", d = "down", ["<"] = "left", [">"] = "right", s = "start" }
-local function press(steps)
+-- the inputs one by one; d*40 = forty times d; [2-60 @job:5:# u d] = the inputs in it for each number, # = the number
+local function inputs(steps)
+  local out = {}
+  steps = steps:gsub("%[(%d+)%-(%d+) (.-)%]", function(a, b, body)
+    local all = {}
+    for n = tonumber(a), tonumber(b) do all[#all + 1] = (body:gsub("#", tostring(n))) end
+    return table.concat(all, " ")
+  end)
   for t in steps:gmatch("%S+") do
+    local key, n = t:match("^(.+)%*(%d+)$")
+    for _ = 1, tonumber(n or 1) do out[#out + 1] = key or t end
+  end
+  return ipairs(out)
+end
+local function press(steps)
+  for _, t in inputs(steps) do
     if t:match("^%d+$") then L.press("-", tonumber(t))
     elseif t:match("^L%d+$") then L.press("l", tonumber(t:sub(2))); L.press("-", 20)
     else L.press(KEY[t] or t, 6); L.press("-", 45) end
   end
+end
+
+-- STEPSHOT: one input at a time, and a picture s<n>.png once it has settled, so the same number shows the same step on
+-- any build however fast its text is typed. Long waits are cut into pieces of 60 frames, each with its picture.
+local todo, pictures
+local function start(steps)
+  if not STEPSHOT then press(steps); return end
+  todo, pictures = {}, 0
+  for _, t in inputs(steps) do
+    local n = tonumber(t)
+    while n and n > 90 do todo[#todo + 1] = "60"; n = n - 60 end
+    todo[#todo + 1] = n and tostring(n) or t
+  end
+end
+local function next_step()
+  while todo[1] and todo[1]:sub(1, 1) == "@" do DEFS.swap(table.remove(todo, 1)) end -- no input, no picture
+  L.shot(string.format("s%04d.png", pictures))
+  pictures = pictures + 1
+  if #todo == 0 then todo = nil; L.log("STEPS DONE"); L.stop() else press(table.remove(todo, 1)) end
+end
+
+-- STRESS: the widest name for the hero, the fullest purse, as many of every thing as a save can hold
+local function stress()
+  local g = r32(GAME)
+  for i, c in ipairs({ 87, 87, 87, 87, 87, 87, 87, 87, 87, 87, 0 }) do w8(g + 0x1700 + i - 1, c) end -- ten W
+  w32(g + 0x23080, 9999999)
+  for i = 0, 0x1A6 do w8(g + 0x23106 + 2 * i, 31) end
 end
 
 local function goto_scene(id, event_file) -- what the game's own "go to scene" does, minus the current brightness
@@ -232,14 +298,16 @@ L.on_frame(function(n)
     if wait == 60 then
       arrived = true
       L.log("ARRIVED frame " .. n)
+      if STRESS then stress() end
       if def and def.steps then press(def.steps) end
-      if STEPS and not SCREEN then press(STEPS) end
+      if STEPS and not SCREEN then start(STEPS) end
     end
   end
   if arrived and SCREEN and L.route_done() then
     swap, SCREEN = SCREEN, nil
-    if STEPS then press(STEPS) end
+    if STEPS then start(STEPS) end
   end
+  if arrived and todo and L.route_done() then next_step() end
   if arrived and def and def.after and scenario == def.scenario and L.route_done() then
     L.press("a", 6)
     L.press("-", 34)

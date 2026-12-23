@@ -39,7 +39,7 @@
   {
    "id": "arm9:020B7E14",
    "jp": "威力　 %d",
-   "en": "Power %d",
+   "en": "Power[t37]%d",
    "box": "detail",
    "ptrs": [
     "0206E4DC"
@@ -102,7 +102,7 @@
   {
    "id": "arm9:020B7E78",
    "jp": "種別　 非消耗品",
-   "en": "Type: Reusable",
+   "en": "Type[t37]Reusable",
    "box": "detail",
    "ptrs": [
     "0206E948"
@@ -111,7 +111,7 @@
   {
    "id": "arm9:020B7E88",
    "jp": "種別　 消耗品",
-   "en": "Type: Consumable",
+   "en": "Type[t37]Consumable",
    "box": "detail",
    "ptrs": [
     "0206E94C"
@@ -120,7 +120,7 @@
   {
    "id": "arm9:020B7E98",
    "jp": "消費MP %d",
-   "en": "MP Cost %d",
+   "en": "Cost[t37]%d MP",
    "box": "detail",
    "ptrs": [
     "0206E950"
@@ -129,7 +129,7 @@
   {
    "id": "arm9:020B7EA4",
    "jp": "範囲　 単体",
-   "en": "Area Single",
+   "en": "Area[t37]Single",
    "box": "detail",
    "ptrs": [
     "0206E954"
@@ -138,7 +138,7 @@
   {
    "id": "arm9:020B7EB0",
    "jp": "範囲　 %d-%d",
-   "en": "Area %d-%d",
+   "en": "Area[t37]%d-%d",
    "box": "detail",
    "ptrs": [
     "0206E958"
@@ -147,7 +147,7 @@
   {
    "id": "arm9:020B7EC0",
    "jp": "間合い %s",
-   "en": "Reach %s",
+   "en": "Reach[t37]%s",
    "box": "detail",
    "ptrs": [
     "0206E960"
@@ -156,7 +156,7 @@
   {
    "id": "arm9:020B7ECC",
    "jp": "対象　 %s",
-   "en": "Target %s",
+   "en": "Target[t37]%s",
    "box": "detail",
    "ptrs": [
     "0206E968"
@@ -165,7 +165,7 @@
   {
    "id": "arm9:020B7ED8",
    "jp": "効果　 %s",
-   "en": "Effect %s",
+   "en": "Effect[t37]%s",
    "box": "detail",
    "ptrs": [
     "0206E970"
@@ -255,7 +255,7 @@
   {
    "id": "arm9:020B7FB8",
    "jp": "性別　　 %s",
-   "en": "Gender %s",
+   "en": "Gender[t41]%s",
    "box": "detail",
    "ptrs": [
     "02072E84"
@@ -264,7 +264,7 @@
   {
    "id": "arm9:020B7FC4",
    "jp": "得意地形 %s",
-   "en": "Best on %s",
+   "en": "Best on[t41]%s",
    "box": "detail",
    "ptrs": [
     "02072E90"
@@ -381,7 +381,7 @@
   {
    "id": "arm9:020B8158",
    "jp": "威力　 %d",
-   "en": "Power %d",
+   "en": "Power[t37]%d",
    "box": "detail",
    "ptrs": [
     "0207ACE0"
@@ -462,7 +462,7 @@
   {
    "id": "arm9:020B81DC",
    "jp": "種別　 非消耗品",
-   "en": "Type: Reusable",
+   "en": "Type[t37]Reusable",
    "box": "detail",
    "ptrs": [
     "0207AD0C"
@@ -471,7 +471,7 @@
   {
    "id": "arm9:020B81EC",
    "jp": "種別　 消耗品",
-   "en": "Type: Consumable",
+   "en": "Type[t37]Consumable",
    "box": "detail",
    "ptrs": [
     "0207AD10"
@@ -480,7 +480,7 @@
   {
    "id": "arm9:020B81FC",
    "jp": "消費MP %d",
-   "en": "MP Cost %d",
+   "en": "Cost[t37]%d MP",
    "box": "detail",
    "ptrs": [
     "0207AD14"
@@ -489,7 +489,7 @@
   {
    "id": "arm9:020B8208",
    "jp": "範囲　 単体",
-   "en": "Area Single",
+   "en": "Area[t37]Single",
    "box": "detail",
    "ptrs": [
     "0207AD18"
@@ -498,7 +498,7 @@
   {
    "id": "arm9:020B8214",
    "jp": "範囲　 %d-%d",
-   "en": "Area %d-%d",
+   "en": "Area[t37]%d-%d",
    "box": "detail",
    "ptrs": [
     "0207AD1C"
@@ -507,7 +507,7 @@
   {
    "id": "arm9:020B8224",
    "jp": "間合い %s",
-   "en": "Reach %s",
+   "en": "Reach[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207AD24"
@@ -516,7 +516,7 @@
   {
    "id": "arm9:020B8230",
    "jp": "対象　 %s",
-   "en": "Target %s",
+   "en": "Target[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207AD2C"
@@ -525,7 +525,7 @@
   {
    "id": "arm9:020B823C",
    "jp": "効果　 %s",
-   "en": "Effect %s",
+   "en": "Effect[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207AD34"
@@ -588,7 +588,7 @@
   {
    "id": "arm9:020B82A8",
    "jp": "威力　 %d",
-   "en": "Power %d",
+   "en": "Power[t37]%d",
    "box": "detail",
    "ptrs": [
     "0207BC80"
@@ -669,7 +669,7 @@
   {
    "id": "arm9:020B832C",
    "jp": "種別　 非消耗品",
-   "en": "Type: Reusable",
+   "en": "Type[t37]Reusable",
    "box": "detail",
    "ptrs": [
     "0207BCAC"
@@ -678,7 +678,7 @@
   {
    "id": "arm9:020B833C",
    "jp": "種別　 消耗品",
-   "en": "Type: Consumable",
+   "en": "Type[t37]Consumable",
    "box": "detail",
    "ptrs": [
     "0207BCB0"
@@ -687,7 +687,7 @@
   {
    "id": "arm9:020B834C",
    "jp": "消費MP %d",
-   "en": "MP Cost %d",
+   "en": "Cost[t37]%d MP",
    "box": "detail",
    "ptrs": [
     "0207BCB4"
@@ -696,7 +696,7 @@
   {
    "id": "arm9:020B8358",
    "jp": "範囲　 単体",
-   "en": "Area Single",
+   "en": "Area[t37]Single",
    "box": "detail",
    "ptrs": [
     "0207BCB8"
@@ -705,7 +705,7 @@
   {
    "id": "arm9:020B8364",
    "jp": "範囲　 %d-%d",
-   "en": "Area %d-%d",
+   "en": "Area[t37]%d-%d",
    "box": "detail",
    "ptrs": [
     "0207BCBC"
@@ -714,7 +714,7 @@
   {
    "id": "arm9:020B8374",
    "jp": "間合い %s",
-   "en": "Reach %s",
+   "en": "Reach[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207BCC4"
@@ -723,7 +723,7 @@
   {
    "id": "arm9:020B8380",
    "jp": "対象　 %s",
-   "en": "Target %s",
+   "en": "Target[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207BCCC"
@@ -732,7 +732,7 @@
   {
    "id": "arm9:020B838C",
    "jp": "効果　 %s",
-   "en": "Effect %s",
+   "en": "Effect[t37]%s",
    "box": "detail",
    "ptrs": [
     "0207BCD4"
@@ -777,7 +777,7 @@
   {
    "id": "arm9:020B83CC",
    "jp": "装備　　所持",
-   "en": "Equip         Own",
+   "en": "Equip[t51]Own",
    "box": "equip_head",
    "ptrs": [
     "0207C254"
@@ -813,7 +813,7 @@
   {
    "id": "arm9:020B83EC",
    "jp": "性別　　 %s",
-   "en": "Gender %s",
+   "en": "Gender[t41]%s",
    "box": "detail",
    "ptrs": [
     "0207C61C"
@@ -822,7 +822,7 @@
   {
    "id": "arm9:020B83F8",
    "jp": "得意地形 %s",
-   "en": "Best on %s",
+   "en": "Best on[t41]%s",
    "box": "detail",
    "ptrs": [
     "0207C628"
@@ -885,7 +885,7 @@
   {
    "id": "arm9:020B8438",
    "jp": "性別　　 %s",
-   "en": "Gender %s",
+   "en": "Gender[t41]%s",
    "box": "detail",
    "ptrs": [
     "0207CA44"
@@ -894,7 +894,7 @@
   {
    "id": "arm9:020B8444",
    "jp": "得意地形 %s",
-   "en": "Best on %s",
+   "en": "Best on[t41]%s",
    "box": "detail",
    "ptrs": [
     "0207CA50"

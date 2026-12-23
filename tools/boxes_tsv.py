@@ -23,7 +23,7 @@ NAME_PX = 60  # widest hero name: ten letters of 6 px
 # what stands in for %s elsewhere: by a word of the Japanese line, else by group. Values of the detail panel have their
 # own budgets (range, target, effect); 得意地形 takes a chip_name (tests/test_engine.py checks that the widest fits);
 # the others are names of units, objects or items.
-FIELD_PX = {"性別": 40, "得意地形": 54,"間合い": 58, "対象": 58, "効果": 60, "condition": 66, "reward_prefix": 96, "confirm": 96}
+FIELD_PX = {"性別": 40, "得意地形": 54,"間合い": 58, "対象": 58, "効果": 57, "condition": 66, "reward_prefix": 96, "confirm": 96}
 FIELD = re.compile(r"%%|%[-+ 0#]*\d*[a-zA-Z]?")
 FORMATTED = ("msg", "shout", "dead")  # every line goes through sprintf, with the hero's name as its only value
 PLAIN = ("jobskill_name",)  # drawn as it is, no printf: "10%UP"

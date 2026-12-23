@@ -53,7 +53,7 @@ icon_label	px	58	work/qa/shots/boxes/icon_label.png	"favoured weapon", x 148; th
 range	px	58	work/qa/shots/boxes/detail.png	value in a detail line	1
 target	px	58	work/qa/shots/boxes/detail.png	value in a detail line	1
 gender	px	40	work/qa/shots/boxes/detail.png	value in a detail line	1
-effect	px	60	work/qa/shots/boxes/detail.png	value in a detail line	1
+effect	px	57	work/qa/shots/boxes/detail.png	value in a detail line	1
 hidden	px	57	work/qa/shots/boxes/hidden.png	the ??? of unknown things, in names' and jobs' places	1
 equip_head	px	80	work/qa/shots/boxes/equip_head.png	two column headings in one string (equipped, owned), x 160	1
 condition_head	px	80	work/qa/shots/boxes/condition_head.png	job change, x 160, y 30	1

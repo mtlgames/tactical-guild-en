@@ -91,6 +91,14 @@ def test_bad_text_is_refused(game, texts):
         gt.insert(game, texts)
 
 
+def test_messages_that_close_by_themselves_can_be_read():
+    assert gt.reading_time("Die!", 50) == 50  # never less than the original
+    text = "Hit it, and it starts glowin' blue.[n]Then blue turns to purple, and purple[n]to red."
+    n = len(text.replace("[n]", " "))
+    assert gt.reading_time(text, 60) + n // 2 == 3 * n  # typed out at two letters a frame, then up to 20 letters a second
+    assert gt.reading_time("     Planner[n]          Toshiya Oshima", 60) == gt.reading_time("Planner Toshiya Oshima", 60)
+
+
 @needs_rom
 def test_dump_keeps_english(tmp_path, monkeypatch):
     monkeypatch.setattr(gt, "SCRIPT", tmp_path)

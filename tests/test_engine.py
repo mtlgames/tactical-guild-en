@@ -24,12 +24,26 @@ def test_every_ascii_character_has_a_glyph():
     assert not missing
     assert engine.text_width("a  b") == engine.text_width("a") + engine.text_width("b") + 2 * engine.text_width(" ")
     assert len({engine.text_width(d) for d in "0123456789"}) == 1  # numbers line up in columns
-    for c in "ü^`":  # the last two gave their codes to — and é
+    minus = engine.advances()[ord("-")]  # what printf writes: " 5" and "-5" end in the same column
+    assert minus == engine.advances()[ord(" ")] == engine.text_width("5") and engine.text_width("-") == 4
+    assert engine.encode("＇") == "’".encode("cp932")  # the keyboard's key keeps its column
+    for c in "ö^`":  # the last two gave their codes to — and é
         with pytest.raises((engine.EngineError, UnicodeEncodeError)):
             engine.encode(c)
 
 
 @needs_rom
+def test_a_column_starts_at_its_pixel():
+    for text in ("Power", "Cost", "Effect"):
+        for column in (37, 38, 39):
+            head = engine.encode(f"{text}[t{column}]")
+            assert head.startswith(engine.encode(text)) and engine.width(head) == column
+    assert engine.encode("Power[t37]%d").endswith(b"%d")
+    for bad in ("Power[t5]1", "%d[t37]1"):  # already past it; a field of unknown width before it
+        with pytest.raises(engine.EngineError):
+            engine.encode(bad)
+
+
 def test_fields_must_be_the_ones_the_game_fills():
     ident = next(i for i, g, jp, _e in boxes_tsv.rows() if g == "msg" and jp.count("%s") == 1)
     ok = [x for x in ("Hi, %s!", "Hi!", "100%% sure") if any(ident in b for b in boxes_tsv.lint({ident: x}))]

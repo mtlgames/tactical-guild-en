@@ -2,7 +2,14 @@
 # (shorthand in scene_defs.lua), frames in all.
 sortie_pages	battle_sortie	r 60 r 60 y 60 d 60 x 60 b 60	2700
 deploy_menu	battle_deploy	x 90 > 60 > 60 b 60 y 90 b 60 r 60 a 60	3000
-enemy_turn	battle_end_turn	a 2600	6500
+enemy_turn	battle_end_turn	[1-10 a 60]	6500
+round12	stg12	L700 60 d a d a d a d d d d a s a 120 s 60 a 120 a 120 a 120 a 120 b 60 b 60 x 60 a 60 a 60 [1-10 a 60]	6500
+label_hard	title_difficulty	60 d 60	900	CELLS='9>13 10>14 11>13 12>14'
+label_defend	battle_commands	> 60 > 60 > 60 < 60	900	CELLS='21>33 22>34 23>35 24>36 25>37 26>38 27>37 28>38'
+label_load	battle_sortie	> 60 > 60 > 60 > 60	900
+label_turn3	win01	60	900	CELLS='60>62'
+label_turn2	win01	60	900	CELLS='60>63'
+label_turn1	win01	60	900	CELLS='60>64'
 attack_forecast	battle_attack	a 60 y 60 u 30 a 90 a 240	3600
 attack_ally	battle_attack	d a 90 a 90 b 60	3600
 special_target	battle_special	a 90 a 90 a 240	3800
@@ -51,3 +58,31 @@ vs_again	title_versus@17	a 120	1100
 objects	stg90	L300 a 60 d a d a d a d d d d d a 60 > > > > d d 90 > > > u u u 90	2400
 choices	stg00	L700 60	1500
 reward	after00	60 a 400	900
+# Stress: ten-letter hero name, full purse, 31 of everything, level 99 (options: warp.lua).
+full_units	base_units	d u a > > a b b	900	STRESS=1	LV=99
+full_equip	base_equip	a d d y b d a b y r	900	STRESS=1	LV=99
+full_items	base_items	d d r d r d r d r d y	900	STRESS=1	LV=99
+full_job	base_job_pick	d y a	900	STRESS=1	LV=99
+full_buy	weapon_buy	>*12 d >*9 s a 90	900	STRESS=1	LV=99
+full_sell	weapon_sell	>*31 d >*31 s a 90	900	STRESS=1	LV=99
+full_save	map_save	a 60 a 300 a 120 b x > a 60 a 60	900	STRESS=1	LV=99
+full_sortie	battle_sortie	d u y r a	900	STRESS=1	LV=99
+full_battle	battle_commands	u d > a 60 y > a a 240	900	STRESS=1	LV=99
+full_ability	battle_ability	d d y r	900	STRESS=1	LV=99
+full_list	battle_units	d u r y a	900	STRESS=1	LV=99
+full_level	battle_level_up	60	900	STRESS=1	LV=98
+# Every entry of the data tables in its own panel (tools/tour.py; [a-b ..], d*9 and @table:N:K: scene_defs.lua, warp.lua).
+map_menu	map	x > > > < b	900
+map_places	map	> 60 > 60 > 60 d 60 d 60 < 60 < 60 < 60 d 60 < 60 u 60 u 60 > 60	900
+town_menu	map_town	> > > < d u	900
+base_menu	base	> > > a b	900
+unit_menu	base_unit_menu	> > > <	900
+all_sell	weapon_sell	d*430	30000
+all_details	weapon_sell	y d*430	30000
+all_quests	guild_quests	[0-70 @quests:0:# d u]	30000
+all_jobs	base_job_pick	[0-60 @jobs:0:# d u]	30000
+all_jobs2	base_job_pick	d*30	9000
+all_names	base_units	[0-29 @names:#0 > > > > < < < < @names:#5 > > > > < < < <]	30000
+all_goals	base	[1-25 @goal:# a b]	30000
+all_objects	stg90	L300 a 60 d a d a d a d d d d d a 60 > > > > d d 90 > > > u u u [1-59 @objects:# d u]	30000
+all_terrain	stg90	L300 a 60 d a d a d a d d d d d a 60 > > > > d d 90 > > > [0-47 @terrain:2:# u d]	30000

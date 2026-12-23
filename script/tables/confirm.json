@@ -150,21 +150,21 @@
   {
    "id": "confirm:54",
    "jp": "%sを[n]手に入れた",
-   "en": "Obtained[n]%s.",
+   "en": "%s[n]obtained.",
    "box": "confirm",
    "rows": 2
   },
   {
    "id": "confirm:57",
    "jp": "まことに申し訳ありませんが、[n]データを読めませんでした。[n]接触不良の可能性も考えられますので、[n]お手数ですが一度電源をOFFにしていただき、[n]カードを差し込み直した後、[n]再度電源をONにしていただけますでしょうか。[n]これに懲りずに今後とも、[n]「タクティカルギルド」を[n]よろしくお願いいたします。[n]本日はどうもありがとうございました。",
-   "en": "We are very sorry, but the data[n]could not be read.[n]The card may not be connected properly. Please[n]turn the power off, insert the card again, and[n]then turn the power back on.[n]We hope you will bear with us and keep[n]enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
+   "en": "We are very sorry, but the data could not be[n]read. The card may not be connected properly.[n]Please turn the power off, insert the card again,[n]and then turn the power back on. We hope you will[n]bear with us and keep enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
    "box": "card_error",
    "rows": 10
   },
   {
    "id": "confirm:68",
    "jp": "まことに申し訳ありませんが、[n]データを書き込めませんでした。[n]接触不良の可能性も考えられますので、[n]お手数ですが一度電源をOFFにしていただき、[n]カードを差し込み直した後、[n]再度電源をONにしていただけますでしょうか。[n]これに懲りずに今後とも、[n]「タクティカルギルド」を[n]よろしくお願いいたします。[n]本日はどうもありがとうございました。",
-   "en": "We are very sorry, but the data[n]could not be written.[n]The card may not be connected properly. Please[n]turn the power off, insert the card again, and[n]then turn the power back on.[n]We hope you will bear with us and keep[n]enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
+   "en": "We are very sorry, but the data could not be[n]written. The card may not be connected properly.[n]Please turn the power off, insert the card again,[n]and then turn the power back on. We hope you will[n]bear with us and keep enjoying \"Tactical Guild\".[n]Thank you very much for playing today.",
    "box": "card_error",
    "rows": 10
   },

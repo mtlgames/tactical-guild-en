@@ -31,9 +31,14 @@ FIRST, BASE_DIGITS = 0x26, 89
 FIELD = re.compile(rb"%%|%[-+ 0#]*\d*(?:\.\d+)?[a-zA-Z]")
 
 SPACE = 0xA0  # the space of English text; 20 stays 6 px wide, for numbers padded by printf
-CODES = {" ": SPACE, "—": 0x5E, "é": 0x60, "“": 0x22, "”": 0x22, "‘": 0x27, "’": 0x27, "…": b"..."}
-# full-width ， ； ＿ （ ） ［ ］ ＜ ＞ ￥ ＊ ＠ and the kanji 遷 汎: no text of the game has them, so the new glyphs take their places
-DONORS = (0x8143, 0x8147, 0x8151, 0x8169, 0x816A, 0x816D, 0x816E, 0x8183, 0x8184, 0x818F, 0x8196, 0x8197,
+THIN = 0xA1   # a blank of 1 px: with SPACE it reaches any column, so [t37] in a text starts its value at pixel 37
+HYPHEN, U_UMLAUT = 0xA2, 0xA3  # the hyphen of English text; 2D is the minus of printf, as wide as a digit
+TAB = re.compile(r"\[t(\d+)\]")
+CODES = {" ": SPACE, "-": HYPHEN, "ü": U_UMLAUT, "＇": b"\x81\x66",  # ＇ is the ’ of the keyboard, 12 px wide
+"—": 0x5E, "é": 0x60, "“": 0x22, "”": 0x22, "‘": 0x27, "’": 0x27, "…": b"..."}
+# full-width ， ； ＿ （ ） ［ ］ ＜ ＞ ￥ ＊ ＠ and the kanji 遷 汎: no text of the game has them, so the new glyphs take their places;
+# so do ゛ ゜, which only the kana keyboard had
+DONORS = (0x8143, 0x8147, 0x814A, 0x814B, 0x8151,0x8169, 0x816A, 0x816D, 0x816E, 0x8183, 0x8184, 0x818F, 0x8196, 0x8197,
           0x914A, 0x94C4)
 FULL = 12  # advance of every two-byte character
 
@@ -96,7 +101,7 @@ def english_font(raw):
             pairs.append((code, g))
             f["glyphs"][g], widths[g] = glyph_raw(new[code][0], size), (0, 11, new[code][1])
     pairs.sort()
-    for code in [*range(0x21, 0x7F), SPACE]:
+    for code in [*range(0x21, 0x7F), SPACE, THIN, HYPHEN, U_UMLAUT]:
         g = ascii_map[code - 0x20]
         if g == 0xFFFF or chr(code) in "0123456789" and code < 0x80:
             continue
@@ -131,8 +136,16 @@ def advances():
 
 
 def encode(text):
-    """English text -> the build's bytes. A character without a glyph is an error."""
+    """English text -> the build's bytes. A character without a glyph is an error, and so is a column already passed."""
     out = b""
+    text, *columns = TAB.split(text)  # text, column, text, column, text ..
+    for column, rest in zip(columns[::2], columns[1::2]):
+        out += encode(text)
+        gap = int(column) - width(out)
+        if gap < 0 or b"%" in out:
+            raise EngineError(f"[t{column}] in {text!r}: the text before it is {width(out)} px wide or holds a field")
+        out += bytes([SPACE] * (gap // 3) + [THIN] * (gap % 3))
+        text = rest
     for c in text:
         v = CODES.get(c)
         if v is None:

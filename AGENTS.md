@@ -16,6 +16,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - English:  `python -X utf8 tools/batches.py lint|check|fix F.tsv --since none|fit "text" --id ID|chapters` (change lines with `fix`: id<TAB>English, whole sentences; `tools/wrap.py` breaks the lines; known source slips: `script/slips.txt`)
 - Graphics: `python -X utf8 tools/gfx.py preview|check` draws `gfx/labels.tsv` over the game's pictures at build time (old beside new in `work/gfx/en/`)
 - Reviews:  `python -X utf8 tools/review.py batch|story|recheck FILE..|fixes REPORT..|unread` (review agent, briefs in `docs/`; `unread` = pairs files for all English no reviewer has read, needed after any text change); all of phase 6: `tools/phase6_check.py`
+- QA tour:  `python -X utf8 tools/tour.py run [REGEX] [--rom en|markers|jp] --jobs 10`, then `sheets`, `cover`, `init` (pictures of every scene, path, stage and message -> `work/qa/tour/`; full run about 15 min in the background); `tools/labels_seen.py` (each redrawn label on a real screen), `tools/centred.py`; all of phase 8: `tools/phase8_check.py`
 - Saves:    `python -X utf8 tools/debug/save.py show|edit|base|cases ..` (chapter, money, items, names; CRC fixed)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (from phase 9; xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
