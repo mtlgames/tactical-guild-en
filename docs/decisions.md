@@ -41,4 +41,5 @@ The rows below were decided by the agent under D6, not asked. The owner can over
 | D26 | 2026-12-24 | Quests 29 and 34, titled 欠番 "unused" (agent decision, phase 9 playtest) | keep "Unused", name them | "Free the Bandit!", as quest 28: the guild offers both and they start its story. The five unused items keep "Unused". |
 | D27 | 2026-12-24 | Sounds and shouts (agent decision, phase 9 playtest) | as in the Japanese, as English reads them | Panting is "*pant, pant*" ("hah, hah" reads as laughter). A shouted question ends in "!?" even where the Japanese has only ！！. |
 | D28 | 2026-12-24 | The key that takes away one letter in name entry (agent decision, phase 9 playtest) | Clear, Delete | "Delete". |
+| D30 | 2026-12-24 | Publishing (the user, after human QA; replaces D9) | keep private, publish | Publish v1.0: repo public, GitHub release, then clean up the local files. |
 | D29 | 2026-12-24 | English pictures of the original (agent decision, phase 9 playtest) | redraw, keep | Kept as they are, "Defensc" in the fights included: the patch changes only what was Japanese. |

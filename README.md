@@ -20,7 +20,7 @@ helps most.
 | Staff credits | Translated |
 | Battle voices | Left in Japanese |
 
-No release yet. Known issues: see [Issues](../../issues).
+Latest release: [v1.0](../../releases/latest). Known issues: see [Issues](../../issues).
 
 ## What's here
 

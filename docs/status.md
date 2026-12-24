@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release built and verified (version 1.0), not published: publishing is the user's call. All phases are done.
+- **Phase:** 9. Version 1.0 published on GitHub on 2026-12-24 (tag `v1.0`), after a human QA session that filed no reports. All phases are done.
 - **Done:** phase 0 (repo, hooks, emulator, xdelta3). Phase 1: `docs/re/` and the graphics-text survey, re-tested by `tools/recon_check.py`. Phase 2: the debug tool, below. Phase 3: identity build (`tools/repack.py`). Phase 4: all text in `script/` (13,304 entries). Phase 5: engine and boxes (`docs/re/engine.md`). Phase 6: translation, below.
 - **Debug tool (`docs/re/debug-tool.md`):** `tools/debug_check.py` reaches every scene in `tools/debug/scenes.tsv` from a cold boot, loads five edited saves and shows strings in the message box. With `--rom build/..` it runs on the English build. No check compares text.
 - **What phase 6 gave** (`tools/phase6_check.py` proves it; it needs the local reports and verdicts in `work/`):
@@ -21,7 +21,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `release/Tactical_Guild_EN_v1.0.zip` (gitignored): the xdelta patch and a README. The chain builds, runs the checks of phases 7 and 8, smoke, leftover Japanese, the playtest and story gates, applies the patch again, compares and audits it.
   - Agent playtest of all 20 chapters (`docs/playtest.tsv`: what was played, and what was not reached), with the battle cheat on. Every report is fixed or ruled in `docs/bugs.md`; rulings D25 to D29. The changed text was reviewed again and every screen that changed was looked at again.
   - Most battles started from warps, so story flags carried from chapter to chapter were never tested in one long game.
-- **Next:** publish, if the user wants it: README "No release yet", then `references/pipeline.md` §Publish. After any change to text, font or code: rebuild (also `--markers`), `tour.py run` for en and markers, `sheets`, `cover`, `init`, then a review of what `qa_gate.py todo` lists. A new row in `docs/polish.md` must be ticked, or phase 7's check fails.
+- **Next:** player bug reports (GitHub issues). `tools/clean.py` deleted the rebuildable files, so fetch the tools and rebuild first (AGENTS.md). After any change to text, font or code: rebuild (also `--markers`), `tour.py run` for en and markers, `sheets`, `cover`, `init`, then a review of what `qa_gate.py todo` lists. A new row in `docs/polish.md` must be ticked, or phase 7's check fails.
 - **Known and left:** the slot rule `――――――――` in lists is still the Japanese dash. `item:12:desc` (Full Magic) breaks early, "around," alone on its second line: `batches.py fix` wraps it back, so change the JSON by hand if the text is touched again.
 - **Game facts:** Success, 2008-08-28, simulation RPG, 1-2 players with DS Download Play. The story branches on choices, quests taken and battle results, splits into one route per heroine midway, and has several endings (https://www.nintendo.co.jp/ds/software/yyqj/index.html). There is no game over screen. Unit names are stored in the save, so a Japanese save keeps Japanese names under the patch.
 - **Unknown:** heap left late in the largest battles (all 94 start with the finished script); versus screens with a real second player.
